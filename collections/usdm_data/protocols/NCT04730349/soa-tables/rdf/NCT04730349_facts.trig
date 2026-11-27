@@ -7,9 +7,9 @@
 <https://kerfors.github.io/soa-tables/id/sha256/2ff447e30e89935998116db2c823385b803028dea19cf9bae339807d856d25dc/soa-tables-v1> {
     <https://kerfors.github.io/soa-tables/id/sha256/2ff447e30e89935998116db2c823385b803028dea19cf9bae339807d856d25dc/soa-tables-v1> a st:Transcription ;
         st:aboutStudy <https://kerfors.github.io/soa-tables/id/study/NCT04730349> ;
-        st:codeCommit "69e4ad2396a5a1581b0cfe80e0cb2bd56c0feb6f" ;
-        st:collectionsCommit "c1bdc3f7943e98f575fbfb424f2b4652c6cb3104" ;
-        st:consolidatedAt "2026-11-24T10:10:27.933262+00:00"^^xsd:dateTime ;
+        st:codeCommit "e08bf99294780539e133b3b2b034762eda699312" ;
+        st:collectionsCommit "11053147d3929299b99f11307e6209fc58295fe5" ;
+        st:consolidatedAt "2026-11-27T19:24:32.410581+00:00"^^xsd:dateTime ;
         st:consolidator "soa_tables.consolidate v1.2" ;
         st:ofFile <https://kerfors.github.io/soa-tables/id/sha256/2ff447e30e89935998116db2c823385b803028dea19cf9bae339807d856d25dc> ;
         st:schemaVersion "1.8" .
@@ -668,30 +668,6 @@
         st:column e:u-t02-c007 ;
         st:value "See Section 9.5.1 for further details." .
 
-    e:m-t02-r021-t03-c002 a st:ConsolidatedCell ;
-        prov:wasDerivedFrom e:t03-r020-c002 ;
-        st:activity e:u-t02-r021 ;
-        st:column e:u-t03-c002 ;
-        st:value "See Section 9.5.1 for further details." .
-
-    e:m-t02-r021-t03-c003 a st:ConsolidatedCell ;
-        prov:wasDerivedFrom e:t03-r020-c003 ;
-        st:activity e:u-t02-r021 ;
-        st:column e:u-t03-c003 ;
-        st:value "See Section 9.5.1 for further details." .
-
-    e:m-t02-r021-t03-c004 a st:ConsolidatedCell ;
-        prov:wasDerivedFrom e:t03-r020-c004 ;
-        st:activity e:u-t02-r021 ;
-        st:column e:u-t03-c004 ;
-        st:value "See Section 9.5.1 for further details." .
-
-    e:m-t02-r021-t03-c005 a st:ConsolidatedCell ;
-        prov:wasDerivedFrom e:t03-r020-c005 ;
-        st:activity e:u-t02-r021 ;
-        st:column e:u-t03-c005 ;
-        st:value "See Section 9.5.1 for further details." .
-
     e:m-t02-r023-t02-c003 a st:ConsolidatedCell ;
         prov:wasDerivedFrom e:t02-r023-c003 ;
         st:activity e:u-t02-r023 ;
@@ -925,30 +901,6 @@
         st:activity e:u-t03-r017 ;
         st:column e:u-t03-c005 ;
         st:value "X" .
-
-    e:m-t03-r019-t03-c002 a st:ConsolidatedCell ;
-        prov:wasDerivedFrom e:t03-r019-c002 ;
-        st:activity e:u-t03-r019 ;
-        st:column e:u-t03-c002 ;
-        st:value "See Section 9.5.1 for further details." .
-
-    e:m-t03-r019-t03-c003 a st:ConsolidatedCell ;
-        prov:wasDerivedFrom e:t03-r019-c003 ;
-        st:activity e:u-t03-r019 ;
-        st:column e:u-t03-c003 ;
-        st:value "See Section 9.5.1 for further details." .
-
-    e:m-t03-r019-t03-c004 a st:ConsolidatedCell ;
-        prov:wasDerivedFrom e:t03-r019-c004 ;
-        st:activity e:u-t03-r019 ;
-        st:column e:u-t03-c004 ;
-        st:value "See Section 9.5.1 for further details." .
-
-    e:m-t03-r019-t03-c005 a st:ConsolidatedCell ;
-        prov:wasDerivedFrom e:t03-r019-c005 ;
-        st:activity e:u-t03-r019 ;
-        st:column e:u-t03-c005 ;
-        st:value "See Section 9.5.1 for further details." .
 
     e:match-t01-r008--t02-r004 a st:Match ;
         st:decidedBy e:decision-ccorr-001 ;
@@ -1427,6 +1379,14 @@ Participants will be followed for all SAEs, non-serious AEs of special interest 
         st:refersToActivity e:u-t01-r018 ;
         st:text """Except for glioma, medulloblastoma, ependymoma, and other central nervous system tumors in which an MRI is required, CT of the brain without and with contrast can be performed if MRI is contraindicated.
 See Section 9.1.1 for further details.""" .
+
+    e:u-t03-n-pr1 a st:UnifiedAnnotation ;
+        st:annotationType "source_note" ;
+        st:documentReference e:u-t03-n-pr1-d01 ;
+        st:occurrence e:t03-n-pr1 ;
+        st:refersToActivity e:u-t02-r021,
+            e:u-t03-r019 ;
+        st:text "See Section 9.5.1 for further details." .
 
     page:39 a st:Page ;
         st:inFile <https://kerfors.github.io/soa-tables/id/sha256/2ff447e30e89935998116db2c823385b803028dea19cf9bae339807d856d25dc> ;
@@ -2310,6 +2270,10 @@ See Section 9.1.1 for further details.""" .
         st:inTable e:t03 ;
         st:marker "n9" .
 
+    e:t03-n-pr1 a st:SourceAnnotation ;
+        st:inTable e:t03 ;
+        st:marker "pr1" .
+
     e:t03-r001 a st:SourcePropertyRow ;
         st:hierarchyPosition 1 ;
         st:inTable e:t03 ;
@@ -2573,45 +2537,21 @@ See Section 9.1.1 for further details.""" .
         st:row e:t03-r017 ;
         st:value "X" .
 
-    e:t03-r019-c002 a st:SourceCell ;
-        st:column e:t03-c002 ;
-        st:row e:t03-r019 ;
-        st:value "See Section 9.5.1 for further details." .
+    e:t03-r019 a st:SourceActivityRow ;
+        st:inTable e:t03 ;
+        st:matchConfidence 1.0 ;
+        st:matchStatus "new" ;
+        st:name "PK Samples" ;
+        st:onPage page:43 ;
+        st:rowPosition 19 .
 
-    e:t03-r019-c003 a st:SourceCell ;
-        st:column e:t03-c003 ;
-        st:row e:t03-r019 ;
-        st:value "See Section 9.5.1 for further details." .
-
-    e:t03-r019-c004 a st:SourceCell ;
-        st:column e:t03-c004 ;
-        st:row e:t03-r019 ;
-        st:value "See Section 9.5.1 for further details." .
-
-    e:t03-r019-c005 a st:SourceCell ;
-        st:column e:t03-c005 ;
-        st:row e:t03-r019 ;
-        st:value "See Section 9.5.1 for further details." .
-
-    e:t03-r020-c002 a st:SourceCell ;
-        st:column e:t03-c002 ;
-        st:row e:t03-r020 ;
-        st:value "See Section 9.5.1 for further details." .
-
-    e:t03-r020-c003 a st:SourceCell ;
-        st:column e:t03-c003 ;
-        st:row e:t03-r020 ;
-        st:value "See Section 9.5.1 for further details." .
-
-    e:t03-r020-c004 a st:SourceCell ;
-        st:column e:t03-c004 ;
-        st:row e:t03-r020 ;
-        st:value "See Section 9.5.1 for further details." .
-
-    e:t03-r020-c005 a st:SourceCell ;
-        st:column e:t03-c005 ;
-        st:row e:t03-r020 ;
-        st:value "See Section 9.5.1 for further details." .
+    e:t03-r020 a st:SourceActivityRow ;
+        st:inTable e:t03 ;
+        st:matchConfidence 1.0 ;
+        st:matchStatus "exact" ;
+        st:name "Immunogenicity Samples" ;
+        st:onPage page:43 ;
+        st:rowPosition 20 .
 
     e:u-t01-c002-v01 a st:ColumnPropertyValue ;
         st:level 1 ;
@@ -2936,6 +2876,22 @@ Each cycle = 3 wks""" .
         st:position 1 ;
         st:referenceKind "section" ;
         st:target "9.1.1" .
+
+    e:u-t03-n-pr1-d01 a st:DocumentReference ;
+        st:position 1 ;
+        st:referenceKind "section" ;
+        st:target "9.5.1" .
+
+    e:u-t03-r019 a st:UnifiedActivity ;
+        st:displayOrder 48 ;
+        st:hierarchyLevel 1 ;
+        st:isSectionHeader false ;
+        st:matchConfidence 1.0 ;
+        st:matchStatus "new" ;
+        st:member e:t03-r019 ;
+        st:name "PK Samples" ;
+        st:parentName "Pharmacokinetics (PK)/Immunogenicity Assessment" ;
+        st:qualifiedKey "Pharmacokinetics (PK)/Immunogenicity Assessment::PK Samples" .
 
     <https://kerfors.github.io/soa-tables/id/study/NCT04730349> a st:Study ;
         st:studyKey "NCT04730349" .
@@ -3481,17 +3437,6 @@ Each cycle = 3 wks""" .
         st:parentName "Laboratory Tests" ;
         st:qualifiedKey "Laboratory Tests::Laboratory Tests (includes blood and urine samples)" .
 
-    e:u-t03-r019 a st:UnifiedActivity ;
-        st:displayOrder 48 ;
-        st:hierarchyLevel 1 ;
-        st:isSectionHeader false ;
-        st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
-        st:member e:t03-r019 ;
-        st:name "PK Samples" ;
-        st:parentName "Pharmacokinetics (PK)/Immunogenicity Assessment" ;
-        st:qualifiedKey "Pharmacokinetics (PK)/Immunogenicity Assessment::PK Samples" .
-
     page:32 a st:Page ;
         st:inFile <https://kerfors.github.io/soa-tables/id/sha256/2ff447e30e89935998116db2c823385b803028dea19cf9bae339807d856d25dc> ;
         st:pageNumber 32 .
@@ -3531,22 +3476,6 @@ Each cycle = 3 wks""" .
         st:name "Survival Status" ;
         st:onPage page:43 ;
         st:rowPosition 17 .
-
-    e:t03-r019 a st:SourceActivityRow ;
-        st:inTable e:t03 ;
-        st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
-        st:name "PK Samples" ;
-        st:onPage page:43 ;
-        st:rowPosition 19 .
-
-    e:t03-r020 a st:SourceActivityRow ;
-        st:inTable e:t03 ;
-        st:matchConfidence 1.0 ;
-        st:matchStatus "exact" ;
-        st:name "Immunogenicity Samples" ;
-        st:onPage page:43 ;
-        st:rowPosition 20 .
 
     e:u-t01-r008 a st:UnifiedActivity ;
         st:displayOrder 7 ;
@@ -3841,6 +3770,19 @@ Each cycle = 3 wks""" .
         st:parentName "Efficacy Assessments" ;
         st:qualifiedKey "Efficacy Assessments::Bone Marrow - Leukemia" .
 
+    e:u-t02-r021 a st:UnifiedActivity ;
+        st:displayOrder 39 ;
+        st:hierarchyLevel 1 ;
+        st:isSectionHeader false ;
+        st:matchConfidence 1.0 ;
+        st:matchStatus "exact" ;
+        st:member e:t02-r021,
+            e:t03-r020 ;
+        st:name "Immunogenicity Samples" ;
+        st:parent e:u-t02-r018 ;
+        st:parentName "Pharmacokinetic (PK)/Immunogenicity Assessments" ;
+        st:qualifiedKey "Pharmacokinetic (PK)/Immunogenicity Assessments::Immunogenicity Samples" .
+
     e:u-t02-r023 a st:UnifiedActivity ;
         st:displayOrder 41 ;
         st:hierarchyLevel 1 ;
@@ -3909,6 +3851,10 @@ Each cycle = 3 wks""" .
         st:onPage page:35 ;
         st:rowPosition 15 .
 
+    e:t03-c005 a st:SourceColumn ;
+        st:columnPosition 5 ;
+        st:inTable e:t03 .
+
     e:u-t01-r021 a st:UnifiedActivity ;
         st:displayOrder 27 ;
         st:hierarchyLevel 1 ;
@@ -3921,6 +3867,12 @@ Each cycle = 3 wks""" .
         st:parent e:u-t01-r016 ;
         st:parentName "Tumor Assessment" ;
         st:qualifiedKey "Tumor Assessment::CSF - Leukemia" .
+
+    e:u-t03-c005 a st:UnifiedColumn ;
+        st:compositeLabel "Survival Follow-up Every 3 Months (± 14 Days)" ;
+        st:member e:t03-c005 ;
+        st:propertyValue e:u-t03-c005-v01 ;
+        st:segment "main" .
 
     e:t02-c002 a st:SourceColumn ;
         st:columnPosition 2 ;
@@ -3961,23 +3913,6 @@ Each cycle = 3 wks""" .
         st:parentName "Safety Assessments" ;
         st:qualifiedKey "Safety Assessments::12-lead Electrocardiogram (ECG)" .
 
-    e:u-t02-r021 a st:UnifiedActivity ;
-        st:displayOrder 39 ;
-        st:hierarchyLevel 1 ;
-        st:isSectionHeader false ;
-        st:matchConfidence 1.0 ;
-        st:matchStatus "exact" ;
-        st:member e:t02-r021,
-            e:t03-r020 ;
-        st:name "Immunogenicity Samples" ;
-        st:parent e:u-t02-r018 ;
-        st:parentName "Pharmacokinetic (PK)/Immunogenicity Assessments" ;
-        st:qualifiedKey "Pharmacokinetic (PK)/Immunogenicity Assessments::Immunogenicity Samples" .
-
-    e:t03-c005 a st:SourceColumn ;
-        st:columnPosition 5 ;
-        st:inTable e:t03 .
-
     e:u-t01-r006 a st:UnifiedActivity ;
         st:displayOrder 5 ;
         st:hierarchyLevel 0 ;
@@ -3999,15 +3934,23 @@ Cycle = 3 wks / Day 1""" ;
             e:u-t02-c002-v02 ;
         st:segment "main" .
 
-    e:u-t03-c005 a st:UnifiedColumn ;
-        st:compositeLabel "Survival Follow-up Every 3 Months (± 14 Days)" ;
-        st:member e:t03-c005 ;
-        st:propertyValue e:u-t03-c005-v01 ;
+    e:t03-c003 a st:SourceColumn ;
+        st:columnPosition 3 ;
+        st:inTable e:t03 .
+
+    e:u-t03-c003 a st:UnifiedColumn ;
+        st:compositeLabel "Safety Follow-up Visit 2" ;
+        st:member e:t03-c003 ;
+        st:propertyValue e:u-t03-c003-v01 ;
         st:segment "main" .
 
     page:29 a st:Page ;
         st:inFile <https://kerfors.github.io/soa-tables/id/sha256/2ff447e30e89935998116db2c823385b803028dea19cf9bae339807d856d25dc> ;
         st:pageNumber 29 .
+
+    e:t03-c004 a st:SourceColumn ;
+        st:columnPosition 4 ;
+        st:inTable e:t03 .
 
     e:u-t01-r010 a st:UnifiedActivity ;
         st:displayOrder 9 ;
@@ -4051,18 +3994,24 @@ Cycle = 3 wks / Day 1""" ;
         st:parentName "Tumor Assessment" ;
         st:qualifiedKey "Tumor Assessment::Brain Imaging" .
 
+    e:u-t03-c004 a st:UnifiedColumn ;
+        st:compositeLabel "Safety Follow-up Visit 3" ;
+        st:member e:t03-c004 ;
+        st:propertyValue e:u-t03-c004-v01 ;
+        st:segment "main" .
+
     e:t02-c003 a st:SourceColumn ;
         st:columnPosition 3 ;
         st:inTable e:t02 .
 
-    e:t03-c003 a st:SourceColumn ;
-        st:columnPosition 3 ;
+    e:t03-c002 a st:SourceColumn ;
+        st:columnPosition 2 ;
         st:inTable e:t03 .
 
-    e:u-t03-c003 a st:UnifiedColumn ;
-        st:compositeLabel "Safety Follow-up Visit 2" ;
-        st:member e:t03-c003 ;
-        st:propertyValue e:u-t03-c003-v01 ;
+    e:u-t03-c002 a st:UnifiedColumn ;
+        st:compositeLabel "Safety Follow-up Visit 1" ;
+        st:member e:t03-c002 ;
+        st:propertyValue e:u-t03-c002-v01 ;
         st:segment "main" .
 
     e:t02-c004 a st:SourceColumn ;
@@ -4073,26 +4022,12 @@ Cycle = 3 wks / Day 1""" ;
         st:columnPosition 7 ;
         st:inTable e:t02 .
 
-    e:t03-c004 a st:SourceColumn ;
-        st:columnPosition 4 ;
-        st:inTable e:t03 .
-
-    e:u-t03-c004 a st:UnifiedColumn ;
-        st:compositeLabel "Safety Follow-up Visit 3" ;
-        st:member e:t03-c004 ;
-        st:propertyValue e:u-t03-c004-v01 ;
-        st:segment "main" .
-
     <https://kerfors.github.io/soa-tables/id/sha256/2ff447e30e89935998116db2c823385b803028dea19cf9bae339807d856d25dc> a st:File ;
         st:sha256 "2ff447e30e89935998116db2c823385b803028dea19cf9bae339807d856d25dc" .
 
     e:t02-c005 a st:SourceColumn ;
         st:columnPosition 5 ;
         st:inTable e:t02 .
-
-    e:t03-c002 a st:SourceColumn ;
-        st:columnPosition 2 ;
-        st:inTable e:t03 .
 
     e:u-t02-c003 a st:UnifiedColumn ;
         st:compositeLabel """Cycle 1 Only
@@ -4110,12 +4045,6 @@ Cycle = 3 wks / Day 5
         st:member e:t02-c004 ;
         st:propertyValue e:u-t02-c004-v01,
             e:u-t02-c004-v02 ;
-        st:segment "main" .
-
-    e:u-t03-c002 a st:UnifiedColumn ;
-        st:compositeLabel "Safety Follow-up Visit 1" ;
-        st:member e:t03-c002 ;
-        st:propertyValue e:u-t03-c002-v01 ;
         st:segment "main" .
 
     e:u-t02-c005 a st:UnifiedColumn ;
