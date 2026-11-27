@@ -1,0 +1,103 @@
+{
+ "schema_name": "soa-table-corrections",
+ "schema_version": "1.0",
+ "target_extraction": "NCT04730349_Table_03_extraction.json",
+ "corrections": [
+  {
+   "id": "corr-001",
+   "target": "activity_schedule",
+   "op": "remove",
+   "match": {
+    "row_position": 19
+   },
+   "reason": "B50 (decided 2026-11-27): the cell merged over every data column of the row (2-5) is a cross-reference with no timing, 'See Section 9.5.1 for further details.'; recorded as a source_note on the activity (corr-003) and the grid cells left empty. §5 'A cross-reference over the whole schedule'; same treatment as NCT03637764 T1 D2. Table 2 rows 19-21 keep their entries: there the span leaves Cycle 1 Day 1 out.",
+   "source_ref": {
+    "page": 42,
+    "row_position": 19
+   },
+   "by": "Kerstin Forsberg",
+   "at": "2026-11-27T19:55:00+01:00"
+  },
+  {
+   "id": "corr-002",
+   "target": "activity_schedule",
+   "op": "remove",
+   "match": {
+    "row_position": 20
+   },
+   "reason": "B50 (decided 2026-11-27): as corr-001, for Immunogenicity Samples.",
+   "source_ref": {
+    "page": 42,
+    "row_position": 20
+   },
+   "by": "Kerstin Forsberg",
+   "at": "2026-11-27T19:55:00+01:00"
+  },
+  {
+   "id": "corr-003",
+   "target": "annotations",
+   "op": "add",
+   "set": {
+    "annotation_marker": "pr1",
+    "annotation_type": "source_note",
+    "annotation_text": "See Section 9.5.1 for further details.",
+    "marker_locations": [
+     {
+      "table_number": 3,
+      "location_type": "activity_name",
+      "row_position": 19,
+      "method": "synthesized"
+     },
+     {
+      "table_number": 3,
+      "location_type": "activity_name",
+      "row_position": 20,
+      "method": "synthesized"
+     }
+    ]
+   },
+   "reason": "B50 (decided 2026-11-27): the pointer text of rows 19-20 (corr-001, corr-002), printed once per row, as one source_note pr1 on both activities.",
+   "source_ref": {
+    "page": 42
+   },
+   "by": "Kerstin Forsberg",
+   "at": "2026-11-27T19:55:00+01:00"
+  },
+  {
+   "id": "corr-004",
+   "target": "activities",
+   "op": "set",
+   "match": {
+    "row_position": 19
+   },
+   "set": {
+    "annotation_markers": "pr1"
+   },
+   "reason": "B50: binds source_note pr1 to the row (corr-003).",
+   "source_ref": {
+    "page": 42,
+    "row_position": 19
+   },
+   "by": "Kerstin Forsberg",
+   "at": "2026-11-27T19:55:00+01:00"
+  },
+  {
+   "id": "corr-005",
+   "target": "activities",
+   "op": "set",
+   "match": {
+    "row_position": 20
+   },
+   "set": {
+    "annotation_markers": "pr1"
+   },
+   "reason": "B50: binds source_note pr1 to the row (corr-003).",
+   "source_ref": {
+    "page": 42,
+    "row_position": 20
+   },
+   "by": "Kerstin Forsberg",
+   "at": "2026-11-27T19:55:00+01:00"
+  }
+ ]
+}

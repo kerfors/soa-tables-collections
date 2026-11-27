@@ -2,12 +2,12 @@
   "schema_name": "soa-table-resolved",
   "schema_version": "1.3",
   "resolution_metadata": {
-    "resolved_at": "2026-11-21T09:30:52.329850+00:00",
+    "resolved_at": "2026-11-27T19:24:32.402787+00:00",
     "resolver": "soa_tables.resolve v1.0",
     "source_extraction": {
       "schema_name": "soa-table-extraction",
       "schema_version": "1.0",
-      "extraction_file": "NCT04730349_Table_03_extraction.json",
+      "extraction_file": "NCT04730349_Table_03_extraction.verified.json",
       "extraction_status": "ready_for_resolution"
     },
     "validation_results": {
@@ -18,7 +18,7 @@
       "validation_errors": [],
       "method_provenance": [
         "indentation_level:font_signal: 19",
-        "marker_location:synthesized: 13"
+        "marker_location:synthesized: 15"
       ]
     },
     "resolution_status": "resolved",
@@ -524,9 +524,11 @@
       "is_section_header": false,
       "parent_activity_id": "act-017",
       "child_activity_ids": [],
-      "has_schedule_data": true,
-      "annotation_markers": "",
-      "linked_annotation_ids": []
+      "has_schedule_data": false,
+      "annotation_markers": "pr1",
+      "linked_annotation_ids": [
+        "annot-016"
+      ]
     },
     {
       "activity_id": "act-019",
@@ -542,9 +544,11 @@
       "is_section_header": false,
       "parent_activity_id": "act-017",
       "child_activity_ids": [],
-      "has_schedule_data": true,
-      "annotation_markers": "",
-      "linked_annotation_ids": []
+      "has_schedule_data": false,
+      "annotation_markers": "pr1",
+      "linked_annotation_ids": [
+        "annot-016"
+      ]
     }
   ],
   "activity_schedule": [
@@ -1020,94 +1024,6 @@
       "source_range": "",
       "annotation_markers": "",
       "linked_annotation_ids": []
-    },
-    {
-      "activity_id": "act-018",
-      "column_id": "col-002",
-      "row_position": 19,
-      "column_position": 2,
-      "cell_value": "See Section 9.5.1 for further details.",
-      "cell_value_type": "other",
-      "source_range": "2:5",
-      "annotation_markers": "",
-      "linked_annotation_ids": []
-    },
-    {
-      "activity_id": "act-018",
-      "column_id": "col-003",
-      "row_position": 19,
-      "column_position": 3,
-      "cell_value": "See Section 9.5.1 for further details.",
-      "cell_value_type": "other",
-      "source_range": "2:5",
-      "annotation_markers": "",
-      "linked_annotation_ids": []
-    },
-    {
-      "activity_id": "act-018",
-      "column_id": "col-004",
-      "row_position": 19,
-      "column_position": 4,
-      "cell_value": "See Section 9.5.1 for further details.",
-      "cell_value_type": "other",
-      "source_range": "2:5",
-      "annotation_markers": "",
-      "linked_annotation_ids": []
-    },
-    {
-      "activity_id": "act-018",
-      "column_id": "col-005",
-      "row_position": 19,
-      "column_position": 5,
-      "cell_value": "See Section 9.5.1 for further details.",
-      "cell_value_type": "other",
-      "source_range": "2:5",
-      "annotation_markers": "",
-      "linked_annotation_ids": []
-    },
-    {
-      "activity_id": "act-019",
-      "column_id": "col-002",
-      "row_position": 20,
-      "column_position": 2,
-      "cell_value": "See Section 9.5.1 for further details.",
-      "cell_value_type": "other",
-      "source_range": "2:5",
-      "annotation_markers": "",
-      "linked_annotation_ids": []
-    },
-    {
-      "activity_id": "act-019",
-      "column_id": "col-003",
-      "row_position": 20,
-      "column_position": 3,
-      "cell_value": "See Section 9.5.1 for further details.",
-      "cell_value_type": "other",
-      "source_range": "2:5",
-      "annotation_markers": "",
-      "linked_annotation_ids": []
-    },
-    {
-      "activity_id": "act-019",
-      "column_id": "col-004",
-      "row_position": 20,
-      "column_position": 4,
-      "cell_value": "See Section 9.5.1 for further details.",
-      "cell_value_type": "other",
-      "source_range": "2:5",
-      "annotation_markers": "",
-      "linked_annotation_ids": []
-    },
-    {
-      "activity_id": "act-019",
-      "column_id": "col-005",
-      "row_position": 20,
-      "column_position": 5,
-      "cell_value": "See Section 9.5.1 for further details.",
-      "cell_value_type": "other",
-      "source_range": "2:5",
-      "annotation_markers": "",
-      "linked_annotation_ids": []
     }
   ],
   "annotations": [
@@ -1532,6 +1448,43 @@
           "location_type": "schedule_property",
           "row_position": 1,
           "method": "synthesized"
+        }
+      ]
+    },
+    {
+      "annotation_id": "annot-016",
+      "table_id": "table-003",
+      "annotation_marker": "pr1",
+      "annotation_type": "source_note",
+      "annotation_text": "See Section 9.5.1 for further details.",
+      "annotation_scope": "activity",
+      "referenced_elements": {
+        "property_ids": [],
+        "column_ids": [],
+        "activity_ids": [
+          "act-018",
+          "act-019"
+        ],
+        "cell_references": []
+      },
+      "marker_locations": [
+        {
+          "table_number": 3,
+          "location_type": "activity_name",
+          "row_position": 19,
+          "method": "synthesized"
+        },
+        {
+          "table_number": 3,
+          "location_type": "activity_name",
+          "row_position": 20,
+          "method": "synthesized"
+        }
+      ],
+      "document_references": [
+        {
+          "kind": "section",
+          "target": "9.5.1"
         }
       ]
     }
