@@ -1,9 +1,9 @@
 {
   "schema_name": "soa-tables-consolidated",
-  "schema_version": "1.8",
+  "schema_version": "1.9",
   "protocol_id": "NCT04304508",
   "consolidation_metadata": {
-    "consolidated_at": "2026-11-24T10:11:33.548187+00:00",
+    "consolidated_at": "2026-12-03T18:44:18.854931+00:00",
     "consolidator": "soa_tables.consolidate v1.2",
     "source_tables": [
       {
@@ -24,28 +24,28 @@
             "property_comment": "Study periods: Screening (SCR), Intervention period (spanning Visits 2-12a), Safety Follow-up (SFU). The label cell 'Study periods / (Duration)' spans header rows 1-2 and is split by printed line (section 3); period names are epochs. The Screening and Safety Follow-up cells span rows 1-2; their period names are recorded here."
           },
           {
-            "hierarchical_level": 2,
-            "property_name": "Visit number",
-            "property_type": "visit",
-            "property_comment": "Visit numbers 1-13 incl. 12a (early termination visit). Visit identifiers, so 'visit'."
-          },
-          {
-            "hierarchical_level": 3,
-            "property_name": "Week [W] Study day and allowed deviations",
-            "property_type": "week",
-            "property_comment": "One ruled header row whose cells print two lines: a week label (SCR, RND/W0, W2 ... W52/EOT, Any time, EOT or ET +2 weeks) and the study day with allowed deviation (-2 → 1, 1, 15±4 ... 379+7). Typed 'week' from the first printed line and the first part of the row label; both lines kept in the cell value (see Decision D2)."
-          },
-          {
             "hierarchical_level": null,
             "property_name": "Duration",
             "property_type": "other",
             "property_comment": "Duration line under each period: '(from RND until End of Treatment visit [EOT], 26 to 52 weeks)' spanning Visits 2-12, the 'Early termination (ET)' sub-band over Visit 12a, and '(14 days after EOT or ET)' printed as the second part of the Safety Follow-up cell. The label column prints it as '(Duration)' under 'Study periods': a qualifier of the periods row, so typed 'other' with no hierarchical level. 'Early termination' sits in this row for space; Visit 12a is told apart by its visit number (decision D1)."
           },
           {
+            "hierarchical_level": 2,
+            "property_name": "Visit number",
+            "property_type": "visit",
+            "property_comment": "Visit numbers 1-13 incl. 12a (early termination visit). Visit identifiers, so 'visit'."
+          },
+          {
             "hierarchical_level": null,
             "property_name": "Visit type",
             "property_type": "modality",
             "property_comment": "How each visit is conducted: 'site' or telephone symbol (phone call); Visit 13 '☎ (site)'. Modality of the visit: an attribute of each column, which Visit number already tells apart, so no hierarchical level (decision D3)."
+          },
+          {
+            "hierarchical_level": 3,
+            "property_name": "Week [W] Study day and allowed deviations",
+            "property_type": "week",
+            "property_comment": "One ruled header row whose cells print two lines: a week label (SCR, RND/W0, W2 ... W52/EOT, Any time, EOT or ET +2 weeks) and the study day with allowed deviation (-2 → 1, 1, 15±4 ... 379+7). Typed 'week' from the first printed line and the first part of the row label; both lines kept in the cell value (see Decision D2)."
           }
         ]
       },
@@ -127,20 +127,6 @@
       "property_comment": "Study periods: Screening (SCR), Intervention period (spanning Visits 2-12a), Safety Follow-up (SFU). The label cell 'Study periods / (Duration)' spans header rows 1-2 and is split by printed line (section 3); period names are epochs. The Screening and Safety Follow-up cells span rows 1-2; their period names are recorded here."
     },
     {
-      "property_id": "prop-003",
-      "property_type": "visit",
-      "property_name": "Visit number",
-      "hierarchical_level": 2,
-      "property_comment": "Visit numbers 1-13 incl. 12a (early termination visit). Visit identifiers, so 'visit'."
-    },
-    {
-      "property_id": "prop-005",
-      "property_type": "week",
-      "property_name": "Week [W] Study day and allowed deviations",
-      "hierarchical_level": 3,
-      "property_comment": "One ruled header row whose cells print two lines: a week label (SCR, RND/W0, W2 ... W52/EOT, Any time, EOT or ET +2 weeks) and the study day with allowed deviation (-2 → 1, 1, 15±4 ... 379+7). Typed 'week' from the first printed line and the first part of the row label; both lines kept in the cell value (see Decision D2)."
-    },
-    {
       "property_id": "prop-002",
       "property_type": "other",
       "property_name": "Duration",
@@ -148,11 +134,25 @@
       "property_comment": "Duration line under each period: '(from RND until End of Treatment visit [EOT], 26 to 52 weeks)' spanning Visits 2-12, the 'Early termination (ET)' sub-band over Visit 12a, and '(14 days after EOT or ET)' printed as the second part of the Safety Follow-up cell. The label column prints it as '(Duration)' under 'Study periods': a qualifier of the periods row, so typed 'other' with no hierarchical level. 'Early termination' sits in this row for space; Visit 12a is told apart by its visit number (decision D1)."
     },
     {
+      "property_id": "prop-003",
+      "property_type": "visit",
+      "property_name": "Visit number",
+      "hierarchical_level": 2,
+      "property_comment": "Visit numbers 1-13 incl. 12a (early termination visit). Visit identifiers, so 'visit'."
+    },
+    {
       "property_id": "prop-004",
       "property_type": "modality",
       "property_name": "Visit type",
       "hierarchical_level": null,
       "property_comment": "How each visit is conducted: 'site' or telephone symbol (phone call); Visit 13 '☎ (site)'. Modality of the visit: an attribute of each column, which Visit number already tells apart, so no hierarchical level (decision D3)."
+    },
+    {
+      "property_id": "prop-005",
+      "property_type": "week",
+      "property_name": "Week [W] Study day and allowed deviations",
+      "hierarchical_level": 3,
+      "property_comment": "One ruled header row whose cells print two lines: a week label (SCR, RND/W0, W2 ... W52/EOT, Any time, EOT or ET +2 weeks) and the study day with allowed deviation (-2 → 1, 1, 15±4 ... 379+7). Typed 'week' from the first printed line and the first part of the row label; both lines kept in the cell value (see Decision D2)."
     }
   ],
   "review_queue": [],
@@ -1020,31 +1020,36 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study periods",
-            "value": "Screening (SCR)"
-          },
-          {
-            "level": 2,
-            "property_type": "visit",
-            "property_name": "Visit number",
-            "value": "1"
-          },
-          {
-            "level": 3,
-            "property_type": "week",
-            "property_name": "Week [W] Study day and allowed deviations",
-            "value": "SCR -2 → 1"
+            "value": "Screening (SCR)",
+            "source_property_id": "prop-001"
           },
           {
             "level": null,
             "property_type": "other",
             "property_name": "Duration",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-002"
+          },
+          {
+            "level": 2,
+            "property_type": "visit",
+            "property_name": "Visit number",
+            "value": "1",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "modality",
             "property_name": "Visit type",
-            "value": "site"
+            "value": "site",
+            "source_property_id": "prop-004"
+          },
+          {
+            "level": 3,
+            "property_type": "week",
+            "property_name": "Week [W] Study day and allowed deviations",
+            "value": "SCR -2 → 1",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -1066,31 +1071,36 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study periods",
-            "value": "Intervention period"
-          },
-          {
-            "level": 2,
-            "property_type": "visit",
-            "property_name": "Visit number",
-            "value": "2"
-          },
-          {
-            "level": 3,
-            "property_type": "week",
-            "property_name": "Week [W] Study day and allowed deviations",
-            "value": "RND/W0 1"
+            "value": "Intervention period",
+            "source_property_id": "prop-001"
           },
           {
             "level": null,
             "property_type": "other",
             "property_name": "Duration",
-            "value": "(from RND until End of Treatment visit [EOT], 26 to 52 weeks)"
+            "value": "(from RND until End of Treatment visit [EOT], 26 to 52 weeks)",
+            "source_property_id": "prop-002"
+          },
+          {
+            "level": 2,
+            "property_type": "visit",
+            "property_name": "Visit number",
+            "value": "2",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "modality",
             "property_name": "Visit type",
-            "value": "site"
+            "value": "site",
+            "source_property_id": "prop-004"
+          },
+          {
+            "level": 3,
+            "property_type": "week",
+            "property_name": "Week [W] Study day and allowed deviations",
+            "value": "RND/W0 1",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -1118,31 +1128,36 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study periods",
-            "value": "Intervention period"
-          },
-          {
-            "level": 2,
-            "property_type": "visit",
-            "property_name": "Visit number",
-            "value": "3"
-          },
-          {
-            "level": 3,
-            "property_type": "week",
-            "property_name": "Week [W] Study day and allowed deviations",
-            "value": "W2 15±4"
+            "value": "Intervention period",
+            "source_property_id": "prop-001"
           },
           {
             "level": null,
             "property_type": "other",
             "property_name": "Duration",
-            "value": "(from RND until End of Treatment visit [EOT], 26 to 52 weeks)"
+            "value": "(from RND until End of Treatment visit [EOT], 26 to 52 weeks)",
+            "source_property_id": "prop-002"
+          },
+          {
+            "level": 2,
+            "property_type": "visit",
+            "property_name": "Visit number",
+            "value": "3",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "modality",
             "property_name": "Visit type",
-            "value": "☎"
+            "value": "☎",
+            "source_property_id": "prop-004"
+          },
+          {
+            "level": 3,
+            "property_type": "week",
+            "property_name": "Week [W] Study day and allowed deviations",
+            "value": "W2 15±4",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -1164,31 +1179,36 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study periods",
-            "value": "Intervention period"
-          },
-          {
-            "level": 2,
-            "property_type": "visit",
-            "property_name": "Visit number",
-            "value": "4"
-          },
-          {
-            "level": 3,
-            "property_type": "week",
-            "property_name": "Week [W] Study day and allowed deviations",
-            "value": "W4 29±4"
+            "value": "Intervention period",
+            "source_property_id": "prop-001"
           },
           {
             "level": null,
             "property_type": "other",
             "property_name": "Duration",
-            "value": "(from RND until End of Treatment visit [EOT], 26 to 52 weeks)"
+            "value": "(from RND until End of Treatment visit [EOT], 26 to 52 weeks)",
+            "source_property_id": "prop-002"
+          },
+          {
+            "level": 2,
+            "property_type": "visit",
+            "property_name": "Visit number",
+            "value": "4",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "modality",
             "property_name": "Visit type",
-            "value": "site"
+            "value": "site",
+            "source_property_id": "prop-004"
+          },
+          {
+            "level": 3,
+            "property_type": "week",
+            "property_name": "Week [W] Study day and allowed deviations",
+            "value": "W4 29±4",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -1224,31 +1244,36 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study periods",
-            "value": "Intervention period"
-          },
-          {
-            "level": 2,
-            "property_type": "visit",
-            "property_name": "Visit number",
-            "value": "5"
-          },
-          {
-            "level": 3,
-            "property_type": "week",
-            "property_name": "Week [W] Study day and allowed deviations",
-            "value": "W8 57±4"
+            "value": "Intervention period",
+            "source_property_id": "prop-001"
           },
           {
             "level": null,
             "property_type": "other",
             "property_name": "Duration",
-            "value": "(from RND until End of Treatment visit [EOT], 26 to 52 weeks)"
+            "value": "(from RND until End of Treatment visit [EOT], 26 to 52 weeks)",
+            "source_property_id": "prop-002"
+          },
+          {
+            "level": 2,
+            "property_type": "visit",
+            "property_name": "Visit number",
+            "value": "5",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "modality",
             "property_name": "Visit type",
-            "value": "☎"
+            "value": "☎",
+            "source_property_id": "prop-004"
+          },
+          {
+            "level": 3,
+            "property_type": "week",
+            "property_name": "Week [W] Study day and allowed deviations",
+            "value": "W8 57±4",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -1270,31 +1295,36 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study periods",
-            "value": "Intervention period"
-          },
-          {
-            "level": 2,
-            "property_type": "visit",
-            "property_name": "Visit number",
-            "value": "6"
-          },
-          {
-            "level": 3,
-            "property_type": "week",
-            "property_name": "Week [W] Study day and allowed deviations",
-            "value": "W13 92±4"
+            "value": "Intervention period",
+            "source_property_id": "prop-001"
           },
           {
             "level": null,
             "property_type": "other",
             "property_name": "Duration",
-            "value": "(from RND until End of Treatment visit [EOT], 26 to 52 weeks)"
+            "value": "(from RND until End of Treatment visit [EOT], 26 to 52 weeks)",
+            "source_property_id": "prop-002"
+          },
+          {
+            "level": 2,
+            "property_type": "visit",
+            "property_name": "Visit number",
+            "value": "6",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "modality",
             "property_name": "Visit type",
-            "value": "site"
+            "value": "site",
+            "source_property_id": "prop-004"
+          },
+          {
+            "level": 3,
+            "property_type": "week",
+            "property_name": "Week [W] Study day and allowed deviations",
+            "value": "W13 92±4",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -1316,31 +1346,36 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study periods",
-            "value": "Intervention period"
-          },
-          {
-            "level": 2,
-            "property_type": "visit",
-            "property_name": "Visit number",
-            "value": "7"
-          },
-          {
-            "level": 3,
-            "property_type": "week",
-            "property_name": "Week [W] Study day and allowed deviations",
-            "value": "W20 141±4"
+            "value": "Intervention period",
+            "source_property_id": "prop-001"
           },
           {
             "level": null,
             "property_type": "other",
             "property_name": "Duration",
-            "value": "(from RND until End of Treatment visit [EOT], 26 to 52 weeks)"
+            "value": "(from RND until End of Treatment visit [EOT], 26 to 52 weeks)",
+            "source_property_id": "prop-002"
+          },
+          {
+            "level": 2,
+            "property_type": "visit",
+            "property_name": "Visit number",
+            "value": "7",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "modality",
             "property_name": "Visit type",
-            "value": "☎"
+            "value": "☎",
+            "source_property_id": "prop-004"
+          },
+          {
+            "level": 3,
+            "property_type": "week",
+            "property_name": "Week [W] Study day and allowed deviations",
+            "value": "W20 141±4",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -1362,31 +1397,36 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study periods",
-            "value": "Intervention period"
-          },
-          {
-            "level": 2,
-            "property_type": "visit",
-            "property_name": "Visit number",
-            "value": "8"
-          },
-          {
-            "level": 3,
-            "property_type": "week",
-            "property_name": "Week [W] Study day and allowed deviations",
-            "value": "W26 183±4"
+            "value": "Intervention period",
+            "source_property_id": "prop-001"
           },
           {
             "level": null,
             "property_type": "other",
             "property_name": "Duration",
-            "value": "(from RND until End of Treatment visit [EOT], 26 to 52 weeks)"
+            "value": "(from RND until End of Treatment visit [EOT], 26 to 52 weeks)",
+            "source_property_id": "prop-002"
+          },
+          {
+            "level": 2,
+            "property_type": "visit",
+            "property_name": "Visit number",
+            "value": "8",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "modality",
             "property_name": "Visit type",
-            "value": "site"
+            "value": "site",
+            "source_property_id": "prop-004"
+          },
+          {
+            "level": 3,
+            "property_type": "week",
+            "property_name": "Week [W] Study day and allowed deviations",
+            "value": "W26 183±4",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -1414,31 +1454,36 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study periods",
-            "value": "Intervention period"
-          },
-          {
-            "level": 2,
-            "property_type": "visit",
-            "property_name": "Visit number",
-            "value": "9"
-          },
-          {
-            "level": 3,
-            "property_type": "week",
-            "property_name": "Week [W] Study day and allowed deviations",
-            "value": "W32 225±4"
+            "value": "Intervention period",
+            "source_property_id": "prop-001"
           },
           {
             "level": null,
             "property_type": "other",
             "property_name": "Duration",
-            "value": "(from RND until End of Treatment visit [EOT], 26 to 52 weeks)"
+            "value": "(from RND until End of Treatment visit [EOT], 26 to 52 weeks)",
+            "source_property_id": "prop-002"
+          },
+          {
+            "level": 2,
+            "property_type": "visit",
+            "property_name": "Visit number",
+            "value": "9",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "modality",
             "property_name": "Visit type",
-            "value": "☎"
+            "value": "☎",
+            "source_property_id": "prop-004"
+          },
+          {
+            "level": 3,
+            "property_type": "week",
+            "property_name": "Week [W] Study day and allowed deviations",
+            "value": "W32 225±4",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -1460,31 +1505,36 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study periods",
-            "value": "Intervention period"
-          },
-          {
-            "level": 2,
-            "property_type": "visit",
-            "property_name": "Visit number",
-            "value": "10"
-          },
-          {
-            "level": 3,
-            "property_type": "week",
-            "property_name": "Week [W] Study day and allowed deviations",
-            "value": "W39 274±4"
+            "value": "Intervention period",
+            "source_property_id": "prop-001"
           },
           {
             "level": null,
             "property_type": "other",
             "property_name": "Duration",
-            "value": "(from RND until End of Treatment visit [EOT], 26 to 52 weeks)"
+            "value": "(from RND until End of Treatment visit [EOT], 26 to 52 weeks)",
+            "source_property_id": "prop-002"
+          },
+          {
+            "level": 2,
+            "property_type": "visit",
+            "property_name": "Visit number",
+            "value": "10",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "modality",
             "property_name": "Visit type",
-            "value": "site"
+            "value": "site",
+            "source_property_id": "prop-004"
+          },
+          {
+            "level": 3,
+            "property_type": "week",
+            "property_name": "Week [W] Study day and allowed deviations",
+            "value": "W39 274±4",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -1506,31 +1556,36 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study periods",
-            "value": "Intervention period"
-          },
-          {
-            "level": 2,
-            "property_type": "visit",
-            "property_name": "Visit number",
-            "value": "11"
-          },
-          {
-            "level": 3,
-            "property_type": "week",
-            "property_name": "Week [W] Study day and allowed deviations",
-            "value": "W46 323±4"
+            "value": "Intervention period",
+            "source_property_id": "prop-001"
           },
           {
             "level": null,
             "property_type": "other",
             "property_name": "Duration",
-            "value": "(from RND until End of Treatment visit [EOT], 26 to 52 weeks)"
+            "value": "(from RND until End of Treatment visit [EOT], 26 to 52 weeks)",
+            "source_property_id": "prop-002"
+          },
+          {
+            "level": 2,
+            "property_type": "visit",
+            "property_name": "Visit number",
+            "value": "11",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "modality",
             "property_name": "Visit type",
-            "value": "☎"
+            "value": "☎",
+            "source_property_id": "prop-004"
+          },
+          {
+            "level": 3,
+            "property_type": "week",
+            "property_name": "Week [W] Study day and allowed deviations",
+            "value": "W46 323±4",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -1552,31 +1607,36 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study periods",
-            "value": "Intervention period"
-          },
-          {
-            "level": 2,
-            "property_type": "visit",
-            "property_name": "Visit number",
-            "value": "12"
-          },
-          {
-            "level": 3,
-            "property_type": "week",
-            "property_name": "Week [W] Study day and allowed deviations",
-            "value": "W52/EOT 365±4"
+            "value": "Intervention period",
+            "source_property_id": "prop-001"
           },
           {
             "level": null,
             "property_type": "other",
             "property_name": "Duration",
-            "value": "(from RND until End of Treatment visit [EOT], 26 to 52 weeks)"
+            "value": "(from RND until End of Treatment visit [EOT], 26 to 52 weeks)",
+            "source_property_id": "prop-002"
+          },
+          {
+            "level": 2,
+            "property_type": "visit",
+            "property_name": "Visit number",
+            "value": "12",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "modality",
             "property_name": "Visit type",
-            "value": "site"
+            "value": "site",
+            "source_property_id": "prop-004"
+          },
+          {
+            "level": 3,
+            "property_type": "week",
+            "property_name": "Week [W] Study day and allowed deviations",
+            "value": "W52/EOT 365±4",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -1598,31 +1658,36 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study periods",
-            "value": "Intervention period"
-          },
-          {
-            "level": 2,
-            "property_type": "visit",
-            "property_name": "Visit number",
-            "value": "12a"
-          },
-          {
-            "level": 3,
-            "property_type": "week",
-            "property_name": "Week [W] Study day and allowed deviations",
-            "value": "Any time ET+7"
+            "value": "Intervention period",
+            "source_property_id": "prop-001"
           },
           {
             "level": null,
             "property_type": "other",
             "property_name": "Duration",
-            "value": "Early termination (ET)"
+            "value": "Early termination (ET)",
+            "source_property_id": "prop-002"
+          },
+          {
+            "level": 2,
+            "property_type": "visit",
+            "property_name": "Visit number",
+            "value": "12a",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "modality",
             "property_name": "Visit type",
-            "value": "Site"
+            "value": "Site",
+            "source_property_id": "prop-004"
+          },
+          {
+            "level": 3,
+            "property_type": "week",
+            "property_name": "Week [W] Study day and allowed deviations",
+            "value": "Any time ET+7",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -1650,31 +1715,36 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study periods",
-            "value": "Safety Follow-up (SFU)"
-          },
-          {
-            "level": 2,
-            "property_type": "visit",
-            "property_name": "Visit number",
-            "value": "13"
-          },
-          {
-            "level": 3,
-            "property_type": "week",
-            "property_name": "Week [W] Study day and allowed deviations",
-            "value": "EOT or ET +2 weeks 379+7"
+            "value": "Safety Follow-up (SFU)",
+            "source_property_id": "prop-001"
           },
           {
             "level": null,
             "property_type": "other",
             "property_name": "Duration",
-            "value": "(14 days after EOT or ET)"
+            "value": "(14 days after EOT or ET)",
+            "source_property_id": "prop-002"
+          },
+          {
+            "level": 2,
+            "property_type": "visit",
+            "property_name": "Visit number",
+            "value": "13",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "modality",
             "property_name": "Visit type",
-            "value": "☎ (site)"
+            "value": "☎ (site)",
+            "source_property_id": "prop-004"
+          },
+          {
+            "level": 3,
+            "property_type": "week",
+            "property_name": "Week [W] Study day and allowed deviations",
+            "value": "EOT or ET +2 weeks 379+7",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -1698,13 +1768,15 @@
             "level": 1,
             "property_type": "week",
             "property_name": "Week",
-            "value": "Day 1 (Visit 2)"
+            "value": "Day 1 (Visit 2)",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "timepoint",
             "property_name": "Timepoint",
-            "value": "Predose Day 1"
+            "value": "Predose Day 1",
+            "source_property_id": "prop-002"
           }
         ],
         "source_columns": [
@@ -1732,13 +1804,15 @@
             "level": 1,
             "property_type": "week",
             "property_name": "Week",
-            "value": "Week 4 (Visit 4)"
+            "value": "Week 4 (Visit 4)",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "timepoint",
             "property_name": "Timepoint",
-            "value": "Predose"
+            "value": "Predose",
+            "source_property_id": "prop-002"
           }
         ],
         "source_columns": [
@@ -1766,13 +1840,15 @@
             "level": 1,
             "property_type": "week",
             "property_name": "Week",
-            "value": "Week 4 (Visit 4)"
+            "value": "Week 4 (Visit 4)",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "timepoint",
             "property_name": "Timepoint",
-            "value": "0.5-1.5h Postdose"
+            "value": "0.5-1.5h Postdose",
+            "source_property_id": "prop-002"
           }
         ],
         "source_columns": [
@@ -1800,13 +1876,15 @@
             "level": 1,
             "property_type": "week",
             "property_name": "Week",
-            "value": "Week 4 (Visit 4)"
+            "value": "Week 4 (Visit 4)",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "timepoint",
             "property_name": "Timepoint",
-            "value": "2-4 h Postdose"
+            "value": "2-4 h Postdose",
+            "source_property_id": "prop-002"
           }
         ],
         "source_columns": [
@@ -1834,13 +1912,15 @@
             "level": 1,
             "property_type": "week",
             "property_name": "Week",
-            "value": "Week 4 or later (Visit 4 or subsequent visit)"
+            "value": "Week 4 or later (Visit 4 or subsequent visit)",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "timepoint",
             "property_name": "Timepoint",
-            "value": "4-12 h postdose"
+            "value": "4-12 h postdose",
+            "source_property_id": "prop-002"
           }
         ],
         "source_columns": [
@@ -1862,13 +1942,15 @@
             "level": 1,
             "property_type": "week",
             "property_name": "Week",
-            "value": "Week 26 (Visit 8) / ET"
+            "value": "Week 26 (Visit 8) / ET",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "timepoint",
             "property_name": "Timepoint",
-            "value": "Predose"
+            "value": "Predose",
+            "source_property_id": "prop-002"
           }
         ],
         "source_columns": [
