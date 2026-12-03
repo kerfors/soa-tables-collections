@@ -7,12 +7,12 @@
 <https://kerfors.github.io/soa-tables/id/sha256/a3ead0a3d5aba97ddcc503b9effb4f100c905662818ebfec846e9b2361cfb816/soa-tables-v1> {
     <https://kerfors.github.io/soa-tables/id/sha256/a3ead0a3d5aba97ddcc503b9effb4f100c905662818ebfec846e9b2361cfb816/soa-tables-v1> a st:Transcription ;
         st:aboutStudy <https://kerfors.github.io/soa-tables/id/study/NCT04304508> ;
-        st:codeCommit "69e4ad2396a5a1581b0cfe80e0cb2bd56c0feb6f" ;
-        st:collectionsCommit "c1bdc3f7943e98f575fbfb424f2b4652c6cb3104" ;
-        st:consolidatedAt "2026-11-24T10:11:33.548187+00:00"^^xsd:dateTime ;
+        st:codeCommit "87368fe43bb09eaae92787b05bd70af2fc0a7141" ;
+        st:collectionsCommit "b24f69a4b90ab46daca2ff49c44689a6092c0425" ;
+        st:consolidatedAt "2026-12-03T18:44:18.854931+00:00"^^xsd:dateTime ;
         st:consolidator "soa_tables.consolidate v1.2" ;
         st:ofFile <https://kerfors.github.io/soa-tables/id/sha256/a3ead0a3d5aba97ddcc503b9effb4f100c905662818ebfec846e9b2361cfb816> ;
-        st:schemaVersion "1.8" .
+        st:schemaVersion "1.9" .
 
     e:decision-ccorr-001 a st:Decision ;
         st:decidedAt "2026-11-22T20:08:00Z"^^xsd:dateTime ;
@@ -1093,44 +1093,6 @@
         st:inTable e:t01 ;
         st:marker "n" .
 
-    e:t01-r001 a st:SourcePropertyRow ;
-        st:hierarchyPosition 1 ;
-        st:inTable e:t01 ;
-        st:level 1 ;
-        st:propertyName "Study periods" ;
-        st:propertyType "epoch" ;
-        st:rowPosition 1 .
-
-    e:t01-r002 a st:SourcePropertyRow ;
-        st:hierarchyPosition 4 ;
-        st:inTable e:t01 ;
-        st:propertyName "Duration" ;
-        st:propertyType "other" ;
-        st:rowPosition 2 .
-
-    e:t01-r003 a st:SourcePropertyRow ;
-        st:hierarchyPosition 2 ;
-        st:inTable e:t01 ;
-        st:level 2 ;
-        st:propertyName "Visit number" ;
-        st:propertyType "visit" ;
-        st:rowPosition 3 .
-
-    e:t01-r004 a st:SourcePropertyRow ;
-        st:hierarchyPosition 5 ;
-        st:inTable e:t01 ;
-        st:propertyName "Visit type" ;
-        st:propertyType "modality" ;
-        st:rowPosition 4 .
-
-    e:t01-r005 a st:SourcePropertyRow ;
-        st:hierarchyPosition 3 ;
-        st:inTable e:t01 ;
-        st:level 3 ;
-        st:propertyName "Week [W] Study day and allowed deviations" ;
-        st:propertyType "week" ;
-        st:rowPosition 5 .
-
     e:t01-r006 a st:SourceActivityRow ;
         st:inTable e:t01 ;
         st:matchConfidence 1.0 ;
@@ -1740,22 +1702,6 @@
         st:inTable e:t02 ;
         st:marker "n1" .
 
-    e:t02-r001 a st:SourcePropertyRow ;
-        st:hierarchyPosition 1 ;
-        st:inTable e:t02 ;
-        st:level 1 ;
-        st:propertyName "Week" ;
-        st:propertyType "week" ;
-        st:rowPosition 1 .
-
-    e:t02-r002 a st:SourcePropertyRow ;
-        st:hierarchyPosition 2 ;
-        st:inTable e:t02 ;
-        st:level 2 ;
-        st:propertyName "Timepoint" ;
-        st:propertyType "timepoint" ;
-        st:rowPosition 2 .
-
     e:t02-r003-c003 a st:SourceCell ;
         st:column e:t02-c003 ;
         st:row e:t02-r003 ;
@@ -1836,467 +1782,537 @@
         st:row e:t02-r007 ;
         st:value "x" .
 
-    e:u-t01-c002-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c002-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Study periods" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "Screening (SCR)" .
 
-    e:u-t01-c002-v02 a st:ColumnPropertyValue ;
-        st:level 2 ;
+    e:u-t01-c002-r002 a st:ColumnPropertyValue ;
         st:position 2 ;
-        st:propertyName "Visit number" ;
-        st:propertyType "visit" ;
-        st:value "1" .
-
-    e:u-t01-c002-v03 a st:ColumnPropertyValue ;
-        st:level 3 ;
-        st:position 3 ;
-        st:propertyName "Week [W] Study day and allowed deviations" ;
-        st:propertyType "week" ;
-        st:value "SCR -2 → 1" .
-
-    e:u-t01-c002-v04 a st:ColumnPropertyValue ;
-        st:position 4 ;
         st:propertyName "Duration" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "other" ;
         st:value "" .
 
-    e:u-t01-c002-v05 a st:ColumnPropertyValue ;
-        st:position 5 ;
+    e:u-t01-c002-r003 a st:ColumnPropertyValue ;
+        st:level 2 ;
+        st:position 3 ;
+        st:propertyName "Visit number" ;
+        st:propertyRow e:t01-r003 ;
+        st:propertyType "visit" ;
+        st:value "1" .
+
+    e:u-t01-c002-r004 a st:ColumnPropertyValue ;
+        st:position 4 ;
         st:propertyName "Visit type" ;
+        st:propertyRow e:t01-r004 ;
         st:propertyType "modality" ;
         st:value "site" .
 
-    e:u-t01-c003-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c002-r005 a st:ColumnPropertyValue ;
+        st:level 3 ;
+        st:position 5 ;
+        st:propertyName "Week [W] Study day and allowed deviations" ;
+        st:propertyRow e:t01-r005 ;
+        st:propertyType "week" ;
+        st:value "SCR -2 → 1" .
+
+    e:u-t01-c003-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Study periods" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "Intervention period" .
 
-    e:u-t01-c003-v02 a st:ColumnPropertyValue ;
-        st:level 2 ;
+    e:u-t01-c003-r002 a st:ColumnPropertyValue ;
         st:position 2 ;
+        st:propertyName "Duration" ;
+        st:propertyRow e:t01-r002 ;
+        st:propertyType "other" ;
+        st:value "(from RND until End of Treatment visit [EOT], 26 to 52 weeks)" .
+
+    e:u-t01-c003-r003 a st:ColumnPropertyValue ;
+        st:level 2 ;
+        st:position 3 ;
         st:propertyName "Visit number" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "visit" ;
         st:value "2" .
 
-    e:u-t01-c003-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c003-r004 a st:ColumnPropertyValue ;
+        st:position 4 ;
+        st:propertyName "Visit type" ;
+        st:propertyRow e:t01-r004 ;
+        st:propertyType "modality" ;
+        st:value "site" .
+
+    e:u-t01-c003-r005 a st:ColumnPropertyValue ;
         st:level 3 ;
-        st:position 3 ;
+        st:position 5 ;
         st:propertyName "Week [W] Study day and allowed deviations" ;
+        st:propertyRow e:t01-r005 ;
         st:propertyType "week" ;
         st:value "RND/W0 1" .
 
-    e:u-t01-c003-v04 a st:ColumnPropertyValue ;
-        st:position 4 ;
-        st:propertyName "Duration" ;
-        st:propertyType "other" ;
-        st:value "(from RND until End of Treatment visit [EOT], 26 to 52 weeks)" .
-
-    e:u-t01-c003-v05 a st:ColumnPropertyValue ;
-        st:position 5 ;
-        st:propertyName "Visit type" ;
-        st:propertyType "modality" ;
-        st:value "site" .
-
-    e:u-t01-c004-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c004-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Study periods" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "Intervention period" .
 
-    e:u-t01-c004-v02 a st:ColumnPropertyValue ;
-        st:level 2 ;
+    e:u-t01-c004-r002 a st:ColumnPropertyValue ;
         st:position 2 ;
+        st:propertyName "Duration" ;
+        st:propertyRow e:t01-r002 ;
+        st:propertyType "other" ;
+        st:value "(from RND until End of Treatment visit [EOT], 26 to 52 weeks)" .
+
+    e:u-t01-c004-r003 a st:ColumnPropertyValue ;
+        st:level 2 ;
+        st:position 3 ;
         st:propertyName "Visit number" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "visit" ;
         st:value "3" .
 
-    e:u-t01-c004-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c004-r004 a st:ColumnPropertyValue ;
+        st:position 4 ;
+        st:propertyName "Visit type" ;
+        st:propertyRow e:t01-r004 ;
+        st:propertyType "modality" ;
+        st:value "☎" .
+
+    e:u-t01-c004-r005 a st:ColumnPropertyValue ;
         st:level 3 ;
-        st:position 3 ;
+        st:position 5 ;
         st:propertyName "Week [W] Study day and allowed deviations" ;
+        st:propertyRow e:t01-r005 ;
         st:propertyType "week" ;
         st:value "W2 15±4" .
 
-    e:u-t01-c004-v04 a st:ColumnPropertyValue ;
-        st:position 4 ;
-        st:propertyName "Duration" ;
-        st:propertyType "other" ;
-        st:value "(from RND until End of Treatment visit [EOT], 26 to 52 weeks)" .
-
-    e:u-t01-c004-v05 a st:ColumnPropertyValue ;
-        st:position 5 ;
-        st:propertyName "Visit type" ;
-        st:propertyType "modality" ;
-        st:value "☎" .
-
-    e:u-t01-c005-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c005-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Study periods" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "Intervention period" .
 
-    e:u-t01-c005-v02 a st:ColumnPropertyValue ;
-        st:level 2 ;
+    e:u-t01-c005-r002 a st:ColumnPropertyValue ;
         st:position 2 ;
+        st:propertyName "Duration" ;
+        st:propertyRow e:t01-r002 ;
+        st:propertyType "other" ;
+        st:value "(from RND until End of Treatment visit [EOT], 26 to 52 weeks)" .
+
+    e:u-t01-c005-r003 a st:ColumnPropertyValue ;
+        st:level 2 ;
+        st:position 3 ;
         st:propertyName "Visit number" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "visit" ;
         st:value "4" .
 
-    e:u-t01-c005-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c005-r004 a st:ColumnPropertyValue ;
+        st:position 4 ;
+        st:propertyName "Visit type" ;
+        st:propertyRow e:t01-r004 ;
+        st:propertyType "modality" ;
+        st:value "site" .
+
+    e:u-t01-c005-r005 a st:ColumnPropertyValue ;
         st:level 3 ;
-        st:position 3 ;
+        st:position 5 ;
         st:propertyName "Week [W] Study day and allowed deviations" ;
+        st:propertyRow e:t01-r005 ;
         st:propertyType "week" ;
         st:value "W4 29±4" .
 
-    e:u-t01-c005-v04 a st:ColumnPropertyValue ;
-        st:position 4 ;
-        st:propertyName "Duration" ;
-        st:propertyType "other" ;
-        st:value "(from RND until End of Treatment visit [EOT], 26 to 52 weeks)" .
-
-    e:u-t01-c005-v05 a st:ColumnPropertyValue ;
-        st:position 5 ;
-        st:propertyName "Visit type" ;
-        st:propertyType "modality" ;
-        st:value "site" .
-
-    e:u-t01-c006-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c006-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Study periods" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "Intervention period" .
 
-    e:u-t01-c006-v02 a st:ColumnPropertyValue ;
-        st:level 2 ;
+    e:u-t01-c006-r002 a st:ColumnPropertyValue ;
         st:position 2 ;
+        st:propertyName "Duration" ;
+        st:propertyRow e:t01-r002 ;
+        st:propertyType "other" ;
+        st:value "(from RND until End of Treatment visit [EOT], 26 to 52 weeks)" .
+
+    e:u-t01-c006-r003 a st:ColumnPropertyValue ;
+        st:level 2 ;
+        st:position 3 ;
         st:propertyName "Visit number" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "visit" ;
         st:value "5" .
 
-    e:u-t01-c006-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c006-r004 a st:ColumnPropertyValue ;
+        st:position 4 ;
+        st:propertyName "Visit type" ;
+        st:propertyRow e:t01-r004 ;
+        st:propertyType "modality" ;
+        st:value "☎" .
+
+    e:u-t01-c006-r005 a st:ColumnPropertyValue ;
         st:level 3 ;
-        st:position 3 ;
+        st:position 5 ;
         st:propertyName "Week [W] Study day and allowed deviations" ;
+        st:propertyRow e:t01-r005 ;
         st:propertyType "week" ;
         st:value "W8 57±4" .
 
-    e:u-t01-c006-v04 a st:ColumnPropertyValue ;
-        st:position 4 ;
-        st:propertyName "Duration" ;
-        st:propertyType "other" ;
-        st:value "(from RND until End of Treatment visit [EOT], 26 to 52 weeks)" .
-
-    e:u-t01-c006-v05 a st:ColumnPropertyValue ;
-        st:position 5 ;
-        st:propertyName "Visit type" ;
-        st:propertyType "modality" ;
-        st:value "☎" .
-
-    e:u-t01-c007-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c007-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Study periods" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "Intervention period" .
 
-    e:u-t01-c007-v02 a st:ColumnPropertyValue ;
-        st:level 2 ;
+    e:u-t01-c007-r002 a st:ColumnPropertyValue ;
         st:position 2 ;
+        st:propertyName "Duration" ;
+        st:propertyRow e:t01-r002 ;
+        st:propertyType "other" ;
+        st:value "(from RND until End of Treatment visit [EOT], 26 to 52 weeks)" .
+
+    e:u-t01-c007-r003 a st:ColumnPropertyValue ;
+        st:level 2 ;
+        st:position 3 ;
         st:propertyName "Visit number" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "visit" ;
         st:value "6" .
 
-    e:u-t01-c007-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c007-r004 a st:ColumnPropertyValue ;
+        st:position 4 ;
+        st:propertyName "Visit type" ;
+        st:propertyRow e:t01-r004 ;
+        st:propertyType "modality" ;
+        st:value "site" .
+
+    e:u-t01-c007-r005 a st:ColumnPropertyValue ;
         st:level 3 ;
-        st:position 3 ;
+        st:position 5 ;
         st:propertyName "Week [W] Study day and allowed deviations" ;
+        st:propertyRow e:t01-r005 ;
         st:propertyType "week" ;
         st:value "W13 92±4" .
 
-    e:u-t01-c007-v04 a st:ColumnPropertyValue ;
-        st:position 4 ;
-        st:propertyName "Duration" ;
-        st:propertyType "other" ;
-        st:value "(from RND until End of Treatment visit [EOT], 26 to 52 weeks)" .
-
-    e:u-t01-c007-v05 a st:ColumnPropertyValue ;
-        st:position 5 ;
-        st:propertyName "Visit type" ;
-        st:propertyType "modality" ;
-        st:value "site" .
-
-    e:u-t01-c008-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c008-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Study periods" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "Intervention period" .
 
-    e:u-t01-c008-v02 a st:ColumnPropertyValue ;
-        st:level 2 ;
+    e:u-t01-c008-r002 a st:ColumnPropertyValue ;
         st:position 2 ;
+        st:propertyName "Duration" ;
+        st:propertyRow e:t01-r002 ;
+        st:propertyType "other" ;
+        st:value "(from RND until End of Treatment visit [EOT], 26 to 52 weeks)" .
+
+    e:u-t01-c008-r003 a st:ColumnPropertyValue ;
+        st:level 2 ;
+        st:position 3 ;
         st:propertyName "Visit number" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "visit" ;
         st:value "7" .
 
-    e:u-t01-c008-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c008-r004 a st:ColumnPropertyValue ;
+        st:position 4 ;
+        st:propertyName "Visit type" ;
+        st:propertyRow e:t01-r004 ;
+        st:propertyType "modality" ;
+        st:value "☎" .
+
+    e:u-t01-c008-r005 a st:ColumnPropertyValue ;
         st:level 3 ;
-        st:position 3 ;
+        st:position 5 ;
         st:propertyName "Week [W] Study day and allowed deviations" ;
+        st:propertyRow e:t01-r005 ;
         st:propertyType "week" ;
         st:value "W20 141±4" .
 
-    e:u-t01-c008-v04 a st:ColumnPropertyValue ;
-        st:position 4 ;
-        st:propertyName "Duration" ;
-        st:propertyType "other" ;
-        st:value "(from RND until End of Treatment visit [EOT], 26 to 52 weeks)" .
-
-    e:u-t01-c008-v05 a st:ColumnPropertyValue ;
-        st:position 5 ;
-        st:propertyName "Visit type" ;
-        st:propertyType "modality" ;
-        st:value "☎" .
-
-    e:u-t01-c009-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c009-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Study periods" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "Intervention period" .
 
-    e:u-t01-c009-v02 a st:ColumnPropertyValue ;
-        st:level 2 ;
+    e:u-t01-c009-r002 a st:ColumnPropertyValue ;
         st:position 2 ;
+        st:propertyName "Duration" ;
+        st:propertyRow e:t01-r002 ;
+        st:propertyType "other" ;
+        st:value "(from RND until End of Treatment visit [EOT], 26 to 52 weeks)" .
+
+    e:u-t01-c009-r003 a st:ColumnPropertyValue ;
+        st:level 2 ;
+        st:position 3 ;
         st:propertyName "Visit number" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "visit" ;
         st:value "8" .
 
-    e:u-t01-c009-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c009-r004 a st:ColumnPropertyValue ;
+        st:position 4 ;
+        st:propertyName "Visit type" ;
+        st:propertyRow e:t01-r004 ;
+        st:propertyType "modality" ;
+        st:value "site" .
+
+    e:u-t01-c009-r005 a st:ColumnPropertyValue ;
         st:level 3 ;
-        st:position 3 ;
+        st:position 5 ;
         st:propertyName "Week [W] Study day and allowed deviations" ;
+        st:propertyRow e:t01-r005 ;
         st:propertyType "week" ;
         st:value "W26 183±4" .
 
-    e:u-t01-c009-v04 a st:ColumnPropertyValue ;
-        st:position 4 ;
-        st:propertyName "Duration" ;
-        st:propertyType "other" ;
-        st:value "(from RND until End of Treatment visit [EOT], 26 to 52 weeks)" .
-
-    e:u-t01-c009-v05 a st:ColumnPropertyValue ;
-        st:position 5 ;
-        st:propertyName "Visit type" ;
-        st:propertyType "modality" ;
-        st:value "site" .
-
-    e:u-t01-c010-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c010-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Study periods" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "Intervention period" .
 
-    e:u-t01-c010-v02 a st:ColumnPropertyValue ;
-        st:level 2 ;
+    e:u-t01-c010-r002 a st:ColumnPropertyValue ;
         st:position 2 ;
+        st:propertyName "Duration" ;
+        st:propertyRow e:t01-r002 ;
+        st:propertyType "other" ;
+        st:value "(from RND until End of Treatment visit [EOT], 26 to 52 weeks)" .
+
+    e:u-t01-c010-r003 a st:ColumnPropertyValue ;
+        st:level 2 ;
+        st:position 3 ;
         st:propertyName "Visit number" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "visit" ;
         st:value "9" .
 
-    e:u-t01-c010-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c010-r004 a st:ColumnPropertyValue ;
+        st:position 4 ;
+        st:propertyName "Visit type" ;
+        st:propertyRow e:t01-r004 ;
+        st:propertyType "modality" ;
+        st:value "☎" .
+
+    e:u-t01-c010-r005 a st:ColumnPropertyValue ;
         st:level 3 ;
-        st:position 3 ;
+        st:position 5 ;
         st:propertyName "Week [W] Study day and allowed deviations" ;
+        st:propertyRow e:t01-r005 ;
         st:propertyType "week" ;
         st:value "W32 225±4" .
 
-    e:u-t01-c010-v04 a st:ColumnPropertyValue ;
-        st:position 4 ;
-        st:propertyName "Duration" ;
-        st:propertyType "other" ;
-        st:value "(from RND until End of Treatment visit [EOT], 26 to 52 weeks)" .
-
-    e:u-t01-c010-v05 a st:ColumnPropertyValue ;
-        st:position 5 ;
-        st:propertyName "Visit type" ;
-        st:propertyType "modality" ;
-        st:value "☎" .
-
-    e:u-t01-c011-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c011-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Study periods" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "Intervention period" .
 
-    e:u-t01-c011-v02 a st:ColumnPropertyValue ;
-        st:level 2 ;
+    e:u-t01-c011-r002 a st:ColumnPropertyValue ;
         st:position 2 ;
+        st:propertyName "Duration" ;
+        st:propertyRow e:t01-r002 ;
+        st:propertyType "other" ;
+        st:value "(from RND until End of Treatment visit [EOT], 26 to 52 weeks)" .
+
+    e:u-t01-c011-r003 a st:ColumnPropertyValue ;
+        st:level 2 ;
+        st:position 3 ;
         st:propertyName "Visit number" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "visit" ;
         st:value "10" .
 
-    e:u-t01-c011-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c011-r004 a st:ColumnPropertyValue ;
+        st:position 4 ;
+        st:propertyName "Visit type" ;
+        st:propertyRow e:t01-r004 ;
+        st:propertyType "modality" ;
+        st:value "site" .
+
+    e:u-t01-c011-r005 a st:ColumnPropertyValue ;
         st:level 3 ;
-        st:position 3 ;
+        st:position 5 ;
         st:propertyName "Week [W] Study day and allowed deviations" ;
+        st:propertyRow e:t01-r005 ;
         st:propertyType "week" ;
         st:value "W39 274±4" .
 
-    e:u-t01-c011-v04 a st:ColumnPropertyValue ;
-        st:position 4 ;
-        st:propertyName "Duration" ;
-        st:propertyType "other" ;
-        st:value "(from RND until End of Treatment visit [EOT], 26 to 52 weeks)" .
-
-    e:u-t01-c011-v05 a st:ColumnPropertyValue ;
-        st:position 5 ;
-        st:propertyName "Visit type" ;
-        st:propertyType "modality" ;
-        st:value "site" .
-
-    e:u-t01-c012-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c012-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Study periods" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "Intervention period" .
 
-    e:u-t01-c012-v02 a st:ColumnPropertyValue ;
-        st:level 2 ;
+    e:u-t01-c012-r002 a st:ColumnPropertyValue ;
         st:position 2 ;
+        st:propertyName "Duration" ;
+        st:propertyRow e:t01-r002 ;
+        st:propertyType "other" ;
+        st:value "(from RND until End of Treatment visit [EOT], 26 to 52 weeks)" .
+
+    e:u-t01-c012-r003 a st:ColumnPropertyValue ;
+        st:level 2 ;
+        st:position 3 ;
         st:propertyName "Visit number" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "visit" ;
         st:value "11" .
 
-    e:u-t01-c012-v03 a st:ColumnPropertyValue ;
-        st:level 3 ;
-        st:position 3 ;
-        st:propertyName "Week [W] Study day and allowed deviations" ;
-        st:propertyType "week" ;
-        st:value "W46 323±4" .
-
-    e:u-t01-c012-v04 a st:ColumnPropertyValue ;
+    e:u-t01-c012-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
-        st:propertyName "Duration" ;
-        st:propertyType "other" ;
-        st:value "(from RND until End of Treatment visit [EOT], 26 to 52 weeks)" .
-
-    e:u-t01-c012-v05 a st:ColumnPropertyValue ;
-        st:position 5 ;
         st:propertyName "Visit type" ;
+        st:propertyRow e:t01-r004 ;
         st:propertyType "modality" ;
         st:value "☎" .
 
-    e:u-t01-c013-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c012-r005 a st:ColumnPropertyValue ;
+        st:level 3 ;
+        st:position 5 ;
+        st:propertyName "Week [W] Study day and allowed deviations" ;
+        st:propertyRow e:t01-r005 ;
+        st:propertyType "week" ;
+        st:value "W46 323±4" .
+
+    e:u-t01-c013-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Study periods" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "Intervention period" .
 
-    e:u-t01-c013-v02 a st:ColumnPropertyValue ;
-        st:level 2 ;
+    e:u-t01-c013-r002 a st:ColumnPropertyValue ;
         st:position 2 ;
-        st:propertyName "Visit number" ;
-        st:propertyType "visit" ;
-        st:value "12" .
-
-    e:u-t01-c013-v03 a st:ColumnPropertyValue ;
-        st:level 3 ;
-        st:position 3 ;
-        st:propertyName "Week [W] Study day and allowed deviations" ;
-        st:propertyType "week" ;
-        st:value "W52/EOT 365±4" .
-
-    e:u-t01-c013-v04 a st:ColumnPropertyValue ;
-        st:position 4 ;
         st:propertyName "Duration" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "other" ;
         st:value "(from RND until End of Treatment visit [EOT], 26 to 52 weeks)" .
 
-    e:u-t01-c013-v05 a st:ColumnPropertyValue ;
-        st:position 5 ;
+    e:u-t01-c013-r003 a st:ColumnPropertyValue ;
+        st:level 2 ;
+        st:position 3 ;
+        st:propertyName "Visit number" ;
+        st:propertyRow e:t01-r003 ;
+        st:propertyType "visit" ;
+        st:value "12" .
+
+    e:u-t01-c013-r004 a st:ColumnPropertyValue ;
+        st:position 4 ;
         st:propertyName "Visit type" ;
+        st:propertyRow e:t01-r004 ;
         st:propertyType "modality" ;
         st:value "site" .
 
-    e:u-t01-c014-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c013-r005 a st:ColumnPropertyValue ;
+        st:level 3 ;
+        st:position 5 ;
+        st:propertyName "Week [W] Study day and allowed deviations" ;
+        st:propertyRow e:t01-r005 ;
+        st:propertyType "week" ;
+        st:value "W52/EOT 365±4" .
+
+    e:u-t01-c014-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Study periods" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "Intervention period" .
 
-    e:u-t01-c014-v02 a st:ColumnPropertyValue ;
-        st:level 2 ;
+    e:u-t01-c014-r002 a st:ColumnPropertyValue ;
         st:position 2 ;
-        st:propertyName "Visit number" ;
-        st:propertyType "visit" ;
-        st:value "12a" .
-
-    e:u-t01-c014-v03 a st:ColumnPropertyValue ;
-        st:level 3 ;
-        st:position 3 ;
-        st:propertyName "Week [W] Study day and allowed deviations" ;
-        st:propertyType "week" ;
-        st:value "Any time ET+7" .
-
-    e:u-t01-c014-v04 a st:ColumnPropertyValue ;
-        st:position 4 ;
         st:propertyName "Duration" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "other" ;
         st:value "Early termination (ET)" .
 
-    e:u-t01-c014-v05 a st:ColumnPropertyValue ;
-        st:position 5 ;
+    e:u-t01-c014-r003 a st:ColumnPropertyValue ;
+        st:level 2 ;
+        st:position 3 ;
+        st:propertyName "Visit number" ;
+        st:propertyRow e:t01-r003 ;
+        st:propertyType "visit" ;
+        st:value "12a" .
+
+    e:u-t01-c014-r004 a st:ColumnPropertyValue ;
+        st:position 4 ;
         st:propertyName "Visit type" ;
+        st:propertyRow e:t01-r004 ;
         st:propertyType "modality" ;
         st:value "Site" .
 
-    e:u-t01-c015-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c014-r005 a st:ColumnPropertyValue ;
+        st:level 3 ;
+        st:position 5 ;
+        st:propertyName "Week [W] Study day and allowed deviations" ;
+        st:propertyRow e:t01-r005 ;
+        st:propertyType "week" ;
+        st:value "Any time ET+7" .
+
+    e:u-t01-c015-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Study periods" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "Safety Follow-up (SFU)" .
 
-    e:u-t01-c015-v02 a st:ColumnPropertyValue ;
-        st:level 2 ;
+    e:u-t01-c015-r002 a st:ColumnPropertyValue ;
         st:position 2 ;
-        st:propertyName "Visit number" ;
-        st:propertyType "visit" ;
-        st:value "13" .
-
-    e:u-t01-c015-v03 a st:ColumnPropertyValue ;
-        st:level 3 ;
-        st:position 3 ;
-        st:propertyName "Week [W] Study day and allowed deviations" ;
-        st:propertyType "week" ;
-        st:value "EOT or ET +2 weeks 379+7" .
-
-    e:u-t01-c015-v04 a st:ColumnPropertyValue ;
-        st:position 4 ;
         st:propertyName "Duration" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "other" ;
         st:value "(14 days after EOT or ET)" .
 
-    e:u-t01-c015-v05 a st:ColumnPropertyValue ;
-        st:position 5 ;
+    e:u-t01-c015-r003 a st:ColumnPropertyValue ;
+        st:level 2 ;
+        st:position 3 ;
+        st:propertyName "Visit number" ;
+        st:propertyRow e:t01-r003 ;
+        st:propertyType "visit" ;
+        st:value "13" .
+
+    e:u-t01-c015-r004 a st:ColumnPropertyValue ;
+        st:position 4 ;
         st:propertyName "Visit type" ;
+        st:propertyRow e:t01-r004 ;
         st:propertyType "modality" ;
         st:value "☎ (site)" .
+
+    e:u-t01-c015-r005 a st:ColumnPropertyValue ;
+        st:level 3 ;
+        st:position 5 ;
+        st:propertyName "Week [W] Study day and allowed deviations" ;
+        st:propertyRow e:t01-r005 ;
+        st:propertyType "week" ;
+        st:value "EOT or ET +2 weeks 379+7" .
 
     e:u-t01-n-f-d01 a st:DocumentReference ;
         st:position 1 ;
@@ -2407,87 +2423,99 @@
         st:parentName "Laboratory assessments" ;
         st:qualifiedKey "Laboratory assessments::Pharmacogenetic sample" .
 
-    e:u-t02-c002-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c002-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Week" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "week" ;
         st:value "Day 1 (Visit 2)" .
 
-    e:u-t02-c002-v02 a st:ColumnPropertyValue ;
+    e:u-t02-c002-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Timepoint" ;
+        st:propertyRow e:t02-r002 ;
         st:propertyType "timepoint" ;
         st:value "Predose Day 1" .
 
-    e:u-t02-c003-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c003-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Week" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "week" ;
         st:value "Week 4 (Visit 4)" .
 
-    e:u-t02-c003-v02 a st:ColumnPropertyValue ;
+    e:u-t02-c003-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Timepoint" ;
+        st:propertyRow e:t02-r002 ;
         st:propertyType "timepoint" ;
         st:value "Predose" .
 
-    e:u-t02-c004-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c004-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Week" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "week" ;
         st:value "Week 4 (Visit 4)" .
 
-    e:u-t02-c004-v02 a st:ColumnPropertyValue ;
+    e:u-t02-c004-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Timepoint" ;
+        st:propertyRow e:t02-r002 ;
         st:propertyType "timepoint" ;
         st:value "0.5-1.5h Postdose" .
 
-    e:u-t02-c005-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c005-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Week" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "week" ;
         st:value "Week 4 (Visit 4)" .
 
-    e:u-t02-c005-v02 a st:ColumnPropertyValue ;
+    e:u-t02-c005-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Timepoint" ;
+        st:propertyRow e:t02-r002 ;
         st:propertyType "timepoint" ;
         st:value "2-4 h Postdose" .
 
-    e:u-t02-c006-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c006-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Week" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "week" ;
         st:value "Week 4 or later (Visit 4 or subsequent visit)" .
 
-    e:u-t02-c006-v02 a st:ColumnPropertyValue ;
+    e:u-t02-c006-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Timepoint" ;
+        st:propertyRow e:t02-r002 ;
         st:propertyType "timepoint" ;
         st:value "4-12 h postdose" .
 
-    e:u-t02-c007-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c007-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Week" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "week" ;
         st:value "Week 26 (Visit 8) / ET" .
 
-    e:u-t02-c007-v02 a st:ColumnPropertyValue ;
+    e:u-t02-c007-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Timepoint" ;
+        st:propertyRow e:t02-r002 ;
         st:propertyType "timepoint" ;
         st:value "Predose" .
 
@@ -2603,51 +2631,51 @@
     e:u-t01-c004 a st:UnifiedColumn ;
         st:compositeLabel "Intervention period / (from RND until End of Treatment visit [EOT], 26 to 52 weeks) / 3 / ☎ / W2 15±4" ;
         st:member e:t01-c004 ;
-        st:propertyValue e:u-t01-c004-v01,
-            e:u-t01-c004-v02,
-            e:u-t01-c004-v03,
-            e:u-t01-c004-v04,
-            e:u-t01-c004-v05 ;
+        st:propertyValue e:u-t01-c004-r001,
+            e:u-t01-c004-r002,
+            e:u-t01-c004-r003,
+            e:u-t01-c004-r004,
+            e:u-t01-c004-r005 ;
         st:segment "main" .
 
     e:u-t01-c006 a st:UnifiedColumn ;
         st:compositeLabel "Intervention period / (from RND until End of Treatment visit [EOT], 26 to 52 weeks) / 5 / ☎ / W8 57±4" ;
         st:member e:t01-c006 ;
-        st:propertyValue e:u-t01-c006-v01,
-            e:u-t01-c006-v02,
-            e:u-t01-c006-v03,
-            e:u-t01-c006-v04,
-            e:u-t01-c006-v05 ;
+        st:propertyValue e:u-t01-c006-r001,
+            e:u-t01-c006-r002,
+            e:u-t01-c006-r003,
+            e:u-t01-c006-r004,
+            e:u-t01-c006-r005 ;
         st:segment "main" .
 
     e:u-t01-c008 a st:UnifiedColumn ;
         st:compositeLabel "Intervention period / (from RND until End of Treatment visit [EOT], 26 to 52 weeks) / 7 / ☎ / W20 141±4" ;
         st:member e:t01-c008 ;
-        st:propertyValue e:u-t01-c008-v01,
-            e:u-t01-c008-v02,
-            e:u-t01-c008-v03,
-            e:u-t01-c008-v04,
-            e:u-t01-c008-v05 ;
+        st:propertyValue e:u-t01-c008-r001,
+            e:u-t01-c008-r002,
+            e:u-t01-c008-r003,
+            e:u-t01-c008-r004,
+            e:u-t01-c008-r005 ;
         st:segment "main" .
 
     e:u-t01-c010 a st:UnifiedColumn ;
         st:compositeLabel "Intervention period / (from RND until End of Treatment visit [EOT], 26 to 52 weeks) / 9 / ☎ / W32 225±4" ;
         st:member e:t01-c010 ;
-        st:propertyValue e:u-t01-c010-v01,
-            e:u-t01-c010-v02,
-            e:u-t01-c010-v03,
-            e:u-t01-c010-v04,
-            e:u-t01-c010-v05 ;
+        st:propertyValue e:u-t01-c010-r001,
+            e:u-t01-c010-r002,
+            e:u-t01-c010-r003,
+            e:u-t01-c010-r004,
+            e:u-t01-c010-r005 ;
         st:segment "main" .
 
     e:u-t01-c012 a st:UnifiedColumn ;
         st:compositeLabel "Intervention period / (from RND until End of Treatment visit [EOT], 26 to 52 weeks) / 11 / ☎ / W46 323±4" ;
         st:member e:t01-c012 ;
-        st:propertyValue e:u-t01-c012-v01,
-            e:u-t01-c012-v02,
-            e:u-t01-c012-v03,
-            e:u-t01-c012-v04,
-            e:u-t01-c012-v05 ;
+        st:propertyValue e:u-t01-c012-r001,
+            e:u-t01-c012-r002,
+            e:u-t01-c012-r003,
+            e:u-t01-c012-r004,
+            e:u-t01-c012-r005 ;
         st:segment "main" .
 
     e:u-t01-r010 a st:UnifiedActivity ;
@@ -2665,16 +2693,16 @@
     e:u-t02-c003 a st:UnifiedColumn ;
         st:compositeLabel "Week 4 (Visit 4) / Predose" ;
         st:member e:t02-c003 ;
-        st:propertyValue e:u-t02-c003-v01,
-            e:u-t02-c003-v02 ;
+        st:propertyValue e:u-t02-c003-r001,
+            e:u-t02-c003-r002 ;
         st:segment "subsidiary" ;
         st:withinColumn e:u-t01-c005 .
 
     e:u-t02-c004 a st:UnifiedColumn ;
         st:compositeLabel "Week 4 (Visit 4) / 0.5-1.5h Postdose" ;
         st:member e:t02-c004 ;
-        st:propertyValue e:u-t02-c004-v01,
-            e:u-t02-c004-v02 ;
+        st:propertyValue e:u-t02-c004-r001,
+            e:u-t02-c004-r002 ;
         st:segment "subsidiary" ;
         st:withinColumn e:u-t01-c005 .
 
@@ -2758,11 +2786,11 @@
     e:u-t01-c015 a st:UnifiedColumn ;
         st:compositeLabel "Safety Follow-up (SFU) / (14 days after EOT or ET) / 13 / ☎ (site) / EOT or ET +2 weeks 379+7" ;
         st:member e:t01-c015 ;
-        st:propertyValue e:u-t01-c015-v01,
-            e:u-t01-c015-v02,
-            e:u-t01-c015-v03,
-            e:u-t01-c015-v04,
-            e:u-t01-c015-v05 ;
+        st:propertyValue e:u-t01-c015-r001,
+            e:u-t01-c015-r002,
+            e:u-t01-c015-r003,
+            e:u-t01-c015-r004,
+            e:u-t01-c015-r005 ;
         st:segment "main" .
 
     e:u-t01-r034 a st:UnifiedActivity ;
@@ -2779,24 +2807,24 @@
     e:u-t02-c002 a st:UnifiedColumn ;
         st:compositeLabel "Day 1 (Visit 2) / Predose Day 1" ;
         st:member e:t02-c002 ;
-        st:propertyValue e:u-t02-c002-v01,
-            e:u-t02-c002-v02 ;
+        st:propertyValue e:u-t02-c002-r001,
+            e:u-t02-c002-r002 ;
         st:segment "subsidiary" ;
         st:withinColumn e:u-t01-c003 .
 
     e:u-t02-c005 a st:UnifiedColumn ;
         st:compositeLabel "Week 4 (Visit 4) / 2-4 h Postdose" ;
         st:member e:t02-c005 ;
-        st:propertyValue e:u-t02-c005-v01,
-            e:u-t02-c005-v02 ;
+        st:propertyValue e:u-t02-c005-r001,
+            e:u-t02-c005-r002 ;
         st:segment "subsidiary" ;
         st:withinColumn e:u-t01-c005 .
 
     e:u-t02-c006 a st:UnifiedColumn ;
         st:compositeLabel "Week 4 or later (Visit 4 or subsequent visit) / 4-12 h postdose" ;
         st:member e:t02-c006 ;
-        st:propertyValue e:u-t02-c006-v01,
-            e:u-t02-c006-v02 ;
+        st:propertyValue e:u-t02-c006-r001,
+            e:u-t02-c006-r002 ;
         st:segment "subsidiary" .
 
     e:t01-r020 a st:SourceActivityRow ;
@@ -2869,8 +2897,8 @@
     e:u-t02-c007 a st:UnifiedColumn ;
         st:compositeLabel "Week 26 (Visit 8) / ET / Predose" ;
         st:member e:t02-c007 ;
-        st:propertyValue e:u-t02-c007-v01,
-            e:u-t02-c007-v02 ;
+        st:propertyValue e:u-t02-c007-r001,
+            e:u-t02-c007-r002 ;
         st:segment "subsidiary" ;
         st:withinColumn e:u-t01-c009,
             e:u-t01-c014 .
@@ -2978,6 +3006,22 @@
         st:columnPosition 7 ;
         st:inTable e:t02 .
 
+    e:t02-r001 a st:SourcePropertyRow ;
+        st:hierarchyPosition 1 ;
+        st:inTable e:t02 ;
+        st:level 1 ;
+        st:propertyName "Week" ;
+        st:propertyType "week" ;
+        st:rowPosition 1 .
+
+    e:t02-r002 a st:SourcePropertyRow ;
+        st:hierarchyPosition 2 ;
+        st:inTable e:t02 ;
+        st:level 2 ;
+        st:propertyName "Timepoint" ;
+        st:propertyType "timepoint" ;
+        st:rowPosition 2 .
+
     e:t02-r004 a st:SourceActivityRow ;
         st:inTable e:t02 ;
         st:matchConfidence 1.0 ;
@@ -3031,11 +3075,11 @@
     e:u-t01-c011 a st:UnifiedColumn ;
         st:compositeLabel "Intervention period / (from RND until End of Treatment visit [EOT], 26 to 52 weeks) / 10 / site / W39 274±4" ;
         st:member e:t01-c011 ;
-        st:propertyValue e:u-t01-c011-v01,
-            e:u-t01-c011-v02,
-            e:u-t01-c011-v03,
-            e:u-t01-c011-v04,
-            e:u-t01-c011-v05 ;
+        st:propertyValue e:u-t01-c011-r001,
+            e:u-t01-c011-r002,
+            e:u-t01-c011-r003,
+            e:u-t01-c011-r004,
+            e:u-t01-c011-r005 ;
         st:segment "main" .
 
     e:u-t01-r015 a st:UnifiedActivity ;
@@ -3113,11 +3157,11 @@
     e:u-t01-c013 a st:UnifiedColumn ;
         st:compositeLabel "Intervention period / (from RND until End of Treatment visit [EOT], 26 to 52 weeks) / 12 / site / W52/EOT 365±4" ;
         st:member e:t01-c013 ;
-        st:propertyValue e:u-t01-c013-v01,
-            e:u-t01-c013-v02,
-            e:u-t01-c013-v03,
-            e:u-t01-c013-v04,
-            e:u-t01-c013-v05 ;
+        st:propertyValue e:u-t01-c013-r001,
+            e:u-t01-c013-r002,
+            e:u-t01-c013-r003,
+            e:u-t01-c013-r004,
+            e:u-t01-c013-r005 ;
         st:segment "main" .
 
     e:u-t01-r024 a st:UnifiedActivity ;
@@ -3139,11 +3183,11 @@
     e:u-t01-c007 a st:UnifiedColumn ;
         st:compositeLabel "Intervention period / (from RND until End of Treatment visit [EOT], 26 to 52 weeks) / 6 / site / W13 92±4" ;
         st:member e:t01-c007 ;
-        st:propertyValue e:u-t01-c007-v01,
-            e:u-t01-c007-v02,
-            e:u-t01-c007-v03,
-            e:u-t01-c007-v04,
-            e:u-t01-c007-v05 ;
+        st:propertyValue e:u-t01-c007-r001,
+            e:u-t01-c007-r002,
+            e:u-t01-c007-r003,
+            e:u-t01-c007-r004,
+            e:u-t01-c007-r005 ;
         st:segment "main" .
 
     e:t01-c007 a st:SourceColumn ;
@@ -3157,11 +3201,11 @@
     e:u-t01-c002 a st:UnifiedColumn ;
         st:compositeLabel "Screening (SCR) / 1 / site / SCR -2 → 1" ;
         st:member e:t01-c002 ;
-        st:propertyValue e:u-t01-c002-v01,
-            e:u-t01-c002-v02,
-            e:u-t01-c002-v03,
-            e:u-t01-c002-v04,
-            e:u-t01-c002-v05 ;
+        st:propertyValue e:u-t01-c002-r001,
+            e:u-t01-c002-r002,
+            e:u-t01-c002-r003,
+            e:u-t01-c002-r004,
+            e:u-t01-c002-r005 ;
         st:segment "main" .
 
     e:u-t01-r018 a st:UnifiedActivity ;
@@ -3210,6 +3254,44 @@
         st:columnPosition 9 ;
         st:inTable e:t01 .
 
+    e:t01-r001 a st:SourcePropertyRow ;
+        st:hierarchyPosition 1 ;
+        st:inTable e:t01 ;
+        st:level 1 ;
+        st:propertyName "Study periods" ;
+        st:propertyType "epoch" ;
+        st:rowPosition 1 .
+
+    e:t01-r002 a st:SourcePropertyRow ;
+        st:hierarchyPosition 2 ;
+        st:inTable e:t01 ;
+        st:propertyName "Duration" ;
+        st:propertyType "other" ;
+        st:rowPosition 2 .
+
+    e:t01-r003 a st:SourcePropertyRow ;
+        st:hierarchyPosition 3 ;
+        st:inTable e:t01 ;
+        st:level 2 ;
+        st:propertyName "Visit number" ;
+        st:propertyType "visit" ;
+        st:rowPosition 3 .
+
+    e:t01-r004 a st:SourcePropertyRow ;
+        st:hierarchyPosition 4 ;
+        st:inTable e:t01 ;
+        st:propertyName "Visit type" ;
+        st:propertyType "modality" ;
+        st:rowPosition 4 .
+
+    e:t01-r005 a st:SourcePropertyRow ;
+        st:hierarchyPosition 5 ;
+        st:inTable e:t01 ;
+        st:level 3 ;
+        st:propertyName "Week [W] Study day and allowed deviations" ;
+        st:propertyType "week" ;
+        st:rowPosition 5 .
+
     e:t01-r013 a st:SourceActivityRow ;
         st:inTable e:t01 ;
         st:matchConfidence 1.0 ;
@@ -3221,11 +3303,11 @@
     e:u-t01-c005 a st:UnifiedColumn ;
         st:compositeLabel "Intervention period / (from RND until End of Treatment visit [EOT], 26 to 52 weeks) / 4 / site / W4 29±4" ;
         st:member e:t01-c005 ;
-        st:propertyValue e:u-t01-c005-v01,
-            e:u-t01-c005-v02,
-            e:u-t01-c005-v03,
-            e:u-t01-c005-v04,
-            e:u-t01-c005-v05 ;
+        st:propertyValue e:u-t01-c005-r001,
+            e:u-t01-c005-r002,
+            e:u-t01-c005-r003,
+            e:u-t01-c005-r004,
+            e:u-t01-c005-r005 ;
         st:segment "main" .
 
     e:t01-c003 a st:SourceColumn ;
@@ -3235,21 +3317,21 @@
     e:u-t01-c009 a st:UnifiedColumn ;
         st:compositeLabel "Intervention period / (from RND until End of Treatment visit [EOT], 26 to 52 weeks) / 8 / site / W26 183±4" ;
         st:member e:t01-c009 ;
-        st:propertyValue e:u-t01-c009-v01,
-            e:u-t01-c009-v02,
-            e:u-t01-c009-v03,
-            e:u-t01-c009-v04,
-            e:u-t01-c009-v05 ;
+        st:propertyValue e:u-t01-c009-r001,
+            e:u-t01-c009-r002,
+            e:u-t01-c009-r003,
+            e:u-t01-c009-r004,
+            e:u-t01-c009-r005 ;
         st:segment "main" .
 
     e:u-t01-c014 a st:UnifiedColumn ;
         st:compositeLabel "Intervention period / Early termination (ET) / 12a / Site / Any time ET+7" ;
         st:member e:t01-c014 ;
-        st:propertyValue e:u-t01-c014-v01,
-            e:u-t01-c014-v02,
-            e:u-t01-c014-v03,
-            e:u-t01-c014-v04,
-            e:u-t01-c014-v05 ;
+        st:propertyValue e:u-t01-c014-r001,
+            e:u-t01-c014-r002,
+            e:u-t01-c014-r003,
+            e:u-t01-c014-r004,
+            e:u-t01-c014-r005 ;
         st:segment "main" .
 
     e:u-t01-r013 a st:UnifiedActivity ;
@@ -3267,11 +3349,11 @@
     e:u-t01-c003 a st:UnifiedColumn ;
         st:compositeLabel "Intervention period / (from RND until End of Treatment visit [EOT], 26 to 52 weeks) / 2 / site / RND/W0 1" ;
         st:member e:t01-c003 ;
-        st:propertyValue e:u-t01-c003-v01,
-            e:u-t01-c003-v02,
-            e:u-t01-c003-v03,
-            e:u-t01-c003-v04,
-            e:u-t01-c003-v05 ;
+        st:propertyValue e:u-t01-c003-r001,
+            e:u-t01-c003-r002,
+            e:u-t01-c003-r003,
+            e:u-t01-c003-r004,
+            e:u-t01-c003-r005 ;
         st:segment "main" .
 
     page:12 a st:Page ;

@@ -7,12 +7,12 @@
 <https://kerfors.github.io/soa-tables/id/sha256/c01266c8e5209e6916340e647f6ba5738db114bec8412f024e44a47e9fdc64b7/soa-tables-v1> {
     <https://kerfors.github.io/soa-tables/id/sha256/c01266c8e5209e6916340e647f6ba5738db114bec8412f024e44a47e9fdc64b7/soa-tables-v1> a st:Transcription ;
         st:aboutStudy <https://kerfors.github.io/soa-tables/id/study/NCT04573309> ;
-        st:codeCommit "69e4ad2396a5a1581b0cfe80e0cb2bd56c0feb6f" ;
-        st:collectionsCommit "c1bdc3f7943e98f575fbfb424f2b4652c6cb3104" ;
-        st:consolidatedAt "2026-11-24T10:10:20.780772+00:00"^^xsd:dateTime ;
+        st:codeCommit "87368fe43bb09eaae92787b05bd70af2fc0a7141" ;
+        st:collectionsCommit "b24f69a4b90ab46daca2ff49c44689a6092c0425" ;
+        st:consolidatedAt "2026-12-03T18:47:43.762629+00:00"^^xsd:dateTime ;
         st:consolidator "soa_tables.consolidate v1.2" ;
         st:ofFile <https://kerfors.github.io/soa-tables/id/sha256/c01266c8e5209e6916340e647f6ba5738db114bec8412f024e44a47e9fdc64b7> ;
-        st:schemaVersion "1.8" .
+        st:schemaVersion "1.9" .
 
     e:m-t01-r005-t01-c002 a st:ConsolidatedCell ;
         prov:wasDerivedFrom e:t01-r005-c002 ;
@@ -1747,19 +1747,19 @@
     e:u-t02-c003 a st:UnifiedColumn ;
         st:compositeLabel "0" ;
         st:member e:t02-c003 ;
-        st:propertyValue e:u-t02-c003-v01 ;
+        st:propertyValue e:u-t02-c003-r001 ;
         st:segment "subsidiary" .
 
     e:u-t02-c004 a st:UnifiedColumn ;
         st:compositeLabel "1" ;
         st:member e:t02-c004 ;
-        st:propertyValue e:u-t02-c004-v01 ;
+        st:propertyValue e:u-t02-c004-r001 ;
         st:segment "subsidiary" .
 
     e:u-t02-c006 a st:UnifiedColumn ;
         st:compositeLabel "3" ;
         st:member e:t02-c006 ;
-        st:propertyValue e:u-t02-c006-v01 ;
+        st:propertyValue e:u-t02-c006-r001 ;
         st:segment "subsidiary" .
 
     e:u-t02-n-a a st:UnifiedAnnotation ;
@@ -1958,30 +1958,6 @@
     e:t01-n-x a st:SourceAnnotation ;
         st:inTable e:t01 ;
         st:marker "x" .
-
-    e:t01-r001 a st:SourcePropertyRow ;
-        st:hierarchyPosition 1 ;
-        st:inTable e:t01 ;
-        st:level 1 ;
-        st:propertyName "Study Phase" ;
-        st:propertyType "epoch" ;
-        st:rowPosition 1 .
-
-    e:t01-r002 a st:SourcePropertyRow ;
-        st:hierarchyPosition 2 ;
-        st:inTable e:t01 ;
-        st:level 2 ;
-        st:propertyName "Period" ;
-        st:propertyType "period" ;
-        st:rowPosition 2 .
-
-    e:t01-r003 a st:SourcePropertyRow ;
-        st:hierarchyPosition 3 ;
-        st:inTable e:t01 ;
-        st:level 3 ;
-        st:propertyName "Days" ;
-        st:propertyType "study_day" ;
-        st:rowPosition 3 .
 
     e:t01-r004 a st:SourceActivityRow ;
         st:inTable e:t01 ;
@@ -3339,14 +3315,6 @@
         st:inTable e:t02 ;
         st:marker "n1" .
 
-    e:t02-r001 a st:SourcePropertyRow ;
-        st:hierarchyPosition 1 ;
-        st:inTable e:t02 ;
-        st:level 1 ;
-        st:propertyName "Time point (hours)" ;
-        st:propertyType "timepoint" ;
-        st:rowPosition 1 .
-
     e:t02-r002-c002 a st:SourceCell ;
         st:column e:t02-c002 ;
         st:row e:t02-r002 ;
@@ -3427,507 +3395,579 @@
         st:row e:t02-r003 ;
         st:value "X" .
 
-    e:u-t01-c002-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c002-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Study Phase" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "Screening" .
 
-    e:u-t01-c002-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c002-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Period" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "period" ;
         st:value "Screening" .
 
-    e:u-t01-c002-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c002-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Days" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "study_day" ;
         st:value "-42 to -9" .
 
-    e:u-t01-c003-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c003-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Study Phase" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "Screening" .
 
-    e:u-t01-c003-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c003-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Period" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "period" ;
         st:value "Screening" .
 
-    e:u-t01-c003-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c003-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Days" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "study_day" ;
         st:value "-21" .
 
-    e:u-t01-c004-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c004-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Study Phase" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "C-I" .
 
-    e:u-t01-c004-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c004-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Period" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "period" ;
         st:value "C-I" .
 
-    e:u-t01-c004-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c004-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Days" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "study_day" ;
         st:value "-8" .
 
-    e:u-t01-c005-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c005-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Study Phase" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "" .
 
-    e:u-t01-c005-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c005-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Period" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "period" ;
         st:value "Inpatient Period 1" .
 
-    e:u-t01-c005-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c005-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Days" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "study_day" ;
         st:value "-7" .
 
-    e:u-t01-c006-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c006-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Study Phase" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "" .
 
-    e:u-t01-c006-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c006-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Period" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "period" ;
         st:value "Inpatient Period 1" .
 
-    e:u-t01-c006-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c006-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Days" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "study_day" ;
         st:value "-6 through -5" .
 
-    e:u-t01-c007-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c007-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Study Phase" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "" .
 
-    e:u-t01-c007-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c007-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Period" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "period" ;
         st:value "Inpatient Period 1" .
 
-    e:u-t01-c007-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c007-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Days" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "study_day" ;
         st:value "-4 through -1" .
 
-    e:u-t01-c008-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c008-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Study Phase" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "" .
 
-    e:u-t01-c008-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c008-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Period" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "period" ;
         st:value "Inpatient Period 1" .
 
-    e:u-t01-c008-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c008-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Days" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "study_day" ;
         st:value "1" .
 
-    e:u-t01-c009-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c009-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Study Phase" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "" .
 
-    e:u-t01-c009-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c009-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Period" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "period" ;
         st:value "Inpatient Period 1" .
 
-    e:u-t01-c009-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c009-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Days" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "study_day" ;
         st:value "2-3" .
 
-    e:u-t01-c010-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c010-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Study Phase" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "" .
 
-    e:u-t01-c010-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c010-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Period" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "period" ;
         st:value "Inpatient Period 1" .
 
-    e:u-t01-c010-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c010-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Days" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "study_day" ;
         st:value "4-7" .
 
-    e:u-t01-c011-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c011-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Study Phase" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "" .
 
-    e:u-t01-c011-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c011-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Period" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "period" ;
         st:value "Inpatient Period 1" .
 
-    e:u-t01-c011-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c011-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Days" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "study_day" ;
         st:value "8" .
 
-    e:u-t01-c012-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c012-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Study Phase" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "" .
 
-    e:u-t01-c012-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c012-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Period" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "period" ;
         st:value "Inpatient Period 1" .
 
-    e:u-t01-c012-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c012-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Days" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "study_day" ;
         st:value "9" .
 
-    e:u-t01-c013-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c013-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Study Phase" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "" .
 
-    e:u-t01-c013-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c013-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Period" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "period" ;
         st:value "OP" .
 
-    e:u-t01-c013-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c013-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Days" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "study_day" ;
         st:value "10-22" .
 
-    e:u-t01-c014-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c014-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Study Phase" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "" .
 
-    e:u-t01-c014-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c014-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Period" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "period" ;
         st:value "" .
 
-    e:u-t01-c014-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c014-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Days" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "study_day" ;
         st:value "23" .
 
-    e:u-t01-c015-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c015-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Study Phase" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "" .
 
-    e:u-t01-c015-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c015-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Period" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "period" ;
         st:value "Inpatient Period 2" .
 
-    e:u-t01-c015-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c015-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Days" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "study_day" ;
         st:value "24" .
 
-    e:u-t01-c016-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c016-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Study Phase" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "" .
 
-    e:u-t01-c016-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c016-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Period" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "period" ;
         st:value "Inpatient Period 2" .
 
-    e:u-t01-c016-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c016-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Days" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "study_day" ;
         st:value "25" .
 
-    e:u-t01-c017-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c017-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Study Phase" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "" .
 
-    e:u-t01-c017-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c017-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Period" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "period" ;
         st:value "Inpatient Period 2" .
 
-    e:u-t01-c017-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c017-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Days" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "study_day" ;
         st:value "26-28" .
 
-    e:u-t01-c018-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c018-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Study Phase" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "" .
 
-    e:u-t01-c018-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c018-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Period" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "period" ;
         st:value "Inpatient Period 2" .
 
-    e:u-t01-c018-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c018-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Days" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "study_day" ;
         st:value "29" .
 
-    e:u-t01-c019-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c019-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Study Phase" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "" .
 
-    e:u-t01-c019-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c019-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Period" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "period" ;
         st:value "Inpatient Period 2" .
 
-    e:u-t01-c019-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c019-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Days" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "study_day" ;
         st:value "30-35" .
 
-    e:u-t01-c020-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c020-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Study Phase" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "" .
 
-    e:u-t01-c020-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c020-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Period" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "period" ;
         st:value "Inpatient Period 2" .
 
-    e:u-t01-c020-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c020-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Days" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "study_day" ;
         st:value "36" .
 
-    e:u-t01-c021-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c021-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Study Phase" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "" .
 
-    e:u-t01-c021-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c021-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Period" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "period" ;
         st:value "Inpatient Period 2" .
 
-    e:u-t01-c021-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c021-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Days" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "study_day" ;
         st:value "37-38" .
 
-    e:u-t01-c022-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c022-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Study Phase" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "" .
 
-    e:u-t01-c022-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c022-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Period" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "period" ;
         st:value "Inpatient Period 2" .
 
-    e:u-t01-c022-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c022-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Days" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "study_day" ;
         st:value "39" .
 
-    e:u-t01-c023-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c023-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Study Phase" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "" .
 
-    e:u-t01-c023-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c023-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Period" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "period" ;
         st:value "Inpatient Period 2" .
 
-    e:u-t01-c023-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c023-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Days" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "study_day" ;
         st:value "40" .
 
-    e:u-t01-c024-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c024-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Study Phase" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "UNS" .
 
-    e:u-t01-c024-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c024-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Period" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "period" ;
         st:value "" .
 
-    e:u-t01-c024-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c024-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Days" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "study_day" ;
         st:value "" .
 
-    e:u-t01-c025-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c025-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Study Phase" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "EOS or ET" .
 
-    e:u-t01-c025-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c025-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Period" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "period" ;
         st:value "" .
 
-    e:u-t01-c025-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c025-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Days" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "study_day" ;
         st:value "EOS Day 54+/-2" .
 
@@ -4007,80 +4047,91 @@
         st:parentName "" ;
         st:qualifiedKey "::Other" .
 
-    e:u-t02-c002-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c002-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Time point (hours)" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "timepoint" ;
         st:value "−0.5" .
 
-    e:u-t02-c003-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c003-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Time point (hours)" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "timepoint" ;
         st:value "0" .
 
-    e:u-t02-c004-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c004-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Time point (hours)" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "timepoint" ;
         st:value "1" .
 
-    e:u-t02-c005-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c005-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Time point (hours)" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "timepoint" ;
         st:value "2" .
 
-    e:u-t02-c006-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c006-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Time point (hours)" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "timepoint" ;
         st:value "3" .
 
-    e:u-t02-c007-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c007-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Time point (hours)" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "timepoint" ;
         st:value "4" .
 
-    e:u-t02-c008-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c008-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Time point (hours)" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "timepoint" ;
         st:value "5" .
 
-    e:u-t02-c009-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c009-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Time point (hours)" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "timepoint" ;
         st:value "6" .
 
-    e:u-t02-c010-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c010-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Time point (hours)" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "timepoint" ;
         st:value "8" .
 
-    e:u-t02-c011-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c011-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Time point (hours)" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "timepoint" ;
         st:value "12" .
 
-    e:u-t02-c012-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c012-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Time point (hours)" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "timepoint" ;
         st:value "24" .
 
@@ -4158,9 +4209,9 @@
     e:u-t01-c003 a st:UnifiedColumn ;
         st:compositeLabel "Screening / Screening / -21" ;
         st:member e:t01-c003 ;
-        st:propertyValue e:u-t01-c003-v01,
-            e:u-t01-c003-v02,
-            e:u-t01-c003-v03 ;
+        st:propertyValue e:u-t01-c003-r001,
+            e:u-t01-c003-r002,
+            e:u-t01-c003-r003 ;
         st:segment "main" .
 
     e:u-t01-r006 a st:UnifiedActivity ;
@@ -4261,49 +4312,49 @@
     e:u-t02-c002 a st:UnifiedColumn ;
         st:compositeLabel "−0.5" ;
         st:member e:t02-c002 ;
-        st:propertyValue e:u-t02-c002-v01 ;
+        st:propertyValue e:u-t02-c002-r001 ;
         st:segment "subsidiary" .
 
     e:u-t02-c005 a st:UnifiedColumn ;
         st:compositeLabel "2" ;
         st:member e:t02-c005 ;
-        st:propertyValue e:u-t02-c005-v01 ;
+        st:propertyValue e:u-t02-c005-r001 ;
         st:segment "subsidiary" .
 
     e:u-t02-c007 a st:UnifiedColumn ;
         st:compositeLabel "4" ;
         st:member e:t02-c007 ;
-        st:propertyValue e:u-t02-c007-v01 ;
+        st:propertyValue e:u-t02-c007-r001 ;
         st:segment "subsidiary" .
 
     e:u-t02-c008 a st:UnifiedColumn ;
         st:compositeLabel "5" ;
         st:member e:t02-c008 ;
-        st:propertyValue e:u-t02-c008-v01 ;
+        st:propertyValue e:u-t02-c008-r001 ;
         st:segment "subsidiary" .
 
     e:u-t02-c009 a st:UnifiedColumn ;
         st:compositeLabel "6" ;
         st:member e:t02-c009 ;
-        st:propertyValue e:u-t02-c009-v01 ;
+        st:propertyValue e:u-t02-c009-r001 ;
         st:segment "subsidiary" .
 
     e:u-t02-c010 a st:UnifiedColumn ;
         st:compositeLabel "8" ;
         st:member e:t02-c010 ;
-        st:propertyValue e:u-t02-c010-v01 ;
+        st:propertyValue e:u-t02-c010-r001 ;
         st:segment "subsidiary" .
 
     e:u-t02-c011 a st:UnifiedColumn ;
         st:compositeLabel "12" ;
         st:member e:t02-c011 ;
-        st:propertyValue e:u-t02-c011-v01 ;
+        st:propertyValue e:u-t02-c011-r001 ;
         st:segment "subsidiary" .
 
     e:u-t02-c012 a st:UnifiedColumn ;
         st:compositeLabel "24" ;
         st:member e:t02-c012 ;
-        st:propertyValue e:u-t02-c012-v01 ;
+        st:propertyValue e:u-t02-c012-r001 ;
         st:segment "subsidiary" .
 
     e:t01-c024 a st:SourceColumn ;
@@ -4393,9 +4444,9 @@
     e:u-t01-c024 a st:UnifiedColumn ;
         st:compositeLabel "UNS" ;
         st:member e:t01-c024 ;
-        st:propertyValue e:u-t01-c024-v01,
-            e:u-t01-c024-v02,
-            e:u-t01-c024-v03 ;
+        st:propertyValue e:u-t01-c024-r001,
+            e:u-t01-c024-r002,
+            e:u-t01-c024-r003 ;
         st:segment "main" .
 
     e:u-t01-r007 a st:UnifiedActivity ;
@@ -4541,9 +4592,9 @@
     e:u-t01-c006 a st:UnifiedColumn ;
         st:compositeLabel "Inpatient Period 1 / -6 through -5" ;
         st:member e:t01-c006 ;
-        st:propertyValue e:u-t01-c006-v01,
-            e:u-t01-c006-v02,
-            e:u-t01-c006-v03 ;
+        st:propertyValue e:u-t01-c006-r001,
+            e:u-t01-c006-r002,
+            e:u-t01-c006-r003 ;
         st:segment "main" .
 
     e:u-t01-r015 a st:UnifiedActivity ;
@@ -4630,9 +4681,9 @@
     e:u-t01-c015 a st:UnifiedColumn ;
         st:compositeLabel "Inpatient Period 2 / 24" ;
         st:member e:t01-c015 ;
-        st:propertyValue e:u-t01-c015-v01,
-            e:u-t01-c015-v02,
-            e:u-t01-c015-v03 ;
+        st:propertyValue e:u-t01-c015-r001,
+            e:u-t01-c015-r002,
+            e:u-t01-c015-r003 ;
         st:segment "main" .
 
     e:u-t01-r038 a st:UnifiedActivity ;
@@ -4704,9 +4755,9 @@
     e:u-t01-c005 a st:UnifiedColumn ;
         st:compositeLabel "Inpatient Period 1 / -7" ;
         st:member e:t01-c005 ;
-        st:propertyValue e:u-t01-c005-v01,
-            e:u-t01-c005-v02,
-            e:u-t01-c005-v03 ;
+        st:propertyValue e:u-t01-c005-r001,
+            e:u-t01-c005-r002,
+            e:u-t01-c005-r003 ;
         st:segment "main" .
 
     e:u-t01-r034 a st:UnifiedActivity ;
@@ -4727,33 +4778,33 @@
     e:u-t01-c007 a st:UnifiedColumn ;
         st:compositeLabel "Inpatient Period 1 / -4 through -1" ;
         st:member e:t01-c007 ;
-        st:propertyValue e:u-t01-c007-v01,
-            e:u-t01-c007-v02,
-            e:u-t01-c007-v03 ;
+        st:propertyValue e:u-t01-c007-r001,
+            e:u-t01-c007-r002,
+            e:u-t01-c007-r003 ;
         st:segment "main" .
 
     e:u-t01-c009 a st:UnifiedColumn ;
         st:compositeLabel "Inpatient Period 1 / 2-3" ;
         st:member e:t01-c009 ;
-        st:propertyValue e:u-t01-c009-v01,
-            e:u-t01-c009-v02,
-            e:u-t01-c009-v03 ;
+        st:propertyValue e:u-t01-c009-r001,
+            e:u-t01-c009-r002,
+            e:u-t01-c009-r003 ;
         st:segment "main" .
 
     e:u-t01-c012 a st:UnifiedColumn ;
         st:compositeLabel "Inpatient Period 1 / 9" ;
         st:member e:t01-c012 ;
-        st:propertyValue e:u-t01-c012-v01,
-            e:u-t01-c012-v02,
-            e:u-t01-c012-v03 ;
+        st:propertyValue e:u-t01-c012-r001,
+            e:u-t01-c012-r002,
+            e:u-t01-c012-r003 ;
         st:segment "main" .
 
     e:u-t01-c023 a st:UnifiedColumn ;
         st:compositeLabel "Inpatient Period 2 / 40" ;
         st:member e:t01-c023 ;
-        st:propertyValue e:u-t01-c023-v01,
-            e:u-t01-c023-v02,
-            e:u-t01-c023-v03 ;
+        st:propertyValue e:u-t01-c023-r001,
+            e:u-t01-c023-r002,
+            e:u-t01-c023-r003 ;
         st:segment "main" .
 
     e:u-t01-r004 a st:UnifiedActivity ;
@@ -4839,49 +4890,49 @@
     e:u-t01-c010 a st:UnifiedColumn ;
         st:compositeLabel "Inpatient Period 1 / 4-7" ;
         st:member e:t01-c010 ;
-        st:propertyValue e:u-t01-c010-v01,
-            e:u-t01-c010-v02,
-            e:u-t01-c010-v03 ;
+        st:propertyValue e:u-t01-c010-r001,
+            e:u-t01-c010-r002,
+            e:u-t01-c010-r003 ;
         st:segment "main" .
 
     e:u-t01-c013 a st:UnifiedColumn ;
         st:compositeLabel "OP / 10-22" ;
         st:member e:t01-c013 ;
-        st:propertyValue e:u-t01-c013-v01,
-            e:u-t01-c013-v02,
-            e:u-t01-c013-v03 ;
+        st:propertyValue e:u-t01-c013-r001,
+            e:u-t01-c013-r002,
+            e:u-t01-c013-r003 ;
         st:segment "main" .
 
     e:u-t01-c016 a st:UnifiedColumn ;
         st:compositeLabel "Inpatient Period 2 / 25" ;
         st:member e:t01-c016 ;
-        st:propertyValue e:u-t01-c016-v01,
-            e:u-t01-c016-v02,
-            e:u-t01-c016-v03 ;
+        st:propertyValue e:u-t01-c016-r001,
+            e:u-t01-c016-r002,
+            e:u-t01-c016-r003 ;
         st:segment "main" .
 
     e:u-t01-c018 a st:UnifiedColumn ;
         st:compositeLabel "Inpatient Period 2 / 29" ;
         st:member e:t01-c018 ;
-        st:propertyValue e:u-t01-c018-v01,
-            e:u-t01-c018-v02,
-            e:u-t01-c018-v03 ;
+        st:propertyValue e:u-t01-c018-r001,
+            e:u-t01-c018-r002,
+            e:u-t01-c018-r003 ;
         st:segment "main" .
 
     e:u-t01-c020 a st:UnifiedColumn ;
         st:compositeLabel "Inpatient Period 2 / 36" ;
         st:member e:t01-c020 ;
-        st:propertyValue e:u-t01-c020-v01,
-            e:u-t01-c020-v02,
-            e:u-t01-c020-v03 ;
+        st:propertyValue e:u-t01-c020-r001,
+            e:u-t01-c020-r002,
+            e:u-t01-c020-r003 ;
         st:segment "main" .
 
     e:u-t01-c021 a st:UnifiedColumn ;
         st:compositeLabel "Inpatient Period 2 / 37-38" ;
         st:member e:t01-c021 ;
-        st:propertyValue e:u-t01-c021-v01,
-            e:u-t01-c021-v02,
-            e:u-t01-c021-v03 ;
+        st:propertyValue e:u-t01-c021-r001,
+            e:u-t01-c021-r002,
+            e:u-t01-c021-r003 ;
         st:segment "main" .
 
     e:t01-c010 a st:SourceColumn ;
@@ -4908,36 +4959,44 @@
         st:columnPosition 25 ;
         st:inTable e:t01 .
 
+    e:t02-r001 a st:SourcePropertyRow ;
+        st:hierarchyPosition 1 ;
+        st:inTable e:t02 ;
+        st:level 1 ;
+        st:propertyName "Time point (hours)" ;
+        st:propertyType "timepoint" ;
+        st:rowPosition 1 .
+
     e:u-t01-c011 a st:UnifiedColumn ;
         st:compositeLabel "Inpatient Period 1 / 8" ;
         st:member e:t01-c011 ;
-        st:propertyValue e:u-t01-c011-v01,
-            e:u-t01-c011-v02,
-            e:u-t01-c011-v03 ;
+        st:propertyValue e:u-t01-c011-r001,
+            e:u-t01-c011-r002,
+            e:u-t01-c011-r003 ;
         st:segment "main" .
 
     e:u-t01-c019 a st:UnifiedColumn ;
         st:compositeLabel "Inpatient Period 2 / 30-35" ;
         st:member e:t01-c019 ;
-        st:propertyValue e:u-t01-c019-v01,
-            e:u-t01-c019-v02,
-            e:u-t01-c019-v03 ;
+        st:propertyValue e:u-t01-c019-r001,
+            e:u-t01-c019-r002,
+            e:u-t01-c019-r003 ;
         st:segment "main" .
 
     e:u-t01-c022 a st:UnifiedColumn ;
         st:compositeLabel "Inpatient Period 2 / 39" ;
         st:member e:t01-c022 ;
-        st:propertyValue e:u-t01-c022-v01,
-            e:u-t01-c022-v02,
-            e:u-t01-c022-v03 ;
+        st:propertyValue e:u-t01-c022-r001,
+            e:u-t01-c022-r002,
+            e:u-t01-c022-r003 ;
         st:segment "main" .
 
     e:u-t01-c025 a st:UnifiedColumn ;
         st:compositeLabel "EOS or ET / EOS Day 54+/-2" ;
         st:member e:t01-c025 ;
-        st:propertyValue e:u-t01-c025-v01,
-            e:u-t01-c025-v02,
-            e:u-t01-c025-v03 ;
+        st:propertyValue e:u-t01-c025-r001,
+            e:u-t01-c025-r002,
+            e:u-t01-c025-r003 ;
         st:segment "main" .
 
     e:t01-c011 a st:SourceColumn ;
@@ -4979,9 +5038,9 @@
     e:u-t01-c017 a st:UnifiedColumn ;
         st:compositeLabel "Inpatient Period 2 / 26-28" ;
         st:member e:t01-c017 ;
-        st:propertyValue e:u-t01-c017-v01,
-            e:u-t01-c017-v02,
-            e:u-t01-c017-v03 ;
+        st:propertyValue e:u-t01-c017-r001,
+            e:u-t01-c017-r002,
+            e:u-t01-c017-r003 ;
         st:segment "main" .
 
     e:u-t01-r033 a st:UnifiedActivity ;
@@ -5042,17 +5101,17 @@
     e:u-t01-c004 a st:UnifiedColumn ;
         st:compositeLabel "C-I / C-I / -8" ;
         st:member e:t01-c004 ;
-        st:propertyValue e:u-t01-c004-v01,
-            e:u-t01-c004-v02,
-            e:u-t01-c004-v03 ;
+        st:propertyValue e:u-t01-c004-r001,
+            e:u-t01-c004-r002,
+            e:u-t01-c004-r003 ;
         st:segment "main" .
 
     e:u-t01-c008 a st:UnifiedColumn ;
         st:compositeLabel "Inpatient Period 1 / 1" ;
         st:member e:t01-c008 ;
-        st:propertyValue e:u-t01-c008-v01,
-            e:u-t01-c008-v02,
-            e:u-t01-c008-v03 ;
+        st:propertyValue e:u-t01-c008-r001,
+            e:u-t01-c008-r002,
+            e:u-t01-c008-r003 ;
         st:segment "main" .
 
     e:t01-c008 a st:SourceColumn ;
@@ -5062,9 +5121,9 @@
     e:u-t01-c014 a st:UnifiedColumn ;
         st:compositeLabel "23" ;
         st:member e:t01-c014 ;
-        st:propertyValue e:u-t01-c014-v01,
-            e:u-t01-c014-v02,
-            e:u-t01-c014-v03 ;
+        st:propertyValue e:u-t01-c014-r001,
+            e:u-t01-c014-r002,
+            e:u-t01-c014-r003 ;
         st:segment "main" .
 
     page:15 a st:Page ;
@@ -5150,9 +5209,9 @@
     e:u-t01-c002 a st:UnifiedColumn ;
         st:compositeLabel "Screening / Screening / -42 to -9" ;
         st:member e:t01-c002 ;
-        st:propertyValue e:u-t01-c002-v01,
-            e:u-t01-c002-v02,
-            e:u-t01-c002-v03 ;
+        st:propertyValue e:u-t01-c002-r001,
+            e:u-t01-c002-r002,
+            e:u-t01-c002-r003 ;
         st:segment "main" .
 
     e:u-t01-r030 a st:UnifiedActivity ;
@@ -5226,6 +5285,30 @@
         st:name "Discontinue zinc therapy" ;
         st:onPage page:14 ;
         st:rowPosition 24 .
+
+    e:t01-r001 a st:SourcePropertyRow ;
+        st:hierarchyPosition 1 ;
+        st:inTable e:t01 ;
+        st:level 1 ;
+        st:propertyName "Study Phase" ;
+        st:propertyType "epoch" ;
+        st:rowPosition 1 .
+
+    e:t01-r002 a st:SourcePropertyRow ;
+        st:hierarchyPosition 2 ;
+        st:inTable e:t01 ;
+        st:level 2 ;
+        st:propertyName "Period" ;
+        st:propertyType "period" ;
+        st:rowPosition 2 .
+
+    e:t01-r003 a st:SourcePropertyRow ;
+        st:hierarchyPosition 3 ;
+        st:inTable e:t01 ;
+        st:level 3 ;
+        st:propertyName "Days" ;
+        st:propertyType "study_day" ;
+        st:rowPosition 3 .
 
     page:14 a st:Page ;
         st:inFile <https://kerfors.github.io/soa-tables/id/sha256/c01266c8e5209e6916340e647f6ba5738db114bec8412f024e44a47e9fdc64b7> ;

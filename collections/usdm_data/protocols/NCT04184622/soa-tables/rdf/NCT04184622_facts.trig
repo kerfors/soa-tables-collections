@@ -7,12 +7,12 @@
 <https://kerfors.github.io/soa-tables/id/sha256/72806f12307e19c01ad6c3f741c3960090bde30f1ce4eb5c3aa9b2b0105d9e04/soa-tables-v1> {
     <https://kerfors.github.io/soa-tables/id/sha256/72806f12307e19c01ad6c3f741c3960090bde30f1ce4eb5c3aa9b2b0105d9e04/soa-tables-v1> a st:Transcription ;
         st:aboutStudy <https://kerfors.github.io/soa-tables/id/study/NCT04184622> ;
-        st:codeCommit "69e4ad2396a5a1581b0cfe80e0cb2bd56c0feb6f" ;
-        st:collectionsCommit "c1bdc3f7943e98f575fbfb424f2b4652c6cb3104" ;
-        st:consolidatedAt "2026-11-24T10:10:17.575276+00:00"^^xsd:dateTime ;
+        st:codeCommit "87368fe43bb09eaae92787b05bd70af2fc0a7141" ;
+        st:collectionsCommit "b24f69a4b90ab46daca2ff49c44689a6092c0425" ;
+        st:consolidatedAt "2026-12-03T18:47:40.540784+00:00"^^xsd:dateTime ;
         st:consolidator "soa_tables.consolidate v1.2" ;
         st:ofFile <https://kerfors.github.io/soa-tables/id/sha256/72806f12307e19c01ad6c3f741c3960090bde30f1ce4eb5c3aa9b2b0105d9e04> ;
-        st:schemaVersion "1.8" .
+        st:schemaVersion "1.9" .
 
     e:m-t01-r006-t01-c002 a st:ConsolidatedCell ;
         prov:wasDerivedFrom e:t01-r006-c002 ;
@@ -4752,43 +4752,6 @@
         st:inTable e:t01 ;
         st:marker "n9" .
 
-    e:t01-r001 a st:SourcePropertyRow ;
-        st:hierarchyPosition 1 ;
-        st:inTable e:t01 ;
-        st:level 1 ;
-        st:propertyName "Visit" ;
-        st:propertyType "visit" ;
-        st:rowPosition 1 .
-
-    e:t01-r002 a st:SourcePropertyRow ;
-        st:hierarchyPosition 2 ;
-        st:inTable e:t01 ;
-        st:level 2 ;
-        st:propertyName "Week of Treatment" ;
-        st:propertyType "week" ;
-        st:rowPosition 2 .
-
-    e:t01-r003 a st:SourcePropertyRow ;
-        st:hierarchyPosition 3 ;
-        st:inTable e:t01 ;
-        st:propertyName "Allowable Deviation (days)" ;
-        st:propertyType "window" ;
-        st:rowPosition 3 .
-
-    e:t01-r004 a st:SourcePropertyRow ;
-        st:hierarchyPosition 4 ;
-        st:inTable e:t01 ;
-        st:propertyName "Fasting Visit" ;
-        st:propertyType "visit_attribute" ;
-        st:rowPosition 4 .
-
-    e:t01-r005 a st:SourcePropertyRow ;
-        st:hierarchyPosition 5 ;
-        st:inTable e:t01 ;
-        st:propertyName "Telephone Visit" ;
-        st:propertyType "modality" ;
-        st:rowPosition 5 .
-
     e:t01-r006-c002 a st:SourceCell ;
         st:column e:t01-c002 ;
         st:row e:t01-r006 ;
@@ -6971,43 +6934,6 @@
         st:inTable e:t02 ;
         st:marker "n9" .
 
-    e:t02-r001 a st:SourcePropertyRow ;
-        st:hierarchyPosition 1 ;
-        st:inTable e:t02 ;
-        st:level 1 ;
-        st:propertyName "Visit" ;
-        st:propertyType "visit" ;
-        st:rowPosition 1 .
-
-    e:t02-r002 a st:SourcePropertyRow ;
-        st:hierarchyPosition 2 ;
-        st:inTable e:t02 ;
-        st:level 2 ;
-        st:propertyName "Week of Treatment" ;
-        st:propertyType "week" ;
-        st:rowPosition 2 .
-
-    e:t02-r003 a st:SourcePropertyRow ;
-        st:hierarchyPosition 3 ;
-        st:inTable e:t02 ;
-        st:propertyName "Allowable Deviation (days)" ;
-        st:propertyType "window" ;
-        st:rowPosition 3 .
-
-    e:t02-r004 a st:SourcePropertyRow ;
-        st:hierarchyPosition 4 ;
-        st:inTable e:t02 ;
-        st:propertyName "Fasting Visit" ;
-        st:propertyType "visit_attribute" ;
-        st:rowPosition 4 .
-
-    e:t02-r005 a st:SourcePropertyRow ;
-        st:hierarchyPosition 5 ;
-        st:inTable e:t02 ;
-        st:propertyName "Telephone Visit" ;
-        st:propertyType "modality" ;
-        st:rowPosition 5 .
-
     e:t02-r006-c002 a st:SourceCell ;
         st:column e:t02-c002 ;
         st:row e:t02-r006 ;
@@ -8603,771 +8529,891 @@
         st:row e:t02-r044 ;
         st:value "X" .
 
-    e:u-t01-c002-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c002-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Visit" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "visit" ;
         st:value "1" .
 
-    e:u-t01-c002-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c002-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Week of Treatment" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "week" ;
         st:value "-2" .
 
-    e:u-t01-c002-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c002-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Allowable Deviation (days)" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "window" ;
         st:value "" .
 
-    e:u-t01-c002-v04 a st:ColumnPropertyValue ;
+    e:u-t01-c002-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Fasting Visit" ;
+        st:propertyRow e:t01-r004 ;
         st:propertyType "visit_attribute" ;
         st:value "X" .
 
-    e:u-t01-c002-v05 a st:ColumnPropertyValue ;
+    e:u-t01-c002-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Telephone Visit" ;
+        st:propertyRow e:t01-r005 ;
         st:propertyType "modality" ;
         st:value "" .
 
-    e:u-t01-c003-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c003-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Visit" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "visit" ;
         st:value "2" .
 
-    e:u-t01-c003-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c003-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Week of Treatment" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "week" ;
         st:value "-1" .
 
-    e:u-t01-c003-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c003-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Allowable Deviation (days)" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "window" ;
         st:value "±3" .
 
-    e:u-t01-c003-v04 a st:ColumnPropertyValue ;
+    e:u-t01-c003-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Fasting Visit" ;
+        st:propertyRow e:t01-r004 ;
         st:propertyType "visit_attribute" ;
         st:value "X" .
 
-    e:u-t01-c003-v05 a st:ColumnPropertyValue ;
+    e:u-t01-c003-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Telephone Visit" ;
+        st:propertyRow e:t01-r005 ;
         st:propertyType "modality" ;
         st:value "" .
 
-    e:u-t01-c004-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c004-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Visit" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "visit" ;
         st:value "3" .
 
-    e:u-t01-c004-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c004-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Week of Treatment" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "week" ;
         st:value "0" .
 
-    e:u-t01-c004-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c004-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Allowable Deviation (days)" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "window" ;
         st:value "±3" .
 
-    e:u-t01-c004-v04 a st:ColumnPropertyValue ;
+    e:u-t01-c004-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Fasting Visit" ;
+        st:propertyRow e:t01-r004 ;
         st:propertyType "visit_attribute" ;
         st:value "X" .
 
-    e:u-t01-c004-v05 a st:ColumnPropertyValue ;
+    e:u-t01-c004-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Telephone Visit" ;
+        st:propertyRow e:t01-r005 ;
         st:propertyType "modality" ;
         st:value "" .
 
-    e:u-t01-c005-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c005-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Visit" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "visit" ;
         st:value "4" .
 
-    e:u-t01-c005-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c005-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Week of Treatment" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "week" ;
         st:value "4" .
 
-    e:u-t01-c005-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c005-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Allowable Deviation (days)" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "window" ;
         st:value "±3" .
 
-    e:u-t01-c005-v04 a st:ColumnPropertyValue ;
+    e:u-t01-c005-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Fasting Visit" ;
+        st:propertyRow e:t01-r004 ;
         st:propertyType "visit_attribute" ;
         st:value "X" .
 
-    e:u-t01-c005-v05 a st:ColumnPropertyValue ;
+    e:u-t01-c005-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Telephone Visit" ;
+        st:propertyRow e:t01-r005 ;
         st:propertyType "modality" ;
         st:value "" .
 
-    e:u-t01-c006-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c006-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Visit" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "visit" ;
         st:value "5" .
 
-    e:u-t01-c006-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c006-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Week of Treatment" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "week" ;
         st:value "8" .
 
-    e:u-t01-c006-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c006-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Allowable Deviation (days)" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "window" ;
         st:value "+7" .
 
-    e:u-t01-c006-v04 a st:ColumnPropertyValue ;
+    e:u-t01-c006-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Fasting Visit" ;
+        st:propertyRow e:t01-r004 ;
         st:propertyType "visit_attribute" ;
         st:value "X" .
 
-    e:u-t01-c006-v05 a st:ColumnPropertyValue ;
+    e:u-t01-c006-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Telephone Visit" ;
+        st:propertyRow e:t01-r005 ;
         st:propertyType "modality" ;
         st:value "" .
 
-    e:u-t01-c007-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c007-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Visit" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "visit" ;
         st:value "6" .
 
-    e:u-t01-c007-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c007-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Week of Treatment" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "week" ;
         st:value "12" .
 
-    e:u-t01-c007-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c007-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Allowable Deviation (days)" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "window" ;
         st:value "±3" .
 
-    e:u-t01-c007-v04 a st:ColumnPropertyValue ;
+    e:u-t01-c007-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Fasting Visit" ;
+        st:propertyRow e:t01-r004 ;
         st:propertyType "visit_attribute" ;
         st:value "X" .
 
-    e:u-t01-c007-v05 a st:ColumnPropertyValue ;
+    e:u-t01-c007-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Telephone Visit" ;
+        st:propertyRow e:t01-r005 ;
         st:propertyType "modality" ;
         st:value "" .
 
-    e:u-t01-c008-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c008-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Visit" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "visit" ;
         st:value "7" .
 
-    e:u-t01-c008-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c008-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Week of Treatment" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "week" ;
         st:value "16" .
 
-    e:u-t01-c008-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c008-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Allowable Deviation (days)" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "window" ;
         st:value "+7" .
 
-    e:u-t01-c008-v04 a st:ColumnPropertyValue ;
+    e:u-t01-c008-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Fasting Visit" ;
+        st:propertyRow e:t01-r004 ;
         st:propertyType "visit_attribute" ;
         st:value "X" .
 
-    e:u-t01-c008-v05 a st:ColumnPropertyValue ;
+    e:u-t01-c008-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Telephone Visit" ;
+        st:propertyRow e:t01-r005 ;
         st:propertyType "modality" ;
         st:value "" .
 
-    e:u-t01-c009-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c009-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Visit" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "visit" ;
         st:value "8" .
 
-    e:u-t01-c009-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c009-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Week of Treatment" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "week" ;
         st:value "20" .
 
-    e:u-t01-c009-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c009-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Allowable Deviation (days)" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "window" ;
         st:value "±3" .
 
-    e:u-t01-c009-v04 a st:ColumnPropertyValue ;
+    e:u-t01-c009-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Fasting Visit" ;
+        st:propertyRow e:t01-r004 ;
         st:propertyType "visit_attribute" ;
         st:value "X" .
 
-    e:u-t01-c009-v05 a st:ColumnPropertyValue ;
+    e:u-t01-c009-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Telephone Visit" ;
+        st:propertyRow e:t01-r005 ;
         st:propertyType "modality" ;
         st:value "" .
 
-    e:u-t01-c010-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c010-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Visit" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "visit" ;
         st:value "9" .
 
-    e:u-t01-c010-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c010-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Week of Treatment" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "week" ;
         st:value "24" .
 
-    e:u-t01-c010-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c010-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Allowable Deviation (days)" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "window" ;
         st:value "±3" .
 
-    e:u-t01-c010-v04 a st:ColumnPropertyValue ;
+    e:u-t01-c010-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Fasting Visit" ;
+        st:propertyRow e:t01-r004 ;
         st:propertyType "visit_attribute" ;
         st:value "X" .
 
-    e:u-t01-c010-v05 a st:ColumnPropertyValue ;
+    e:u-t01-c010-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Telephone Visit" ;
+        st:propertyRow e:t01-r005 ;
         st:propertyType "modality" ;
         st:value "" .
 
-    e:u-t01-c011-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c011-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Visit" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "visit" ;
         st:value "10" .
 
-    e:u-t01-c011-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c011-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Week of Treatment" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "week" ;
         st:value "28" .
 
-    e:u-t01-c011-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c011-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Allowable Deviation (days)" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "window" ;
         st:value "±3" .
 
-    e:u-t01-c011-v04 a st:ColumnPropertyValue ;
+    e:u-t01-c011-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Fasting Visit" ;
+        st:propertyRow e:t01-r004 ;
         st:propertyType "visit_attribute" ;
         st:value "" .
 
-    e:u-t01-c011-v05 a st:ColumnPropertyValue ;
+    e:u-t01-c011-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Telephone Visit" ;
+        st:propertyRow e:t01-r005 ;
         st:propertyType "modality" ;
         st:value "X" .
 
-    e:u-t01-c012-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c012-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Visit" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "visit" ;
         st:value "11" .
 
-    e:u-t01-c012-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c012-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Week of Treatment" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "week" ;
         st:value "32" .
 
-    e:u-t01-c012-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c012-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Allowable Deviation (days)" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "window" ;
         st:value "±3" .
 
-    e:u-t01-c012-v04 a st:ColumnPropertyValue ;
+    e:u-t01-c012-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Fasting Visit" ;
+        st:propertyRow e:t01-r004 ;
         st:propertyType "visit_attribute" ;
         st:value "" .
 
-    e:u-t01-c012-v05 a st:ColumnPropertyValue ;
+    e:u-t01-c012-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Telephone Visit" ;
+        st:propertyRow e:t01-r005 ;
         st:propertyType "modality" ;
         st:value "X" .
 
-    e:u-t01-c013-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c013-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Visit" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "visit" ;
         st:value "12" .
 
-    e:u-t01-c013-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c013-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Week of Treatment" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "week" ;
         st:value "36" .
 
-    e:u-t01-c013-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c013-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Allowable Deviation (days)" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "window" ;
         st:value "+7" .
 
-    e:u-t01-c013-v04 a st:ColumnPropertyValue ;
+    e:u-t01-c013-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Fasting Visit" ;
+        st:propertyRow e:t01-r004 ;
         st:propertyType "visit_attribute" ;
         st:value "X" .
 
-    e:u-t01-c013-v05 a st:ColumnPropertyValue ;
+    e:u-t01-c013-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Telephone Visit" ;
+        st:propertyRow e:t01-r005 ;
         st:propertyType "modality" ;
         st:value "" .
 
-    e:u-t01-c014-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c014-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Visit" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "visit" ;
         st:value "13" .
 
-    e:u-t01-c014-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c014-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Week of Treatment" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "week" ;
         st:value "40" .
 
-    e:u-t01-c014-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c014-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Allowable Deviation (days)" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "window" ;
         st:value "±3" .
 
-    e:u-t01-c014-v04 a st:ColumnPropertyValue ;
+    e:u-t01-c014-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Fasting Visit" ;
+        st:propertyRow e:t01-r004 ;
         st:propertyType "visit_attribute" ;
         st:value "" .
 
-    e:u-t01-c014-v05 a st:ColumnPropertyValue ;
+    e:u-t01-c014-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Telephone Visit" ;
+        st:propertyRow e:t01-r005 ;
         st:propertyType "modality" ;
         st:value "X" .
 
-    e:u-t01-c015-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c015-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Visit" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "visit" ;
         st:value "14" .
 
-    e:u-t01-c015-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c015-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Week of Treatment" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "week" ;
         st:value "44" .
 
-    e:u-t01-c015-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c015-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Allowable Deviation (days)" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "window" ;
         st:value "±3" .
 
-    e:u-t01-c015-v04 a st:ColumnPropertyValue ;
+    e:u-t01-c015-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Fasting Visit" ;
+        st:propertyRow e:t01-r004 ;
         st:propertyType "visit_attribute" ;
         st:value "" .
 
-    e:u-t01-c015-v05 a st:ColumnPropertyValue ;
+    e:u-t01-c015-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Telephone Visit" ;
+        st:propertyRow e:t01-r005 ;
         st:propertyType "modality" ;
         st:value "X" .
 
-    e:u-t01-c016-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c016-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Visit" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "visit" ;
         st:value "15" .
 
-    e:u-t01-c016-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c016-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Week of Treatment" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "week" ;
         st:value "48" .
 
-    e:u-t01-c016-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c016-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Allowable Deviation (days)" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "window" ;
         st:value "±3" .
 
-    e:u-t01-c016-v04 a st:ColumnPropertyValue ;
+    e:u-t01-c016-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Fasting Visit" ;
+        st:propertyRow e:t01-r004 ;
         st:propertyType "visit_attribute" ;
         st:value "X" .
 
-    e:u-t01-c016-v05 a st:ColumnPropertyValue ;
+    e:u-t01-c016-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Telephone Visit" ;
+        st:propertyRow e:t01-r005 ;
         st:propertyType "modality" ;
         st:value "" .
 
-    e:u-t01-c017-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c017-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Visit" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "visit" ;
         st:value "16" .
 
-    e:u-t01-c017-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c017-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Week of Treatment" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "week" ;
         st:value "52" .
 
-    e:u-t01-c017-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c017-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Allowable Deviation (days)" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "window" ;
         st:value "±3" .
 
-    e:u-t01-c017-v04 a st:ColumnPropertyValue ;
+    e:u-t01-c017-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Fasting Visit" ;
+        st:propertyRow e:t01-r004 ;
         st:propertyType "visit_attribute" ;
         st:value "" .
 
-    e:u-t01-c017-v05 a st:ColumnPropertyValue ;
+    e:u-t01-c017-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Telephone Visit" ;
+        st:propertyRow e:t01-r005 ;
         st:propertyType "modality" ;
         st:value "X" .
 
-    e:u-t01-c018-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c018-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Visit" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "visit" ;
         st:value "17" .
 
-    e:u-t01-c018-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c018-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Week of Treatment" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "week" ;
         st:value "56" .
 
-    e:u-t01-c018-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c018-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Allowable Deviation (days)" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "window" ;
         st:value "±3" .
 
-    e:u-t01-c018-v04 a st:ColumnPropertyValue ;
+    e:u-t01-c018-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Fasting Visit" ;
+        st:propertyRow e:t01-r004 ;
         st:propertyType "visit_attribute" ;
         st:value "" .
 
-    e:u-t01-c018-v05 a st:ColumnPropertyValue ;
+    e:u-t01-c018-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Telephone Visit" ;
+        st:propertyRow e:t01-r005 ;
         st:propertyType "modality" ;
         st:value "X" .
 
-    e:u-t01-c019-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c019-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Visit" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "visit" ;
         st:value "18" .
 
-    e:u-t01-c019-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c019-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Week of Treatment" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "week" ;
         st:value "60" .
 
-    e:u-t01-c019-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c019-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Allowable Deviation (days)" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "window" ;
         st:value "±3" .
 
-    e:u-t01-c019-v04 a st:ColumnPropertyValue ;
+    e:u-t01-c019-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Fasting Visit" ;
+        st:propertyRow e:t01-r004 ;
         st:propertyType "visit_attribute" ;
         st:value "X" .
 
-    e:u-t01-c019-v05 a st:ColumnPropertyValue ;
+    e:u-t01-c019-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Telephone Visit" ;
+        st:propertyRow e:t01-r005 ;
         st:propertyType "modality" ;
         st:value "" .
 
-    e:u-t01-c020-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c020-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Visit" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "visit" ;
         st:value "19" .
 
-    e:u-t01-c020-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c020-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Week of Treatment" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "week" ;
         st:value "64" .
 
-    e:u-t01-c020-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c020-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Allowable Deviation (days)" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "window" ;
         st:value "±3" .
 
-    e:u-t01-c020-v04 a st:ColumnPropertyValue ;
+    e:u-t01-c020-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Fasting Visit" ;
+        st:propertyRow e:t01-r004 ;
         st:propertyType "visit_attribute" ;
         st:value "" .
 
-    e:u-t01-c020-v05 a st:ColumnPropertyValue ;
+    e:u-t01-c020-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Telephone Visit" ;
+        st:propertyRow e:t01-r005 ;
         st:propertyType "modality" ;
         st:value "X" .
 
-    e:u-t01-c021-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c021-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Visit" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "visit" ;
         st:value "20" .
 
-    e:u-t01-c021-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c021-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Week of Treatment" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "week" ;
         st:value "68" .
 
-    e:u-t01-c021-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c021-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Allowable Deviation (days)" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "window" ;
         st:value "±3" .
 
-    e:u-t01-c021-v04 a st:ColumnPropertyValue ;
+    e:u-t01-c021-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Fasting Visit" ;
+        st:propertyRow e:t01-r004 ;
         st:propertyType "visit_attribute" ;
         st:value "" .
 
-    e:u-t01-c021-v05 a st:ColumnPropertyValue ;
+    e:u-t01-c021-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Telephone Visit" ;
+        st:propertyRow e:t01-r005 ;
         st:propertyType "modality" ;
         st:value "X" .
 
-    e:u-t01-c022-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c022-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Visit" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "visit" ;
         st:value "21" .
 
-    e:u-t01-c022-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c022-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Week of Treatment" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "week" ;
         st:value "72" .
 
-    e:u-t01-c022-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c022-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Allowable Deviation (days)" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "window" ;
         st:value "±7" .
 
-    e:u-t01-c022-v04 a st:ColumnPropertyValue ;
+    e:u-t01-c022-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Fasting Visit" ;
+        st:propertyRow e:t01-r004 ;
         st:propertyType "visit_attribute" ;
         st:value "X" .
 
-    e:u-t01-c022-v05 a st:ColumnPropertyValue ;
+    e:u-t01-c022-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Telephone Visit" ;
+        st:propertyRow e:t01-r005 ;
         st:propertyType "modality" ;
         st:value "" .
 
-    e:u-t01-c023-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c023-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Visit" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "visit" ;
         st:value "99" .
 
-    e:u-t01-c023-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c023-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Week of Treatment" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "week" ;
         st:value "72" .
 
-    e:u-t01-c023-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c023-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Allowable Deviation (days)" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "window" ;
         st:value "±7" .
 
-    e:u-t01-c023-v04 a st:ColumnPropertyValue ;
+    e:u-t01-c023-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Fasting Visit" ;
+        st:propertyRow e:t01-r004 ;
         st:propertyType "visit_attribute" ;
         st:value "X" .
 
-    e:u-t01-c023-v05 a st:ColumnPropertyValue ;
+    e:u-t01-c023-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Telephone Visit" ;
+        st:propertyRow e:t01-r005 ;
         st:propertyType "modality" ;
         st:value "" .
 
-    e:u-t01-c024-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c024-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Visit" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "visit" ;
         st:value "ED" .
 
-    e:u-t01-c024-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c024-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Week of Treatment" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "week" ;
         st:value "" .
 
-    e:u-t01-c024-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c024-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Allowable Deviation (days)" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "window" ;
         st:value "" .
 
-    e:u-t01-c024-v04 a st:ColumnPropertyValue ;
+    e:u-t01-c024-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Fasting Visit" ;
+        st:propertyRow e:t01-r004 ;
         st:propertyType "visit_attribute" ;
         st:value "X" .
 
-    e:u-t01-c024-v05 a st:ColumnPropertyValue ;
+    e:u-t01-c024-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Telephone Visit" ;
+        st:propertyRow e:t01-r005 ;
         st:propertyType "modality" ;
         st:value "" .
 
-    e:u-t01-c025-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c025-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Visit" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "visit" ;
         st:value "801" .
 
-    e:u-t01-c025-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c025-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Week of Treatment" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "week" ;
         st:value "4 wks Post TxP" .
 
-    e:u-t01-c025-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c025-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Allowable Deviation (days)" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "window" ;
         st:value "±3" .
 
-    e:u-t01-c025-v04 a st:ColumnPropertyValue ;
+    e:u-t01-c025-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Fasting Visit" ;
+        st:propertyRow e:t01-r004 ;
         st:propertyType "visit_attribute" ;
         st:value "X" .
 
-    e:u-t01-c025-v05 a st:ColumnPropertyValue ;
+    e:u-t01-c025-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Telephone Visit" ;
+        st:propertyRow e:t01-r005 ;
         st:propertyType "modality" ;
         st:value "" .
 
@@ -9463,611 +9509,706 @@
         st:parentName "Laboratory Tests" ;
         st:qualifiedKey "Laboratory Tests::Pharmacogenetic stored sample" .
 
-    e:u-t02-c002-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c002-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Visit" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "visit" ;
         st:value "101" .
 
-    e:u-t02-c002-v02 a st:ColumnPropertyValue ;
+    e:u-t02-c002-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Week of Treatment" ;
+        st:propertyRow e:t02-r002 ;
         st:propertyType "week" ;
         st:value "78" .
 
-    e:u-t02-c002-v03 a st:ColumnPropertyValue ;
+    e:u-t02-c002-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Allowable Deviation (days)" ;
+        st:propertyRow e:t02-r003 ;
         st:propertyType "window" ;
         st:value "±7" .
 
-    e:u-t02-c002-v04 a st:ColumnPropertyValue ;
+    e:u-t02-c002-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Fasting Visit" ;
+        st:propertyRow e:t02-r004 ;
         st:propertyType "visit_attribute" ;
         st:value "" .
 
-    e:u-t02-c002-v05 a st:ColumnPropertyValue ;
+    e:u-t02-c002-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Telephone Visit" ;
+        st:propertyRow e:t02-r005 ;
         st:propertyType "modality" ;
         st:value "X" .
 
-    e:u-t02-c003-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c003-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Visit" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "visit" ;
         st:value "102" .
 
-    e:u-t02-c003-v02 a st:ColumnPropertyValue ;
+    e:u-t02-c003-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Week of Treatment" ;
+        st:propertyRow e:t02-r002 ;
         st:propertyType "week" ;
         st:value "85" .
 
-    e:u-t02-c003-v03 a st:ColumnPropertyValue ;
+    e:u-t02-c003-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Allowable Deviation (days)" ;
+        st:propertyRow e:t02-r003 ;
         st:propertyType "window" ;
         st:value "±7" .
 
-    e:u-t02-c003-v04 a st:ColumnPropertyValue ;
+    e:u-t02-c003-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Fasting Visit" ;
+        st:propertyRow e:t02-r004 ;
         st:propertyType "visit_attribute" ;
         st:value "X" .
 
-    e:u-t02-c003-v05 a st:ColumnPropertyValue ;
+    e:u-t02-c003-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Telephone Visit" ;
+        st:propertyRow e:t02-r005 ;
         st:propertyType "modality" ;
         st:value "" .
 
-    e:u-t02-c004-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c004-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Visit" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "visit" ;
         st:value "103" .
 
-    e:u-t02-c004-v02 a st:ColumnPropertyValue ;
+    e:u-t02-c004-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Week of Treatment" ;
+        st:propertyRow e:t02-r002 ;
         st:propertyType "week" ;
         st:value "91" .
 
-    e:u-t02-c004-v03 a st:ColumnPropertyValue ;
+    e:u-t02-c004-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Allowable Deviation (days)" ;
+        st:propertyRow e:t02-r003 ;
         st:propertyType "window" ;
         st:value "±7" .
 
-    e:u-t02-c004-v04 a st:ColumnPropertyValue ;
+    e:u-t02-c004-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Fasting Visit" ;
+        st:propertyRow e:t02-r004 ;
         st:propertyType "visit_attribute" ;
         st:value "" .
 
-    e:u-t02-c004-v05 a st:ColumnPropertyValue ;
+    e:u-t02-c004-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Telephone Visit" ;
+        st:propertyRow e:t02-r005 ;
         st:propertyType "modality" ;
         st:value "X" .
 
-    e:u-t02-c005-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c005-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Visit" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "visit" ;
         st:value "104" .
 
-    e:u-t02-c005-v02 a st:ColumnPropertyValue ;
+    e:u-t02-c005-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Week of Treatment" ;
+        st:propertyRow e:t02-r002 ;
         st:propertyType "week" ;
         st:value "98" .
 
-    e:u-t02-c005-v03 a st:ColumnPropertyValue ;
+    e:u-t02-c005-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Allowable Deviation (days)" ;
+        st:propertyRow e:t02-r003 ;
         st:propertyType "window" ;
         st:value "±7" .
 
-    e:u-t02-c005-v04 a st:ColumnPropertyValue ;
+    e:u-t02-c005-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Fasting Visit" ;
+        st:propertyRow e:t02-r004 ;
         st:propertyType "visit_attribute" ;
         st:value "X" .
 
-    e:u-t02-c005-v05 a st:ColumnPropertyValue ;
+    e:u-t02-c005-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Telephone Visit" ;
+        st:propertyRow e:t02-r005 ;
         st:propertyType "modality" ;
         st:value "" .
 
-    e:u-t02-c006-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c006-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Visit" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "visit" ;
         st:value "105" .
 
-    e:u-t02-c006-v02 a st:ColumnPropertyValue ;
+    e:u-t02-c006-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Week of Treatment" ;
+        st:propertyRow e:t02-r002 ;
         st:propertyType "week" ;
         st:value "104" .
 
-    e:u-t02-c006-v03 a st:ColumnPropertyValue ;
+    e:u-t02-c006-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Allowable Deviation (days)" ;
+        st:propertyRow e:t02-r003 ;
         st:propertyType "window" ;
         st:value "±7" .
 
-    e:u-t02-c006-v04 a st:ColumnPropertyValue ;
+    e:u-t02-c006-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Fasting Visit" ;
+        st:propertyRow e:t02-r004 ;
         st:propertyType "visit_attribute" ;
         st:value "" .
 
-    e:u-t02-c006-v05 a st:ColumnPropertyValue ;
+    e:u-t02-c006-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Telephone Visit" ;
+        st:propertyRow e:t02-r005 ;
         st:propertyType "modality" ;
         st:value "X" .
 
-    e:u-t02-c007-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c007-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Visit" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "visit" ;
         st:value "106" .
 
-    e:u-t02-c007-v02 a st:ColumnPropertyValue ;
+    e:u-t02-c007-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Week of Treatment" ;
+        st:propertyRow e:t02-r002 ;
         st:propertyType "week" ;
         st:value "111" .
 
-    e:u-t02-c007-v03 a st:ColumnPropertyValue ;
+    e:u-t02-c007-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Allowable Deviation (days)" ;
+        st:propertyRow e:t02-r003 ;
         st:propertyType "window" ;
         st:value "±7" .
 
-    e:u-t02-c007-v04 a st:ColumnPropertyValue ;
+    e:u-t02-c007-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Fasting Visit" ;
+        st:propertyRow e:t02-r004 ;
         st:propertyType "visit_attribute" ;
         st:value "X" .
 
-    e:u-t02-c007-v05 a st:ColumnPropertyValue ;
+    e:u-t02-c007-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Telephone Visit" ;
+        st:propertyRow e:t02-r005 ;
         st:propertyType "modality" ;
         st:value "" .
 
-    e:u-t02-c008-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c008-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Visit" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "visit" ;
         st:value "107" .
 
-    e:u-t02-c008-v02 a st:ColumnPropertyValue ;
+    e:u-t02-c008-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Week of Treatment" ;
+        st:propertyRow e:t02-r002 ;
         st:propertyType "week" ;
         st:value "117" .
 
-    e:u-t02-c008-v03 a st:ColumnPropertyValue ;
+    e:u-t02-c008-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Allowable Deviation (days)" ;
+        st:propertyRow e:t02-r003 ;
         st:propertyType "window" ;
         st:value "±7" .
 
-    e:u-t02-c008-v04 a st:ColumnPropertyValue ;
+    e:u-t02-c008-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Fasting Visit" ;
+        st:propertyRow e:t02-r004 ;
         st:propertyType "visit_attribute" ;
         st:value "" .
 
-    e:u-t02-c008-v05 a st:ColumnPropertyValue ;
+    e:u-t02-c008-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Telephone Visit" ;
+        st:propertyRow e:t02-r005 ;
         st:propertyType "modality" ;
         st:value "X" .
 
-    e:u-t02-c009-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c009-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Visit" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "visit" ;
         st:value "108" .
 
-    e:u-t02-c009-v02 a st:ColumnPropertyValue ;
+    e:u-t02-c009-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Week of Treatment" ;
+        st:propertyRow e:t02-r002 ;
         st:propertyType "week" ;
         st:value "124" .
 
-    e:u-t02-c009-v03 a st:ColumnPropertyValue ;
+    e:u-t02-c009-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Allowable Deviation (days)" ;
+        st:propertyRow e:t02-r003 ;
         st:propertyType "window" ;
         st:value "±7" .
 
-    e:u-t02-c009-v04 a st:ColumnPropertyValue ;
+    e:u-t02-c009-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Fasting Visit" ;
+        st:propertyRow e:t02-r004 ;
         st:propertyType "visit_attribute" ;
         st:value "X" .
 
-    e:u-t02-c009-v05 a st:ColumnPropertyValue ;
+    e:u-t02-c009-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Telephone Visit" ;
+        st:propertyRow e:t02-r005 ;
         st:propertyType "modality" ;
         st:value "" .
 
-    e:u-t02-c010-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c010-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Visit" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "visit" ;
         st:value "109" .
 
-    e:u-t02-c010-v02 a st:ColumnPropertyValue ;
+    e:u-t02-c010-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Week of Treatment" ;
+        st:propertyRow e:t02-r002 ;
         st:propertyType "week" ;
         st:value "130" .
 
-    e:u-t02-c010-v03 a st:ColumnPropertyValue ;
+    e:u-t02-c010-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Allowable Deviation (days)" ;
+        st:propertyRow e:t02-r003 ;
         st:propertyType "window" ;
         st:value "±7" .
 
-    e:u-t02-c010-v04 a st:ColumnPropertyValue ;
+    e:u-t02-c010-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Fasting Visit" ;
+        st:propertyRow e:t02-r004 ;
         st:propertyType "visit_attribute" ;
         st:value "" .
 
-    e:u-t02-c010-v05 a st:ColumnPropertyValue ;
+    e:u-t02-c010-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Telephone Visit" ;
+        st:propertyRow e:t02-r005 ;
         st:propertyType "modality" ;
         st:value "X" .
 
-    e:u-t02-c011-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c011-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Visit" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "visit" ;
         st:value "110" .
 
-    e:u-t02-c011-v02 a st:ColumnPropertyValue ;
+    e:u-t02-c011-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Week of Treatment" ;
+        st:propertyRow e:t02-r002 ;
         st:propertyType "week" ;
         st:value "137" .
 
-    e:u-t02-c011-v03 a st:ColumnPropertyValue ;
+    e:u-t02-c011-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Allowable Deviation (days)" ;
+        st:propertyRow e:t02-r003 ;
         st:propertyType "window" ;
         st:value "±7" .
 
-    e:u-t02-c011-v04 a st:ColumnPropertyValue ;
+    e:u-t02-c011-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Fasting Visit" ;
+        st:propertyRow e:t02-r004 ;
         st:propertyType "visit_attribute" ;
         st:value "X" .
 
-    e:u-t02-c011-v05 a st:ColumnPropertyValue ;
+    e:u-t02-c011-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Telephone Visit" ;
+        st:propertyRow e:t02-r005 ;
         st:propertyType "modality" ;
         st:value "" .
 
-    e:u-t02-c012-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c012-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Visit" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "visit" ;
         st:value "111" .
 
-    e:u-t02-c012-v02 a st:ColumnPropertyValue ;
+    e:u-t02-c012-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Week of Treatment" ;
+        st:propertyRow e:t02-r002 ;
         st:propertyType "week" ;
         st:value "143" .
 
-    e:u-t02-c012-v03 a st:ColumnPropertyValue ;
+    e:u-t02-c012-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Allowable Deviation (days)" ;
+        st:propertyRow e:t02-r003 ;
         st:propertyType "window" ;
         st:value "±7" .
 
-    e:u-t02-c012-v04 a st:ColumnPropertyValue ;
+    e:u-t02-c012-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Fasting Visit" ;
+        st:propertyRow e:t02-r004 ;
         st:propertyType "visit_attribute" ;
         st:value "" .
 
-    e:u-t02-c012-v05 a st:ColumnPropertyValue ;
+    e:u-t02-c012-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Telephone Visit" ;
+        st:propertyRow e:t02-r005 ;
         st:propertyType "modality" ;
         st:value "X" .
 
-    e:u-t02-c013-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c013-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Visit" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "visit" ;
         st:value "112" .
 
-    e:u-t02-c013-v02 a st:ColumnPropertyValue ;
+    e:u-t02-c013-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Week of Treatment" ;
+        st:propertyRow e:t02-r002 ;
         st:propertyType "week" ;
         st:value "150" .
 
-    e:u-t02-c013-v03 a st:ColumnPropertyValue ;
+    e:u-t02-c013-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Allowable Deviation (days)" ;
+        st:propertyRow e:t02-r003 ;
         st:propertyType "window" ;
         st:value "±7" .
 
-    e:u-t02-c013-v04 a st:ColumnPropertyValue ;
+    e:u-t02-c013-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Fasting Visit" ;
+        st:propertyRow e:t02-r004 ;
         st:propertyType "visit_attribute" ;
         st:value "X" .
 
-    e:u-t02-c013-v05 a st:ColumnPropertyValue ;
+    e:u-t02-c013-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Telephone Visit" ;
+        st:propertyRow e:t02-r005 ;
         st:propertyType "modality" ;
         st:value "" .
 
-    e:u-t02-c014-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c014-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Visit" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "visit" ;
         st:value "113" .
 
-    e:u-t02-c014-v02 a st:ColumnPropertyValue ;
+    e:u-t02-c014-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Week of Treatment" ;
+        st:propertyRow e:t02-r002 ;
         st:propertyType "week" ;
         st:value "156" .
 
-    e:u-t02-c014-v03 a st:ColumnPropertyValue ;
+    e:u-t02-c014-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Allowable Deviation (days)" ;
+        st:propertyRow e:t02-r003 ;
         st:propertyType "window" ;
         st:value "±7" .
 
-    e:u-t02-c014-v04 a st:ColumnPropertyValue ;
+    e:u-t02-c014-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Fasting Visit" ;
+        st:propertyRow e:t02-r004 ;
         st:propertyType "visit_attribute" ;
         st:value "" .
 
-    e:u-t02-c014-v05 a st:ColumnPropertyValue ;
+    e:u-t02-c014-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Telephone Visit" ;
+        st:propertyRow e:t02-r005 ;
         st:propertyType "modality" ;
         st:value "X" .
 
-    e:u-t02-c015-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c015-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Visit" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "visit" ;
         st:value "114" .
 
-    e:u-t02-c015-v02 a st:ColumnPropertyValue ;
+    e:u-t02-c015-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Week of Treatment" ;
+        st:propertyRow e:t02-r002 ;
         st:propertyType "week" ;
         st:value "163" .
 
-    e:u-t02-c015-v03 a st:ColumnPropertyValue ;
+    e:u-t02-c015-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Allowable Deviation (days)" ;
+        st:propertyRow e:t02-r003 ;
         st:propertyType "window" ;
         st:value "±7" .
 
-    e:u-t02-c015-v04 a st:ColumnPropertyValue ;
+    e:u-t02-c015-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Fasting Visit" ;
+        st:propertyRow e:t02-r004 ;
         st:propertyType "visit_attribute" ;
         st:value "X" .
 
-    e:u-t02-c015-v05 a st:ColumnPropertyValue ;
+    e:u-t02-c015-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Telephone Visit" ;
+        st:propertyRow e:t02-r005 ;
         st:propertyType "modality" ;
         st:value "" .
 
-    e:u-t02-c016-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c016-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Visit" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "visit" ;
         st:value "115" .
 
-    e:u-t02-c016-v02 a st:ColumnPropertyValue ;
+    e:u-t02-c016-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Week of Treatment" ;
+        st:propertyRow e:t02-r002 ;
         st:propertyType "week" ;
         st:value "169" .
 
-    e:u-t02-c016-v03 a st:ColumnPropertyValue ;
+    e:u-t02-c016-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Allowable Deviation (days)" ;
+        st:propertyRow e:t02-r003 ;
         st:propertyType "window" ;
         st:value "±7" .
 
-    e:u-t02-c016-v04 a st:ColumnPropertyValue ;
+    e:u-t02-c016-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Fasting Visit" ;
+        st:propertyRow e:t02-r004 ;
         st:propertyType "visit_attribute" ;
         st:value "" .
 
-    e:u-t02-c016-v05 a st:ColumnPropertyValue ;
+    e:u-t02-c016-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Telephone Visit" ;
+        st:propertyRow e:t02-r005 ;
         st:propertyType "modality" ;
         st:value "X" .
 
-    e:u-t02-c017-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c017-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Visit" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "visit" ;
         st:value "116" .
 
-    e:u-t02-c017-v02 a st:ColumnPropertyValue ;
+    e:u-t02-c017-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Week of Treatment" ;
+        st:propertyRow e:t02-r002 ;
         st:propertyType "week" ;
         st:value "176" .
 
-    e:u-t02-c017-v03 a st:ColumnPropertyValue ;
+    e:u-t02-c017-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Allowable Deviation (days)" ;
+        st:propertyRow e:t02-r003 ;
         st:propertyType "window" ;
         st:value "±7" .
 
-    e:u-t02-c017-v04 a st:ColumnPropertyValue ;
+    e:u-t02-c017-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Fasting Visit" ;
+        st:propertyRow e:t02-r004 ;
         st:propertyType "visit_attribute" ;
         st:value "X" .
 
-    e:u-t02-c017-v05 a st:ColumnPropertyValue ;
+    e:u-t02-c017-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Telephone Visit" ;
+        st:propertyRow e:t02-r005 ;
         st:propertyType "modality" ;
         st:value "" .
 
-    e:u-t02-c018-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c018-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Visit" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "visit" ;
         st:value "199" .
 
-    e:u-t02-c018-v02 a st:ColumnPropertyValue ;
+    e:u-t02-c018-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Week of Treatment" ;
+        st:propertyRow e:t02-r002 ;
         st:propertyType "week" ;
         st:value "176" .
 
-    e:u-t02-c018-v03 a st:ColumnPropertyValue ;
+    e:u-t02-c018-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Allowable Deviation (days)" ;
+        st:propertyRow e:t02-r003 ;
         st:propertyType "window" ;
         st:value "±7" .
 
-    e:u-t02-c018-v04 a st:ColumnPropertyValue ;
+    e:u-t02-c018-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Fasting Visit" ;
+        st:propertyRow e:t02-r004 ;
         st:propertyType "visit_attribute" ;
         st:value "X" .
 
-    e:u-t02-c018-v05 a st:ColumnPropertyValue ;
+    e:u-t02-c018-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Telephone Visit" ;
+        st:propertyRow e:t02-r005 ;
         st:propertyType "modality" ;
         st:value "" .
 
-    e:u-t02-c019-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c019-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Visit" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "visit" ;
         st:value "ED" .
 
-    e:u-t02-c019-v02 a st:ColumnPropertyValue ;
+    e:u-t02-c019-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Week of Treatment" ;
+        st:propertyRow e:t02-r002 ;
         st:propertyType "week" ;
         st:value "" .
 
-    e:u-t02-c019-v03 a st:ColumnPropertyValue ;
+    e:u-t02-c019-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Allowable Deviation (days)" ;
+        st:propertyRow e:t02-r003 ;
         st:propertyType "window" ;
         st:value "" .
 
-    e:u-t02-c019-v04 a st:ColumnPropertyValue ;
+    e:u-t02-c019-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Fasting Visit" ;
+        st:propertyRow e:t02-r004 ;
         st:propertyType "visit_attribute" ;
         st:value "X" .
 
-    e:u-t02-c019-v05 a st:ColumnPropertyValue ;
+    e:u-t02-c019-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Telephone Visit" ;
+        st:propertyRow e:t02-r005 ;
         st:propertyType "modality" ;
         st:value "" .
 
-    e:u-t02-c020-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c020-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Visit" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "visit" ;
         st:value "802" .
 
-    e:u-t02-c020-v02 a st:ColumnPropertyValue ;
+    e:u-t02-c020-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Week of Treatment" ;
+        st:propertyRow e:t02-r002 ;
         st:propertyType "week" ;
         st:value "17 wks Post TxP" .
 
-    e:u-t02-c020-v03 a st:ColumnPropertyValue ;
+    e:u-t02-c020-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Allowable Deviation (days)" ;
+        st:propertyRow e:t02-r003 ;
         st:propertyType "window" ;
         st:value "±3" .
 
-    e:u-t02-c020-v04 a st:ColumnPropertyValue ;
+    e:u-t02-c020-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Fasting Visit" ;
+        st:propertyRow e:t02-r004 ;
         st:propertyType "visit_attribute" ;
         st:value "X" .
 
-    e:u-t02-c020-v05 a st:ColumnPropertyValue ;
+    e:u-t02-c020-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Telephone Visit" ;
+        st:propertyRow e:t02-r005 ;
         st:propertyType "modality" ;
         st:value "" .
 
@@ -10603,11 +10744,11 @@
     e:u-t01-c003 a st:UnifiedColumn ;
         st:compositeLabel "2 / -1 / ±3 / X" ;
         st:member e:t01-c003 ;
-        st:propertyValue e:u-t01-c003-v01,
-            e:u-t01-c003-v02,
-            e:u-t01-c003-v03,
-            e:u-t01-c003-v04,
-            e:u-t01-c003-v05 ;
+        st:propertyValue e:u-t01-c003-r001,
+            e:u-t01-c003-r002,
+            e:u-t01-c003-r003,
+            e:u-t01-c003-r004,
+            e:u-t01-c003-r005 ;
         st:segment "main" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/72806f12307e19c01ad6c3f741c3960090bde30f1ce4eb5c3aa9b2b0105d9e04> a st:File ;
@@ -10677,81 +10818,81 @@
     e:u-t01-c011 a st:UnifiedColumn ;
         st:compositeLabel "10 / 28 / ±3 / X" ;
         st:member e:t01-c011 ;
-        st:propertyValue e:u-t01-c011-v01,
-            e:u-t01-c011-v02,
-            e:u-t01-c011-v03,
-            e:u-t01-c011-v04,
-            e:u-t01-c011-v05 ;
+        st:propertyValue e:u-t01-c011-r001,
+            e:u-t01-c011-r002,
+            e:u-t01-c011-r003,
+            e:u-t01-c011-r004,
+            e:u-t01-c011-r005 ;
         st:segment "main" .
 
     e:u-t01-c012 a st:UnifiedColumn ;
         st:compositeLabel "11 / 32 / ±3 / X" ;
         st:member e:t01-c012 ;
-        st:propertyValue e:u-t01-c012-v01,
-            e:u-t01-c012-v02,
-            e:u-t01-c012-v03,
-            e:u-t01-c012-v04,
-            e:u-t01-c012-v05 ;
+        st:propertyValue e:u-t01-c012-r001,
+            e:u-t01-c012-r002,
+            e:u-t01-c012-r003,
+            e:u-t01-c012-r004,
+            e:u-t01-c012-r005 ;
         st:segment "main" .
 
     e:u-t01-c014 a st:UnifiedColumn ;
         st:compositeLabel "13 / 40 / ±3 / X" ;
         st:member e:t01-c014 ;
-        st:propertyValue e:u-t01-c014-v01,
-            e:u-t01-c014-v02,
-            e:u-t01-c014-v03,
-            e:u-t01-c014-v04,
-            e:u-t01-c014-v05 ;
+        st:propertyValue e:u-t01-c014-r001,
+            e:u-t01-c014-r002,
+            e:u-t01-c014-r003,
+            e:u-t01-c014-r004,
+            e:u-t01-c014-r005 ;
         st:segment "main" .
 
     e:u-t01-c015 a st:UnifiedColumn ;
         st:compositeLabel "14 / 44 / ±3 / X" ;
         st:member e:t01-c015 ;
-        st:propertyValue e:u-t01-c015-v01,
-            e:u-t01-c015-v02,
-            e:u-t01-c015-v03,
-            e:u-t01-c015-v04,
-            e:u-t01-c015-v05 ;
+        st:propertyValue e:u-t01-c015-r001,
+            e:u-t01-c015-r002,
+            e:u-t01-c015-r003,
+            e:u-t01-c015-r004,
+            e:u-t01-c015-r005 ;
         st:segment "main" .
 
     e:u-t01-c017 a st:UnifiedColumn ;
         st:compositeLabel "16 / 52 / ±3 / X" ;
         st:member e:t01-c017 ;
-        st:propertyValue e:u-t01-c017-v01,
-            e:u-t01-c017-v02,
-            e:u-t01-c017-v03,
-            e:u-t01-c017-v04,
-            e:u-t01-c017-v05 ;
+        st:propertyValue e:u-t01-c017-r001,
+            e:u-t01-c017-r002,
+            e:u-t01-c017-r003,
+            e:u-t01-c017-r004,
+            e:u-t01-c017-r005 ;
         st:segment "main" .
 
     e:u-t01-c018 a st:UnifiedColumn ;
         st:compositeLabel "17 / 56 / ±3 / X" ;
         st:member e:t01-c018 ;
-        st:propertyValue e:u-t01-c018-v01,
-            e:u-t01-c018-v02,
-            e:u-t01-c018-v03,
-            e:u-t01-c018-v04,
-            e:u-t01-c018-v05 ;
+        st:propertyValue e:u-t01-c018-r001,
+            e:u-t01-c018-r002,
+            e:u-t01-c018-r003,
+            e:u-t01-c018-r004,
+            e:u-t01-c018-r005 ;
         st:segment "main" .
 
     e:u-t01-c020 a st:UnifiedColumn ;
         st:compositeLabel "19 / 64 / ±3 / X" ;
         st:member e:t01-c020 ;
-        st:propertyValue e:u-t01-c020-v01,
-            e:u-t01-c020-v02,
-            e:u-t01-c020-v03,
-            e:u-t01-c020-v04,
-            e:u-t01-c020-v05 ;
+        st:propertyValue e:u-t01-c020-r001,
+            e:u-t01-c020-r002,
+            e:u-t01-c020-r003,
+            e:u-t01-c020-r004,
+            e:u-t01-c020-r005 ;
         st:segment "main" .
 
     e:u-t01-c021 a st:UnifiedColumn ;
         st:compositeLabel "20 / 68 / ±3 / X" ;
         st:member e:t01-c021 ;
-        st:propertyValue e:u-t01-c021-v01,
-            e:u-t01-c021-v02,
-            e:u-t01-c021-v03,
-            e:u-t01-c021-v04,
-            e:u-t01-c021-v05 ;
+        st:propertyValue e:u-t01-c021-r001,
+            e:u-t01-c021-r002,
+            e:u-t01-c021-r003,
+            e:u-t01-c021-r004,
+            e:u-t01-c021-r005 ;
         st:segment "main" .
 
     e:u-t01-r019 a st:UnifiedActivity ;
@@ -10794,88 +10935,88 @@
         st:compositeLabel "101 / 78 / ±7 / X" ;
         st:member e:t02-c002 ;
         st:populationTrack "Prediabetes" ;
-        st:propertyValue e:u-t02-c002-v01,
-            e:u-t02-c002-v02,
-            e:u-t02-c002-v03,
-            e:u-t02-c002-v04,
-            e:u-t02-c002-v05 ;
+        st:propertyValue e:u-t02-c002-r001,
+            e:u-t02-c002-r002,
+            e:u-t02-c002-r003,
+            e:u-t02-c002-r004,
+            e:u-t02-c002-r005 ;
         st:segment "track" .
 
     e:u-t02-c004 a st:UnifiedColumn ;
         st:compositeLabel "103 / 91 / ±7 / X" ;
         st:member e:t02-c004 ;
         st:populationTrack "Prediabetes" ;
-        st:propertyValue e:u-t02-c004-v01,
-            e:u-t02-c004-v02,
-            e:u-t02-c004-v03,
-            e:u-t02-c004-v04,
-            e:u-t02-c004-v05 ;
+        st:propertyValue e:u-t02-c004-r001,
+            e:u-t02-c004-r002,
+            e:u-t02-c004-r003,
+            e:u-t02-c004-r004,
+            e:u-t02-c004-r005 ;
         st:segment "track" .
 
     e:u-t02-c006 a st:UnifiedColumn ;
         st:compositeLabel "105 / 104 / ±7 / X" ;
         st:member e:t02-c006 ;
         st:populationTrack "Prediabetes" ;
-        st:propertyValue e:u-t02-c006-v01,
-            e:u-t02-c006-v02,
-            e:u-t02-c006-v03,
-            e:u-t02-c006-v04,
-            e:u-t02-c006-v05 ;
+        st:propertyValue e:u-t02-c006-r001,
+            e:u-t02-c006-r002,
+            e:u-t02-c006-r003,
+            e:u-t02-c006-r004,
+            e:u-t02-c006-r005 ;
         st:segment "track" .
 
     e:u-t02-c008 a st:UnifiedColumn ;
         st:compositeLabel "107 / 117 / ±7 / X" ;
         st:member e:t02-c008 ;
         st:populationTrack "Prediabetes" ;
-        st:propertyValue e:u-t02-c008-v01,
-            e:u-t02-c008-v02,
-            e:u-t02-c008-v03,
-            e:u-t02-c008-v04,
-            e:u-t02-c008-v05 ;
+        st:propertyValue e:u-t02-c008-r001,
+            e:u-t02-c008-r002,
+            e:u-t02-c008-r003,
+            e:u-t02-c008-r004,
+            e:u-t02-c008-r005 ;
         st:segment "track" .
 
     e:u-t02-c010 a st:UnifiedColumn ;
         st:compositeLabel "109 / 130 / ±7 / X" ;
         st:member e:t02-c010 ;
         st:populationTrack "Prediabetes" ;
-        st:propertyValue e:u-t02-c010-v01,
-            e:u-t02-c010-v02,
-            e:u-t02-c010-v03,
-            e:u-t02-c010-v04,
-            e:u-t02-c010-v05 ;
+        st:propertyValue e:u-t02-c010-r001,
+            e:u-t02-c010-r002,
+            e:u-t02-c010-r003,
+            e:u-t02-c010-r004,
+            e:u-t02-c010-r005 ;
         st:segment "track" .
 
     e:u-t02-c012 a st:UnifiedColumn ;
         st:compositeLabel "111 / 143 / ±7 / X" ;
         st:member e:t02-c012 ;
         st:populationTrack "Prediabetes" ;
-        st:propertyValue e:u-t02-c012-v01,
-            e:u-t02-c012-v02,
-            e:u-t02-c012-v03,
-            e:u-t02-c012-v04,
-            e:u-t02-c012-v05 ;
+        st:propertyValue e:u-t02-c012-r001,
+            e:u-t02-c012-r002,
+            e:u-t02-c012-r003,
+            e:u-t02-c012-r004,
+            e:u-t02-c012-r005 ;
         st:segment "track" .
 
     e:u-t02-c014 a st:UnifiedColumn ;
         st:compositeLabel "113 / 156 / ±7 / X" ;
         st:member e:t02-c014 ;
         st:populationTrack "Prediabetes" ;
-        st:propertyValue e:u-t02-c014-v01,
-            e:u-t02-c014-v02,
-            e:u-t02-c014-v03,
-            e:u-t02-c014-v04,
-            e:u-t02-c014-v05 ;
+        st:propertyValue e:u-t02-c014-r001,
+            e:u-t02-c014-r002,
+            e:u-t02-c014-r003,
+            e:u-t02-c014-r004,
+            e:u-t02-c014-r005 ;
         st:segment "track" .
 
     e:u-t02-c016 a st:UnifiedColumn ;
         st:compositeLabel "115 / 169 / ±7 / X" ;
         st:member e:t02-c016 ;
         st:populationTrack "Prediabetes" ;
-        st:propertyValue e:u-t02-c016-v01,
-            e:u-t02-c016-v02,
-            e:u-t02-c016-v03,
-            e:u-t02-c016-v04,
-            e:u-t02-c016-v05 ;
+        st:propertyValue e:u-t02-c016-r001,
+            e:u-t02-c016-r002,
+            e:u-t02-c016-r003,
+            e:u-t02-c016-r004,
+            e:u-t02-c016-r005 ;
         st:segment "track" .
 
     page:25 a st:Page ;
@@ -11134,11 +11275,11 @@
     e:u-t01-c023 a st:UnifiedColumn ;
         st:compositeLabel "99 / 72 / ±7 / X" ;
         st:member e:t01-c023 ;
-        st:propertyValue e:u-t01-c023-v01,
-            e:u-t01-c023-v02,
-            e:u-t01-c023-v03,
-            e:u-t01-c023-v04,
-            e:u-t01-c023-v05 ;
+        st:propertyValue e:u-t01-c023-r001,
+            e:u-t01-c023-r002,
+            e:u-t01-c023-r003,
+            e:u-t01-c023-r004,
+            e:u-t01-c023-r005 ;
         st:segment "main" .
 
     e:u-t01-r040 a st:UnifiedActivity ;
@@ -11197,11 +11338,11 @@
         st:compositeLabel "199 / 176 / ±7 / X" ;
         st:member e:t02-c018 ;
         st:populationTrack "Prediabetes" ;
-        st:propertyValue e:u-t02-c018-v01,
-            e:u-t02-c018-v02,
-            e:u-t02-c018-v03,
-            e:u-t02-c018-v04,
-            e:u-t02-c018-v05 ;
+        st:propertyValue e:u-t02-c018-r001,
+            e:u-t02-c018-r002,
+            e:u-t02-c018-r003,
+            e:u-t02-c018-r004,
+            e:u-t02-c018-r005 ;
         st:segment "track" .
 
     e:t01-r025 a st:SourceActivityRow ;
@@ -11276,11 +11417,11 @@
     e:u-t01-c009 a st:UnifiedColumn ;
         st:compositeLabel "8 / 20 / ±3 / X" ;
         st:member e:t01-c009 ;
-        st:propertyValue e:u-t01-c009-v01,
-            e:u-t01-c009-v02,
-            e:u-t01-c009-v03,
-            e:u-t01-c009-v04,
-            e:u-t01-c009-v05 ;
+        st:propertyValue e:u-t01-c009-r001,
+            e:u-t01-c009-r002,
+            e:u-t01-c009-r003,
+            e:u-t01-c009-r004,
+            e:u-t01-c009-r005 ;
         st:segment "main" .
 
     e:u-t01-r015 a st:UnifiedActivity ;
@@ -11323,21 +11464,21 @@
     e:u-t01-c005 a st:UnifiedColumn ;
         st:compositeLabel "4 / 4 / ±3 / X" ;
         st:member e:t01-c005 ;
-        st:propertyValue e:u-t01-c005-v01,
-            e:u-t01-c005-v02,
-            e:u-t01-c005-v03,
-            e:u-t01-c005-v04,
-            e:u-t01-c005-v05 ;
+        st:propertyValue e:u-t01-c005-r001,
+            e:u-t01-c005-r002,
+            e:u-t01-c005-r003,
+            e:u-t01-c005-r004,
+            e:u-t01-c005-r005 ;
         st:segment "main" .
 
     e:u-t01-c008 a st:UnifiedColumn ;
         st:compositeLabel "7 / 16 / +7 / X" ;
         st:member e:t01-c008 ;
-        st:propertyValue e:u-t01-c008-v01,
-            e:u-t01-c008-v02,
-            e:u-t01-c008-v03,
-            e:u-t01-c008-v04,
-            e:u-t01-c008-v05 ;
+        st:propertyValue e:u-t01-c008-r001,
+            e:u-t01-c008-r002,
+            e:u-t01-c008-r003,
+            e:u-t01-c008-r004,
+            e:u-t01-c008-r005 ;
         st:segment "main" .
 
     e:u-t01-r020 a st:UnifiedActivity ;
@@ -11393,11 +11534,11 @@
     e:u-t01-c006 a st:UnifiedColumn ;
         st:compositeLabel "5 / 8 / +7 / X" ;
         st:member e:t01-c006 ;
-        st:propertyValue e:u-t01-c006-v01,
-            e:u-t01-c006-v02,
-            e:u-t01-c006-v03,
-            e:u-t01-c006-v04,
-            e:u-t01-c006-v05 ;
+        st:propertyValue e:u-t01-c006-r001,
+            e:u-t01-c006-r002,
+            e:u-t01-c006-r003,
+            e:u-t01-c006-r004,
+            e:u-t01-c006-r005 ;
         st:segment "main" .
 
     page:24 a st:Page ;
@@ -11446,44 +11587,44 @@
         st:compositeLabel "102 / 85 / ±7 / X" ;
         st:member e:t02-c003 ;
         st:populationTrack "Prediabetes" ;
-        st:propertyValue e:u-t02-c003-v01,
-            e:u-t02-c003-v02,
-            e:u-t02-c003-v03,
-            e:u-t02-c003-v04,
-            e:u-t02-c003-v05 ;
+        st:propertyValue e:u-t02-c003-r001,
+            e:u-t02-c003-r002,
+            e:u-t02-c003-r003,
+            e:u-t02-c003-r004,
+            e:u-t02-c003-r005 ;
         st:segment "track" .
 
     e:u-t02-c007 a st:UnifiedColumn ;
         st:compositeLabel "106 / 111 / ±7 / X" ;
         st:member e:t02-c007 ;
         st:populationTrack "Prediabetes" ;
-        st:propertyValue e:u-t02-c007-v01,
-            e:u-t02-c007-v02,
-            e:u-t02-c007-v03,
-            e:u-t02-c007-v04,
-            e:u-t02-c007-v05 ;
+        st:propertyValue e:u-t02-c007-r001,
+            e:u-t02-c007-r002,
+            e:u-t02-c007-r003,
+            e:u-t02-c007-r004,
+            e:u-t02-c007-r005 ;
         st:segment "track" .
 
     e:u-t02-c011 a st:UnifiedColumn ;
         st:compositeLabel "110 / 137 / ±7 / X" ;
         st:member e:t02-c011 ;
         st:populationTrack "Prediabetes" ;
-        st:propertyValue e:u-t02-c011-v01,
-            e:u-t02-c011-v02,
-            e:u-t02-c011-v03,
-            e:u-t02-c011-v04,
-            e:u-t02-c011-v05 ;
+        st:propertyValue e:u-t02-c011-r001,
+            e:u-t02-c011-r002,
+            e:u-t02-c011-r003,
+            e:u-t02-c011-r004,
+            e:u-t02-c011-r005 ;
         st:segment "track" .
 
     e:u-t02-c015 a st:UnifiedColumn ;
         st:compositeLabel "114 / 163 / ±7 / X" ;
         st:member e:t02-c015 ;
         st:populationTrack "Prediabetes" ;
-        st:propertyValue e:u-t02-c015-v01,
-            e:u-t02-c015-v02,
-            e:u-t02-c015-v03,
-            e:u-t02-c015-v04,
-            e:u-t02-c015-v05 ;
+        st:propertyValue e:u-t02-c015-r001,
+            e:u-t02-c015-r002,
+            e:u-t02-c015-r003,
+            e:u-t02-c015-r004,
+            e:u-t02-c015-r005 ;
         st:segment "track" .
 
     e:t02-c003 a st:SourceColumn ;
@@ -11501,6 +11642,43 @@
     e:t02-c015 a st:SourceColumn ;
         st:columnPosition 15 ;
         st:inTable e:t02 .
+
+    e:t02-r001 a st:SourcePropertyRow ;
+        st:hierarchyPosition 1 ;
+        st:inTable e:t02 ;
+        st:level 1 ;
+        st:propertyName "Visit" ;
+        st:propertyType "visit" ;
+        st:rowPosition 1 .
+
+    e:t02-r002 a st:SourcePropertyRow ;
+        st:hierarchyPosition 2 ;
+        st:inTable e:t02 ;
+        st:level 2 ;
+        st:propertyName "Week of Treatment" ;
+        st:propertyType "week" ;
+        st:rowPosition 2 .
+
+    e:t02-r003 a st:SourcePropertyRow ;
+        st:hierarchyPosition 3 ;
+        st:inTable e:t02 ;
+        st:propertyName "Allowable Deviation (days)" ;
+        st:propertyType "window" ;
+        st:rowPosition 3 .
+
+    e:t02-r004 a st:SourcePropertyRow ;
+        st:hierarchyPosition 4 ;
+        st:inTable e:t02 ;
+        st:propertyName "Fasting Visit" ;
+        st:propertyType "visit_attribute" ;
+        st:rowPosition 4 .
+
+    e:t02-r005 a st:SourcePropertyRow ;
+        st:hierarchyPosition 5 ;
+        st:inTable e:t02 ;
+        st:propertyName "Telephone Visit" ;
+        st:propertyType "modality" ;
+        st:rowPosition 5 .
 
     e:t02-r006 a st:SourceActivityRow ;
         st:inTable e:t02 ;
@@ -11606,22 +11784,22 @@
         st:compositeLabel "104 / 98 / ±7 / X" ;
         st:member e:t02-c005 ;
         st:populationTrack "Prediabetes" ;
-        st:propertyValue e:u-t02-c005-v01,
-            e:u-t02-c005-v02,
-            e:u-t02-c005-v03,
-            e:u-t02-c005-v04,
-            e:u-t02-c005-v05 ;
+        st:propertyValue e:u-t02-c005-r001,
+            e:u-t02-c005-r002,
+            e:u-t02-c005-r003,
+            e:u-t02-c005-r004,
+            e:u-t02-c005-r005 ;
         st:segment "track" .
 
     e:u-t02-c013 a st:UnifiedColumn ;
         st:compositeLabel "112 / 150 / ±7 / X" ;
         st:member e:t02-c013 ;
         st:populationTrack "Prediabetes" ;
-        st:propertyValue e:u-t02-c013-v01,
-            e:u-t02-c013-v02,
-            e:u-t02-c013-v03,
-            e:u-t02-c013-v04,
-            e:u-t02-c013-v05 ;
+        st:propertyValue e:u-t02-c013-r001,
+            e:u-t02-c013-r002,
+            e:u-t02-c013-r003,
+            e:u-t02-c013-r004,
+            e:u-t02-c013-r005 ;
         st:segment "track" .
 
     e:t01-r023 a st:SourceActivityRow ;
@@ -11643,11 +11821,11 @@
     e:u-t01-c019 a st:UnifiedColumn ;
         st:compositeLabel "18 / 60 / ±3 / X" ;
         st:member e:t01-c019 ;
-        st:propertyValue e:u-t01-c019-v01,
-            e:u-t01-c019-v02,
-            e:u-t01-c019-v03,
-            e:u-t01-c019-v04,
-            e:u-t01-c019-v05 ;
+        st:propertyValue e:u-t01-c019-r001,
+            e:u-t01-c019-r002,
+            e:u-t01-c019-r003,
+            e:u-t01-c019-r004,
+            e:u-t01-c019-r005 ;
         st:segment "main" .
 
     e:u-t01-r033 a st:UnifiedActivity ;
@@ -11687,21 +11865,21 @@
     e:u-t01-c013 a st:UnifiedColumn ;
         st:compositeLabel "12 / 36 / +7 / X" ;
         st:member e:t01-c013 ;
-        st:propertyValue e:u-t01-c013-v01,
-            e:u-t01-c013-v02,
-            e:u-t01-c013-v03,
-            e:u-t01-c013-v04,
-            e:u-t01-c013-v05 ;
+        st:propertyValue e:u-t01-c013-r001,
+            e:u-t01-c013-r002,
+            e:u-t01-c013-r003,
+            e:u-t01-c013-r004,
+            e:u-t01-c013-r005 ;
         st:segment "main" .
 
     e:u-t01-c016 a st:UnifiedColumn ;
         st:compositeLabel "15 / 48 / ±3 / X" ;
         st:member e:t01-c016 ;
-        st:propertyValue e:u-t01-c016-v01,
-            e:u-t01-c016-v02,
-            e:u-t01-c016-v03,
-            e:u-t01-c016-v04,
-            e:u-t01-c016-v05 ;
+        st:propertyValue e:u-t01-c016-r001,
+            e:u-t01-c016-r002,
+            e:u-t01-c016-r003,
+            e:u-t01-c016-r004,
+            e:u-t01-c016-r005 ;
         st:segment "main" .
 
     e:u-t01-r050 a st:UnifiedActivity ;
@@ -11741,16 +11919,53 @@
         st:compositeLabel "802 / 17 wks Post TxP / ±3 / X" ;
         st:member e:t02-c020 ;
         st:populationTrack "Prediabetes" ;
-        st:propertyValue e:u-t02-c020-v01,
-            e:u-t02-c020-v02,
-            e:u-t02-c020-v03,
-            e:u-t02-c020-v04,
-            e:u-t02-c020-v05 ;
+        st:propertyValue e:u-t02-c020-r001,
+            e:u-t02-c020-r002,
+            e:u-t02-c020-r003,
+            e:u-t02-c020-r004,
+            e:u-t02-c020-r005 ;
         st:segment "track" .
 
     e:t01-c025 a st:SourceColumn ;
         st:columnPosition 25 ;
         st:inTable e:t01 .
+
+    e:t01-r001 a st:SourcePropertyRow ;
+        st:hierarchyPosition 1 ;
+        st:inTable e:t01 ;
+        st:level 1 ;
+        st:propertyName "Visit" ;
+        st:propertyType "visit" ;
+        st:rowPosition 1 .
+
+    e:t01-r002 a st:SourcePropertyRow ;
+        st:hierarchyPosition 2 ;
+        st:inTable e:t01 ;
+        st:level 2 ;
+        st:propertyName "Week of Treatment" ;
+        st:propertyType "week" ;
+        st:rowPosition 2 .
+
+    e:t01-r003 a st:SourcePropertyRow ;
+        st:hierarchyPosition 3 ;
+        st:inTable e:t01 ;
+        st:propertyName "Allowable Deviation (days)" ;
+        st:propertyType "window" ;
+        st:rowPosition 3 .
+
+    e:t01-r004 a st:SourcePropertyRow ;
+        st:hierarchyPosition 4 ;
+        st:inTable e:t01 ;
+        st:propertyName "Fasting Visit" ;
+        st:propertyType "visit_attribute" ;
+        st:rowPosition 4 .
+
+    e:t01-r005 a st:SourcePropertyRow ;
+        st:hierarchyPosition 5 ;
+        st:inTable e:t01 ;
+        st:propertyName "Telephone Visit" ;
+        st:propertyType "modality" ;
+        st:rowPosition 5 .
 
     e:t01-r008 a st:SourceActivityRow ;
         st:inTable e:t01 ;
@@ -11787,21 +12002,21 @@
     e:u-t01-c002 a st:UnifiedColumn ;
         st:compositeLabel "1 / -2 / X" ;
         st:member e:t01-c002 ;
-        st:propertyValue e:u-t01-c002-v01,
-            e:u-t01-c002-v02,
-            e:u-t01-c002-v03,
-            e:u-t01-c002-v04,
-            e:u-t01-c002-v05 ;
+        st:propertyValue e:u-t01-c002-r001,
+            e:u-t01-c002-r002,
+            e:u-t01-c002-r003,
+            e:u-t01-c002-r004,
+            e:u-t01-c002-r005 ;
         st:segment "main" .
 
     e:u-t01-c025 a st:UnifiedColumn ;
         st:compositeLabel "801 / 4 wks Post TxP / ±3 / X" ;
         st:member e:t01-c025 ;
-        st:propertyValue e:u-t01-c025-v01,
-            e:u-t01-c025-v02,
-            e:u-t01-c025-v03,
-            e:u-t01-c025-v04,
-            e:u-t01-c025-v05 ;
+        st:propertyValue e:u-t01-c025-r001,
+            e:u-t01-c025-r002,
+            e:u-t01-c025-r003,
+            e:u-t01-c025-r004,
+            e:u-t01-c025-r005 ;
         st:segment "main" .
 
     e:u-t01-r014 a st:UnifiedActivity ;
@@ -11837,11 +12052,11 @@
     e:u-t01-c007 a st:UnifiedColumn ;
         st:compositeLabel "6 / 12 / ±3 / X" ;
         st:member e:t01-c007 ;
-        st:propertyValue e:u-t01-c007-v01,
-            e:u-t01-c007-v02,
-            e:u-t01-c007-v03,
-            e:u-t01-c007-v04,
-            e:u-t01-c007-v05 ;
+        st:propertyValue e:u-t01-c007-r001,
+            e:u-t01-c007-r002,
+            e:u-t01-c007-r003,
+            e:u-t01-c007-r004,
+            e:u-t01-c007-r005 ;
         st:segment "main" .
 
     e:t01-c007 a st:SourceColumn ;
@@ -11872,11 +12087,11 @@
     e:u-t01-c010 a st:UnifiedColumn ;
         st:compositeLabel "9 / 24 / ±3 / X" ;
         st:member e:t01-c010 ;
-        st:propertyValue e:u-t01-c010-v01,
-            e:u-t01-c010-v02,
-            e:u-t01-c010-v03,
-            e:u-t01-c010-v04,
-            e:u-t01-c010-v05 ;
+        st:propertyValue e:u-t01-c010-r001,
+            e:u-t01-c010-r002,
+            e:u-t01-c010-r003,
+            e:u-t01-c010-r004,
+            e:u-t01-c010-r005 ;
         st:segment "main" .
 
     e:t01-c004 a st:SourceColumn ;
@@ -11890,22 +12105,22 @@
     e:u-t01-c004 a st:UnifiedColumn ;
         st:compositeLabel "3 / 0 / ±3 / X" ;
         st:member e:t01-c004 ;
-        st:propertyValue e:u-t01-c004-v01,
-            e:u-t01-c004-v02,
-            e:u-t01-c004-v03,
-            e:u-t01-c004-v04,
-            e:u-t01-c004-v05 ;
+        st:propertyValue e:u-t01-c004-r001,
+            e:u-t01-c004-r002,
+            e:u-t01-c004-r003,
+            e:u-t01-c004-r004,
+            e:u-t01-c004-r005 ;
         st:segment "main" .
 
     e:u-t02-c017 a st:UnifiedColumn ;
         st:compositeLabel "116 / 176 / ±7 / X" ;
         st:member e:t02-c017 ;
         st:populationTrack "Prediabetes" ;
-        st:propertyValue e:u-t02-c017-v01,
-            e:u-t02-c017-v02,
-            e:u-t02-c017-v03,
-            e:u-t02-c017-v04,
-            e:u-t02-c017-v05 ;
+        st:propertyValue e:u-t02-c017-r001,
+            e:u-t02-c017-r002,
+            e:u-t02-c017-r003,
+            e:u-t02-c017-r004,
+            e:u-t02-c017-r005 ;
         st:segment "track" .
 
     e:t02-c017 a st:SourceColumn ;
@@ -11920,22 +12135,22 @@
         st:compositeLabel "ED / X" ;
         st:member e:t02-c019 ;
         st:populationTrack "Prediabetes" ;
-        st:propertyValue e:u-t02-c019-v01,
-            e:u-t02-c019-v02,
-            e:u-t02-c019-v03,
-            e:u-t02-c019-v04,
-            e:u-t02-c019-v05 ;
+        st:propertyValue e:u-t02-c019-r001,
+            e:u-t02-c019-r002,
+            e:u-t02-c019-r003,
+            e:u-t02-c019-r004,
+            e:u-t02-c019-r005 ;
         st:segment "track" .
 
     e:u-t02-c009 a st:UnifiedColumn ;
         st:compositeLabel "108 / 124 / ±7 / X" ;
         st:member e:t02-c009 ;
         st:populationTrack "Prediabetes" ;
-        st:propertyValue e:u-t02-c009-v01,
-            e:u-t02-c009-v02,
-            e:u-t02-c009-v03,
-            e:u-t02-c009-v04,
-            e:u-t02-c009-v05 ;
+        st:propertyValue e:u-t02-c009-r001,
+            e:u-t02-c009-r002,
+            e:u-t02-c009-r003,
+            e:u-t02-c009-r004,
+            e:u-t02-c009-r005 ;
         st:segment "track" .
 
     e:t01-c024 a st:SourceColumn ;
@@ -11949,21 +12164,21 @@
     e:u-t01-c024 a st:UnifiedColumn ;
         st:compositeLabel "ED / X" ;
         st:member e:t01-c024 ;
-        st:propertyValue e:u-t01-c024-v01,
-            e:u-t01-c024-v02,
-            e:u-t01-c024-v03,
-            e:u-t01-c024-v04,
-            e:u-t01-c024-v05 ;
+        st:propertyValue e:u-t01-c024-r001,
+            e:u-t01-c024-r002,
+            e:u-t01-c024-r003,
+            e:u-t01-c024-r004,
+            e:u-t01-c024-r005 ;
         st:segment "main" .
 
     e:u-t01-c022 a st:UnifiedColumn ;
         st:compositeLabel "21 / 72 / ±7 / X" ;
         st:member e:t01-c022 ;
-        st:propertyValue e:u-t01-c022-v01,
-            e:u-t01-c022-v02,
-            e:u-t01-c022-v03,
-            e:u-t01-c022-v04,
-            e:u-t01-c022-v05 ;
+        st:propertyValue e:u-t01-c022-r001,
+            e:u-t01-c022-r002,
+            e:u-t01-c022-r003,
+            e:u-t01-c022-r004,
+            e:u-t01-c022-r005 ;
         st:segment "main" .
 
     e:t01-c022 a st:SourceColumn ;

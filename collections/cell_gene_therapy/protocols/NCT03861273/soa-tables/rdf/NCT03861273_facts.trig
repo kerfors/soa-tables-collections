@@ -7,12 +7,12 @@
 <https://kerfors.github.io/soa-tables/id/sha256/da34454eedb01b990f98c8abe75b45c0cd44496bb0fabb20af1f0b5fb9e16a09/soa-tables-v1> {
     <https://kerfors.github.io/soa-tables/id/sha256/da34454eedb01b990f98c8abe75b45c0cd44496bb0fabb20af1f0b5fb9e16a09/soa-tables-v1> a st:Transcription ;
         st:aboutStudy <https://kerfors.github.io/soa-tables/id/study/NCT03861273> ;
-        st:codeCommit "69e4ad2396a5a1581b0cfe80e0cb2bd56c0feb6f" ;
-        st:collectionsCommit "c1bdc3f7943e98f575fbfb424f2b4652c6cb3104" ;
-        st:consolidatedAt "2026-11-24T10:09:07.867651+00:00"^^xsd:dateTime ;
+        st:codeCommit "87368fe43bb09eaae92787b05bd70af2fc0a7141" ;
+        st:collectionsCommit "b24f69a4b90ab46daca2ff49c44689a6092c0425" ;
+        st:consolidatedAt "2026-12-03T18:47:06.094456+00:00"^^xsd:dateTime ;
         st:consolidator "soa_tables.consolidate v1.2" ;
         st:ofFile <https://kerfors.github.io/soa-tables/id/sha256/da34454eedb01b990f98c8abe75b45c0cd44496bb0fabb20af1f0b5fb9e16a09> ;
-        st:schemaVersion "1.8" .
+        st:schemaVersion "1.9" .
 
     e:m-t01-r004-t01-c002 a st:ConsolidatedCell ;
         prov:wasDerivedFrom e:t01-r004-c002 ;
@@ -2737,30 +2737,6 @@
         st:inTable e:t01 ;
         st:marker "*" .
 
-    e:t01-r001 a st:SourcePropertyRow ;
-        st:hierarchyPosition 1 ;
-        st:inTable e:t01 ;
-        st:level 1 ;
-        st:propertyName "Epoch" ;
-        st:propertyType "epoch" ;
-        st:rowPosition 1 .
-
-    e:t01-r002 a st:SourcePropertyRow ;
-        st:hierarchyPosition 2 ;
-        st:inTable e:t01 ;
-        st:level 2 ;
-        st:propertyName "Study Visit" ;
-        st:propertyType "visit" ;
-        st:rowPosition 2 .
-
-    e:t01-r003 a st:SourcePropertyRow ;
-        st:hierarchyPosition 3 ;
-        st:inTable e:t01 ;
-        st:level 3 ;
-        st:propertyName "Weeks after IP administration" ;
-        st:propertyType "week" ;
-        st:rowPosition 3 .
-
     e:t01-r004-c002 a st:SourceCell ;
         st:column e:t01-c002 ;
         st:row e:t01-r004 ;
@@ -3768,30 +3744,6 @@
         st:inTable e:t02 ;
         st:marker "*" .
 
-    e:t02-r001 a st:SourcePropertyRow ;
-        st:hierarchyPosition 1 ;
-        st:inTable e:t02 ;
-        st:level 1 ;
-        st:propertyName "Epoch" ;
-        st:propertyType "epoch" ;
-        st:rowPosition 1 .
-
-    e:t02-r002 a st:SourcePropertyRow ;
-        st:hierarchyPosition 2 ;
-        st:inTable e:t02 ;
-        st:level 2 ;
-        st:propertyName "Study Visit" ;
-        st:propertyType "visit" ;
-        st:rowPosition 2 .
-
-    e:t02-r003 a st:SourcePropertyRow ;
-        st:hierarchyPosition 3 ;
-        st:inTable e:t02 ;
-        st:level 3 ;
-        st:propertyName "Weeks after IP administration" ;
-        st:propertyType "week" ;
-        st:rowPosition 3 .
-
     e:t02-r004-c002 a st:SourceCell ;
         st:column e:t02-c002 ;
         st:row e:t02-r004 ;
@@ -4422,276 +4374,315 @@
         st:row e:t02-r032 ;
         st:value "X" .
 
-    e:u-t01-c002-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c002-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Epoch" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "Screening Period" .
 
-    e:u-t01-c002-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c002-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Study Visit" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "visit" ;
         st:value "1" .
 
-    e:u-t01-c002-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c002-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Weeks after IP administration" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "week" ;
         st:value "Week -6 to Week -3" .
 
-    e:u-t01-c003-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c003-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Epoch" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "Baseline Period" .
 
-    e:u-t01-c003-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c003-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Study Visit" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "visit" ;
         st:value "2" .
 
-    e:u-t01-c003-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c003-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Weeks after IP administration" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "week" ;
         st:value "Week -3 to Day 1" .
 
-    e:u-t01-c004-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c004-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Epoch" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "IP Infusion" .
 
-    e:u-t01-c004-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c004-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Study Visit" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "visit" ;
         st:value "3" .
 
-    e:u-t01-c004-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c004-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Weeks after IP administration" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "week" ;
         st:value "Day 1" .
 
-    e:u-t01-c005-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c005-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Epoch" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "Week 1-12 (± 2 days)" .
 
-    e:u-t01-c005-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c005-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Study Visit" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "visit" ;
         st:value "4" .
 
-    e:u-t01-c005-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c005-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Weeks after IP administration" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "week" ;
         st:value "1" .
 
-    e:u-t01-c006-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c006-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Epoch" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "Week 1-12 (± 2 days)" .
 
-    e:u-t01-c006-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c006-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Study Visit" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "visit" ;
         st:value "5" .
 
-    e:u-t01-c006-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c006-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Weeks after IP administration" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "week" ;
         st:value "2" .
 
-    e:u-t01-c007-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c007-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Epoch" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "Week 1-12 (± 2 days)" .
 
-    e:u-t01-c007-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c007-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Study Visit" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "visit" ;
         st:value "6" .
 
-    e:u-t01-c007-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c007-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Weeks after IP administration" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "week" ;
         st:value "4" .
 
-    e:u-t01-c008-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c008-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Epoch" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "Week 1-12 (± 2 days)" .
 
-    e:u-t01-c008-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c008-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Study Visit" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "visit" ;
         st:value "7" .
 
-    e:u-t01-c008-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c008-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Weeks after IP administration" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "week" ;
         st:value "8" .
 
-    e:u-t01-c009-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c009-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Epoch" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "Week 1-12 (± 2 days)" .
 
-    e:u-t01-c009-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c009-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Study Visit" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "visit" ;
         st:value "8" .
 
-    e:u-t01-c009-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c009-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Weeks after IP administration" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "week" ;
         st:value "12" .
 
-    e:u-t01-c010-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c010-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Epoch" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "Week 13-52 (±1 week)" .
 
-    e:u-t01-c010-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c010-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Study Visit" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "visit" ;
         st:value "9" .
 
-    e:u-t01-c010-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c010-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Weeks after IP administration" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "week" ;
         st:value "18" .
 
-    e:u-t01-c011-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c011-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Epoch" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "Week 13-52 (±1 week)" .
 
-    e:u-t01-c011-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c011-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Study Visit" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "visit" ;
         st:value "10" .
 
-    e:u-t01-c011-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c011-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Weeks after IP administration" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "week" ;
         st:value "24" .
 
-    e:u-t01-c012-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c012-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Epoch" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "Week 13-52 (±1 week)" .
 
-    e:u-t01-c012-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c012-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Study Visit" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "visit" ;
         st:value "11" .
 
-    e:u-t01-c012-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c012-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Weeks after IP administration" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "week" ;
         st:value "32" .
 
-    e:u-t01-c013-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c013-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Epoch" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "Week 13-52 (±1 week)" .
 
-    e:u-t01-c013-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c013-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Study Visit" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "visit" ;
         st:value "12" .
 
-    e:u-t01-c013-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c013-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Weeks after IP administration" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "week" ;
         st:value "42" .
 
-    e:u-t01-c014-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c014-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Epoch" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "Week 13-52 (±1 week)" .
 
-    e:u-t01-c014-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c014-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Study Visit" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "visit" ;
         st:value "13" .
 
-    e:u-t01-c014-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c014-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Weeks after IP administration" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "week" ;
         st:value "52" .
 
@@ -4827,150 +4818,171 @@
         st:propertyName "Weeks after IP administration" ;
         st:propertyType "week" .
 
-    e:u-t02-c002-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c002-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Epoch" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "epoch" ;
         st:value "Week 53-156 (±2 weeks)" .
 
-    e:u-t02-c002-v02 a st:ColumnPropertyValue ;
+    e:u-t02-c002-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Study Visit" ;
+        st:propertyRow e:t02-r002 ;
         st:propertyType "visit" ;
         st:value "14" .
 
-    e:u-t02-c002-v03 a st:ColumnPropertyValue ;
+    e:u-t02-c002-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Weeks after IP administration" ;
+        st:propertyRow e:t02-r003 ;
         st:propertyType "week" ;
         st:value "78" .
 
-    e:u-t02-c003-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c003-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Epoch" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "epoch" ;
         st:value "Week 53-156 (±2 weeks)" .
 
-    e:u-t02-c003-v02 a st:ColumnPropertyValue ;
+    e:u-t02-c003-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Study Visit" ;
+        st:propertyRow e:t02-r002 ;
         st:propertyType "visit" ;
         st:value "15" .
 
-    e:u-t02-c003-v03 a st:ColumnPropertyValue ;
+    e:u-t02-c003-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Weeks after IP administration" ;
+        st:propertyRow e:t02-r003 ;
         st:propertyType "week" ;
         st:value "104" .
 
-    e:u-t02-c004-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c004-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Epoch" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "epoch" ;
         st:value "Week 53-156 (±2 weeks)" .
 
-    e:u-t02-c004-v02 a st:ColumnPropertyValue ;
+    e:u-t02-c004-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Study Visit" ;
+        st:propertyRow e:t02-r002 ;
         st:propertyType "visit" ;
         st:value "16" .
 
-    e:u-t02-c004-v03 a st:ColumnPropertyValue ;
+    e:u-t02-c004-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Weeks after IP administration" ;
+        st:propertyRow e:t02-r003 ;
         st:propertyType "week" ;
         st:value "130" .
 
-    e:u-t02-c005-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c005-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Epoch" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "epoch" ;
         st:value "Week 53-156 (±2 weeks)" .
 
-    e:u-t02-c005-v02 a st:ColumnPropertyValue ;
+    e:u-t02-c005-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Study Visit" ;
+        st:propertyRow e:t02-r002 ;
         st:propertyType "visit" ;
         st:value "17" .
 
-    e:u-t02-c005-v03 a st:ColumnPropertyValue ;
+    e:u-t02-c005-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Weeks after IP administration" ;
+        st:propertyRow e:t02-r003 ;
         st:propertyType "week" ;
         st:value "156" .
 
-    e:u-t02-c006-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c006-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Epoch" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "epoch" ;
         st:value "Week 157-260 (±3 weeks)" .
 
-    e:u-t02-c006-v02 a st:ColumnPropertyValue ;
+    e:u-t02-c006-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Study Visit" ;
+        st:propertyRow e:t02-r002 ;
         st:propertyType "visit" ;
         st:value "18" .
 
-    e:u-t02-c006-v03 a st:ColumnPropertyValue ;
+    e:u-t02-c006-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Weeks after IP administration" ;
+        st:propertyRow e:t02-r003 ;
         st:propertyType "week" ;
         st:value "208" .
 
-    e:u-t02-c007-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c007-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Epoch" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "epoch" ;
         st:value "Week 157-260 (±3 weeks)" .
 
-    e:u-t02-c007-v02 a st:ColumnPropertyValue ;
+    e:u-t02-c007-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Study Visit" ;
+        st:propertyRow e:t02-r002 ;
         st:propertyType "visit" ;
         st:value "19" .
 
-    e:u-t02-c007-v03 a st:ColumnPropertyValue ;
+    e:u-t02-c007-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Weeks after IP administration" ;
+        st:propertyRow e:t02-r003 ;
         st:propertyType "week" ;
         st:value "260" .
 
-    e:u-t02-c008-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c008-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Epoch" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "epoch" ;
         st:value "EOS Week 312 (±3 weeks)" .
 
-    e:u-t02-c008-v02 a st:ColumnPropertyValue ;
+    e:u-t02-c008-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Study Visit" ;
+        st:propertyRow e:t02-r002 ;
         st:propertyType "visit" ;
         st:value "20" .
 
-    e:u-t02-c008-v03 a st:ColumnPropertyValue ;
+    e:u-t02-c008-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Weeks after IP administration" ;
+        st:propertyRow e:t02-r003 ;
         st:propertyType "week" ;
         st:value "312" .
 
@@ -5592,6 +5604,30 @@
         st:inFile <https://kerfors.github.io/soa-tables/id/sha256/da34454eedb01b990f98c8abe75b45c0cd44496bb0fabb20af1f0b5fb9e16a09> ;
         st:pageNumber 27 .
 
+    e:t02-r001 a st:SourcePropertyRow ;
+        st:hierarchyPosition 1 ;
+        st:inTable e:t02 ;
+        st:level 1 ;
+        st:propertyName "Epoch" ;
+        st:propertyType "epoch" ;
+        st:rowPosition 1 .
+
+    e:t02-r002 a st:SourcePropertyRow ;
+        st:hierarchyPosition 2 ;
+        st:inTable e:t02 ;
+        st:level 2 ;
+        st:propertyName "Study Visit" ;
+        st:propertyType "visit" ;
+        st:rowPosition 2 .
+
+    e:t02-r003 a st:SourcePropertyRow ;
+        st:hierarchyPosition 3 ;
+        st:inTable e:t02 ;
+        st:level 3 ;
+        st:propertyName "Weeks after IP administration" ;
+        st:propertyType "week" ;
+        st:rowPosition 3 .
+
     e:t02-r004 a st:SourceActivityRow ;
         st:inTable e:t02 ;
         st:matchConfidence 1.0 ;
@@ -5798,33 +5834,33 @@
     e:u-t01-c005 a st:UnifiedColumn ;
         st:compositeLabel "Week 1-12 (± 2 days) / 4 / 1" ;
         st:member e:t01-c005 ;
-        st:propertyValue e:u-t01-c005-v01,
-            e:u-t01-c005-v02,
-            e:u-t01-c005-v03 ;
+        st:propertyValue e:u-t01-c005-r001,
+            e:u-t01-c005-r002,
+            e:u-t01-c005-r003 ;
         st:segment "main" .
 
     e:u-t01-c010 a st:UnifiedColumn ;
         st:compositeLabel "Week 13-52 (±1 week) / 9 / 18" ;
         st:member e:t01-c010 ;
-        st:propertyValue e:u-t01-c010-v01,
-            e:u-t01-c010-v02,
-            e:u-t01-c010-v03 ;
+        st:propertyValue e:u-t01-c010-r001,
+            e:u-t01-c010-r002,
+            e:u-t01-c010-r003 ;
         st:segment "main" .
 
     e:u-t01-c012 a st:UnifiedColumn ;
         st:compositeLabel "Week 13-52 (±1 week) / 11 / 32" ;
         st:member e:t01-c012 ;
-        st:propertyValue e:u-t01-c012-v01,
-            e:u-t01-c012-v02,
-            e:u-t01-c012-v03 ;
+        st:propertyValue e:u-t01-c012-r001,
+            e:u-t01-c012-r002,
+            e:u-t01-c012-r003 ;
         st:segment "main" .
 
     e:u-t01-c013 a st:UnifiedColumn ;
         st:compositeLabel "Week 13-52 (±1 week) / 12 / 42" ;
         st:member e:t01-c013 ;
-        st:propertyValue e:u-t01-c013-v01,
-            e:u-t01-c013-v02,
-            e:u-t01-c013-v03 ;
+        st:propertyValue e:u-t01-c013-r001,
+            e:u-t01-c013-r002,
+            e:u-t01-c013-r003 ;
         st:segment "main" .
 
     e:t01-c004 a st:SourceColumn ;
@@ -5862,17 +5898,17 @@
     e:u-t01-c007 a st:UnifiedColumn ;
         st:compositeLabel "Week 1-12 (± 2 days) / 6 / 4" ;
         st:member e:t01-c007 ;
-        st:propertyValue e:u-t01-c007-v01,
-            e:u-t01-c007-v02,
-            e:u-t01-c007-v03 ;
+        st:propertyValue e:u-t01-c007-r001,
+            e:u-t01-c007-r002,
+            e:u-t01-c007-r003 ;
         st:segment "main" .
 
     e:u-t01-c008 a st:UnifiedColumn ;
         st:compositeLabel "Week 1-12 (± 2 days) / 7 / 8" ;
         st:member e:t01-c008 ;
-        st:propertyValue e:u-t01-c008-v01,
-            e:u-t01-c008-v02,
-            e:u-t01-c008-v03 ;
+        st:propertyValue e:u-t01-c008-r001,
+            e:u-t01-c008-r002,
+            e:u-t01-c008-r003 ;
         st:segment "main" .
 
     e:t01-c007 a st:SourceColumn ;
@@ -5902,25 +5938,25 @@
     e:u-t01-c006 a st:UnifiedColumn ;
         st:compositeLabel "Week 1-12 (± 2 days) / 5 / 2" ;
         st:member e:t01-c006 ;
-        st:propertyValue e:u-t01-c006-v01,
-            e:u-t01-c006-v02,
-            e:u-t01-c006-v03 ;
+        st:propertyValue e:u-t01-c006-r001,
+            e:u-t01-c006-r002,
+            e:u-t01-c006-r003 ;
         st:segment "main" .
 
     e:u-t01-c009 a st:UnifiedColumn ;
         st:compositeLabel "Week 1-12 (± 2 days) / 8 / 12" ;
         st:member e:t01-c009 ;
-        st:propertyValue e:u-t01-c009-v01,
-            e:u-t01-c009-v02,
-            e:u-t01-c009-v03 ;
+        st:propertyValue e:u-t01-c009-r001,
+            e:u-t01-c009-r002,
+            e:u-t01-c009-r003 ;
         st:segment "main" .
 
     e:u-t01-c011 a st:UnifiedColumn ;
         st:compositeLabel "Week 13-52 (±1 week) / 10 / 24" ;
         st:member e:t01-c011 ;
-        st:propertyValue e:u-t01-c011-v01,
-            e:u-t01-c011-v02,
-            e:u-t01-c011-v03 ;
+        st:propertyValue e:u-t01-c011-r001,
+            e:u-t01-c011-r002,
+            e:u-t01-c011-r003 ;
         st:segment "main" .
 
     e:u-t01-r058 a st:UnifiedActivity ;
@@ -5938,17 +5974,17 @@
     e:u-t02-c002 a st:UnifiedColumn ;
         st:compositeLabel "Week 53-156 (±2 weeks) / 14 / 78" ;
         st:member e:t02-c002 ;
-        st:propertyValue e:u-t02-c002-v01,
-            e:u-t02-c002-v02,
-            e:u-t02-c002-v03 ;
+        st:propertyValue e:u-t02-c002-r001,
+            e:u-t02-c002-r002,
+            e:u-t02-c002-r003 ;
         st:segment "main" .
 
     e:u-t02-c004 a st:UnifiedColumn ;
         st:compositeLabel "Week 53-156 (±2 weeks) / 16 / 130" ;
         st:member e:t02-c004 ;
-        st:propertyValue e:u-t02-c004-v01,
-            e:u-t02-c004-v02,
-            e:u-t02-c004-v03 ;
+        st:propertyValue e:u-t02-c004-r001,
+            e:u-t02-c004-r002,
+            e:u-t02-c004-r003 ;
         st:segment "main" .
 
     e:t01-c006 a st:SourceColumn ;
@@ -5962,6 +5998,30 @@
     e:t01-c011 a st:SourceColumn ;
         st:columnPosition 11 ;
         st:inTable e:t01 .
+
+    e:t01-r001 a st:SourcePropertyRow ;
+        st:hierarchyPosition 1 ;
+        st:inTable e:t01 ;
+        st:level 1 ;
+        st:propertyName "Epoch" ;
+        st:propertyType "epoch" ;
+        st:rowPosition 1 .
+
+    e:t01-r002 a st:SourcePropertyRow ;
+        st:hierarchyPosition 2 ;
+        st:inTable e:t01 ;
+        st:level 2 ;
+        st:propertyName "Study Visit" ;
+        st:propertyType "visit" ;
+        st:rowPosition 2 .
+
+    e:t01-r003 a st:SourcePropertyRow ;
+        st:hierarchyPosition 3 ;
+        st:inTable e:t01 ;
+        st:level 3 ;
+        st:propertyName "Weeks after IP administration" ;
+        st:propertyType "week" ;
+        st:rowPosition 3 .
 
     e:t01-r010 a st:SourceActivityRow ;
         st:inTable e:t01 ;
@@ -6014,9 +6074,9 @@
     e:u-t01-c004 a st:UnifiedColumn ;
         st:compositeLabel "IP Infusion / 3 / Day 1" ;
         st:member e:t01-c004 ;
-        st:propertyValue e:u-t01-c004-v01,
-            e:u-t01-c004-v02,
-            e:u-t01-c004-v03 ;
+        st:propertyValue e:u-t01-c004-r001,
+            e:u-t01-c004-r002,
+            e:u-t01-c004-r003 ;
         st:segment "main" .
 
     e:t01-c003 a st:SourceColumn ;
@@ -6034,9 +6094,9 @@
     e:u-t01-c003 a st:UnifiedColumn ;
         st:compositeLabel "Baseline Period / 2 / Week -3 to Day 1" ;
         st:member e:t01-c003 ;
-        st:propertyValue e:u-t01-c003-v01,
-            e:u-t01-c003-v02,
-            e:u-t01-c003-v03 ;
+        st:propertyValue e:u-t01-c003-r001,
+            e:u-t01-c003-r002,
+            e:u-t01-c003-r003 ;
         st:segment "main" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/da34454eedb01b990f98c8abe75b45c0cd44496bb0fabb20af1f0b5fb9e16a09> a st:File ;
@@ -6045,9 +6105,9 @@
     e:u-t02-c003 a st:UnifiedColumn ;
         st:compositeLabel "Week 53-156 (±2 weeks) / 15 / 104" ;
         st:member e:t02-c003 ;
-        st:propertyValue e:u-t02-c003-v01,
-            e:u-t02-c003-v02,
-            e:u-t02-c003-v03 ;
+        st:propertyValue e:u-t02-c003-r001,
+            e:u-t02-c003-r002,
+            e:u-t02-c003-r003 ;
         st:segment "main" .
 
     e:t02-c003 a st:SourceColumn ;
@@ -6057,17 +6117,17 @@
     e:u-t02-c006 a st:UnifiedColumn ;
         st:compositeLabel "Week 157-260 (±3 weeks) / 18 / 208" ;
         st:member e:t02-c006 ;
-        st:propertyValue e:u-t02-c006-v01,
-            e:u-t02-c006-v02,
-            e:u-t02-c006-v03 ;
+        st:propertyValue e:u-t02-c006-r001,
+            e:u-t02-c006-r002,
+            e:u-t02-c006-r003 ;
         st:segment "main" .
 
     e:u-t02-c007 a st:UnifiedColumn ;
         st:compositeLabel "Week 157-260 (±3 weeks) / 19 / 260" ;
         st:member e:t02-c007 ;
-        st:propertyValue e:u-t02-c007-v01,
-            e:u-t02-c007-v02,
-            e:u-t02-c007-v03 ;
+        st:propertyValue e:u-t02-c007-r001,
+            e:u-t02-c007-r002,
+            e:u-t02-c007-r003 ;
         st:segment "main" .
 
     e:t02-c006 a st:SourceColumn ;
@@ -6117,9 +6177,9 @@
     e:u-t01-c014 a st:UnifiedColumn ;
         st:compositeLabel "Week 13-52 (±1 week) / 13 / 52" ;
         st:member e:t01-c014 ;
-        st:propertyValue e:u-t01-c014-v01,
-            e:u-t01-c014-v02,
-            e:u-t01-c014-v03 ;
+        st:propertyValue e:u-t01-c014-r001,
+            e:u-t01-c014-r002,
+            e:u-t01-c014-r003 ;
         st:segment "main" .
 
     e:u-t01-r043 a st:UnifiedActivity ;
@@ -6149,9 +6209,9 @@
     e:u-t02-c005 a st:UnifiedColumn ;
         st:compositeLabel "Week 53-156 (±2 weeks) / 17 / 156" ;
         st:member e:t02-c005 ;
-        st:propertyValue e:u-t02-c005-v01,
-            e:u-t02-c005-v02,
-            e:u-t02-c005-v03 ;
+        st:propertyValue e:u-t02-c005-r001,
+            e:u-t02-c005-r002,
+            e:u-t02-c005-r003 ;
         st:segment "main" .
 
     e:t01-c014 a st:SourceColumn ;
@@ -6201,9 +6261,9 @@
     e:u-t02-c008 a st:UnifiedColumn ;
         st:compositeLabel "EOS Week 312 (±3 weeks) / 20 / 312" ;
         st:member e:t02-c008 ;
-        st:propertyValue e:u-t02-c008-v01,
-            e:u-t02-c008-v02,
-            e:u-t02-c008-v03 ;
+        st:propertyValue e:u-t02-c008-r001,
+            e:u-t02-c008-r002,
+            e:u-t02-c008-r003 ;
         st:segment "main" .
 
     e:t01-c002 a st:SourceColumn ;
@@ -6253,9 +6313,9 @@
     e:u-t01-c002 a st:UnifiedColumn ;
         st:compositeLabel "Screening Period / 1 / Week -6 to Week -3" ;
         st:member e:t01-c002 ;
-        st:propertyValue e:u-t01-c002-v01,
-            e:u-t01-c002-v02,
-            e:u-t01-c002-v03 ;
+        st:propertyValue e:u-t01-c002-r001,
+            e:u-t01-c002-r002,
+            e:u-t01-c002-r003 ;
         st:segment "main" .
 
     e:t02 a st:SourceTable ;

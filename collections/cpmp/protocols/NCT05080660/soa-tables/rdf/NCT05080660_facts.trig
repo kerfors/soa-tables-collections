@@ -7,12 +7,12 @@
 <https://kerfors.github.io/soa-tables/id/sha256/68e65414351b473e0554f5fc2142af4cb442c9a6d86ebd1ce5bded03e22ebc48/soa-tables-v1> {
     <https://kerfors.github.io/soa-tables/id/sha256/68e65414351b473e0554f5fc2142af4cb442c9a6d86ebd1ce5bded03e22ebc48/soa-tables-v1> a st:Transcription ;
         st:aboutStudy <https://kerfors.github.io/soa-tables/id/study/NCT05080660> ;
-        st:codeCommit "69e4ad2396a5a1581b0cfe80e0cb2bd56c0feb6f" ;
-        st:collectionsCommit "c1bdc3f7943e98f575fbfb424f2b4652c6cb3104" ;
-        st:consolidatedAt "2026-11-24T10:09:37.339721+00:00"^^xsd:dateTime ;
+        st:codeCommit "87368fe43bb09eaae92787b05bd70af2fc0a7141" ;
+        st:collectionsCommit "b24f69a4b90ab46daca2ff49c44689a6092c0425" ;
+        st:consolidatedAt "2026-12-03T18:46:43.312890+00:00"^^xsd:dateTime ;
         st:consolidator "soa_tables.consolidate v1.2" ;
         st:ofFile <https://kerfors.github.io/soa-tables/id/sha256/68e65414351b473e0554f5fc2142af4cb442c9a6d86ebd1ce5bded03e22ebc48> ;
-        st:schemaVersion "1.8" .
+        st:schemaVersion "1.9" .
 
     e:m-t01-r005-t01-c002 a st:ConsolidatedCell ;
         prov:wasDerivedFrom e:t01-r005-c002 ;
@@ -505,37 +505,6 @@
         st:inTable e:t01 ;
         st:marker "n9" .
 
-    e:t01-r001 a st:SourcePropertyRow ;
-        st:hierarchyPosition 1 ;
-        st:inTable e:t01 ;
-        st:level 1 ;
-        st:propertyName "Epoch" ;
-        st:propertyType "epoch" ;
-        st:rowPosition 1 .
-
-    e:t01-r002 a st:SourcePropertyRow ;
-        st:hierarchyPosition 2 ;
-        st:inTable e:t01 ;
-        st:level 2 ;
-        st:propertyName "Visit" ;
-        st:propertyType "visit" ;
-        st:rowPosition 2 .
-
-    e:t01-r003 a st:SourcePropertyRow ;
-        st:hierarchyPosition 3 ;
-        st:inTable e:t01 ;
-        st:level 3 ;
-        st:propertyName "Study Week" ;
-        st:propertyType "week" ;
-        st:rowPosition 3 .
-
-    e:t01-r004 a st:SourcePropertyRow ;
-        st:hierarchyPosition 4 ;
-        st:inTable e:t01 ;
-        st:propertyName "Visit Window (days)" ;
-        st:propertyType "window" ;
-        st:rowPosition 4 .
-
     e:t01-r005-c002 a st:SourceCell ;
         st:column e:t01-c002 ;
         st:row e:t01-r005 ;
@@ -837,165 +806,189 @@
         st:row e:t01-r021 ;
         st:value "X" .
 
-    e:u-t01-c002-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c002-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Epoch" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "Randomization to ISA" .
 
-    e:u-t01-c002-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c002-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Visit" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "visit" ;
         st:value "V3" .
 
-    e:u-t01-c002-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c002-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Study Week" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "week" ;
         st:value "0" .
 
-    e:u-t01-c002-v04 a st:ColumnPropertyValue ;
+    e:u-t01-c002-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Visit Window (days)" ;
+        st:propertyRow e:t01-r004 ;
         st:propertyType "window" ;
         st:value "" .
 
-    e:u-t01-c003-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c003-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Epoch" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "Double-Blind Treatment" .
 
-    e:u-t01-c003-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c003-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Visit" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "visit" ;
         st:value "V4" .
 
-    e:u-t01-c003-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c003-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Study Week" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "week" ;
         st:value "2" .
 
-    e:u-t01-c003-v04 a st:ColumnPropertyValue ;
+    e:u-t01-c003-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Visit Window (days)" ;
+        st:propertyRow e:t01-r004 ;
         st:propertyType "window" ;
         st:value "±3" .
 
-    e:u-t01-c004-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c004-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Epoch" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "Double-Blind Treatment" .
 
-    e:u-t01-c004-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c004-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Visit" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "visit" ;
         st:value "V5" .
 
-    e:u-t01-c004-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c004-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Study Week" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "week" ;
         st:value "4" .
 
-    e:u-t01-c004-v04 a st:ColumnPropertyValue ;
+    e:u-t01-c004-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Visit Window (days)" ;
+        st:propertyRow e:t01-r004 ;
         st:propertyType "window" ;
         st:value "±3" .
 
-    e:u-t01-c005-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c005-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Epoch" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "Double-Blind Treatment" .
 
-    e:u-t01-c005-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c005-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Visit" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "visit" ;
         st:value "V6" .
 
-    e:u-t01-c005-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c005-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Study Week" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "week" ;
         st:value "6" .
 
-    e:u-t01-c005-v04 a st:ColumnPropertyValue ;
+    e:u-t01-c005-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Visit Window (days)" ;
+        st:propertyRow e:t01-r004 ;
         st:propertyType "window" ;
         st:value "±3" .
 
-    e:u-t01-c006-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c006-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Epoch" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "Double-Blind Treatment" .
 
-    e:u-t01-c006-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c006-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Visit" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "visit" ;
         st:value "V7" .
 
-    e:u-t01-c006-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c006-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Study Week" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "week" ;
         st:value "8" .
 
-    e:u-t01-c006-v04 a st:ColumnPropertyValue ;
+    e:u-t01-c006-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Visit Window (days)" ;
+        st:propertyRow e:t01-r004 ;
         st:propertyType "window" ;
         st:value "±3" .
 
-    e:u-t01-c007-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c007-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Epoch" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "Early Discontinuation" .
 
-    e:u-t01-c007-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c007-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Visit" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "visit" ;
         st:value "ED" .
 
-    e:u-t01-c007-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c007-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Study Week" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "week" ;
         st:value "" .
 
-    e:u-t01-c007-v04 a st:ColumnPropertyValue ;
+    e:u-t01-c007-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Visit Window (days)" ;
+        st:propertyRow e:t01-r004 ;
         st:propertyType "window" ;
         st:value "" .
 
@@ -1281,6 +1274,37 @@
         st:parentName "" ;
         st:qualifiedKey "::Study intervention" .
 
+    e:t01-r001 a st:SourcePropertyRow ;
+        st:hierarchyPosition 1 ;
+        st:inTable e:t01 ;
+        st:level 1 ;
+        st:propertyName "Epoch" ;
+        st:propertyType "epoch" ;
+        st:rowPosition 1 .
+
+    e:t01-r002 a st:SourcePropertyRow ;
+        st:hierarchyPosition 2 ;
+        st:inTable e:t01 ;
+        st:level 2 ;
+        st:propertyName "Visit" ;
+        st:propertyType "visit" ;
+        st:rowPosition 2 .
+
+    e:t01-r003 a st:SourcePropertyRow ;
+        st:hierarchyPosition 3 ;
+        st:inTable e:t01 ;
+        st:level 3 ;
+        st:propertyName "Study Week" ;
+        st:propertyType "week" ;
+        st:rowPosition 3 .
+
+    e:t01-r004 a st:SourcePropertyRow ;
+        st:hierarchyPosition 4 ;
+        st:inTable e:t01 ;
+        st:propertyName "Visit Window (days)" ;
+        st:propertyType "window" ;
+        st:rowPosition 4 .
+
     e:t01-r006 a st:SourceActivityRow ;
         st:inTable e:t01 ;
         st:matchConfidence 1.0 ;
@@ -1308,10 +1332,10 @@
     e:u-t01-c002 a st:UnifiedColumn ;
         st:compositeLabel "Randomization to ISA / V3 / 0" ;
         st:member e:t01-c002 ;
-        st:propertyValue e:u-t01-c002-v01,
-            e:u-t01-c002-v02,
-            e:u-t01-c002-v03,
-            e:u-t01-c002-v04 ;
+        st:propertyValue e:u-t01-c002-r001,
+            e:u-t01-c002-r002,
+            e:u-t01-c002-r003,
+            e:u-t01-c002-r004 ;
         st:segment "main" .
 
     e:u-t01-r015 a st:UnifiedActivity ;
@@ -1333,19 +1357,19 @@
     e:u-t01-c003 a st:UnifiedColumn ;
         st:compositeLabel "Double-Blind Treatment / V4 / 2 / ±3" ;
         st:member e:t01-c003 ;
-        st:propertyValue e:u-t01-c003-v01,
-            e:u-t01-c003-v02,
-            e:u-t01-c003-v03,
-            e:u-t01-c003-v04 ;
+        st:propertyValue e:u-t01-c003-r001,
+            e:u-t01-c003-r002,
+            e:u-t01-c003-r003,
+            e:u-t01-c003-r004 ;
         st:segment "main" .
 
     e:u-t01-c005 a st:UnifiedColumn ;
         st:compositeLabel "Double-Blind Treatment / V6 / 6 / ±3" ;
         st:member e:t01-c005 ;
-        st:propertyValue e:u-t01-c005-v01,
-            e:u-t01-c005-v02,
-            e:u-t01-c005-v03,
-            e:u-t01-c005-v04 ;
+        st:propertyValue e:u-t01-c005-r001,
+            e:u-t01-c005-r002,
+            e:u-t01-c005-r003,
+            e:u-t01-c005-r004 ;
         st:segment "main" .
 
     e:u-t01-r010 a st:UnifiedActivity ;
@@ -1370,10 +1394,10 @@
     e:u-t01-c007 a st:UnifiedColumn ;
         st:compositeLabel "Early Discontinuation / ED" ;
         st:member e:t01-c007 ;
-        st:propertyValue e:u-t01-c007-v01,
-            e:u-t01-c007-v02,
-            e:u-t01-c007-v03,
-            e:u-t01-c007-v04 ;
+        st:propertyValue e:u-t01-c007-r001,
+            e:u-t01-c007-r002,
+            e:u-t01-c007-r003,
+            e:u-t01-c007-r004 ;
         st:segment "main" .
 
     e:u-t01-r006 a st:UnifiedActivity ;
@@ -1406,10 +1430,10 @@
     e:u-t01-c004 a st:UnifiedColumn ;
         st:compositeLabel "Double-Blind Treatment / V5 / 4 / ±3" ;
         st:member e:t01-c004 ;
-        st:propertyValue e:u-t01-c004-v01,
-            e:u-t01-c004-v02,
-            e:u-t01-c004-v03,
-            e:u-t01-c004-v04 ;
+        st:propertyValue e:u-t01-c004-r001,
+            e:u-t01-c004-r002,
+            e:u-t01-c004-r003,
+            e:u-t01-c004-r004 ;
         st:segment "main" .
 
     e:t01-c004 a st:SourceColumn ;
@@ -1423,10 +1447,10 @@
     e:u-t01-c006 a st:UnifiedColumn ;
         st:compositeLabel "Double-Blind Treatment / V7 / 8 / ±3" ;
         st:member e:t01-c006 ;
-        st:propertyValue e:u-t01-c006-v01,
-            e:u-t01-c006-v02,
-            e:u-t01-c006-v03,
-            e:u-t01-c006-v04 ;
+        st:propertyValue e:u-t01-c006-r001,
+            e:u-t01-c006-r002,
+            e:u-t01-c006-r003,
+            e:u-t01-c006-r004 ;
         st:segment "main" .
 
     e:t01-c006 a st:SourceColumn ;

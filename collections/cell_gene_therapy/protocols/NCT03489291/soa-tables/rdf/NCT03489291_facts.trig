@@ -7,12 +7,12 @@
 <https://kerfors.github.io/soa-tables/id/sha256/9e72211c9936857a8ab037a41d60aec521e7cb256abe72b1cc0395ee3a53dc8e/soa-tables-v1> {
     <https://kerfors.github.io/soa-tables/id/sha256/9e72211c9936857a8ab037a41d60aec521e7cb256abe72b1cc0395ee3a53dc8e/soa-tables-v1> a st:Transcription ;
         st:aboutStudy <https://kerfors.github.io/soa-tables/id/study/NCT03489291> ;
-        st:codeCommit "69e4ad2396a5a1581b0cfe80e0cb2bd56c0feb6f" ;
-        st:collectionsCommit "c1bdc3f7943e98f575fbfb424f2b4652c6cb3104" ;
-        st:consolidatedAt "2026-11-24T10:09:06.672829+00:00"^^xsd:dateTime ;
+        st:codeCommit "87368fe43bb09eaae92787b05bd70af2fc0a7141" ;
+        st:collectionsCommit "b24f69a4b90ab46daca2ff49c44689a6092c0425" ;
+        st:consolidatedAt "2026-12-03T18:47:04.935782+00:00"^^xsd:dateTime ;
         st:consolidator "soa_tables.consolidate v1.2" ;
         st:ofFile <https://kerfors.github.io/soa-tables/id/sha256/9e72211c9936857a8ab037a41d60aec521e7cb256abe72b1cc0395ee3a53dc8e> ;
-        st:schemaVersion "1.8" .
+        st:schemaVersion "1.9" .
 
     e:m-t01-r004-t01-c002 a st:ConsolidatedCell ;
         prov:wasDerivedFrom e:t01-r004-c002 ;
@@ -2887,29 +2887,6 @@
         st:inTable e:t01 ;
         st:marker "pr1" .
 
-    e:t01-r001 a st:SourcePropertyRow ;
-        st:hierarchyPosition 1 ;
-        st:inTable e:t01 ;
-        st:level 1 ;
-        st:propertyName "Trial Period" ;
-        st:propertyType "epoch" ;
-        st:rowPosition 1 .
-
-    e:t01-r002 a st:SourcePropertyRow ;
-        st:hierarchyPosition 2 ;
-        st:inTable e:t01 ;
-        st:level 2 ;
-        st:propertyName "Weeks/Day" ;
-        st:propertyType "study_day" ;
-        st:rowPosition 2 .
-
-    e:t01-r003 a st:SourcePropertyRow ;
-        st:hierarchyPosition 3 ;
-        st:inTable e:t01 ;
-        st:propertyName "Visit Window (Days)" ;
-        st:propertyType "window" ;
-        st:rowPosition 3 .
-
     e:t01-r004-c002 a st:SourceCell ;
         st:column e:t01-c002 ;
         st:row e:t01-r004 ;
@@ -3512,37 +3489,6 @@
     e:t02-n-l a st:SourceAnnotation ;
         st:inTable e:t02 ;
         st:marker "l" .
-
-    e:t02-r001 a st:SourcePropertyRow ;
-        st:hierarchyPosition 1 ;
-        st:inTable e:t02 ;
-        st:level 1 ;
-        st:propertyName "Trial Period" ;
-        st:propertyType "epoch" ;
-        st:rowPosition 1 .
-
-    e:t02-r002 a st:SourcePropertyRow ;
-        st:hierarchyPosition 2 ;
-        st:inTable e:t02 ;
-        st:level 2 ;
-        st:propertyName "Weeks/Day" ;
-        st:propertyType "study_day" ;
-        st:rowPosition 2 .
-
-    e:t02-r003 a st:SourcePropertyRow ;
-        st:hierarchyPosition 3 ;
-        st:inTable e:t02 ;
-        st:level 3 ;
-        st:propertyName "Hours After IMP Infusion Completed" ;
-        st:propertyType "timepoint" ;
-        st:rowPosition 3 .
-
-    e:t02-r004 a st:SourcePropertyRow ;
-        st:hierarchyPosition 4 ;
-        st:inTable e:t02 ;
-        st:propertyName "Visit Window (Days)" ;
-        st:propertyType "window" ;
-        st:rowPosition 4 .
 
     e:t02-r005 a st:SourceActivityRow ;
         st:inTable e:t02 ;
@@ -4169,29 +4115,6 @@
     e:t03-n-pr1 a st:SourceAnnotation ;
         st:inTable e:t03 ;
         st:marker "pr1" .
-
-    e:t03-r001 a st:SourcePropertyRow ;
-        st:hierarchyPosition 1 ;
-        st:inTable e:t03 ;
-        st:level 1 ;
-        st:propertyName "Trial Period" ;
-        st:propertyType "epoch" ;
-        st:rowPosition 1 .
-
-    e:t03-r002 a st:SourcePropertyRow ;
-        st:hierarchyPosition 2 ;
-        st:inTable e:t03 ;
-        st:level 2 ;
-        st:propertyName "Months" ;
-        st:propertyType "other" ;
-        st:rowPosition 2 .
-
-    e:t03-r003 a st:SourcePropertyRow ;
-        st:hierarchyPosition 3 ;
-        st:inTable e:t03 ;
-        st:propertyName "Visit Window (Weeks)" ;
-        st:propertyType "window" ;
-        st:rowPosition 3 .
 
     e:t03-r004-c002 a st:SourceCell ;
         st:column e:t03-c002 ;
@@ -5190,223 +5113,256 @@
         st:row e:t04-r021 ;
         st:value "(x)" .
 
-    e:u-t01-c002-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c002-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Trial Period" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "Screening" .
 
-    e:u-t01-c002-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c002-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Weeks/Day" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "study_day" ;
         st:value "W-6" .
 
-    e:u-t01-c002-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c002-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Visit Window (Days)" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "window" ;
         st:value "0" .
 
-    e:u-t01-c003-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c003-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Trial Period" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "IMP Administration" .
 
-    e:u-t01-c003-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c003-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Weeks/Day" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "study_day" ;
         st:value "D0 pre IMP" .
 
-    e:u-t01-c003-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c003-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Visit Window (Days)" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "window" ;
         st:value "0" .
 
-    e:u-t01-c004-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c004-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Trial Period" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "IMP Administration" .
 
-    e:u-t01-c004-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c004-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Weeks/Day" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "study_day" ;
         st:value "D0 0h" .
 
-    e:u-t01-c004-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c004-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Visit Window (Days)" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "window" ;
         st:value "0" .
 
-    e:u-t01-c005-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c005-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Trial Period" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "IMP Administration" .
 
-    e:u-t01-c005-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c005-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Weeks/Day" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "study_day" ;
         st:value "D0 post IMP" .
 
-    e:u-t01-c005-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c005-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Visit Window (Days)" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "window" ;
         st:value "0" .
 
-    e:u-t01-c006-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c006-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Trial Period" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "Post-treatment Follow-up" .
 
-    e:u-t01-c006-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c006-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Weeks/Day" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "study_day" ;
         st:value "D1" .
 
-    e:u-t01-c006-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c006-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Visit Window (Days)" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "window" ;
         st:value "0" .
 
-    e:u-t01-c007-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c007-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Trial Period" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "Post-treatment Follow-up" .
 
-    e:u-t01-c007-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c007-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Weeks/Day" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "study_day" ;
         st:value "D3" .
 
-    e:u-t01-c007-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c007-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Visit Window (Days)" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "window" ;
         st:value "±1" .
 
-    e:u-t01-c008-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c008-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Trial Period" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "Post-treatment Follow-up" .
 
-    e:u-t01-c008-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c008-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Weeks/Day" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "study_day" ;
         st:value "W1 to 12 (1 visit/W)" .
 
-    e:u-t01-c008-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c008-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Visit Window (Days)" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "window" ;
         st:value "±2" .
 
-    e:u-t01-c009-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c009-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Trial Period" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "Post-treatment Follow-up" .
 
-    e:u-t01-c009-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c009-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Weeks/Day" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "study_day" ;
         st:value "W14 to 26 (every 2nd W)" .
 
-    e:u-t01-c009-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c009-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Visit Window (Days)" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "window" ;
         st:value "±3" .
 
-    e:u-t01-c010-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c010-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Trial Period" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "Post-treatment Follow-up" .
 
-    e:u-t01-c010-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c010-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Weeks/Day" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "study_day" ;
         st:value "W31 to 48 (1 visit/month)" .
 
-    e:u-t01-c010-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c010-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Visit Window (Days)" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "window" ;
         st:value "±5" .
 
-    e:u-t01-c011-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c011-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Trial Period" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "Post-treatment Follow-up" .
 
-    e:u-t01-c011-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c011-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Weeks/Day" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "study_day" ;
         st:value "W52" .
 
-    e:u-t01-c011-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c011-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Visit Window (Days)" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "window" ;
         st:value "±5" .
 
-    e:u-t01-c012-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c012-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Trial Period" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "epoch" ;
         st:value "Additional Visits" .
 
-    e:u-t01-c012-v02 a st:ColumnPropertyValue ;
+    e:u-t01-c012-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Weeks/Day" ;
+        st:propertyRow e:t01-r002 ;
         st:propertyType "study_day" ;
         st:value "" .
 
-    e:u-t01-c012-v03 a st:ColumnPropertyValue ;
+    e:u-t01-c012-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Visit Window (Days)" ;
+        st:propertyRow e:t01-r003 ;
         st:propertyType "window" ;
         st:value "" .
 
@@ -5481,363 +5437,411 @@
         st:parentName "" ;
         st:qualifiedKey "::Subjects provided with paper diaries and paper diary instruction for Long-term Follow-up Phase" .
 
-    e:u-t02-c002-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c002-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Trial Period" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "epoch" ;
         st:value "Screening" .
 
-    e:u-t02-c002-v02 a st:ColumnPropertyValue ;
+    e:u-t02-c002-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Weeks/Day" ;
+        st:propertyRow e:t02-r002 ;
         st:propertyType "study_day" ;
         st:value "W-6" .
 
-    e:u-t02-c002-v03 a st:ColumnPropertyValue ;
+    e:u-t02-c002-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Hours After IMP Infusion Completed" ;
+        st:propertyRow e:t02-r003 ;
         st:propertyType "timepoint" ;
         st:value "" .
 
-    e:u-t02-c002-v04 a st:ColumnPropertyValue ;
+    e:u-t02-c002-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Visit Window (Days)" ;
+        st:propertyRow e:t02-r004 ;
         st:propertyType "window" ;
         st:value "" .
 
-    e:u-t02-c003-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c003-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Trial Period" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "epoch" ;
         st:value "IMP Administration" .
 
-    e:u-t02-c003-v02 a st:ColumnPropertyValue ;
+    e:u-t02-c003-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Weeks/Day" ;
+        st:propertyRow e:t02-r002 ;
         st:propertyType "study_day" ;
         st:value "D0 pre IMP" .
 
-    e:u-t02-c003-v03 a st:ColumnPropertyValue ;
+    e:u-t02-c003-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Hours After IMP Infusion Completed" ;
+        st:propertyRow e:t02-r003 ;
         st:propertyType "timepoint" ;
         st:value "" .
 
-    e:u-t02-c003-v04 a st:ColumnPropertyValue ;
+    e:u-t02-c003-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Visit Window (Days)" ;
+        st:propertyRow e:t02-r004 ;
         st:propertyType "window" ;
         st:value "" .
 
     e:u-t02-c004 a st:UnifiedColumn ;
         st:compositeLabel "IMP Administration / D0 post IMP / 1h / ±15 minutes" ;
         st:member e:t02-c004 ;
-        st:propertyValue e:u-t02-c004-v01,
-            e:u-t02-c004-v02,
-            e:u-t02-c004-v03,
-            e:u-t02-c004-v04 ;
+        st:propertyValue e:u-t02-c004-r001,
+            e:u-t02-c004-r002,
+            e:u-t02-c004-r003,
+            e:u-t02-c004-r004 ;
         st:segment "subsidiary" .
 
-    e:u-t02-c004-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c004-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Trial Period" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "epoch" ;
         st:value "IMP Administration" .
 
-    e:u-t02-c004-v02 a st:ColumnPropertyValue ;
+    e:u-t02-c004-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Weeks/Day" ;
+        st:propertyRow e:t02-r002 ;
         st:propertyType "study_day" ;
         st:value "D0 post IMP" .
 
-    e:u-t02-c004-v03 a st:ColumnPropertyValue ;
+    e:u-t02-c004-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Hours After IMP Infusion Completed" ;
+        st:propertyRow e:t02-r003 ;
         st:propertyType "timepoint" ;
         st:value "1h" .
 
-    e:u-t02-c004-v04 a st:ColumnPropertyValue ;
+    e:u-t02-c004-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Visit Window (Days)" ;
+        st:propertyRow e:t02-r004 ;
         st:propertyType "window" ;
         st:value "±15 minutes" .
 
     e:u-t02-c005 a st:UnifiedColumn ;
         st:compositeLabel "IMP Administration / D0 post IMP / 2h / ±15 minutes" ;
         st:member e:t02-c005 ;
-        st:propertyValue e:u-t02-c005-v01,
-            e:u-t02-c005-v02,
-            e:u-t02-c005-v03,
-            e:u-t02-c005-v04 ;
+        st:propertyValue e:u-t02-c005-r001,
+            e:u-t02-c005-r002,
+            e:u-t02-c005-r003,
+            e:u-t02-c005-r004 ;
         st:segment "subsidiary" .
 
-    e:u-t02-c005-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c005-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Trial Period" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "epoch" ;
         st:value "IMP Administration" .
 
-    e:u-t02-c005-v02 a st:ColumnPropertyValue ;
+    e:u-t02-c005-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Weeks/Day" ;
+        st:propertyRow e:t02-r002 ;
         st:propertyType "study_day" ;
         st:value "D0 post IMP" .
 
-    e:u-t02-c005-v03 a st:ColumnPropertyValue ;
+    e:u-t02-c005-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Hours After IMP Infusion Completed" ;
+        st:propertyRow e:t02-r003 ;
         st:propertyType "timepoint" ;
         st:value "2h" .
 
-    e:u-t02-c005-v04 a st:ColumnPropertyValue ;
+    e:u-t02-c005-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Visit Window (Days)" ;
+        st:propertyRow e:t02-r004 ;
         st:propertyType "window" ;
         st:value "±15 minutes" .
 
-    e:u-t02-c006-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c006-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Trial Period" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "epoch" ;
         st:value "IMP Administration" .
 
-    e:u-t02-c006-v02 a st:ColumnPropertyValue ;
+    e:u-t02-c006-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Weeks/Day" ;
+        st:propertyRow e:t02-r002 ;
         st:propertyType "study_day" ;
         st:value "D0 post IMP" .
 
-    e:u-t02-c006-v03 a st:ColumnPropertyValue ;
+    e:u-t02-c006-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Hours After IMP Infusion Completed" ;
+        st:propertyRow e:t02-r003 ;
         st:propertyType "timepoint" ;
         st:value "3h" .
 
-    e:u-t02-c006-v04 a st:ColumnPropertyValue ;
+    e:u-t02-c006-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Visit Window (Days)" ;
+        st:propertyRow e:t02-r004 ;
         st:propertyType "window" ;
         st:value "±15 minutes" .
 
     e:u-t02-c007 a st:UnifiedColumn ;
         st:compositeLabel "Post-treatment Follow-up / D1 / 24h / ±15 minutes" ;
         st:member e:t02-c007 ;
-        st:propertyValue e:u-t02-c007-v01,
-            e:u-t02-c007-v02,
-            e:u-t02-c007-v03,
-            e:u-t02-c007-v04 ;
+        st:propertyValue e:u-t02-c007-r001,
+            e:u-t02-c007-r002,
+            e:u-t02-c007-r003,
+            e:u-t02-c007-r004 ;
         st:segment "subsidiary" .
 
-    e:u-t02-c007-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c007-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Trial Period" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "epoch" ;
         st:value "Post-treatment Follow-up" .
 
-    e:u-t02-c007-v02 a st:ColumnPropertyValue ;
+    e:u-t02-c007-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Weeks/Day" ;
+        st:propertyRow e:t02-r002 ;
         st:propertyType "study_day" ;
         st:value "D1" .
 
-    e:u-t02-c007-v03 a st:ColumnPropertyValue ;
+    e:u-t02-c007-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Hours After IMP Infusion Completed" ;
+        st:propertyRow e:t02-r003 ;
         st:propertyType "timepoint" ;
         st:value "24h" .
 
-    e:u-t02-c007-v04 a st:ColumnPropertyValue ;
+    e:u-t02-c007-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Visit Window (Days)" ;
+        st:propertyRow e:t02-r004 ;
         st:propertyType "window" ;
         st:value "±15 minutes" .
 
     e:u-t02-c008 a st:UnifiedColumn ;
         st:compositeLabel "Post-treatment Follow-up / D3 / ±1" ;
         st:member e:t02-c008 ;
-        st:propertyValue e:u-t02-c008-v01,
-            e:u-t02-c008-v02,
-            e:u-t02-c008-v03,
-            e:u-t02-c008-v04 ;
+        st:propertyValue e:u-t02-c008-r001,
+            e:u-t02-c008-r002,
+            e:u-t02-c008-r003,
+            e:u-t02-c008-r004 ;
         st:segment "subsidiary" .
 
-    e:u-t02-c008-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c008-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Trial Period" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "epoch" ;
         st:value "Post-treatment Follow-up" .
 
-    e:u-t02-c008-v02 a st:ColumnPropertyValue ;
+    e:u-t02-c008-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Weeks/Day" ;
+        st:propertyRow e:t02-r002 ;
         st:propertyType "study_day" ;
         st:value "D3" .
 
-    e:u-t02-c008-v03 a st:ColumnPropertyValue ;
+    e:u-t02-c008-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Hours After IMP Infusion Completed" ;
+        st:propertyRow e:t02-r003 ;
         st:propertyType "timepoint" ;
         st:value "" .
 
-    e:u-t02-c008-v04 a st:ColumnPropertyValue ;
+    e:u-t02-c008-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Visit Window (Days)" ;
+        st:propertyRow e:t02-r004 ;
         st:propertyType "window" ;
         st:value "±1" .
 
-    e:u-t02-c009-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c009-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Trial Period" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "epoch" ;
         st:value "Post-treatment Follow-up" .
 
-    e:u-t02-c009-v02 a st:ColumnPropertyValue ;
+    e:u-t02-c009-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Weeks/Day" ;
+        st:propertyRow e:t02-r002 ;
         st:propertyType "study_day" ;
         st:value "W1 to 12 (1 visit/W)" .
 
-    e:u-t02-c009-v03 a st:ColumnPropertyValue ;
+    e:u-t02-c009-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Hours After IMP Infusion Completed" ;
+        st:propertyRow e:t02-r003 ;
         st:propertyType "timepoint" ;
         st:value "" .
 
-    e:u-t02-c009-v04 a st:ColumnPropertyValue ;
+    e:u-t02-c009-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Visit Window (Days)" ;
+        st:propertyRow e:t02-r004 ;
         st:propertyType "window" ;
         st:value "±2" .
 
-    e:u-t02-c010-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c010-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Trial Period" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "epoch" ;
         st:value "Post-treatment Follow-up" .
 
-    e:u-t02-c010-v02 a st:ColumnPropertyValue ;
+    e:u-t02-c010-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Weeks/Day" ;
+        st:propertyRow e:t02-r002 ;
         st:propertyType "study_day" ;
         st:value "W14 to 26 (every 2nd W)" .
 
-    e:u-t02-c010-v03 a st:ColumnPropertyValue ;
+    e:u-t02-c010-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Hours After IMP Infusion Completed" ;
+        st:propertyRow e:t02-r003 ;
         st:propertyType "timepoint" ;
         st:value "" .
 
-    e:u-t02-c010-v04 a st:ColumnPropertyValue ;
+    e:u-t02-c010-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Visit Window (Days)" ;
+        st:propertyRow e:t02-r004 ;
         st:propertyType "window" ;
         st:value "±3" .
 
-    e:u-t02-c011-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c011-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Trial Period" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "epoch" ;
         st:value "Post-treatment Follow-up" .
 
-    e:u-t02-c011-v02 a st:ColumnPropertyValue ;
+    e:u-t02-c011-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Weeks/Day" ;
+        st:propertyRow e:t02-r002 ;
         st:propertyType "study_day" ;
         st:value "W31 to 48 (1 visit/month)" .
 
-    e:u-t02-c011-v03 a st:ColumnPropertyValue ;
+    e:u-t02-c011-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Hours After IMP Infusion Completed" ;
+        st:propertyRow e:t02-r003 ;
         st:propertyType "timepoint" ;
         st:value "" .
 
-    e:u-t02-c011-v04 a st:ColumnPropertyValue ;
+    e:u-t02-c011-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Visit Window (Days)" ;
+        st:propertyRow e:t02-r004 ;
         st:propertyType "window" ;
         st:value "±5" .
 
-    e:u-t02-c012-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c012-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Trial Period" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "epoch" ;
         st:value "Post-treatment Follow-up" .
 
-    e:u-t02-c012-v02 a st:ColumnPropertyValue ;
+    e:u-t02-c012-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Weeks/Day" ;
+        st:propertyRow e:t02-r002 ;
         st:propertyType "study_day" ;
         st:value "W52" .
 
-    e:u-t02-c012-v03 a st:ColumnPropertyValue ;
+    e:u-t02-c012-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Hours After IMP Infusion Completed" ;
+        st:propertyRow e:t02-r003 ;
         st:propertyType "timepoint" ;
         st:value "" .
 
-    e:u-t02-c012-v04 a st:ColumnPropertyValue ;
+    e:u-t02-c012-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Visit Window (Days)" ;
+        st:propertyRow e:t02-r004 ;
         st:propertyType "window" ;
         st:value "±5" .
 
-    e:u-t02-c013-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c013-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Trial Period" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "epoch" ;
         st:value "Additional Visits" .
 
-    e:u-t02-c013-v02 a st:ColumnPropertyValue ;
+    e:u-t02-c013-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Weeks/Day" ;
+        st:propertyRow e:t02-r002 ;
         st:propertyType "study_day" ;
         st:value "" .
 
-    e:u-t02-c013-v03 a st:ColumnPropertyValue ;
+    e:u-t02-c013-r003 a st:ColumnPropertyValue ;
         st:level 3 ;
         st:position 3 ;
         st:propertyName "Hours After IMP Infusion Completed" ;
+        st:propertyRow e:t02-r003 ;
         st:propertyType "timepoint" ;
         st:value "" .
 
-    e:u-t02-c013-v04 a st:ColumnPropertyValue ;
+    e:u-t02-c013-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Visit Window (Days)" ;
+        st:propertyRow e:t02-r004 ;
         st:propertyType "window" ;
         st:value "" .
 
@@ -5865,183 +5869,210 @@
         st:parentName "Central Laboratory" ;
         st:qualifiedKey "Central Laboratory::HBsAg, HBeAg, HBV DNA and HCV RNA" .
 
-    e:u-t03-c002-v01 a st:ColumnPropertyValue ;
+    e:u-t03-c002-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Trial Period" ;
+        st:propertyRow e:t03-r001 ;
         st:propertyType "epoch" ;
         st:value "Long-Term Follow-up" .
 
-    e:u-t03-c002-v02 a st:ColumnPropertyValue ;
+    e:u-t03-c002-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Months" ;
+        st:propertyRow e:t03-r002 ;
         st:propertyType "other" ;
         st:value "18" .
 
-    e:u-t03-c002-v03 a st:ColumnPropertyValue ;
+    e:u-t03-c002-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Visit Window (Weeks)" ;
+        st:propertyRow e:t03-r003 ;
         st:propertyType "window" ;
         st:value "±2" .
 
-    e:u-t03-c003-v01 a st:ColumnPropertyValue ;
+    e:u-t03-c003-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Trial Period" ;
+        st:propertyRow e:t03-r001 ;
         st:propertyType "epoch" ;
         st:value "Long-Term Follow-up" .
 
-    e:u-t03-c003-v02 a st:ColumnPropertyValue ;
+    e:u-t03-c003-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Months" ;
+        st:propertyRow e:t03-r002 ;
         st:propertyType "other" ;
         st:value "24" .
 
-    e:u-t03-c003-v03 a st:ColumnPropertyValue ;
+    e:u-t03-c003-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Visit Window (Weeks)" ;
+        st:propertyRow e:t03-r003 ;
         st:propertyType "window" ;
         st:value "±2" .
 
-    e:u-t03-c004-v01 a st:ColumnPropertyValue ;
+    e:u-t03-c004-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Trial Period" ;
+        st:propertyRow e:t03-r001 ;
         st:propertyType "epoch" ;
         st:value "Long-Term Follow-up" .
 
-    e:u-t03-c004-v02 a st:ColumnPropertyValue ;
+    e:u-t03-c004-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Months" ;
+        st:propertyRow e:t03-r002 ;
         st:propertyType "other" ;
         st:value "30" .
 
-    e:u-t03-c004-v03 a st:ColumnPropertyValue ;
+    e:u-t03-c004-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Visit Window (Weeks)" ;
+        st:propertyRow e:t03-r003 ;
         st:propertyType "window" ;
         st:value "±2" .
 
-    e:u-t03-c005-v01 a st:ColumnPropertyValue ;
+    e:u-t03-c005-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Trial Period" ;
+        st:propertyRow e:t03-r001 ;
         st:propertyType "epoch" ;
         st:value "Long-Term Follow-up" .
 
-    e:u-t03-c005-v02 a st:ColumnPropertyValue ;
+    e:u-t03-c005-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Months" ;
+        st:propertyRow e:t03-r002 ;
         st:propertyType "other" ;
         st:value "36" .
 
-    e:u-t03-c005-v03 a st:ColumnPropertyValue ;
+    e:u-t03-c005-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Visit Window (Weeks)" ;
+        st:propertyRow e:t03-r003 ;
         st:propertyType "window" ;
         st:value "±2" .
 
-    e:u-t03-c006-v01 a st:ColumnPropertyValue ;
+    e:u-t03-c006-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Trial Period" ;
+        st:propertyRow e:t03-r001 ;
         st:propertyType "epoch" ;
         st:value "Long-Term Follow-up" .
 
-    e:u-t03-c006-v02 a st:ColumnPropertyValue ;
+    e:u-t03-c006-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Months" ;
+        st:propertyRow e:t03-r002 ;
         st:propertyType "other" ;
         st:value "42" .
 
-    e:u-t03-c006-v03 a st:ColumnPropertyValue ;
+    e:u-t03-c006-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Visit Window (Weeks)" ;
+        st:propertyRow e:t03-r003 ;
         st:propertyType "window" ;
         st:value "±2" .
 
-    e:u-t03-c007-v01 a st:ColumnPropertyValue ;
+    e:u-t03-c007-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Trial Period" ;
+        st:propertyRow e:t03-r001 ;
         st:propertyType "epoch" ;
         st:value "Long-Term Follow-up" .
 
-    e:u-t03-c007-v02 a st:ColumnPropertyValue ;
+    e:u-t03-c007-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Months" ;
+        st:propertyRow e:t03-r002 ;
         st:propertyType "other" ;
         st:value "48" .
 
-    e:u-t03-c007-v03 a st:ColumnPropertyValue ;
+    e:u-t03-c007-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Visit Window (Weeks)" ;
+        st:propertyRow e:t03-r003 ;
         st:propertyType "window" ;
         st:value "±2" .
 
-    e:u-t03-c008-v01 a st:ColumnPropertyValue ;
+    e:u-t03-c008-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Trial Period" ;
+        st:propertyRow e:t03-r001 ;
         st:propertyType "epoch" ;
         st:value "Long-Term Follow-up" .
 
-    e:u-t03-c008-v02 a st:ColumnPropertyValue ;
+    e:u-t03-c008-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Months" ;
+        st:propertyRow e:t03-r002 ;
         st:propertyType "other" ;
         st:value "54" .
 
-    e:u-t03-c008-v03 a st:ColumnPropertyValue ;
+    e:u-t03-c008-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Visit Window (Weeks)" ;
+        st:propertyRow e:t03-r003 ;
         st:propertyType "window" ;
         st:value "±2" .
 
-    e:u-t03-c009-v01 a st:ColumnPropertyValue ;
+    e:u-t03-c009-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Trial Period" ;
+        st:propertyRow e:t03-r001 ;
         st:propertyType "epoch" ;
         st:value "Long-Term Follow-up" .
 
-    e:u-t03-c009-v02 a st:ColumnPropertyValue ;
+    e:u-t03-c009-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Months" ;
+        st:propertyRow e:t03-r002 ;
         st:propertyType "other" ;
         st:value "60" .
 
-    e:u-t03-c009-v03 a st:ColumnPropertyValue ;
+    e:u-t03-c009-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Visit Window (Weeks)" ;
+        st:propertyRow e:t03-r003 ;
         st:propertyType "window" ;
         st:value "±2" .
 
-    e:u-t03-c010-v01 a st:ColumnPropertyValue ;
+    e:u-t03-c010-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Trial Period" ;
+        st:propertyRow e:t03-r001 ;
         st:propertyType "epoch" ;
         st:value "Additional Visits" .
 
-    e:u-t03-c010-v02 a st:ColumnPropertyValue ;
+    e:u-t03-c010-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Months" ;
+        st:propertyRow e:t03-r002 ;
         st:propertyType "other" ;
         st:value "" .
 
-    e:u-t03-c010-v03 a st:ColumnPropertyValue ;
+    e:u-t03-c010-r003 a st:ColumnPropertyValue ;
         st:position 3 ;
         st:propertyName "Visit Window (Weeks)" ;
+        st:propertyRow e:t03-r003 ;
         st:propertyType "window" ;
         st:value "" .
 
@@ -6280,10 +6311,10 @@
     e:u-t02-c006 a st:UnifiedColumn ;
         st:compositeLabel "IMP Administration / D0 post IMP / 3h / ±15 minutes" ;
         st:member e:t02-c006 ;
-        st:propertyValue e:u-t02-c006-v01,
-            e:u-t02-c006-v02,
-            e:u-t02-c006-v03,
-            e:u-t02-c006-v04 ;
+        st:propertyValue e:u-t02-c006-r001,
+            e:u-t02-c006-r002,
+            e:u-t02-c006-r003,
+            e:u-t02-c006-r004 ;
         st:segment "subsidiary" .
 
     e:u-t02-r023 a st:UnifiedActivity ;
@@ -6686,9 +6717,9 @@
     e:u-t01-c007 a st:UnifiedColumn ;
         st:compositeLabel "Post-treatment Follow-up / D3 / ±1" ;
         st:member e:t01-c007 ;
-        st:propertyValue e:u-t01-c007-v01,
-            e:u-t01-c007-v02,
-            e:u-t01-c007-v03 ;
+        st:propertyValue e:u-t01-c007-r001,
+            e:u-t01-c007-r002,
+            e:u-t01-c007-r003 ;
         st:segment "main" .
 
     e:t01-c007 a st:SourceColumn ;
@@ -6836,9 +6867,9 @@
     e:u-t01-c004 a st:UnifiedColumn ;
         st:compositeLabel "IMP Administration / D0 0h / 0" ;
         st:member e:t01-c004 ;
-        st:propertyValue e:u-t01-c004-v01,
-            e:u-t01-c004-v02,
-            e:u-t01-c004-v03 ;
+        st:propertyValue e:u-t01-c004-r001,
+            e:u-t01-c004-r002,
+            e:u-t01-c004-r003 ;
         st:segment "main" .
 
     e:u-t01-r012 a st:UnifiedActivity ;
@@ -6931,9 +6962,9 @@
     e:u-t01-c005 a st:UnifiedColumn ;
         st:compositeLabel "IMP Administration / D0 post IMP / 0" ;
         st:member e:t01-c005 ;
-        st:propertyValue e:u-t01-c005-v01,
-            e:u-t01-c005-v02,
-            e:u-t01-c005-v03 ;
+        st:propertyValue e:u-t01-c005-r001,
+            e:u-t01-c005-r002,
+            e:u-t01-c005-r003 ;
         st:segment "main" .
 
     e:u-t02-r007 a st:UnifiedActivity ;
@@ -6982,33 +7013,33 @@
     e:u-t01-c006 a st:UnifiedColumn ;
         st:compositeLabel "Post-treatment Follow-up / D1 / 0" ;
         st:member e:t01-c006 ;
-        st:propertyValue e:u-t01-c006-v01,
-            e:u-t01-c006-v02,
-            e:u-t01-c006-v03 ;
+        st:propertyValue e:u-t01-c006-r001,
+            e:u-t01-c006-r002,
+            e:u-t01-c006-r003 ;
         st:segment "main" .
 
     e:u-t01-c008 a st:UnifiedColumn ;
         st:compositeLabel "Post-treatment Follow-up / W1 to 12 (1 visit/W) / ±2" ;
         st:member e:t01-c008 ;
-        st:propertyValue e:u-t01-c008-v01,
-            e:u-t01-c008-v02,
-            e:u-t01-c008-v03 ;
+        st:propertyValue e:u-t01-c008-r001,
+            e:u-t01-c008-r002,
+            e:u-t01-c008-r003 ;
         st:segment "main" .
 
     e:u-t01-c010 a st:UnifiedColumn ;
         st:compositeLabel "Post-treatment Follow-up / W31 to 48 (1 visit/month) / ±5" ;
         st:member e:t01-c010 ;
-        st:propertyValue e:u-t01-c010-v01,
-            e:u-t01-c010-v02,
-            e:u-t01-c010-v03 ;
+        st:propertyValue e:u-t01-c010-r001,
+            e:u-t01-c010-r002,
+            e:u-t01-c010-r003 ;
         st:segment "main" .
 
     e:u-t01-c012 a st:UnifiedColumn ;
         st:compositeLabel "Additional Visits" ;
         st:member e:t01-c012 ;
-        st:propertyValue e:u-t01-c012-v01,
-            e:u-t01-c012-v02,
-            e:u-t01-c012-v03 ;
+        st:propertyValue e:u-t01-c012-r001,
+            e:u-t01-c012-r002,
+            e:u-t01-c012-r003 ;
         st:segment "main" .
 
     e:u-t03-r014 a st:UnifiedActivity ;
@@ -7033,6 +7064,29 @@
         st:name "Transaminases (AST/ALT) for local monitoring" ;
         st:onPage page:21 ;
         st:rowPosition 8 .
+
+    e:t03-r001 a st:SourcePropertyRow ;
+        st:hierarchyPosition 1 ;
+        st:inTable e:t03 ;
+        st:level 1 ;
+        st:propertyName "Trial Period" ;
+        st:propertyType "epoch" ;
+        st:rowPosition 1 .
+
+    e:t03-r002 a st:SourcePropertyRow ;
+        st:hierarchyPosition 2 ;
+        st:inTable e:t03 ;
+        st:level 2 ;
+        st:propertyName "Months" ;
+        st:propertyType "other" ;
+        st:rowPosition 2 .
+
+    e:t03-r003 a st:SourcePropertyRow ;
+        st:hierarchyPosition 3 ;
+        st:inTable e:t03 ;
+        st:propertyName "Visit Window (Weeks)" ;
+        st:propertyType "window" ;
+        st:rowPosition 3 .
 
     e:t03-r004 a st:SourceActivityRow ;
         st:inTable e:t03 ;
@@ -7193,10 +7247,10 @@
     e:u-t02-c002 a st:UnifiedColumn ;
         st:compositeLabel "Screening / W-6" ;
         st:member e:t02-c002 ;
-        st:propertyValue e:u-t02-c002-v01,
-            e:u-t02-c002-v02,
-            e:u-t02-c002-v03,
-            e:u-t02-c002-v04 ;
+        st:propertyValue e:u-t02-c002-r001,
+            e:u-t02-c002-r002,
+            e:u-t02-c002-r003,
+            e:u-t02-c002-r004 ;
         st:segment "subsidiary" .
 
     e:u-t02-r013 a st:UnifiedActivity ;
@@ -7222,6 +7276,29 @@
         st:name "Collection of bleeding and factor IX use data" ;
         st:parentName "" ;
         st:qualifiedKey "::Collection of bleeding and factor IX use data" .
+
+    e:t01-r001 a st:SourcePropertyRow ;
+        st:hierarchyPosition 1 ;
+        st:inTable e:t01 ;
+        st:level 1 ;
+        st:propertyName "Trial Period" ;
+        st:propertyType "epoch" ;
+        st:rowPosition 1 .
+
+    e:t01-r002 a st:SourcePropertyRow ;
+        st:hierarchyPosition 2 ;
+        st:inTable e:t01 ;
+        st:level 2 ;
+        st:propertyName "Weeks/Day" ;
+        st:propertyType "study_day" ;
+        st:rowPosition 2 .
+
+    e:t01-r003 a st:SourcePropertyRow ;
+        st:hierarchyPosition 3 ;
+        st:inTable e:t01 ;
+        st:propertyName "Visit Window (Days)" ;
+        st:propertyType "window" ;
+        st:rowPosition 3 .
 
     e:t01-r011 a st:SourceActivityRow ;
         st:inTable e:t01 ;
@@ -7286,10 +7363,10 @@
     e:u-t02-c011 a st:UnifiedColumn ;
         st:compositeLabel "Post-treatment Follow-up / W31 to 48 (1 visit/month) / ±5" ;
         st:member e:t02-c011 ;
-        st:propertyValue e:u-t02-c011-v01,
-            e:u-t02-c011-v02,
-            e:u-t02-c011-v03,
-            e:u-t02-c011-v04 ;
+        st:propertyValue e:u-t02-c011-r001,
+            e:u-t02-c011-r002,
+            e:u-t02-c011-r003,
+            e:u-t02-c011-r004 ;
         st:segment "subsidiary" .
 
     e:u-t02-r016 a st:UnifiedActivity ;
@@ -7334,6 +7411,37 @@
     e:t01-c009 a st:SourceColumn ;
         st:columnPosition 9 ;
         st:inTable e:t01 .
+
+    e:t02-r001 a st:SourcePropertyRow ;
+        st:hierarchyPosition 1 ;
+        st:inTable e:t02 ;
+        st:level 1 ;
+        st:propertyName "Trial Period" ;
+        st:propertyType "epoch" ;
+        st:rowPosition 1 .
+
+    e:t02-r002 a st:SourcePropertyRow ;
+        st:hierarchyPosition 2 ;
+        st:inTable e:t02 ;
+        st:level 2 ;
+        st:propertyName "Weeks/Day" ;
+        st:propertyType "study_day" ;
+        st:rowPosition 2 .
+
+    e:t02-r003 a st:SourcePropertyRow ;
+        st:hierarchyPosition 3 ;
+        st:inTable e:t02 ;
+        st:level 3 ;
+        st:propertyName "Hours After IMP Infusion Completed" ;
+        st:propertyType "timepoint" ;
+        st:rowPosition 3 .
+
+    e:t02-r004 a st:SourcePropertyRow ;
+        st:hierarchyPosition 4 ;
+        st:inTable e:t02 ;
+        st:propertyName "Visit Window (Days)" ;
+        st:propertyType "window" ;
+        st:rowPosition 4 .
 
     e:t03-c005 a st:SourceColumn ;
         st:columnPosition 5 ;
@@ -7390,9 +7498,9 @@
     e:u-t01-c009 a st:UnifiedColumn ;
         st:compositeLabel "Post-treatment Follow-up / W14 to 26 (every 2nd W) / ±3" ;
         st:member e:t01-c009 ;
-        st:propertyValue e:u-t01-c009-v01,
-            e:u-t01-c009-v02,
-            e:u-t01-c009-v03 ;
+        st:propertyValue e:u-t01-c009-r001,
+            e:u-t01-c009-r002,
+            e:u-t01-c009-r003 ;
         st:segment "main" .
 
     page:21 a st:Page ;
@@ -7414,9 +7522,9 @@
     e:u-t01-c002 a st:UnifiedColumn ;
         st:compositeLabel "Screening / W-6 / 0" ;
         st:member e:t01-c002 ;
-        st:propertyValue e:u-t01-c002-v01,
-            e:u-t01-c002-v02,
-            e:u-t01-c002-v03 ;
+        st:propertyValue e:u-t01-c002-r001,
+            e:u-t01-c002-r002,
+            e:u-t01-c002-r003 ;
         st:segment "main" .
 
     e:u-t02-r006 a st:UnifiedActivity ;
@@ -7436,9 +7544,9 @@
         st:compositeLabel "Long-Term Follow-up / 18 / ±2" ;
         st:member e:t03-c002,
             e:t04-c002 ;
-        st:propertyValue e:u-t03-c002-v01,
-            e:u-t03-c002-v02,
-            e:u-t03-c002-v03 ;
+        st:propertyValue e:u-t03-c002-r001,
+            e:u-t03-c002-r002,
+            e:u-t03-c002-r003 ;
         st:segment "main" .
 
     e:t01-c002 a st:SourceColumn ;
@@ -7503,9 +7611,9 @@
     e:u-t01-c011 a st:UnifiedColumn ;
         st:compositeLabel "Post-treatment Follow-up / W52 / ±5" ;
         st:member e:t01-c011 ;
-        st:propertyValue e:u-t01-c011-v01,
-            e:u-t01-c011-v02,
-            e:u-t01-c011-v03 ;
+        st:propertyValue e:u-t01-c011-r001,
+            e:u-t01-c011-r002,
+            e:u-t01-c011-r003 ;
         st:segment "main" .
 
     e:u-t01-r013 a st:UnifiedActivity ;
@@ -7557,18 +7665,18 @@
     e:u-t01-c003 a st:UnifiedColumn ;
         st:compositeLabel "IMP Administration / D0 pre IMP / 0" ;
         st:member e:t01-c003 ;
-        st:propertyValue e:u-t01-c003-v01,
-            e:u-t01-c003-v02,
-            e:u-t01-c003-v03 ;
+        st:propertyValue e:u-t01-c003-r001,
+            e:u-t01-c003-r002,
+            e:u-t01-c003-r003 ;
         st:segment "main" .
 
     e:u-t02-c010 a st:UnifiedColumn ;
         st:compositeLabel "Post-treatment Follow-up / W14 to 26 (every 2nd W) / ±3" ;
         st:member e:t02-c010 ;
-        st:propertyValue e:u-t02-c010-v01,
-            e:u-t02-c010-v02,
-            e:u-t02-c010-v03,
-            e:u-t02-c010-v04 ;
+        st:propertyValue e:u-t02-c010-r001,
+            e:u-t02-c010-r002,
+            e:u-t02-c010-r003,
+            e:u-t02-c010-r004 ;
         st:segment "subsidiary" .
 
     e:u-t02-r009 a st:UnifiedActivity ;
@@ -7587,27 +7695,27 @@
         st:compositeLabel "Long-Term Follow-up / 30 / ±2" ;
         st:member e:t03-c004,
             e:t04-c004 ;
-        st:propertyValue e:u-t03-c004-v01,
-            e:u-t03-c004-v02,
-            e:u-t03-c004-v03 ;
+        st:propertyValue e:u-t03-c004-r001,
+            e:u-t03-c004-r002,
+            e:u-t03-c004-r003 ;
         st:segment "main" .
 
     e:u-t03-c006 a st:UnifiedColumn ;
         st:compositeLabel "Long-Term Follow-up / 42 / ±2" ;
         st:member e:t03-c006,
             e:t04-c006 ;
-        st:propertyValue e:u-t03-c006-v01,
-            e:u-t03-c006-v02,
-            e:u-t03-c006-v03 ;
+        st:propertyValue e:u-t03-c006-r001,
+            e:u-t03-c006-r002,
+            e:u-t03-c006-r003 ;
         st:segment "main" .
 
     e:u-t03-c008 a st:UnifiedColumn ;
         st:compositeLabel "Long-Term Follow-up / 54 / ±2" ;
         st:member e:t03-c008,
             e:t04-c008 ;
-        st:propertyValue e:u-t03-c008-v01,
-            e:u-t03-c008-v02,
-            e:u-t03-c008-v03 ;
+        st:propertyValue e:u-t03-c008-r001,
+            e:u-t03-c008-r002,
+            e:u-t03-c008-r003 ;
         st:segment "main" .
 
     page:25 a st:Page ;
@@ -7629,28 +7737,28 @@
     e:u-t02-c003 a st:UnifiedColumn ;
         st:compositeLabel "IMP Administration / D0 pre IMP" ;
         st:member e:t02-c003 ;
-        st:propertyValue e:u-t02-c003-v01,
-            e:u-t02-c003-v02,
-            e:u-t02-c003-v03,
-            e:u-t02-c003-v04 ;
+        st:propertyValue e:u-t02-c003-r001,
+            e:u-t02-c003-r002,
+            e:u-t02-c003-r003,
+            e:u-t02-c003-r004 ;
         st:segment "subsidiary" .
 
     e:u-t02-c009 a st:UnifiedColumn ;
         st:compositeLabel "Post-treatment Follow-up / W1 to 12 (1 visit/W) / ±2" ;
         st:member e:t02-c009 ;
-        st:propertyValue e:u-t02-c009-v01,
-            e:u-t02-c009-v02,
-            e:u-t02-c009-v03,
-            e:u-t02-c009-v04 ;
+        st:propertyValue e:u-t02-c009-r001,
+            e:u-t02-c009-r002,
+            e:u-t02-c009-r003,
+            e:u-t02-c009-r004 ;
         st:segment "subsidiary" .
 
     e:u-t02-c013 a st:UnifiedColumn ;
         st:compositeLabel "Additional Visits" ;
         st:member e:t02-c013 ;
-        st:propertyValue e:u-t02-c013-v01,
-            e:u-t02-c013-v02,
-            e:u-t02-c013-v03,
-            e:u-t02-c013-v04 ;
+        st:propertyValue e:u-t02-c013-r001,
+            e:u-t02-c013-r002,
+            e:u-t02-c013-r003,
+            e:u-t02-c013-r004 ;
         st:segment "subsidiary" .
 
     e:u-t02-r028 a st:UnifiedActivity ;
@@ -7669,10 +7777,10 @@
     e:u-t02-c012 a st:UnifiedColumn ;
         st:compositeLabel "Post-treatment Follow-up / W52 / ±5" ;
         st:member e:t02-c012 ;
-        st:propertyValue e:u-t02-c012-v01,
-            e:u-t02-c012-v02,
-            e:u-t02-c012-v03,
-            e:u-t02-c012-v04 ;
+        st:propertyValue e:u-t02-c012-r001,
+            e:u-t02-c012-r002,
+            e:u-t02-c012-r003,
+            e:u-t02-c012-r004 ;
         st:segment "subsidiary" .
 
     e:u-t02-r029 a st:UnifiedActivity ;
@@ -7716,9 +7824,9 @@
         st:compositeLabel "Additional Visits" ;
         st:member e:t03-c010,
             e:t04-c010 ;
-        st:propertyValue e:u-t03-c010-v01,
-            e:u-t03-c010-v02,
-            e:u-t03-c010-v03 ;
+        st:propertyValue e:u-t03-c010-r001,
+            e:u-t03-c010-r002,
+            e:u-t03-c010-r003 ;
         st:segment "main" .
 
     e:u-t01-r016 a st:UnifiedActivity ;
@@ -7750,36 +7858,36 @@
         st:compositeLabel "Long-Term Follow-up / 24 / ±2" ;
         st:member e:t03-c003,
             e:t04-c003 ;
-        st:propertyValue e:u-t03-c003-v01,
-            e:u-t03-c003-v02,
-            e:u-t03-c003-v03 ;
+        st:propertyValue e:u-t03-c003-r001,
+            e:u-t03-c003-r002,
+            e:u-t03-c003-r003 ;
         st:segment "main" .
 
     e:u-t03-c005 a st:UnifiedColumn ;
         st:compositeLabel "Long-Term Follow-up / 36 / ±2" ;
         st:member e:t03-c005,
             e:t04-c005 ;
-        st:propertyValue e:u-t03-c005-v01,
-            e:u-t03-c005-v02,
-            e:u-t03-c005-v03 ;
+        st:propertyValue e:u-t03-c005-r001,
+            e:u-t03-c005-r002,
+            e:u-t03-c005-r003 ;
         st:segment "main" .
 
     e:u-t03-c007 a st:UnifiedColumn ;
         st:compositeLabel "Long-Term Follow-up / 48 / ±2" ;
         st:member e:t03-c007,
             e:t04-c007 ;
-        st:propertyValue e:u-t03-c007-v01,
-            e:u-t03-c007-v02,
-            e:u-t03-c007-v03 ;
+        st:propertyValue e:u-t03-c007-r001,
+            e:u-t03-c007-r002,
+            e:u-t03-c007-r003 ;
         st:segment "main" .
 
     e:u-t03-c009 a st:UnifiedColumn ;
         st:compositeLabel "Long-Term Follow-up / 60 / ±2" ;
         st:member e:t03-c009,
             e:t04-c009 ;
-        st:propertyValue e:u-t03-c009-v01,
-            e:u-t03-c009-v02,
-            e:u-t03-c009-v03 ;
+        st:propertyValue e:u-t03-c009-r001,
+            e:u-t03-c009-r002,
+            e:u-t03-c009-r003 ;
         st:segment "main" .
 
     e:t03 a st:SourceTable ;

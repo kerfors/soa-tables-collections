@@ -7,12 +7,12 @@
 <https://kerfors.github.io/soa-tables/id/sha256/2ff447e30e89935998116db2c823385b803028dea19cf9bae339807d856d25dc/soa-tables-v1> {
     <https://kerfors.github.io/soa-tables/id/sha256/2ff447e30e89935998116db2c823385b803028dea19cf9bae339807d856d25dc/soa-tables-v1> a st:Transcription ;
         st:aboutStudy <https://kerfors.github.io/soa-tables/id/study/NCT04730349> ;
-        st:codeCommit "e08bf99294780539e133b3b2b034762eda699312" ;
-        st:collectionsCommit "11053147d3929299b99f11307e6209fc58295fe5" ;
-        st:consolidatedAt "2026-11-27T19:24:32.410581+00:00"^^xsd:dateTime ;
+        st:codeCommit "87368fe43bb09eaae92787b05bd70af2fc0a7141" ;
+        st:collectionsCommit "b24f69a4b90ab46daca2ff49c44689a6092c0425" ;
+        st:consolidatedAt "2026-12-03T18:47:50.894804+00:00"^^xsd:dateTime ;
         st:consolidator "soa_tables.consolidate v1.2" ;
         st:ofFile <https://kerfors.github.io/soa-tables/id/sha256/2ff447e30e89935998116db2c823385b803028dea19cf9bae339807d856d25dc> ;
-        st:schemaVersion "1.8" .
+        st:schemaVersion "1.9" .
 
     e:m-t01-r003-t01-c002 a st:ConsolidatedCell ;
         prov:wasDerivedFrom e:t01-r003-c002 ;
@@ -1502,14 +1502,6 @@ See Section 9.1.1 for further details.""" .
         st:inTable e:t01 ;
         st:marker "n9" .
 
-    e:t01-r001 a st:SourcePropertyRow ;
-        st:hierarchyPosition 1 ;
-        st:inTable e:t01 ;
-        st:level 1 ;
-        st:propertyName "Visit" ;
-        st:propertyType "visit" ;
-        st:rowPosition 1 .
-
     e:t01-r002 a st:SourceActivityRow ;
         st:inTable e:t01 ;
         st:matchConfidence 1.0 ;
@@ -1718,22 +1710,6 @@ See Section 9.1.1 for further details.""" .
     e:t02-n-x2a a st:SourceAnnotation ;
         st:inTable e:t02 ;
         st:marker "*" .
-
-    e:t02-r001 a st:SourcePropertyRow ;
-        st:hierarchyPosition 1 ;
-        st:inTable e:t02 ;
-        st:level 1 ;
-        st:propertyName "Cycle" ;
-        st:propertyType "cycle" ;
-        st:rowPosition 1 .
-
-    e:t02-r002 a st:SourcePropertyRow ;
-        st:hierarchyPosition 2 ;
-        st:inTable e:t02 ;
-        st:level 2 ;
-        st:propertyName "Day" ;
-        st:propertyType "study_day" ;
-        st:rowPosition 2 .
 
     e:t02-r003 a st:SourceActivityRow ;
         st:inTable e:t02 ;
@@ -2274,14 +2250,6 @@ See Section 9.1.1 for further details.""" .
         st:inTable e:t03 ;
         st:marker "pr1" .
 
-    e:t03-r001 a st:SourcePropertyRow ;
-        st:hierarchyPosition 1 ;
-        st:inTable e:t03 ;
-        st:level 1 ;
-        st:propertyName "Visit" ;
-        st:propertyType "visit" ;
-        st:rowPosition 1 .
-
     e:t03-r002 a st:SourceActivityRow ;
         st:inTable e:t03 ;
         st:matchConfidence 1.0 ;
@@ -2553,10 +2521,11 @@ See Section 9.1.1 for further details.""" .
         st:onPage page:43 ;
         st:rowPosition 20 .
 
-    e:u-t01-c002-v01 a st:ColumnPropertyValue ;
+    e:u-t01-c002-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Visit" ;
+        st:propertyRow e:t01-r001 ;
         st:propertyType "visit" ;
         st:value "Screening Visit" .
 
@@ -2615,96 +2584,108 @@ See Section 9.1.1 for further details.""" .
         st:referenceKind "section" ;
         st:target "9.4.3" .
 
-    e:u-t02-c002-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c002-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Cycle" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "cycle" ;
         st:value """Cycle 1 Only
 Cycle = 3 wks""" .
 
-    e:u-t02-c002-v02 a st:ColumnPropertyValue ;
+    e:u-t02-c002-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Day" ;
+        st:propertyRow e:t02-r002 ;
         st:propertyType "study_day" ;
         st:value "Day 1" .
 
-    e:u-t02-c003-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c003-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Cycle" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "cycle" ;
         st:value """Cycle 1 Only
 Cycle = 3 wks""" .
 
-    e:u-t02-c003-v02 a st:ColumnPropertyValue ;
+    e:u-t02-c003-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Day" ;
+        st:propertyRow e:t02-r002 ;
         st:propertyType "study_day" ;
         st:value """Day 3
 (± 1 day)""" .
 
-    e:u-t02-c004-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c004-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Cycle" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "cycle" ;
         st:value """Cycle 1 Only
 Cycle = 3 wks""" .
 
-    e:u-t02-c004-v02 a st:ColumnPropertyValue ;
+    e:u-t02-c004-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Day" ;
+        st:propertyRow e:t02-r002 ;
         st:propertyType "study_day" ;
         st:value """Day 5
 (± 1 day)""" .
 
-    e:u-t02-c005-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c005-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Cycle" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "cycle" ;
         st:value """Cycle 1 Only
 Cycle = 3 wks""" .
 
-    e:u-t02-c005-v02 a st:ColumnPropertyValue ;
+    e:u-t02-c005-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Day" ;
+        st:propertyRow e:t02-r002 ;
         st:propertyType "study_day" ;
         st:value """Day 8
 (- 1 day)""" .
 
-    e:u-t02-c006-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c006-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Cycle" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "cycle" ;
         st:value """Cycle 2 and Beyond
 Each cycle = 3 wks""" .
 
-    e:u-t02-c006-v02 a st:ColumnPropertyValue ;
+    e:u-t02-c006-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Day" ;
+        st:propertyRow e:t02-r002 ;
         st:propertyType "study_day" ;
         st:value "Day 1" .
 
-    e:u-t02-c007-v01 a st:ColumnPropertyValue ;
+    e:u-t02-c007-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Cycle" ;
+        st:propertyRow e:t02-r001 ;
         st:propertyType "cycle" ;
         st:value """Cycle 2 and Beyond
 Each cycle = 3 wks""" .
 
-    e:u-t02-c007-v02 a st:ColumnPropertyValue ;
+    e:u-t02-c007-r002 a st:ColumnPropertyValue ;
         st:level 2 ;
         st:position 2 ;
         st:propertyName "Day" ;
+        st:propertyRow e:t02-r002 ;
         st:propertyType "study_day" ;
         st:value "Day 3-5" .
 
@@ -2804,31 +2785,35 @@ Each cycle = 3 wks""" .
         st:parentName "" ;
         st:qualifiedKey "::Health Outcomes" .
 
-    e:u-t03-c002-v01 a st:ColumnPropertyValue ;
+    e:u-t03-c002-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Visit" ;
+        st:propertyRow e:t03-r001 ;
         st:propertyType "visit" ;
         st:value "Safety Follow-up Visit 1" .
 
-    e:u-t03-c003-v01 a st:ColumnPropertyValue ;
+    e:u-t03-c003-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Visit" ;
+        st:propertyRow e:t03-r001 ;
         st:propertyType "visit" ;
         st:value "Safety Follow-up Visit 2" .
 
-    e:u-t03-c004-v01 a st:ColumnPropertyValue ;
+    e:u-t03-c004-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Visit" ;
+        st:propertyRow e:t03-r001 ;
         st:propertyType "visit" ;
         st:value "Safety Follow-up Visit 3" .
 
-    e:u-t03-c005-v01 a st:ColumnPropertyValue ;
+    e:u-t03-c005-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
         st:position 1 ;
         st:propertyName "Visit" ;
+        st:propertyRow e:t03-r001 ;
         st:propertyType "visit" ;
         st:value "Survival Follow-up Every 3 Months (± 14 Days)" .
 
@@ -2919,6 +2904,14 @@ Each cycle = 3 wks""" .
         st:decisionTarget e:t02-r005 ;
         st:op "merge" ;
         st:reason "Same test; ECG is the abbreviation Table 2 states." .
+
+    e:t01-r001 a st:SourcePropertyRow ;
+        st:hierarchyPosition 1 ;
+        st:inTable e:t01 ;
+        st:level 1 ;
+        st:propertyName "Visit" ;
+        st:propertyType "visit" ;
+        st:rowPosition 1 .
 
     e:t01-r003 a st:SourceActivityRow ;
         st:inTable e:t01 ;
@@ -3445,6 +3438,14 @@ Each cycle = 3 wks""" .
         st:inFile <https://kerfors.github.io/soa-tables/id/sha256/2ff447e30e89935998116db2c823385b803028dea19cf9bae339807d856d25dc> ;
         st:pageNumber 36 .
 
+    e:t03-r001 a st:SourcePropertyRow ;
+        st:hierarchyPosition 1 ;
+        st:inTable e:t03 ;
+        st:level 1 ;
+        st:propertyName "Visit" ;
+        st:propertyType "visit" ;
+        st:rowPosition 1 .
+
     e:t03-r008 a st:SourceActivityRow ;
         st:inTable e:t03 ;
         st:matchConfidence 1.0 ;
@@ -3799,6 +3800,22 @@ Each cycle = 3 wks""" .
         st:inFile <https://kerfors.github.io/soa-tables/id/sha256/2ff447e30e89935998116db2c823385b803028dea19cf9bae339807d856d25dc> ;
         st:pageNumber 43 .
 
+    e:t02-r001 a st:SourcePropertyRow ;
+        st:hierarchyPosition 1 ;
+        st:inTable e:t02 ;
+        st:level 1 ;
+        st:propertyName "Cycle" ;
+        st:propertyType "cycle" ;
+        st:rowPosition 1 .
+
+    e:t02-r002 a st:SourcePropertyRow ;
+        st:hierarchyPosition 2 ;
+        st:inTable e:t02 ;
+        st:level 2 ;
+        st:propertyName "Day" ;
+        st:propertyType "study_day" ;
+        st:rowPosition 2 .
+
     e:t02-r006 a st:SourceActivityRow ;
         st:inTable e:t02 ;
         st:matchConfidence 0.9 ;
@@ -3871,7 +3888,7 @@ Each cycle = 3 wks""" .
     e:u-t03-c005 a st:UnifiedColumn ;
         st:compositeLabel "Survival Follow-up Every 3 Months (± 14 Days)" ;
         st:member e:t03-c005 ;
-        st:propertyValue e:u-t03-c005-v01 ;
+        st:propertyValue e:u-t03-c005-r001 ;
         st:segment "main" .
 
     e:t02-c002 a st:SourceColumn ;
@@ -3930,8 +3947,8 @@ Each cycle = 3 wks""" .
         st:compositeLabel """Cycle 1 Only
 Cycle = 3 wks / Day 1""" ;
         st:member e:t02-c002 ;
-        st:propertyValue e:u-t02-c002-v01,
-            e:u-t02-c002-v02 ;
+        st:propertyValue e:u-t02-c002-r001,
+            e:u-t02-c002-r002 ;
         st:segment "main" .
 
     e:t03-c003 a st:SourceColumn ;
@@ -3941,7 +3958,7 @@ Cycle = 3 wks / Day 1""" ;
     e:u-t03-c003 a st:UnifiedColumn ;
         st:compositeLabel "Safety Follow-up Visit 2" ;
         st:member e:t03-c003 ;
-        st:propertyValue e:u-t03-c003-v01 ;
+        st:propertyValue e:u-t03-c003-r001 ;
         st:segment "main" .
 
     page:29 a st:Page ;
@@ -3997,7 +4014,7 @@ Cycle = 3 wks / Day 1""" ;
     e:u-t03-c004 a st:UnifiedColumn ;
         st:compositeLabel "Safety Follow-up Visit 3" ;
         st:member e:t03-c004 ;
-        st:propertyValue e:u-t03-c004-v01 ;
+        st:propertyValue e:u-t03-c004-r001 ;
         st:segment "main" .
 
     e:t02-c003 a st:SourceColumn ;
@@ -4011,7 +4028,7 @@ Cycle = 3 wks / Day 1""" ;
     e:u-t03-c002 a st:UnifiedColumn ;
         st:compositeLabel "Safety Follow-up Visit 1" ;
         st:member e:t03-c002 ;
-        st:propertyValue e:u-t03-c002-v01 ;
+        st:propertyValue e:u-t03-c002-r001 ;
         st:segment "main" .
 
     e:t02-c004 a st:SourceColumn ;
@@ -4034,8 +4051,8 @@ Cycle = 3 wks / Day 1""" ;
 Cycle = 3 wks / Day 3
 (± 1 day)""" ;
         st:member e:t02-c003 ;
-        st:propertyValue e:u-t02-c003-v01,
-            e:u-t02-c003-v02 ;
+        st:propertyValue e:u-t02-c003-r001,
+            e:u-t02-c003-r002 ;
         st:segment "main" .
 
     e:u-t02-c004 a st:UnifiedColumn ;
@@ -4043,8 +4060,8 @@ Cycle = 3 wks / Day 3
 Cycle = 3 wks / Day 5
 (± 1 day)""" ;
         st:member e:t02-c004 ;
-        st:propertyValue e:u-t02-c004-v01,
-            e:u-t02-c004-v02 ;
+        st:propertyValue e:u-t02-c004-r001,
+            e:u-t02-c004-r002 ;
         st:segment "main" .
 
     e:u-t02-c005 a st:UnifiedColumn ;
@@ -4052,16 +4069,16 @@ Cycle = 3 wks / Day 5
 Cycle = 3 wks / Day 8
 (- 1 day)""" ;
         st:member e:t02-c005 ;
-        st:propertyValue e:u-t02-c005-v01,
-            e:u-t02-c005-v02 ;
+        st:propertyValue e:u-t02-c005-r001,
+            e:u-t02-c005-r002 ;
         st:segment "main" .
 
     e:u-t02-c007 a st:UnifiedColumn ;
         st:compositeLabel """Cycle 2 and Beyond
 Each cycle = 3 wks / Day 3-5""" ;
         st:member e:t02-c007 ;
-        st:propertyValue e:u-t02-c007-v01,
-            e:u-t02-c007-v02 ;
+        st:propertyValue e:u-t02-c007-r001,
+            e:u-t02-c007-r002 ;
         st:segment "main" .
 
     e:t01-c002 a st:SourceColumn ;
@@ -4071,7 +4088,7 @@ Each cycle = 3 wks / Day 3-5""" ;
     e:u-t01-c002 a st:UnifiedColumn ;
         st:compositeLabel "Screening Visit" ;
         st:member e:t01-c002 ;
-        st:propertyValue e:u-t01-c002-v01 ;
+        st:propertyValue e:u-t01-c002-r001 ;
         st:segment "main" .
 
     e:t02-c006 a st:SourceColumn ;
@@ -4082,8 +4099,8 @@ Each cycle = 3 wks / Day 3-5""" ;
         st:compositeLabel """Cycle 2 and Beyond
 Each cycle = 3 wks / Day 1""" ;
         st:member e:t02-c006 ;
-        st:propertyValue e:u-t02-c006-v01,
-            e:u-t02-c006-v02 ;
+        st:propertyValue e:u-t02-c006-r001,
+            e:u-t02-c006-r002 ;
         st:segment "main" .
 
     e:t03 a st:SourceTable ;
