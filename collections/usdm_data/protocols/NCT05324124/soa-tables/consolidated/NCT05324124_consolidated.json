@@ -1,9 +1,9 @@
 {
   "schema_name": "soa-tables-consolidated",
-  "schema_version": "1.8",
+  "schema_version": "1.9",
   "protocol_id": "NCT05324124",
   "consolidation_metadata": {
-    "consolidated_at": "2026-11-24T10:10:29.951489+00:00",
+    "consolidated_at": "2026-12-03T18:47:52.946721+00:00",
     "consolidator": "soa_tables.consolidate v1.2",
     "source_tables": [
       {
@@ -24,16 +24,16 @@
             "property_comment": "Top header band naming study phases: Screening (col 2), Treatment Period (merged across cols 3-15, Day -1 to ED), Follow-Up phone call (col 16). Phase names -> epoch. Label cell empty; name synthesized."
           },
           {
-            "hierarchical_level": 2,
-            "property_name": "Study day",
-            "property_type": "study_day",
-            "property_comment": "Study-day row: '-28 to -2 days prior to Day 1' (Screening), Day -1, Days 1-11, ED (early discontinuation), and for the Follow-Up column the window 'within 7 to 10 days after last dose' (vertically merged across rows 2-3 in the source). Numeric day labels -> study_day. The printed label cell reads 'Procedure', which heads the activity column, so the property name is synthesized."
-          },
-          {
             "hierarchical_level": null,
             "property_name": "Days",
             "property_type": "other",
             "property_comment": "Presentational band carrying the single spanning label 'Days' over cols 3-15, qualifying the numbers in row 3 as study days. It does not by itself distinguish any two columns, so hierarchical_level is null. Label cell empty; name taken from the spanning value."
+          },
+          {
+            "hierarchical_level": 2,
+            "property_name": "Study day",
+            "property_type": "study_day",
+            "property_comment": "Study-day row: '-28 to -2 days prior to Day 1' (Screening), Day -1, Days 1-11, ED (early discontinuation), and for the Follow-Up column the window 'within 7 to 10 days after last dose' (vertically merged across rows 2-3 in the source). Numeric day labels -> study_day. The printed label cell reads 'Procedure', which heads the activity column, so the property name is synthesized."
           }
         ]
       }
@@ -75,18 +75,18 @@
       "property_comment": "Top header band naming study phases: Screening (col 2), Treatment Period (merged across cols 3-15, Day -1 to ED), Follow-Up phone call (col 16). Phase names -> epoch. Label cell empty; name synthesized."
     },
     {
-      "property_id": "prop-003",
-      "property_type": "study_day",
-      "property_name": "Study day",
-      "hierarchical_level": 2,
-      "property_comment": "Study-day row: '-28 to -2 days prior to Day 1' (Screening), Day -1, Days 1-11, ED (early discontinuation), and for the Follow-Up column the window 'within 7 to 10 days after last dose' (vertically merged across rows 2-3 in the source). Numeric day labels -> study_day. The printed label cell reads 'Procedure', which heads the activity column, so the property name is synthesized."
-    },
-    {
       "property_id": "prop-002",
       "property_type": "other",
       "property_name": "Days",
       "hierarchical_level": null,
       "property_comment": "Presentational band carrying the single spanning label 'Days' over cols 3-15, qualifying the numbers in row 3 as study days. It does not by itself distinguish any two columns, so hierarchical_level is null. Label cell empty; name taken from the spanning value."
+    },
+    {
+      "property_id": "prop-003",
+      "property_type": "study_day",
+      "property_name": "Study day",
+      "hierarchical_level": 2,
+      "property_comment": "Study-day row: '-28 to -2 days prior to Day 1' (Screening), Day -1, Days 1-11, ED (early discontinuation), and for the Follow-Up column the window 'within 7 to 10 days after last dose' (vertically merged across rows 2-3 in the source). Numeric day labels -> study_day. The printed label cell reads 'Procedure', which heads the activity column, so the property name is synthesized."
     }
   ],
   "review_queue": [],
@@ -625,19 +625,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study period",
-            "value": "Screening"
-          },
-          {
-            "level": 2,
-            "property_type": "study_day",
-            "property_name": "Study day",
-            "value": "-28 to -2 days prior to Day 1"
+            "value": "Screening",
+            "source_property_id": "prop-001"
           },
           {
             "level": null,
             "property_type": "other",
             "property_name": "Days",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-002"
+          },
+          {
+            "level": 2,
+            "property_type": "study_day",
+            "property_name": "Study day",
+            "value": "-28 to -2 days prior to Day 1",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -659,19 +662,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study period",
-            "value": "Treatment Period"
-          },
-          {
-            "level": 2,
-            "property_type": "study_day",
-            "property_name": "Study day",
-            "value": "-1"
+            "value": "Treatment Period",
+            "source_property_id": "prop-001"
           },
           {
             "level": null,
             "property_type": "other",
             "property_name": "Days",
-            "value": "Days"
+            "value": "Days",
+            "source_property_id": "prop-002"
+          },
+          {
+            "level": 2,
+            "property_type": "study_day",
+            "property_name": "Study day",
+            "value": "-1",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -693,19 +699,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study period",
-            "value": "Treatment Period"
-          },
-          {
-            "level": 2,
-            "property_type": "study_day",
-            "property_name": "Study day",
-            "value": "1"
+            "value": "Treatment Period",
+            "source_property_id": "prop-001"
           },
           {
             "level": null,
             "property_type": "other",
             "property_name": "Days",
-            "value": "Days"
+            "value": "Days",
+            "source_property_id": "prop-002"
+          },
+          {
+            "level": 2,
+            "property_type": "study_day",
+            "property_name": "Study day",
+            "value": "1",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -727,19 +736,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study period",
-            "value": "Treatment Period"
-          },
-          {
-            "level": 2,
-            "property_type": "study_day",
-            "property_name": "Study day",
-            "value": "2"
+            "value": "Treatment Period",
+            "source_property_id": "prop-001"
           },
           {
             "level": null,
             "property_type": "other",
             "property_name": "Days",
-            "value": "Days"
+            "value": "Days",
+            "source_property_id": "prop-002"
+          },
+          {
+            "level": 2,
+            "property_type": "study_day",
+            "property_name": "Study day",
+            "value": "2",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -761,19 +773,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study period",
-            "value": "Treatment Period"
-          },
-          {
-            "level": 2,
-            "property_type": "study_day",
-            "property_name": "Study day",
-            "value": "3"
+            "value": "Treatment Period",
+            "source_property_id": "prop-001"
           },
           {
             "level": null,
             "property_type": "other",
             "property_name": "Days",
-            "value": "Days"
+            "value": "Days",
+            "source_property_id": "prop-002"
+          },
+          {
+            "level": 2,
+            "property_type": "study_day",
+            "property_name": "Study day",
+            "value": "3",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -795,19 +810,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study period",
-            "value": "Treatment Period"
-          },
-          {
-            "level": 2,
-            "property_type": "study_day",
-            "property_name": "Study day",
-            "value": "4"
+            "value": "Treatment Period",
+            "source_property_id": "prop-001"
           },
           {
             "level": null,
             "property_type": "other",
             "property_name": "Days",
-            "value": "Days"
+            "value": "Days",
+            "source_property_id": "prop-002"
+          },
+          {
+            "level": 2,
+            "property_type": "study_day",
+            "property_name": "Study day",
+            "value": "4",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -829,19 +847,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study period",
-            "value": "Treatment Period"
-          },
-          {
-            "level": 2,
-            "property_type": "study_day",
-            "property_name": "Study day",
-            "value": "5"
+            "value": "Treatment Period",
+            "source_property_id": "prop-001"
           },
           {
             "level": null,
             "property_type": "other",
             "property_name": "Days",
-            "value": "Days"
+            "value": "Days",
+            "source_property_id": "prop-002"
+          },
+          {
+            "level": 2,
+            "property_type": "study_day",
+            "property_name": "Study day",
+            "value": "5",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -863,19 +884,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study period",
-            "value": "Treatment Period"
-          },
-          {
-            "level": 2,
-            "property_type": "study_day",
-            "property_name": "Study day",
-            "value": "6"
+            "value": "Treatment Period",
+            "source_property_id": "prop-001"
           },
           {
             "level": null,
             "property_type": "other",
             "property_name": "Days",
-            "value": "Days"
+            "value": "Days",
+            "source_property_id": "prop-002"
+          },
+          {
+            "level": 2,
+            "property_type": "study_day",
+            "property_name": "Study day",
+            "value": "6",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -897,19 +921,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study period",
-            "value": "Treatment Period"
-          },
-          {
-            "level": 2,
-            "property_type": "study_day",
-            "property_name": "Study day",
-            "value": "7"
+            "value": "Treatment Period",
+            "source_property_id": "prop-001"
           },
           {
             "level": null,
             "property_type": "other",
             "property_name": "Days",
-            "value": "Days"
+            "value": "Days",
+            "source_property_id": "prop-002"
+          },
+          {
+            "level": 2,
+            "property_type": "study_day",
+            "property_name": "Study day",
+            "value": "7",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -931,19 +958,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study period",
-            "value": "Treatment Period"
-          },
-          {
-            "level": 2,
-            "property_type": "study_day",
-            "property_name": "Study day",
-            "value": "8"
+            "value": "Treatment Period",
+            "source_property_id": "prop-001"
           },
           {
             "level": null,
             "property_type": "other",
             "property_name": "Days",
-            "value": "Days"
+            "value": "Days",
+            "source_property_id": "prop-002"
+          },
+          {
+            "level": 2,
+            "property_type": "study_day",
+            "property_name": "Study day",
+            "value": "8",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -965,19 +995,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study period",
-            "value": "Treatment Period"
-          },
-          {
-            "level": 2,
-            "property_type": "study_day",
-            "property_name": "Study day",
-            "value": "9"
+            "value": "Treatment Period",
+            "source_property_id": "prop-001"
           },
           {
             "level": null,
             "property_type": "other",
             "property_name": "Days",
-            "value": "Days"
+            "value": "Days",
+            "source_property_id": "prop-002"
+          },
+          {
+            "level": 2,
+            "property_type": "study_day",
+            "property_name": "Study day",
+            "value": "9",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -999,19 +1032,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study period",
-            "value": "Treatment Period"
-          },
-          {
-            "level": 2,
-            "property_type": "study_day",
-            "property_name": "Study day",
-            "value": "10"
+            "value": "Treatment Period",
+            "source_property_id": "prop-001"
           },
           {
             "level": null,
             "property_type": "other",
             "property_name": "Days",
-            "value": "Days"
+            "value": "Days",
+            "source_property_id": "prop-002"
+          },
+          {
+            "level": 2,
+            "property_type": "study_day",
+            "property_name": "Study day",
+            "value": "10",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -1033,19 +1069,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study period",
-            "value": "Treatment Period"
-          },
-          {
-            "level": 2,
-            "property_type": "study_day",
-            "property_name": "Study day",
-            "value": "11"
+            "value": "Treatment Period",
+            "source_property_id": "prop-001"
           },
           {
             "level": null,
             "property_type": "other",
             "property_name": "Days",
-            "value": "Days"
+            "value": "Days",
+            "source_property_id": "prop-002"
+          },
+          {
+            "level": 2,
+            "property_type": "study_day",
+            "property_name": "Study day",
+            "value": "11",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -1067,19 +1106,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study period",
-            "value": "Treatment Period"
-          },
-          {
-            "level": 2,
-            "property_type": "study_day",
-            "property_name": "Study day",
-            "value": "ED"
+            "value": "Treatment Period",
+            "source_property_id": "prop-001"
           },
           {
             "level": null,
             "property_type": "other",
             "property_name": "Days",
-            "value": "Days"
+            "value": "Days",
+            "source_property_id": "prop-002"
+          },
+          {
+            "level": 2,
+            "property_type": "study_day",
+            "property_name": "Study day",
+            "value": "ED",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -1101,19 +1143,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study period",
-            "value": "Follow-Up phone call"
-          },
-          {
-            "level": 2,
-            "property_type": "study_day",
-            "property_name": "Study day",
-            "value": "within 7 to 10 days after last dose"
+            "value": "Follow-Up phone call",
+            "source_property_id": "prop-001"
           },
           {
             "level": null,
             "property_type": "other",
             "property_name": "Days",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-002"
+          },
+          {
+            "level": 2,
+            "property_type": "study_day",
+            "property_name": "Study day",
+            "value": "within 7 to 10 days after last dose",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [

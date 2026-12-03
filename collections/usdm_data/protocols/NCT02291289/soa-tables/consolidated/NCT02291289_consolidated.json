@@ -1,9 +1,9 @@
 {
   "schema_name": "soa-tables-consolidated",
-  "schema_version": "1.8",
+  "schema_version": "1.9",
   "protocol_id": "NCT02291289",
   "consolidation_metadata": {
-    "consolidated_at": "2026-11-24T10:10:09.525172+00:00",
+    "consolidated_at": "2026-12-03T18:47:32.279710+00:00",
     "consolidator": "soa_tables.consolidate v1.2",
     "source_tables": [
       {
@@ -18,6 +18,12 @@
         "annotation_count": 23,
         "property_hierarchy": [
           {
+            "hierarchical_level": null,
+            "property_name": "Population condition",
+            "property_type": "condition",
+            "property_comment": "Qualifier band printed only above the last two columns: \"Patients who have PD during or at end of Induction Treatment Phase or who refuse Maintenance Treatment or who are not eligible for any study cohort\". Identifies the sub-population attending those columns; does not by itself distinguish columns, so hierarchical_level null."
+          },
+          {
             "hierarchical_level": 1,
             "property_name": "Study phase",
             "property_type": "epoch",
@@ -28,12 +34,6 @@
             "property_name": "Visit timing",
             "property_type": "other",
             "property_comment": "Per-column timing descriptors mixing windows relative to Day 1 (≤ 28 days, ≤ 7 days), a cycle/day anchor (Day 1 Cycle 1), a recurrence frequency (Every 2 cycles), a post-dose window and a follow-up frequency. No single property_type fits the mix, hence other. Label cell empty; name synthesised."
-          },
-          {
-            "hierarchical_level": null,
-            "property_name": "Population condition",
-            "property_type": "condition",
-            "property_comment": "Qualifier band printed only above the last two columns: \"Patients who have PD during or at end of Induction Treatment Phase or who refuse Maintenance Treatment or who are not eligible for any study cohort\". Identifies the sub-population attending those columns; does not by itself distinguish columns, so hierarchical_level null."
           }
         ]
       },
@@ -169,6 +169,13 @@
   },
   "property_hierarchy": [
     {
+      "property_id": "prop-001",
+      "property_type": "condition",
+      "property_name": "Population condition",
+      "hierarchical_level": null,
+      "property_comment": "Qualifier band printed only above the last two columns: \"Patients who have PD during or at end of Induction Treatment Phase or who refuse Maintenance Treatment or who are not eligible for any study cohort\". Identifies the sub-population attending those columns; does not by itself distinguish columns, so hierarchical_level null."
+    },
+    {
       "property_id": "prop-002",
       "property_type": "epoch",
       "property_name": "Study phase",
@@ -181,13 +188,6 @@
       "property_name": "Visit timing",
       "hierarchical_level": 2,
       "property_comment": "Per-column timing descriptors mixing windows relative to Day 1 (≤ 28 days, ≤ 7 days), a cycle/day anchor (Day 1 Cycle 1), a recurrence frequency (Every 2 cycles), a post-dose window and a follow-up frequency. No single property_type fits the mix, hence other. Label cell empty; name synthesised."
-    },
-    {
-      "property_id": "prop-001",
-      "property_type": "condition",
-      "property_name": "Population condition",
-      "hierarchical_level": null,
-      "property_comment": "Qualifier band printed only above the last two columns: \"Patients who have PD during or at end of Induction Treatment Phase or who refuse Maintenance Treatment or who are not eligible for any study cohort\". Identifies the sub-population attending those columns; does not by itself distinguish columns, so hierarchical_level null."
     }
   ],
   "review_queue": [],
@@ -1806,22 +1806,25 @@
         "population_track": null,
         "property_values": [
           {
+            "level": null,
+            "property_type": "condition",
+            "property_name": "Population condition",
+            "value": "Screening / Baseline",
+            "source_property_id": "prop-001"
+          },
+          {
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study phase",
-            "value": "Screening / Baseline"
+            "value": "Screening / Baseline",
+            "source_property_id": "prop-002"
           },
           {
             "level": 2,
             "property_type": "other",
             "property_name": "Visit timing",
-            "value": "≤ 28 days"
-          },
-          {
-            "level": null,
-            "property_type": "condition",
-            "property_name": "Population condition",
-            "value": "Screening / Baseline"
+            "value": "≤ 28 days",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -1840,22 +1843,25 @@
         "population_track": null,
         "property_values": [
           {
+            "level": null,
+            "property_type": "condition",
+            "property_name": "Population condition",
+            "value": "Screening / Baseline",
+            "source_property_id": "prop-001"
+          },
+          {
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study phase",
-            "value": "Screening / Baseline"
+            "value": "Screening / Baseline",
+            "source_property_id": "prop-002"
           },
           {
             "level": 2,
             "property_type": "other",
             "property_name": "Visit timing",
-            "value": "≤ 7 days"
-          },
-          {
-            "level": null,
-            "property_type": "condition",
-            "property_name": "Population condition",
-            "value": "Screening / Baseline"
+            "value": "≤ 7 days",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -1874,22 +1880,25 @@
         "population_track": null,
         "property_values": [
           {
+            "level": null,
+            "property_type": "condition",
+            "property_name": "Population condition",
+            "value": "Induction Treatment Phase",
+            "source_property_id": "prop-001"
+          },
+          {
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study phase",
-            "value": "Induction Treatment Phase"
+            "value": "Induction Treatment Phase",
+            "source_property_id": "prop-002"
           },
           {
             "level": 2,
             "property_type": "other",
             "property_name": "Visit timing",
-            "value": "Day 1 Cycle 1"
-          },
-          {
-            "level": null,
-            "property_type": "condition",
-            "property_name": "Population condition",
-            "value": "Induction Treatment Phase"
+            "value": "Day 1 Cycle 1",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -1908,22 +1917,25 @@
         "population_track": null,
         "property_values": [
           {
+            "level": null,
+            "property_type": "condition",
+            "property_name": "Population condition",
+            "value": "Induction Treatment Phase",
+            "source_property_id": "prop-001"
+          },
+          {
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study phase",
-            "value": "Induction Treatment Phase"
+            "value": "Induction Treatment Phase",
+            "source_property_id": "prop-002"
           },
           {
             "level": 2,
             "property_type": "other",
             "property_name": "Visit timing",
-            "value": "Every 2 cycles (every 4 weeks)"
-          },
-          {
-            "level": null,
-            "property_type": "condition",
-            "property_name": "Population condition",
-            "value": "Induction Treatment Phase"
+            "value": "Every 2 cycles (every 4 weeks)",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -1942,22 +1954,25 @@
         "population_track": null,
         "property_values": [
           {
+            "level": null,
+            "property_type": "condition",
+            "property_name": "Population condition",
+            "value": "Patients who have PD during or at end of Induction Treatment Phase or who refuse Maintenance Treatment or who are not eligible for any study cohort",
+            "source_property_id": "prop-001"
+          },
+          {
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study phase",
-            "value": "Study Treatment Discontinuation Visit"
+            "value": "Study Treatment Discontinuation Visit",
+            "source_property_id": "prop-002"
           },
           {
             "level": 2,
             "property_type": "other",
             "property_name": "Visit timing",
-            "value": "(≤ 30 days after last dose of study treatment)"
-          },
-          {
-            "level": null,
-            "property_type": "condition",
-            "property_name": "Population condition",
-            "value": "Patients who have PD during or at end of Induction Treatment Phase or who refuse Maintenance Treatment or who are not eligible for any study cohort"
+            "value": "(≤ 30 days after last dose of study treatment)",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -1976,22 +1991,25 @@
         "population_track": null,
         "property_values": [
           {
+            "level": null,
+            "property_type": "condition",
+            "property_name": "Population condition",
+            "value": "Patients who have PD during or at end of Induction Treatment Phase or who refuse Maintenance Treatment or who are not eligible for any study cohort",
+            "source_property_id": "prop-001"
+          },
+          {
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study phase",
-            "value": "Post-Treatment Follow-Up Phase"
+            "value": "Post-Treatment Follow-Up Phase",
+            "source_property_id": "prop-002"
           },
           {
             "level": 2,
             "property_type": "other",
             "property_name": "Visit timing",
-            "value": "Every 3 months until May 31, 2019"
-          },
-          {
-            "level": null,
-            "property_type": "condition",
-            "property_name": "Population condition",
-            "value": "Patients who have PD during or at end of Induction Treatment Phase or who refuse Maintenance Treatment or who are not eligible for any study cohort"
+            "value": "Every 3 months until May 31, 2019",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -2015,13 +2033,15 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study phase",
-            "value": "Prior to randomization"
+            "value": "Prior to randomization",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "other",
             "property_name": "Visit timing",
-            "value": "Within 3 weeks of completing Induction Treatment Phase"
+            "value": "Within 3 weeks of completing Induction Treatment Phase",
+            "source_property_id": "prop-002"
           }
         ],
         "source_columns": [
@@ -2043,13 +2063,15 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study phase",
-            "value": "Maintenance Treatment Phase"
+            "value": "Maintenance Treatment Phase",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "other",
             "property_name": "Visit timing",
-            "value": "Every 2 cycles (approximately every 4 weeks)"
+            "value": "Every 2 cycles (approximately every 4 weeks)",
+            "source_property_id": "prop-002"
           }
         ],
         "source_columns": [
@@ -2071,13 +2093,15 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study phase",
-            "value": "Study Treatment Discontinuation Visit"
+            "value": "Study Treatment Discontinuation Visit",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "other",
             "property_name": "Visit timing",
-            "value": "(≤ 30 days after last dose of study treatment)"
+            "value": "(≤ 30 days after last dose of study treatment)",
+            "source_property_id": "prop-002"
           }
         ],
         "source_columns": [
@@ -2099,13 +2123,15 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study phase",
-            "value": "Post-Treatment Follow-Up Phase"
+            "value": "Post-Treatment Follow-Up Phase",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "other",
             "property_name": "Visit timing",
-            "value": "Every 3 months"
+            "value": "Every 3 months",
+            "source_property_id": "prop-002"
           }
         ],
         "source_columns": [
@@ -2127,13 +2153,15 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study phase",
-            "value": "Prior to randomization"
+            "value": "Prior to randomization",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "other",
             "property_name": "Visit timing",
-            "value": "Within 3 weeks of completing Induction Treatment Phase"
+            "value": "Within 3 weeks of completing Induction Treatment Phase",
+            "source_property_id": "prop-002"
           }
         ],
         "source_columns": [
@@ -2155,13 +2183,15 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study phase",
-            "value": "Maintenance Treatment Phase"
+            "value": "Maintenance Treatment Phase",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "other",
             "property_name": "Visit timing",
-            "value": "Every 2 cycles (approximately every 4 weeks)"
+            "value": "Every 2 cycles (approximately every 4 weeks)",
+            "source_property_id": "prop-002"
           }
         ],
         "source_columns": [
@@ -2183,13 +2213,15 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study phase",
-            "value": "Study Treatment Discontinuation Visit"
+            "value": "Study Treatment Discontinuation Visit",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "other",
             "property_name": "Visit timing",
-            "value": "(≤ 30 days after last dose of study treatment)"
+            "value": "(≤ 30 days after last dose of study treatment)",
+            "source_property_id": "prop-002"
           }
         ],
         "source_columns": [
@@ -2211,13 +2243,15 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study phase",
-            "value": "Post-Treatment Follow-Up Phase"
+            "value": "Post-Treatment Follow-Up Phase",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "other",
             "property_name": "Visit timing",
-            "value": "Every 3 months until May 31, 2019"
+            "value": "Every 3 months until May 31, 2019",
+            "source_property_id": "prop-002"
           }
         ],
         "source_columns": [
@@ -2239,13 +2273,15 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study phase",
-            "value": "Prior to randomization"
+            "value": "Prior to randomization",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "other",
             "property_name": "Visit timing",
-            "value": "Within 3 weeks of completing Induction Treatment Phase"
+            "value": "Within 3 weeks of completing Induction Treatment Phase",
+            "source_property_id": "prop-002"
           }
         ],
         "source_columns": [
@@ -2267,13 +2303,15 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study phase",
-            "value": "Maintenance Treatment Phase"
+            "value": "Maintenance Treatment Phase",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "other",
             "property_name": "Visit timing",
-            "value": "Control arm: every 2 two-week cycles Experimental arm: every 3-week cycle"
+            "value": "Control arm: every 2 two-week cycles Experimental arm: every 3-week cycle",
+            "source_property_id": "prop-002"
           }
         ],
         "source_columns": [
@@ -2295,13 +2333,15 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study phase",
-            "value": "Study Treatment Discontinuation Visit"
+            "value": "Study Treatment Discontinuation Visit",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "other",
             "property_name": "Visit timing",
-            "value": "(≤ 30 days after last dose of study treatment)"
+            "value": "(≤ 30 days after last dose of study treatment)",
+            "source_property_id": "prop-002"
           }
         ],
         "source_columns": [
@@ -2323,13 +2363,15 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study phase",
-            "value": "Post-Treatment Follow-Up Phase"
+            "value": "Post-Treatment Follow-Up Phase",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "other",
             "property_name": "Visit timing",
-            "value": "Every 3 months until May 31, 2019"
+            "value": "Every 3 months until May 31, 2019",
+            "source_property_id": "prop-002"
           }
         ],
         "source_columns": [
@@ -2351,13 +2393,15 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study phase",
-            "value": "Prior to randomization"
+            "value": "Prior to randomization",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "other",
             "property_name": "Visit timing",
-            "value": "Within 3 weeks of completing Induction Treatment Phase"
+            "value": "Within 3 weeks of completing Induction Treatment Phase",
+            "source_property_id": "prop-002"
           }
         ],
         "source_columns": [
@@ -2379,13 +2423,15 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study phase",
-            "value": "Maintenance Treatment Phase"
+            "value": "Maintenance Treatment Phase",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "other",
             "property_name": "Visit timing",
-            "value": "Every 2 cycles (approximately every 4 weeks)"
+            "value": "Every 2 cycles (approximately every 4 weeks)",
+            "source_property_id": "prop-002"
           }
         ],
         "source_columns": [
@@ -2407,13 +2453,15 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study phase",
-            "value": "Study Treatment Discontinuation Visit"
+            "value": "Study Treatment Discontinuation Visit",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "other",
             "property_name": "Visit timing",
-            "value": "(≤ 30 days after last dose of study treatment)"
+            "value": "(≤ 30 days after last dose of study treatment)",
+            "source_property_id": "prop-002"
           }
         ],
         "source_columns": [
@@ -2435,13 +2483,15 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study phase",
-            "value": "Post-Treatment Follow-Up Phase"
+            "value": "Post-Treatment Follow-Up Phase",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "other",
             "property_name": "Visit timing",
-            "value": "Every 3 months"
+            "value": "Every 3 months",
+            "source_property_id": "prop-002"
           }
         ],
         "source_columns": [

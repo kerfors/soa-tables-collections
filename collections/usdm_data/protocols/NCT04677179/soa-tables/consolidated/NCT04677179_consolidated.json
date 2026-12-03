@@ -1,9 +1,9 @@
 {
   "schema_name": "soa-tables-consolidated",
-  "schema_version": "1.8",
+  "schema_version": "1.9",
   "protocol_id": "NCT04677179",
   "consolidation_metadata": {
-    "consolidated_at": "2026-11-24T10:10:21.320172+00:00",
+    "consolidated_at": "2026-12-03T18:47:44.303215+00:00",
     "consolidator": "soa_tables.consolidate v1.2",
     "source_tables": [
       {
@@ -223,6 +223,13 @@
       "property_comment": "Week offset from randomization (-5 at screening, dash at V2/randomization, then 1-12); week numbers, so property_type week."
     },
     {
+      "property_id": "prop-003-t4",
+      "property_type": "study_day",
+      "property_name": "Study day",
+      "hierarchical_level": null,
+      "property_comment": "Study day row; all cells show a dash (no fixed study day). property_type study_day by label."
+    },
+    {
       "property_id": "prop-003",
       "property_type": "study_day",
       "property_name": "Study day",
@@ -242,13 +249,6 @@
       "property_name": "Fasting visit",
       "hierarchical_level": null,
       "property_comment": "Shaded bold header-band row reprinted on every page marking the visits at which the participant attends fasting (X at V2 and V9). A visit attribute rather than a timing level; typed visit_attribute; does not distinguish columns, so hierarchical_level null."
-    },
-    {
-      "property_id": "prop-003-t4",
-      "property_type": "study_day",
-      "property_name": "Study day",
-      "hierarchical_level": null,
-      "property_comment": "Study day row; all cells show a dash (no fixed study day). property_type study_day by label."
     }
   ],
   "review_queue": [],
@@ -3222,31 +3222,36 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit number",
-            "value": "V1"
+            "value": "V1",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Weeks from randomization",
-            "value": "–5"
+            "value": "–5",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study day",
-            "value": "—"
+            "value": "—",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit interval tolerance (days)",
-            "value": "≤35 before V2"
+            "value": "≤35 before V2",
+            "source_property_id": "prop-004"
           },
           {
             "level": null,
             "property_type": "visit_attribute",
             "property_name": "Fasting visit",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -3268,31 +3273,36 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit number",
-            "value": "V2"
+            "value": "V2",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Weeks from randomization",
-            "value": "—"
+            "value": "—",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study day",
-            "value": "1"
+            "value": "1",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit interval tolerance (days)",
-            "value": "—"
+            "value": "—",
+            "source_property_id": "prop-004"
           },
           {
             "level": null,
             "property_type": "visit_attribute",
             "property_name": "Fasting visit",
-            "value": "X"
+            "value": "X",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -3314,31 +3324,36 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit number",
-            "value": "V3"
+            "value": "V3",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Weeks from randomization",
-            "value": "1"
+            "value": "1",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study day",
-            "value": "8"
+            "value": "8",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit interval tolerance (days)",
-            "value": "±3"
+            "value": "±3",
+            "source_property_id": "prop-004"
           },
           {
             "level": null,
             "property_type": "visit_attribute",
             "property_name": "Fasting visit",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -3360,31 +3375,36 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit number",
-            "value": "V4"
+            "value": "V4",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Weeks from randomization",
-            "value": "2"
+            "value": "2",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study day",
-            "value": "15"
+            "value": "15",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit interval tolerance (days)",
-            "value": "±3"
+            "value": "±3",
+            "source_property_id": "prop-004"
           },
           {
             "level": null,
             "property_type": "visit_attribute",
             "property_name": "Fasting visit",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -3406,31 +3426,36 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit number",
-            "value": "V5"
+            "value": "V5",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Weeks from randomization",
-            "value": "4"
+            "value": "4",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study day",
-            "value": "29"
+            "value": "29",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit interval tolerance (days)",
-            "value": "±3"
+            "value": "±3",
+            "source_property_id": "prop-004"
           },
           {
             "level": null,
             "property_type": "visit_attribute",
             "property_name": "Fasting visit",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -3452,31 +3477,36 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit number",
-            "value": "V6"
+            "value": "V6",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Weeks from randomization",
-            "value": "6"
+            "value": "6",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study day",
-            "value": "43"
+            "value": "43",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit interval tolerance (days)",
-            "value": "±3"
+            "value": "±3",
+            "source_property_id": "prop-004"
           },
           {
             "level": null,
             "property_type": "visit_attribute",
             "property_name": "Fasting visit",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -3498,31 +3528,36 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit number",
-            "value": "V7"
+            "value": "V7",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Weeks from randomization",
-            "value": "8"
+            "value": "8",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study day",
-            "value": "57"
+            "value": "57",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit interval tolerance (days)",
-            "value": "±3"
+            "value": "±3",
+            "source_property_id": "prop-004"
           },
           {
             "level": null,
             "property_type": "visit_attribute",
             "property_name": "Fasting visit",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -3544,31 +3579,36 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit number",
-            "value": "V8"
+            "value": "V8",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Weeks from randomization",
-            "value": "10"
+            "value": "10",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study day",
-            "value": "71"
+            "value": "71",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit interval tolerance (days)",
-            "value": "±3"
+            "value": "±3",
+            "source_property_id": "prop-004"
           },
           {
             "level": null,
             "property_type": "visit_attribute",
             "property_name": "Fasting visit",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -3590,31 +3630,36 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit number",
-            "value": "V9"
+            "value": "V9",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Weeks from randomization",
-            "value": "12"
+            "value": "12",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study day",
-            "value": "85"
+            "value": "85",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit interval tolerance (days)",
-            "value": "±3"
+            "value": "±3",
+            "source_property_id": "prop-004"
           },
           {
             "level": null,
             "property_type": "visit_attribute",
             "property_name": "Fasting visit",
-            "value": "X"
+            "value": "X",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -3638,31 +3683,36 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit number",
-            "value": "V10"
+            "value": "V10",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Weeks from randomization",
-            "value": "14"
+            "value": "14",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study day",
-            "value": "99"
+            "value": "99",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit interval tolerance (days)",
-            "value": "±3"
+            "value": "±3",
+            "source_property_id": "prop-004"
           },
           {
             "level": null,
             "property_type": "visit_attribute",
             "property_name": "Fasting visit",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -3684,31 +3734,36 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit number",
-            "value": "V11"
+            "value": "V11",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Weeks from randomization",
-            "value": "16"
+            "value": "16",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study day",
-            "value": "113"
+            "value": "113",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit interval tolerance (days)",
-            "value": "±3"
+            "value": "±3",
+            "source_property_id": "prop-004"
           },
           {
             "level": null,
             "property_type": "visit_attribute",
             "property_name": "Fasting visit",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -3730,31 +3785,36 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit number",
-            "value": "V12"
+            "value": "V12",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Weeks from randomization",
-            "value": "18"
+            "value": "18",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study day",
-            "value": "127"
+            "value": "127",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit interval tolerance (days)",
-            "value": "±3"
+            "value": "±3",
+            "source_property_id": "prop-004"
           },
           {
             "level": null,
             "property_type": "visit_attribute",
             "property_name": "Fasting visit",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -3776,31 +3836,36 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit number",
-            "value": "V13"
+            "value": "V13",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Weeks from randomization",
-            "value": "20"
+            "value": "20",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study day",
-            "value": "141"
+            "value": "141",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit interval tolerance (days)",
-            "value": "±3"
+            "value": "±3",
+            "source_property_id": "prop-004"
           },
           {
             "level": null,
             "property_type": "visit_attribute",
             "property_name": "Fasting visit",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -3822,31 +3887,36 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit number",
-            "value": "V14"
+            "value": "V14",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Weeks from randomization",
-            "value": "22"
+            "value": "22",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study day",
-            "value": "155"
+            "value": "155",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit interval tolerance (days)",
-            "value": "±3"
+            "value": "±3",
+            "source_property_id": "prop-004"
           },
           {
             "level": null,
             "property_type": "visit_attribute",
             "property_name": "Fasting visit",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -3868,31 +3938,36 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit number",
-            "value": "V15"
+            "value": "V15",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Weeks from randomization",
-            "value": "24"
+            "value": "24",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study day",
-            "value": "169"
+            "value": "169",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit interval tolerance (days)",
-            "value": "±3"
+            "value": "±3",
+            "source_property_id": "prop-004"
           },
           {
             "level": null,
             "property_type": "visit_attribute",
             "property_name": "Fasting visit",
-            "value": "X"
+            "value": "X",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -3914,31 +3989,36 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit number",
-            "value": "V16"
+            "value": "V16",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Weeks from randomization",
-            "value": "26"
+            "value": "26",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study day",
-            "value": "183"
+            "value": "183",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit interval tolerance (days)",
-            "value": "±3"
+            "value": "±3",
+            "source_property_id": "prop-004"
           },
           {
             "level": null,
             "property_type": "visit_attribute",
             "property_name": "Fasting visit",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -3960,31 +4040,36 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit number",
-            "value": "V17"
+            "value": "V17",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Weeks from randomization",
-            "value": "28"
+            "value": "28",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study day",
-            "value": "197"
+            "value": "197",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit interval tolerance (days)",
-            "value": "±3"
+            "value": "±3",
+            "source_property_id": "prop-004"
           },
           {
             "level": null,
             "property_type": "visit_attribute",
             "property_name": "Fasting visit",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -4006,31 +4091,36 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit number",
-            "value": "V18"
+            "value": "V18",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Weeks from randomization",
-            "value": "30"
+            "value": "30",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study day",
-            "value": "211"
+            "value": "211",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit interval tolerance (days)",
-            "value": "±3"
+            "value": "±3",
+            "source_property_id": "prop-004"
           },
           {
             "level": null,
             "property_type": "visit_attribute",
             "property_name": "Fasting visit",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -4052,31 +4142,36 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit number",
-            "value": "V19"
+            "value": "V19",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Weeks from randomization",
-            "value": "32"
+            "value": "32",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study day",
-            "value": "225"
+            "value": "225",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit interval tolerance (days)",
-            "value": "±3"
+            "value": "±3",
+            "source_property_id": "prop-004"
           },
           {
             "level": null,
             "property_type": "visit_attribute",
             "property_name": "Fasting visit",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -4098,31 +4193,36 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit number",
-            "value": "V20"
+            "value": "V20",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Weeks from randomization",
-            "value": "34"
+            "value": "34",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study day",
-            "value": "239"
+            "value": "239",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit interval tolerance (days)",
-            "value": "±3"
+            "value": "±3",
+            "source_property_id": "prop-004"
           },
           {
             "level": null,
             "property_type": "visit_attribute",
             "property_name": "Fasting visit",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -4144,31 +4244,36 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit number",
-            "value": "V21"
+            "value": "V21",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Weeks from randomization",
-            "value": "36"
+            "value": "36",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study day",
-            "value": "253"
+            "value": "253",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit interval tolerance (days)",
-            "value": "±3"
+            "value": "±3",
+            "source_property_id": "prop-004"
           },
           {
             "level": null,
             "property_type": "visit_attribute",
             "property_name": "Fasting visit",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -4190,31 +4295,36 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit number",
-            "value": "V22"
+            "value": "V22",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Weeks from randomization",
-            "value": "38"
+            "value": "38",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study day",
-            "value": "267"
+            "value": "267",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit interval tolerance (days)",
-            "value": "±3"
+            "value": "±3",
+            "source_property_id": "prop-004"
           },
           {
             "level": null,
             "property_type": "visit_attribute",
             "property_name": "Fasting visit",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -4236,31 +4346,36 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit number",
-            "value": "V23"
+            "value": "V23",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Weeks from randomization",
-            "value": "40"
+            "value": "40",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study day",
-            "value": "281"
+            "value": "281",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit interval tolerance (days)",
-            "value": "±3"
+            "value": "±3",
+            "source_property_id": "prop-004"
           },
           {
             "level": null,
             "property_type": "visit_attribute",
             "property_name": "Fasting visit",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -4282,31 +4397,36 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit number",
-            "value": "V24"
+            "value": "V24",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Weeks from randomization",
-            "value": "42"
+            "value": "42",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study day",
-            "value": "295"
+            "value": "295",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit interval tolerance (days)",
-            "value": "±3"
+            "value": "±3",
+            "source_property_id": "prop-004"
           },
           {
             "level": null,
             "property_type": "visit_attribute",
             "property_name": "Fasting visit",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -4328,31 +4448,36 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit number",
-            "value": "V25"
+            "value": "V25",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Weeks from randomization",
-            "value": "44"
+            "value": "44",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study day",
-            "value": "309"
+            "value": "309",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit interval tolerance (days)",
-            "value": "±3"
+            "value": "±3",
+            "source_property_id": "prop-004"
           },
           {
             "level": null,
             "property_type": "visit_attribute",
             "property_name": "Fasting visit",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -4374,31 +4499,36 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit number",
-            "value": "V26"
+            "value": "V26",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Weeks from randomization",
-            "value": "46"
+            "value": "46",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study day",
-            "value": "323"
+            "value": "323",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit interval tolerance (days)",
-            "value": "±3"
+            "value": "±3",
+            "source_property_id": "prop-004"
           },
           {
             "level": null,
             "property_type": "visit_attribute",
             "property_name": "Fasting visit",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -4420,31 +4550,36 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit number",
-            "value": "V27"
+            "value": "V27",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Weeks from randomization",
-            "value": "48"
+            "value": "48",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study day",
-            "value": "337"
+            "value": "337",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit interval tolerance (days)",
-            "value": "±3"
+            "value": "±3",
+            "source_property_id": "prop-004"
           },
           {
             "level": null,
             "property_type": "visit_attribute",
             "property_name": "Fasting visit",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -4466,31 +4601,36 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit number",
-            "value": "V28"
+            "value": "V28",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Weeks from randomization",
-            "value": "50"
+            "value": "50",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study day",
-            "value": "351"
+            "value": "351",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit interval tolerance (days)",
-            "value": "±3"
+            "value": "±3",
+            "source_property_id": "prop-004"
           },
           {
             "level": null,
             "property_type": "visit_attribute",
             "property_name": "Fasting visit",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -4512,31 +4652,36 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit number",
-            "value": "V29"
+            "value": "V29",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Weeks from randomization",
-            "value": "52"
+            "value": "52",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study day",
-            "value": "365"
+            "value": "365",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit interval tolerance (days)",
-            "value": "±3"
+            "value": "±3",
+            "source_property_id": "prop-004"
           },
           {
             "level": null,
             "property_type": "visit_attribute",
             "property_name": "Fasting visit",
-            "value": "X"
+            "value": "X",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -4558,31 +4703,36 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit number",
-            "value": "V10"
+            "value": "V10",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Weeks from randomization",
-            "value": "14"
+            "value": "14",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study day",
-            "value": "99"
+            "value": "99",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit interval tolerance (days)",
-            "value": "±3"
+            "value": "±3",
+            "source_property_id": "prop-004"
           },
           {
             "level": null,
             "property_type": "visit_attribute",
             "property_name": "Fasting visit",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -4604,31 +4754,36 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit number",
-            "value": "V11"
+            "value": "V11",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Weeks from randomization",
-            "value": "16"
+            "value": "16",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study day",
-            "value": "113"
+            "value": "113",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit interval tolerance (days)",
-            "value": "±3"
+            "value": "±3",
+            "source_property_id": "prop-004"
           },
           {
             "level": null,
             "property_type": "visit_attribute",
             "property_name": "Fasting visit",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -4650,31 +4805,36 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit number",
-            "value": "V12"
+            "value": "V12",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Weeks from randomization",
-            "value": "18"
+            "value": "18",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study day",
-            "value": "127"
+            "value": "127",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit interval tolerance (days)",
-            "value": "±3"
+            "value": "±3",
+            "source_property_id": "prop-004"
           },
           {
             "level": null,
             "property_type": "visit_attribute",
             "property_name": "Fasting visit",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -4696,31 +4856,36 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit number",
-            "value": "V13"
+            "value": "V13",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Weeks from randomization",
-            "value": "20"
+            "value": "20",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study day",
-            "value": "141"
+            "value": "141",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit interval tolerance (days)",
-            "value": "±3"
+            "value": "±3",
+            "source_property_id": "prop-004"
           },
           {
             "level": null,
             "property_type": "visit_attribute",
             "property_name": "Fasting visit",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -4742,31 +4907,36 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit number",
-            "value": "V14"
+            "value": "V14",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Weeks from randomization",
-            "value": "22"
+            "value": "22",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study day",
-            "value": "155"
+            "value": "155",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit interval tolerance (days)",
-            "value": "±3"
+            "value": "±3",
+            "source_property_id": "prop-004"
           },
           {
             "level": null,
             "property_type": "visit_attribute",
             "property_name": "Fasting visit",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -4788,31 +4958,36 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit number",
-            "value": "V15"
+            "value": "V15",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Weeks from randomization",
-            "value": "24"
+            "value": "24",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study day",
-            "value": "169"
+            "value": "169",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit interval tolerance (days)",
-            "value": "±3"
+            "value": "±3",
+            "source_property_id": "prop-004"
           },
           {
             "level": null,
             "property_type": "visit_attribute",
             "property_name": "Fasting visit",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -4834,31 +5009,36 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit number",
-            "value": "V16"
+            "value": "V16",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Weeks from randomization",
-            "value": "26"
+            "value": "26",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study day",
-            "value": "183"
+            "value": "183",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit interval tolerance (days)",
-            "value": "±3"
+            "value": "±3",
+            "source_property_id": "prop-004"
           },
           {
             "level": null,
             "property_type": "visit_attribute",
             "property_name": "Fasting visit",
-            "value": "X"
+            "value": "X",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -4880,31 +5060,36 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit number",
-            "value": "V17"
+            "value": "V17",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Weeks from randomization",
-            "value": "28"
+            "value": "28",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study day",
-            "value": "197"
+            "value": "197",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit interval tolerance (days)",
-            "value": "±3"
+            "value": "±3",
+            "source_property_id": "prop-004"
           },
           {
             "level": null,
             "property_type": "visit_attribute",
             "property_name": "Fasting visit",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -4926,31 +5111,36 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit number",
-            "value": "V18"
+            "value": "V18",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Weeks from randomization",
-            "value": "30"
+            "value": "30",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study day",
-            "value": "211"
+            "value": "211",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit interval tolerance (days)",
-            "value": "±3"
+            "value": "±3",
+            "source_property_id": "prop-004"
           },
           {
             "level": null,
             "property_type": "visit_attribute",
             "property_name": "Fasting visit",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -4972,31 +5162,36 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit number",
-            "value": "V19"
+            "value": "V19",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Weeks from randomization",
-            "value": "32"
+            "value": "32",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study day",
-            "value": "225"
+            "value": "225",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit interval tolerance (days)",
-            "value": "±3"
+            "value": "±3",
+            "source_property_id": "prop-004"
           },
           {
             "level": null,
             "property_type": "visit_attribute",
             "property_name": "Fasting visit",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -5018,31 +5213,36 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit number",
-            "value": "V20"
+            "value": "V20",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Weeks from randomization",
-            "value": "34"
+            "value": "34",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study day",
-            "value": "239"
+            "value": "239",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit interval tolerance (days)",
-            "value": "±3"
+            "value": "±3",
+            "source_property_id": "prop-004"
           },
           {
             "level": null,
             "property_type": "visit_attribute",
             "property_name": "Fasting visit",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -5064,31 +5264,36 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit number",
-            "value": "V21"
+            "value": "V21",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Weeks from randomization",
-            "value": "36"
+            "value": "36",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study day",
-            "value": "253"
+            "value": "253",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit interval tolerance (days)",
-            "value": "±3"
+            "value": "±3",
+            "source_property_id": "prop-004"
           },
           {
             "level": null,
             "property_type": "visit_attribute",
             "property_name": "Fasting visit",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -5110,31 +5315,36 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit number",
-            "value": "V22"
+            "value": "V22",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Weeks from randomization",
-            "value": "38"
+            "value": "38",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study day",
-            "value": "267"
+            "value": "267",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit interval tolerance (days)",
-            "value": "±3"
+            "value": "±3",
+            "source_property_id": "prop-004"
           },
           {
             "level": null,
             "property_type": "visit_attribute",
             "property_name": "Fasting visit",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -5156,31 +5366,36 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit number",
-            "value": "V23"
+            "value": "V23",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Weeks from randomization",
-            "value": "40"
+            "value": "40",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study day",
-            "value": "281"
+            "value": "281",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit interval tolerance (days)",
-            "value": "±3"
+            "value": "±3",
+            "source_property_id": "prop-004"
           },
           {
             "level": null,
             "property_type": "visit_attribute",
             "property_name": "Fasting visit",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -5202,31 +5417,36 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit number",
-            "value": "V24"
+            "value": "V24",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Weeks from randomization",
-            "value": "42"
+            "value": "42",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study day",
-            "value": "295"
+            "value": "295",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit interval tolerance (days)",
-            "value": "±3"
+            "value": "±3",
+            "source_property_id": "prop-004"
           },
           {
             "level": null,
             "property_type": "visit_attribute",
             "property_name": "Fasting visit",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -5248,31 +5468,36 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit number",
-            "value": "V25"
+            "value": "V25",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Weeks from randomization",
-            "value": "44"
+            "value": "44",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study day",
-            "value": "309"
+            "value": "309",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit interval tolerance (days)",
-            "value": "±3"
+            "value": "±3",
+            "source_property_id": "prop-004"
           },
           {
             "level": null,
             "property_type": "visit_attribute",
             "property_name": "Fasting visit",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -5294,31 +5519,36 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit number",
-            "value": "V26"
+            "value": "V26",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Weeks from randomization",
-            "value": "46"
+            "value": "46",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study day",
-            "value": "323"
+            "value": "323",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit interval tolerance (days)",
-            "value": "±3"
+            "value": "±3",
+            "source_property_id": "prop-004"
           },
           {
             "level": null,
             "property_type": "visit_attribute",
             "property_name": "Fasting visit",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -5340,31 +5570,36 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit number",
-            "value": "V27"
+            "value": "V27",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Weeks from randomization",
-            "value": "48"
+            "value": "48",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study day",
-            "value": "337"
+            "value": "337",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit interval tolerance (days)",
-            "value": "±3"
+            "value": "±3",
+            "source_property_id": "prop-004"
           },
           {
             "level": null,
             "property_type": "visit_attribute",
             "property_name": "Fasting visit",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -5386,31 +5621,36 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit number",
-            "value": "V28"
+            "value": "V28",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Weeks from randomization",
-            "value": "50"
+            "value": "50",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study day",
-            "value": "351"
+            "value": "351",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit interval tolerance (days)",
-            "value": "±3"
+            "value": "±3",
+            "source_property_id": "prop-004"
           },
           {
             "level": null,
             "property_type": "visit_attribute",
             "property_name": "Fasting visit",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -5432,31 +5672,36 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit number",
-            "value": "V29"
+            "value": "V29",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Weeks from randomization",
-            "value": "52"
+            "value": "52",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study day",
-            "value": "365"
+            "value": "365",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit interval tolerance (days)",
-            "value": "±3"
+            "value": "±3",
+            "source_property_id": "prop-004"
           },
           {
             "level": null,
             "property_type": "visit_attribute",
             "property_name": "Fasting visit",
-            "value": "X"
+            "value": "X",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -5478,31 +5723,36 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit number",
-            "value": "ETV"
+            "value": "ETV",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Weeks from randomization",
-            "value": "—"
+            "value": "—",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "study_day",
             "property_name": "Study day",
-            "value": "—"
+            "value": "—",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit interval tolerance (days)",
-            "value": "—"
+            "value": "—",
+            "source_property_id": "prop-004"
           },
           {
             "level": null,
             "property_type": "visit_attribute",
             "property_name": "Fasting visit",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -5524,31 +5774,36 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit number",
-            "value": "V997"
+            "value": "V997",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Weeks from randomization",
-            "value": "—"
+            "value": "—",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "study_day",
             "property_name": "Study day",
-            "value": "—"
+            "value": "—",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit interval tolerance (days)",
-            "value": "—"
+            "value": "—",
+            "source_property_id": "prop-004"
           },
           {
             "level": null,
             "property_type": "visit_attribute",
             "property_name": "Fasting visit",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -5570,31 +5825,36 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit number",
-            "value": "V801"
+            "value": "V801",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Weeks from randomization",
-            "value": "58 or ETV + 8 weeks after last dose"
+            "value": "58 or ETV + 8 weeks after last dose",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "study_day",
             "property_name": "Study day",
-            "value": "—"
+            "value": "—",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit interval tolerance (days)",
-            "value": "±7"
+            "value": "±7",
+            "source_property_id": "prop-004"
           },
           {
             "level": null,
             "property_type": "visit_attribute",
             "property_name": "Fasting visit",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -5616,31 +5876,36 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit number",
-            "value": "V802"
+            "value": "V802",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Weeks from randomization",
-            "value": "66 or ETV + 16 weeks after last dose"
+            "value": "66 or ETV + 16 weeks after last dose",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "study_day",
             "property_name": "Study day",
-            "value": "—"
+            "value": "—",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit interval tolerance (days)",
-            "value": "±7"
+            "value": "±7",
+            "source_property_id": "prop-004"
           },
           {
             "level": null,
             "property_type": "visit_attribute",
             "property_name": "Fasting visit",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [

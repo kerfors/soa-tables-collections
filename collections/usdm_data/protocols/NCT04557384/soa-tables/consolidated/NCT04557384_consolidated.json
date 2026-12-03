@@ -1,9 +1,9 @@
 {
   "schema_name": "soa-tables-consolidated",
-  "schema_version": "1.8",
+  "schema_version": "1.9",
   "protocol_id": "NCT04557384",
   "consolidation_metadata": {
-    "consolidated_at": "2026-11-24T10:10:19.525158+00:00",
+    "consolidated_at": "2026-12-03T18:47:42.491397+00:00",
     "consolidator": "soa_tables.consolidate v1.2",
     "source_tables": [
       {
@@ -36,16 +36,16 @@
             "property_comment": "Cycle identifiers: 'Cycle 1' (cols 4-6), 'Cycle 2' (cols 7-10), 'Cycle 2-n (If combo therapy is held and ramucirumab is given)' (col 11), 'Cycle 3-n' (cols 12-15), 'Short-term follow-up' with footnote a (col 16); screening cols 2-3 carry the qualifier '(Day Relative to C1D1)' (merged vertically over rows 4-5). Treatment cycles -> cycle. Label cell empty; name synthesised."
           },
           {
-            "hierarchical_level": 4,
-            "property_name": "Day",
-            "property_type": "study_day",
-            "property_comment": "Day labels per column: screening days '≤28', '≤7' (relative to C1D1), cycle days D1/D8/D15 (Cycle 1), D1/D8/D15/D22 (Cycle 2), 'DX' (additional ramucirumab dose when combination held), D1/D8/D15/D22 (Cycle 3-n), and visit code 'V801' for short-term follow-up. Predominantly days within cycle -> study_day (V801 is a visit code, noted). Carries the Instructions-column note 'D22 for 28-day cycles only.' (synthesised marker i1). Label cell empty; name synthesised."
-          },
-          {
             "hierarchical_level": null,
             "property_name": "Visit window",
             "property_type": "window",
             "property_comment": "Allowed visit windows '(±3 days)' per cycle block (cols 4-6, 7-10, 11, 12-15) and for col 16. Cols 2-3 are the vertical continuation of the row-4 '(Day Relative to C1D1)' cell. Windows -> window; presentational qualifier that does not distinguish columns, hence hierarchical_level null. Label cell empty; name synthesised."
+          },
+          {
+            "hierarchical_level": 4,
+            "property_name": "Day",
+            "property_type": "study_day",
+            "property_comment": "Day labels per column: screening days '≤28', '≤7' (relative to C1D1), cycle days D1/D8/D15 (Cycle 1), D1/D8/D15/D22 (Cycle 2), 'DX' (additional ramucirumab dose when combination held), D1/D8/D15/D22 (Cycle 3-n), and visit code 'V801' for short-term follow-up. Predominantly days within cycle -> study_day (V801 is a visit code, noted). Carries the Instructions-column note 'D22 for 28-day cycles only.' (synthesised marker i1). Label cell empty; name synthesised."
           }
         ]
       },
@@ -146,18 +146,18 @@
       "property_comment": "Cycle identifiers: 'Cycle 1' (cols 4-6), 'Cycle 2' (cols 7-10), 'Cycle 2-n (If combo therapy is held and ramucirumab is given)' (col 11), 'Cycle 3-n' (cols 12-15), 'Short-term follow-up' with footnote a (col 16); screening cols 2-3 carry the qualifier '(Day Relative to C1D1)' (merged vertically over rows 4-5). Treatment cycles -> cycle. Label cell empty; name synthesised."
     },
     {
-      "property_id": "prop-005",
-      "property_type": "study_day",
-      "property_name": "Day",
-      "hierarchical_level": 4,
-      "property_comment": "Day labels per column: screening days '≤28', '≤7' (relative to C1D1), cycle days D1/D8/D15 (Cycle 1), D1/D8/D15/D22 (Cycle 2), 'DX' (additional ramucirumab dose when combination held), D1/D8/D15/D22 (Cycle 3-n), and visit code 'V801' for short-term follow-up. Predominantly days within cycle -> study_day (V801 is a visit code, noted). Carries the Instructions-column note 'D22 for 28-day cycles only.' (synthesised marker i1). Label cell empty; name synthesised."
-    },
-    {
       "property_id": "prop-004",
       "property_type": "window",
       "property_name": "Visit window",
       "hierarchical_level": null,
       "property_comment": "Allowed visit windows '(±3 days)' per cycle block (cols 4-6, 7-10, 11, 12-15) and for col 16. Cols 2-3 are the vertical continuation of the row-4 '(Day Relative to C1D1)' cell. Windows -> window; presentational qualifier that does not distinguish columns, hence hierarchical_level null. Label cell empty; name synthesised."
+    },
+    {
+      "property_id": "prop-005",
+      "property_type": "study_day",
+      "property_name": "Day",
+      "hierarchical_level": 4,
+      "property_comment": "Day labels per column: screening days '≤28', '≤7' (relative to C1D1), cycle days D1/D8/D15 (Cycle 1), D1/D8/D15/D22 (Cycle 2), 'DX' (additional ramucirumab dose when combination held), D1/D8/D15/D22 (Cycle 3-n), and visit code 'V801' for short-term follow-up. Predominantly days within cycle -> study_day (V801 is a visit code, noted). Carries the Instructions-column note 'D22 for 28-day cycles only.' (synthesised marker i1). Label cell empty; name synthesised."
     }
   ],
   "review_queue": [],
@@ -1430,31 +1430,36 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "Screening"
+            "value": "Screening",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "other",
             "property_name": "Cycle length",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "cycle",
             "property_name": "Cycle",
-            "value": "(Day Relative to C1D1)"
-          },
-          {
-            "level": 4,
-            "property_type": "study_day",
-            "property_name": "Day",
-            "value": "≤28"
+            "value": "(Day Relative to C1D1)",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit window",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-004"
+          },
+          {
+            "level": 4,
+            "property_type": "study_day",
+            "property_name": "Day",
+            "value": "≤28",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -1476,31 +1481,36 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "Screening"
+            "value": "Screening",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "other",
             "property_name": "Cycle length",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "cycle",
             "property_name": "Cycle",
-            "value": "(Day Relative to C1D1)"
-          },
-          {
-            "level": 4,
-            "property_type": "study_day",
-            "property_name": "Day",
-            "value": "≤7"
+            "value": "(Day Relative to C1D1)",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit window",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-004"
+          },
+          {
+            "level": 4,
+            "property_type": "study_day",
+            "property_name": "Day",
+            "value": "≤7",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -1522,31 +1532,36 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "On-Treatment"
+            "value": "On-Treatment",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "other",
             "property_name": "Cycle length",
-            "value": "Cycle = 21 days"
+            "value": "Cycle = 21 days",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "cycle",
             "property_name": "Cycle",
-            "value": "Cycle 1"
-          },
-          {
-            "level": 4,
-            "property_type": "study_day",
-            "property_name": "Day",
-            "value": "D1"
+            "value": "Cycle 1",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit window",
-            "value": "(±3 days)"
+            "value": "(±3 days)",
+            "source_property_id": "prop-004"
+          },
+          {
+            "level": 4,
+            "property_type": "study_day",
+            "property_name": "Day",
+            "value": "D1",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -1568,31 +1583,36 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "On-Treatment"
+            "value": "On-Treatment",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "other",
             "property_name": "Cycle length",
-            "value": "Cycle = 21 days"
+            "value": "Cycle = 21 days",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "cycle",
             "property_name": "Cycle",
-            "value": "Cycle 1"
-          },
-          {
-            "level": 4,
-            "property_type": "study_day",
-            "property_name": "Day",
-            "value": "D8"
+            "value": "Cycle 1",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit window",
-            "value": "(±3 days)"
+            "value": "(±3 days)",
+            "source_property_id": "prop-004"
+          },
+          {
+            "level": 4,
+            "property_type": "study_day",
+            "property_name": "Day",
+            "value": "D8",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -1614,31 +1634,36 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "On-Treatment"
+            "value": "On-Treatment",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "other",
             "property_name": "Cycle length",
-            "value": "Cycle = 21 days"
+            "value": "Cycle = 21 days",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "cycle",
             "property_name": "Cycle",
-            "value": "Cycle 1"
-          },
-          {
-            "level": 4,
-            "property_type": "study_day",
-            "property_name": "Day",
-            "value": "D15"
+            "value": "Cycle 1",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit window",
-            "value": "(±3 days)"
+            "value": "(±3 days)",
+            "source_property_id": "prop-004"
+          },
+          {
+            "level": 4,
+            "property_type": "study_day",
+            "property_name": "Day",
+            "value": "D15",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -1660,31 +1685,36 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "On-Treatment"
+            "value": "On-Treatment",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "other",
             "property_name": "Cycle length",
-            "value": "Cycle = 21 days (or 28 days for Cohorts B & C per combination regimen)"
+            "value": "Cycle = 21 days (or 28 days for Cohorts B & C per combination regimen)",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "cycle",
             "property_name": "Cycle",
-            "value": "Cycle 2"
-          },
-          {
-            "level": 4,
-            "property_type": "study_day",
-            "property_name": "Day",
-            "value": "D1"
+            "value": "Cycle 2",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit window",
-            "value": "(±3 days)"
+            "value": "(±3 days)",
+            "source_property_id": "prop-004"
+          },
+          {
+            "level": 4,
+            "property_type": "study_day",
+            "property_name": "Day",
+            "value": "D1",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -1706,31 +1736,36 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "On-Treatment"
+            "value": "On-Treatment",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "other",
             "property_name": "Cycle length",
-            "value": "Cycle = 21 days (or 28 days for Cohorts B & C per combination regimen)"
+            "value": "Cycle = 21 days (or 28 days for Cohorts B & C per combination regimen)",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "cycle",
             "property_name": "Cycle",
-            "value": "Cycle 2"
-          },
-          {
-            "level": 4,
-            "property_type": "study_day",
-            "property_name": "Day",
-            "value": "D8"
+            "value": "Cycle 2",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit window",
-            "value": "(±3 days)"
+            "value": "(±3 days)",
+            "source_property_id": "prop-004"
+          },
+          {
+            "level": 4,
+            "property_type": "study_day",
+            "property_name": "Day",
+            "value": "D8",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -1752,31 +1787,36 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "On-Treatment"
+            "value": "On-Treatment",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "other",
             "property_name": "Cycle length",
-            "value": "Cycle = 21 days (or 28 days for Cohorts B & C per combination regimen)"
+            "value": "Cycle = 21 days (or 28 days for Cohorts B & C per combination regimen)",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "cycle",
             "property_name": "Cycle",
-            "value": "Cycle 2"
-          },
-          {
-            "level": 4,
-            "property_type": "study_day",
-            "property_name": "Day",
-            "value": "D15"
+            "value": "Cycle 2",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit window",
-            "value": "(±3 days)"
+            "value": "(±3 days)",
+            "source_property_id": "prop-004"
+          },
+          {
+            "level": 4,
+            "property_type": "study_day",
+            "property_name": "Day",
+            "value": "D15",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -1798,31 +1838,36 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "On-Treatment"
+            "value": "On-Treatment",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "other",
             "property_name": "Cycle length",
-            "value": "Cycle = 21 days (or 28 days for Cohorts B & C per combination regimen)"
+            "value": "Cycle = 21 days (or 28 days for Cohorts B & C per combination regimen)",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "cycle",
             "property_name": "Cycle",
-            "value": "Cycle 2"
-          },
-          {
-            "level": 4,
-            "property_type": "study_day",
-            "property_name": "Day",
-            "value": "D22"
+            "value": "Cycle 2",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit window",
-            "value": "(±3 days)"
+            "value": "(±3 days)",
+            "source_property_id": "prop-004"
+          },
+          {
+            "level": 4,
+            "property_type": "study_day",
+            "property_name": "Day",
+            "value": "D22",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -1844,31 +1889,36 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "On-Treatment"
+            "value": "On-Treatment",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "other",
             "property_name": "Cycle length",
-            "value": "Cycle = 21 days (or 28 days for Cohorts B & C per combination regimen)"
+            "value": "Cycle = 21 days (or 28 days for Cohorts B & C per combination regimen)",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "cycle",
             "property_name": "Cycle",
-            "value": "Cycle 2-n (If combo therapy is held and ramucirumab is given)"
-          },
-          {
-            "level": 4,
-            "property_type": "study_day",
-            "property_name": "Day",
-            "value": "DX"
+            "value": "Cycle 2-n (If combo therapy is held and ramucirumab is given)",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit window",
-            "value": "(±3 days)"
+            "value": "(±3 days)",
+            "source_property_id": "prop-004"
+          },
+          {
+            "level": 4,
+            "property_type": "study_day",
+            "property_name": "Day",
+            "value": "DX",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -1890,31 +1940,36 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "On-Treatment"
+            "value": "On-Treatment",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "other",
             "property_name": "Cycle length",
-            "value": "Cycle = 21 days (or 28 days for Cohorts B & C per combination regimen)"
+            "value": "Cycle = 21 days (or 28 days for Cohorts B & C per combination regimen)",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "cycle",
             "property_name": "Cycle",
-            "value": "Cycle 3-n"
-          },
-          {
-            "level": 4,
-            "property_type": "study_day",
-            "property_name": "Day",
-            "value": "D1"
+            "value": "Cycle 3-n",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit window",
-            "value": "(±3 days)"
+            "value": "(±3 days)",
+            "source_property_id": "prop-004"
+          },
+          {
+            "level": 4,
+            "property_type": "study_day",
+            "property_name": "Day",
+            "value": "D1",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -1936,31 +1991,36 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "On-Treatment"
+            "value": "On-Treatment",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "other",
             "property_name": "Cycle length",
-            "value": "Cycle = 21 days (or 28 days for Cohorts B & C per combination regimen)"
+            "value": "Cycle = 21 days (or 28 days for Cohorts B & C per combination regimen)",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "cycle",
             "property_name": "Cycle",
-            "value": "Cycle 3-n"
-          },
-          {
-            "level": 4,
-            "property_type": "study_day",
-            "property_name": "Day",
-            "value": "D8"
+            "value": "Cycle 3-n",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit window",
-            "value": "(±3 days)"
+            "value": "(±3 days)",
+            "source_property_id": "prop-004"
+          },
+          {
+            "level": 4,
+            "property_type": "study_day",
+            "property_name": "Day",
+            "value": "D8",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -1982,31 +2042,36 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "On-Treatment"
+            "value": "On-Treatment",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "other",
             "property_name": "Cycle length",
-            "value": "Cycle = 21 days (or 28 days for Cohorts B & C per combination regimen)"
+            "value": "Cycle = 21 days (or 28 days for Cohorts B & C per combination regimen)",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "cycle",
             "property_name": "Cycle",
-            "value": "Cycle 3-n"
-          },
-          {
-            "level": 4,
-            "property_type": "study_day",
-            "property_name": "Day",
-            "value": "D15"
+            "value": "Cycle 3-n",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit window",
-            "value": "(±3 days)"
+            "value": "(±3 days)",
+            "source_property_id": "prop-004"
+          },
+          {
+            "level": 4,
+            "property_type": "study_day",
+            "property_name": "Day",
+            "value": "D15",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -2028,31 +2093,36 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "On-Treatment"
+            "value": "On-Treatment",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "other",
             "property_name": "Cycle length",
-            "value": "Cycle = 21 days (or 28 days for Cohorts B & C per combination regimen)"
+            "value": "Cycle = 21 days (or 28 days for Cohorts B & C per combination regimen)",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "cycle",
             "property_name": "Cycle",
-            "value": "Cycle 3-n"
-          },
-          {
-            "level": 4,
-            "property_type": "study_day",
-            "property_name": "Day",
-            "value": "D22"
+            "value": "Cycle 3-n",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit window",
-            "value": "(±3 days)"
+            "value": "(±3 days)",
+            "source_property_id": "prop-004"
+          },
+          {
+            "level": 4,
+            "property_type": "study_day",
+            "property_name": "Day",
+            "value": "D22",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -2074,31 +2144,36 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "Post-Treatment"
+            "value": "Post-Treatment",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "other",
             "property_name": "Cycle length",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "cycle",
             "property_name": "Cycle",
-            "value": "Short-term follow-up"
-          },
-          {
-            "level": 4,
-            "property_type": "study_day",
-            "property_name": "Day",
-            "value": "V801"
+            "value": "Short-term follow-up",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit window",
-            "value": "(±3 days)"
+            "value": "(±3 days)",
+            "source_property_id": "prop-004"
+          },
+          {
+            "level": 4,
+            "property_type": "study_day",
+            "property_name": "Day",
+            "value": "V801",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -2122,13 +2197,15 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "Study Treatment"
+            "value": "Study Treatment",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "visit",
             "property_name": "Visit",
-            "value": "501-5XX"
+            "value": "501-5XX",
+            "source_property_id": "prop-002"
           }
         ],
         "source_columns": [
@@ -2150,13 +2227,15 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "Follow-Up"
+            "value": "Follow-Up",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "visit",
             "property_name": "Visit",
-            "value": "901"
+            "value": "901",
+            "source_property_id": "prop-002"
           }
         ],
         "source_columns": [
@@ -2180,7 +2259,8 @@
             "level": 1,
             "property_type": "other",
             "property_name": "Column heading",
-            "value": "Study Cycle"
+            "value": "Study Cycle",
+            "source_property_id": "prop-001"
           }
         ],
         "source_columns": [
@@ -2202,7 +2282,8 @@
             "level": 1,
             "property_type": "other",
             "property_name": "Column heading",
-            "value": "Day within Cycle"
+            "value": "Day within Cycle",
+            "source_property_id": "prop-001"
           }
         ],
         "source_columns": [
@@ -2224,7 +2305,8 @@
             "level": 1,
             "property_type": "other",
             "property_name": "Column heading",
-            "value": "Collection Time Point Relative to Ramucirumab Weekly Dose"
+            "value": "Collection Time Point Relative to Ramucirumab Weekly Dose",
+            "source_property_id": "prop-001"
           }
         ],
         "source_columns": [
@@ -2246,7 +2328,8 @@
             "level": 1,
             "property_type": "other",
             "property_name": "Column heading",
-            "value": "Ramucirumab PK Collection"
+            "value": "Ramucirumab PK Collection",
+            "source_property_id": "prop-001"
           }
         ],
         "source_columns": [
@@ -2268,7 +2351,8 @@
             "level": 1,
             "property_type": "other",
             "property_name": "Column heading",
-            "value": "Immunogenicity Collection"
+            "value": "Immunogenicity Collection",
+            "source_property_id": "prop-001"
           }
         ],
         "source_columns": [

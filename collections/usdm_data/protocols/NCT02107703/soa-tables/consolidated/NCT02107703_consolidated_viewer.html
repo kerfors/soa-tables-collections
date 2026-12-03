@@ -72,10 +72,10 @@
     <script>
     const jsonData = {
   "schema_name": "soa-tables-consolidated",
-  "schema_version": "1.8",
+  "schema_version": "1.9",
   "protocol_id": "NCT02107703",
   "consolidation_metadata": {
-    "consolidated_at": "2026-11-24T10:10:08.708900+00:00",
+    "consolidated_at": "2026-12-03T18:47:31.454894+00:00",
     "consolidator": "soa_tables.consolidate v1.2",
     "source_tables": [
       {
@@ -108,16 +108,16 @@
             "property_comment": "Visit numbers (0, 1, 2 – 3, 4 and Beyond (if Applicable), 801, 802 - 8XX); named visits, so visit."
           },
           {
-            "hierarchical_level": 4,
-            "property_name": "Relative day within a cycle",
-            "property_type": "study_day",
-            "property_comment": "Day within the cycle (≤28, ≤14 at baseline; 1 and 15±3 in Cycle 1; 1 in Cycles 2-3 and 4+; blank/shaded for follow-up). Day values, so study_day; the ±3 is an in-cell window. This row splits Baseline and Cycle 1 into two columns each."
-          },
-          {
             "hierarchical_level": null,
             "property_name": "Approximate Duration (days)",
             "property_type": "other",
             "property_comment": "Approximate duration of each cycle/period in days (28, 28, 28, 28, 30, Variable). A duration qualifier rather than a timing coordinate, so other; hierarchical_level null because it does not distinguish any column from another."
+          },
+          {
+            "hierarchical_level": 4,
+            "property_name": "Relative day within a cycle",
+            "property_type": "study_day",
+            "property_comment": "Day within the cycle (≤28, ≤14 at baseline; 1 and 15±3 in Cycle 1; 1 in Cycles 2-3 and 4+; blank/shaded for follow-up). Day values, so study_day; the ±3 is an in-cell window. This row splits Baseline and Cycle 1 into two columns each."
           }
         ]
       },
@@ -151,16 +151,16 @@
             "property_comment": "Visit numbers 501-5XX and 901; named visits, so visit."
           },
           {
-            "hierarchical_level": 4,
-            "property_name": "Relative day within a cycle",
-            "property_type": "study_day",
-            "property_comment": "Day within the cycle (1, 15; follow-up cell shaded/blank). Day values, so study_day; splits the treatment column into two."
-          },
-          {
             "hierarchical_level": null,
             "property_name": "Duration (days)",
             "property_type": "other",
             "property_comment": "Duration of each cycle/period in days (28, 30). A duration qualifier, so other; level null because it does not distinguish columns."
+          },
+          {
+            "hierarchical_level": 4,
+            "property_name": "Relative day within a cycle",
+            "property_type": "study_day",
+            "property_comment": "Day within the cycle (1, 15; follow-up cell shaded/blank). Day values, so study_day; splits the treatment column into two."
           }
         ]
       }
@@ -217,13 +217,6 @@
       "property_comment": "Visit numbers (0, 1, 2 – 3, 4 and Beyond (if Applicable), 801, 802 - 8XX); named visits, so visit."
     },
     {
-      "property_id": "prop-005",
-      "property_type": "study_day",
-      "property_name": "Relative day within a cycle",
-      "hierarchical_level": 4,
-      "property_comment": "Day within the cycle (≤28, ≤14 at baseline; 1 and 15±3 in Cycle 1; 1 in Cycles 2-3 and 4+; blank/shaded for follow-up). Day values, so study_day; the ±3 is an in-cell window. This row splits Baseline and Cycle 1 into two columns each."
-    },
-    {
       "property_id": "prop-004",
       "property_type": "other",
       "property_name": "Approximate Duration (days)",
@@ -236,6 +229,13 @@
       "property_name": "Duration (days)",
       "hierarchical_level": null,
       "property_comment": "Duration of each cycle/period in days (28, 30). A duration qualifier, so other; level null because it does not distinguish columns."
+    },
+    {
+      "property_id": "prop-005",
+      "property_type": "study_day",
+      "property_name": "Relative day within a cycle",
+      "hierarchical_level": 4,
+      "property_comment": "Day within the cycle (≤28, ≤14 at baseline; 1 and 15±3 in Cycle 1; 1 in Cycles 2-3 and 4+; blank/shaded for follow-up). Day values, so study_day; the ±3 is an in-cell window. This row splits Baseline and Cycle 1 into two columns each."
     }
   ],
   "review_queue": [],
@@ -1278,31 +1278,36 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study period",
-            "value": "Baseline"
+            "value": "Baseline",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "cycle",
             "property_name": "Cycle",
-            "value": "BL"
+            "value": "BL",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "visit",
             "property_name": "Visit",
-            "value": "0"
-          },
-          {
-            "level": 4,
-            "property_type": "study_day",
-            "property_name": "Relative day within a cycle",
-            "value": "≤28"
+            "value": "0",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "other",
             "property_name": "Approximate Duration (days)",
-            "value": "28"
+            "value": "28",
+            "source_property_id": "prop-004"
+          },
+          {
+            "level": 4,
+            "property_type": "study_day",
+            "property_name": "Relative day within a cycle",
+            "value": "≤28",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -1324,31 +1329,36 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study period",
-            "value": "Baseline"
+            "value": "Baseline",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "cycle",
             "property_name": "Cycle",
-            "value": "BL"
+            "value": "BL",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "visit",
             "property_name": "Visit",
-            "value": "0"
-          },
-          {
-            "level": 4,
-            "property_type": "study_day",
-            "property_name": "Relative day within a cycle",
-            "value": "≤14"
+            "value": "0",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "other",
             "property_name": "Approximate Duration (days)",
-            "value": "28"
+            "value": "28",
+            "source_property_id": "prop-004"
+          },
+          {
+            "level": 4,
+            "property_type": "study_day",
+            "property_name": "Relative day within a cycle",
+            "value": "≤14",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -1370,31 +1380,36 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study period",
-            "value": "Patients on Study Treatment"
+            "value": "Patients on Study Treatment",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "cycle",
             "property_name": "Cycle",
-            "value": "1"
+            "value": "1",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "visit",
             "property_name": "Visit",
-            "value": "1"
-          },
-          {
-            "level": 4,
-            "property_type": "study_day",
-            "property_name": "Relative day within a cycle",
-            "value": "1"
+            "value": "1",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "other",
             "property_name": "Approximate Duration (days)",
-            "value": "28"
+            "value": "28",
+            "source_property_id": "prop-004"
+          },
+          {
+            "level": 4,
+            "property_type": "study_day",
+            "property_name": "Relative day within a cycle",
+            "value": "1",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -1416,31 +1431,36 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study period",
-            "value": "Patients on Study Treatment"
+            "value": "Patients on Study Treatment",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "cycle",
             "property_name": "Cycle",
-            "value": "1"
+            "value": "1",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "visit",
             "property_name": "Visit",
-            "value": "1"
-          },
-          {
-            "level": 4,
-            "property_type": "study_day",
-            "property_name": "Relative day within a cycle",
-            "value": "15±3"
+            "value": "1",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "other",
             "property_name": "Approximate Duration (days)",
-            "value": "28"
+            "value": "28",
+            "source_property_id": "prop-004"
+          },
+          {
+            "level": 4,
+            "property_type": "study_day",
+            "property_name": "Relative day within a cycle",
+            "value": "15±3",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -1462,31 +1482,36 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study period",
-            "value": "Patients on Study Treatment"
+            "value": "Patients on Study Treatment",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "cycle",
             "property_name": "Cycle",
-            "value": "2 – 3"
+            "value": "2 – 3",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "visit",
             "property_name": "Visit",
-            "value": "2 – 3"
-          },
-          {
-            "level": 4,
-            "property_type": "study_day",
-            "property_name": "Relative day within a cycle",
-            "value": "1"
+            "value": "2 – 3",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "other",
             "property_name": "Approximate Duration (days)",
-            "value": "28"
+            "value": "28",
+            "source_property_id": "prop-004"
+          },
+          {
+            "level": 4,
+            "property_type": "study_day",
+            "property_name": "Relative day within a cycle",
+            "value": "1",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -1508,31 +1533,36 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study period",
-            "value": "Patients on Study Treatment"
+            "value": "Patients on Study Treatment",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "cycle",
             "property_name": "Cycle",
-            "value": "4 and Beyond (if Applicable)"
+            "value": "4 and Beyond (if Applicable)",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "visit",
             "property_name": "Visit",
-            "value": "4 and Beyond (if Applicable)"
-          },
-          {
-            "level": 4,
-            "property_type": "study_day",
-            "property_name": "Relative day within a cycle",
-            "value": "1"
+            "value": "4 and Beyond (if Applicable)",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "other",
             "property_name": "Approximate Duration (days)",
-            "value": "28"
+            "value": "28",
+            "source_property_id": "prop-004"
+          },
+          {
+            "level": 4,
+            "property_type": "study_day",
+            "property_name": "Relative day within a cycle",
+            "value": "1",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -1554,31 +1584,36 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study period",
-            "value": "Postdiscontinuation Follow-Up"
+            "value": "Postdiscontinuation Follow-Up",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "cycle",
             "property_name": "Cycle",
-            "value": "Short-Term Follow-Up"
+            "value": "Short-Term Follow-Up",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "visit",
             "property_name": "Visit",
-            "value": "801"
-          },
-          {
-            "level": 4,
-            "property_type": "study_day",
-            "property_name": "Relative day within a cycle",
-            "value": ""
+            "value": "801",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "other",
             "property_name": "Approximate Duration (days)",
-            "value": "30"
+            "value": "30",
+            "source_property_id": "prop-004"
+          },
+          {
+            "level": 4,
+            "property_type": "study_day",
+            "property_name": "Relative day within a cycle",
+            "value": "",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -1600,31 +1635,36 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study period",
-            "value": "Postdiscontinuation Follow-Up"
+            "value": "Postdiscontinuation Follow-Up",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "cycle",
             "property_name": "Cycle",
-            "value": "Long-Term Follow-Up"
+            "value": "Long-Term Follow-Up",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "visit",
             "property_name": "Visit",
-            "value": "802 - 8XX"
-          },
-          {
-            "level": 4,
-            "property_type": "study_day",
-            "property_name": "Relative day within a cycle",
-            "value": ""
+            "value": "802 - 8XX",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "other",
             "property_name": "Approximate Duration (days)",
-            "value": "Variable"
+            "value": "Variable",
+            "source_property_id": "prop-004"
+          },
+          {
+            "level": 4,
+            "property_type": "study_day",
+            "property_name": "Relative day within a cycle",
+            "value": "",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -1648,31 +1688,36 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study period",
-            "value": "Patients on Study Treatment"
+            "value": "Patients on Study Treatment",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "cycle",
             "property_name": "Cycle",
-            "value": "X-Y"
+            "value": "X-Y",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "visit",
             "property_name": "Visit",
-            "value": "501-5XX"
-          },
-          {
-            "level": 4,
-            "property_type": "study_day",
-            "property_name": "Relative day within a cycle",
-            "value": "1"
+            "value": "501-5XX",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "other",
             "property_name": "Duration (days)",
-            "value": "28"
+            "value": "28",
+            "source_property_id": "prop-004"
+          },
+          {
+            "level": 4,
+            "property_type": "study_day",
+            "property_name": "Relative day within a cycle",
+            "value": "1",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -1694,31 +1739,36 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study period",
-            "value": "Patients on Study Treatment"
+            "value": "Patients on Study Treatment",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "cycle",
             "property_name": "Cycle",
-            "value": "X-Y"
+            "value": "X-Y",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "visit",
             "property_name": "Visit",
-            "value": "501-5XX"
-          },
-          {
-            "level": 4,
-            "property_type": "study_day",
-            "property_name": "Relative day within a cycle",
-            "value": "15"
+            "value": "501-5XX",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "other",
             "property_name": "Duration (days)",
-            "value": "28"
+            "value": "28",
+            "source_property_id": "prop-004"
+          },
+          {
+            "level": 4,
+            "property_type": "study_day",
+            "property_name": "Relative day within a cycle",
+            "value": "15",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
@@ -1740,31 +1790,36 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Study period",
-            "value": "Extension Period Follow-Up"
+            "value": "Extension Period Follow-Up",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "cycle",
             "property_name": "Cycle",
-            "value": "Follow-Up"
+            "value": "Follow-Up",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "visit",
             "property_name": "Visit",
-            "value": "901"
-          },
-          {
-            "level": 4,
-            "property_type": "study_day",
-            "property_name": "Relative day within a cycle",
-            "value": ""
+            "value": "901",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "other",
             "property_name": "Duration (days)",
-            "value": "30"
+            "value": "30",
+            "source_property_id": "prop-004"
+          },
+          {
+            "level": 4,
+            "property_type": "study_day",
+            "property_name": "Relative day within a cycle",
+            "value": "",
+            "source_property_id": "prop-005"
           }
         ],
         "source_columns": [
