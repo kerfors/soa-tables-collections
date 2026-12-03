@@ -1,9 +1,9 @@
 {
   "schema_name": "soa-tables-consolidated",
-  "schema_version": "1.8",
+  "schema_version": "1.9",
   "protocol_id": "NCT04323098",
   "consolidation_metadata": {
-    "consolidated_at": "2026-11-24T10:09:10.703196+00:00",
+    "consolidated_at": "2026-12-03T18:47:09.421470+00:00",
     "consolidator": "soa_tables.consolidate v1.2",
     "source_tables": [
       {
@@ -167,16 +167,16 @@
             "property_comment": "Top header band: \"Corticosteroid Treatment Period\" (footnote b) spanning columns 2-21 and \"Post-Corticosteroid Period\" (footnote c) spanning columns 22-26 - periods of the corticosteroid regimen (they run alongside the post-infusion follow-up, so period rather than epoch). Label cell empty, name synthesised."
           },
           {
-            "hierarchical_level": 2,
-            "property_name": "Week 2",
-            "property_type": "week",
-            "property_comment": "Column labels: D1 (dosing day, single-column label kept as a value of the band) then weeks 1-23 and 32. Week numbers -> week. The label cell prints the activity-column heading \"Assessment\", so the name is synthesised and numbered as the second week row."
-          },
-          {
             "hierarchical_level": null,
             "property_name": "Week 1",
             "property_type": "week",
             "property_comment": "Unit band printing \"Week\" once over columns 3-21 and once over columns 22-26; column 2 is covered by the D1 header cell (spans rows 2-3, recorded on row 3). The band only states the unit of the row below and does not tell columns apart: hierarchical_level null. Second synthesised week row in the table, so numbered (§3)."
+          },
+          {
+            "hierarchical_level": 2,
+            "property_name": "Week 2",
+            "property_type": "week",
+            "property_comment": "Column labels: D1 (dosing day, single-column label kept as a value of the band) then weeks 1-23 and 32. Week numbers -> week. The label cell prints the activity-column heading \"Assessment\", so the name is synthesised and numbered as the second week row."
           }
         ]
       }
@@ -219,18 +219,18 @@
       "property_comment": "Top header band: \"Prior to BMN 270 Infusion\" spanning the four pre-infusion columns (2-5); the BMN 270 Infusion Visit column (6) is a header cell spanning all three header rows and is recorded on the visit row (row 3). Phase name -> epoch. Label cell empty, name synthesised."
     },
     {
+      "property_id": "prop-002-t6",
+      "property_type": "week",
+      "property_name": "Week 1",
+      "hierarchical_level": null,
+      "property_comment": "Unit band printing \"Week\" once over columns 3-21 and once over columns 22-26; column 2 is covered by the D1 header cell (spans rows 2-3, recorded on row 3). The band only states the unit of the row below and does not tell columns apart: hierarchical_level null. Second synthesised week row in the table, so numbered (§3)."
+    },
+    {
       "property_id": "prop-002",
       "property_type": "period",
       "property_name": "Period",
       "hierarchical_level": 2,
       "property_comment": "Second header band: \"Screening\" spanning columns 2-3 (sub-phase of the pre-infusion epoch). Columns 4-6 are covered by header cells spanning rows 2-3 (or 1-3) that are recorded on row 3. Sub-phase -> period. Label cell empty, name synthesised."
-    },
-    {
-      "property_id": "prop-003",
-      "property_type": "visit",
-      "property_name": "Visit",
-      "hierarchical_level": 3,
-      "property_comment": "Visit labels with their day windows kept in the cell (Screening Day -42 to Day -29; Screening (Day -28 to Day -1); Smart Rescreening; Baseline; BMN 270 Infusion Visit (Day 1)). Named visits -> visit. The label cell prints the activity-column heading \"Assessment\", so the name is synthesised."
     },
     {
       "property_id": "prop-003-t2",
@@ -240,11 +240,11 @@
       "property_comment": "Study day of each weekly visit (8-141), printed label \"Study Day\" with footnote * (visit windows ± 48 hours). Protocol days -> study_day. Its values restate the week row (Day = 7 x Week + 1), so it does not tell columns apart: hierarchical_level null (§3)."
     },
     {
-      "property_id": "prop-002-t6",
-      "property_type": "week",
-      "property_name": "Week 1",
-      "hierarchical_level": null,
-      "property_comment": "Unit band printing \"Week\" once over columns 3-21 and once over columns 22-26; column 2 is covered by the D1 header cell (spans rows 2-3, recorded on row 3). The band only states the unit of the row below and does not tell columns apart: hierarchical_level null. Second synthesised week row in the table, so numbered (§3)."
+      "property_id": "prop-003",
+      "property_type": "visit",
+      "property_name": "Visit",
+      "hierarchical_level": 3,
+      "property_comment": "Visit labels with their day windows kept in the cell (Screening Day -42 to Day -29; Screening (Day -28 to Day -1); Smart Rescreening; Baseline; BMN 270 Infusion Visit (Day 1)). Named visits -> visit. The label cell prints the activity-column heading \"Assessment\", so the name is synthesised."
     }
   ],
   "review_queue": [],
@@ -2377,19 +2377,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "Prior to BMN 270 Infusion"
+            "value": "Prior to BMN 270 Infusion",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "period",
             "property_name": "Period",
-            "value": "Screening"
+            "value": "Screening",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "visit",
             "property_name": "Visit",
-            "value": "Screening Day -42 to Day -29"
+            "value": "Screening Day -42 to Day -29",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -2411,19 +2414,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "Prior to BMN 270 Infusion"
+            "value": "Prior to BMN 270 Infusion",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "period",
             "property_name": "Period",
-            "value": "Screening"
+            "value": "Screening",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "visit",
             "property_name": "Visit",
-            "value": "Screening (Day -28 to Day -1)"
+            "value": "Screening (Day -28 to Day -1)",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -2445,19 +2451,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "Prior to BMN 270 Infusion"
+            "value": "Prior to BMN 270 Infusion",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "period",
             "property_name": "Period",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "visit",
             "property_name": "Visit",
-            "value": "Smart Rescreening (Day -28 to Day -1)"
+            "value": "Smart Rescreening (Day -28 to Day -1)",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -2479,19 +2488,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "Prior to BMN 270 Infusion"
+            "value": "Prior to BMN 270 Infusion",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "period",
             "property_name": "Period",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "visit",
             "property_name": "Visit",
-            "value": "Baseline (Day -7 to Day -1)"
+            "value": "Baseline (Day -7 to Day -1)",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -2513,19 +2525,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "period",
             "property_name": "Period",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "visit",
             "property_name": "Visit",
-            "value": "BMN 270 Infusion Visit (Day 1)"
+            "value": "BMN 270 Infusion Visit (Day 1)",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -2547,19 +2562,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "Follow-Up After BMN 270 Infusion – Weeks"
+            "value": "Follow-Up After BMN 270 Infusion – Weeks",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Week",
-            "value": "1"
+            "value": "1",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "study_day",
             "property_name": "Study Day",
-            "value": "8"
+            "value": "8",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -2581,19 +2599,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "Follow-Up After BMN 270 Infusion – Weeks"
+            "value": "Follow-Up After BMN 270 Infusion – Weeks",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Week",
-            "value": "2"
+            "value": "2",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "study_day",
             "property_name": "Study Day",
-            "value": "15"
+            "value": "15",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -2615,19 +2636,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "Follow-Up After BMN 270 Infusion – Weeks"
+            "value": "Follow-Up After BMN 270 Infusion – Weeks",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Week",
-            "value": "3"
+            "value": "3",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "study_day",
             "property_name": "Study Day",
-            "value": "22"
+            "value": "22",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -2649,19 +2673,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "Follow-Up After BMN 270 Infusion – Weeks"
+            "value": "Follow-Up After BMN 270 Infusion – Weeks",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Week",
-            "value": "4"
+            "value": "4",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "study_day",
             "property_name": "Study Day",
-            "value": "29"
+            "value": "29",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -2683,19 +2710,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "Follow-Up After BMN 270 Infusion – Weeks"
+            "value": "Follow-Up After BMN 270 Infusion – Weeks",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Week",
-            "value": "5"
+            "value": "5",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "study_day",
             "property_name": "Study Day",
-            "value": "36"
+            "value": "36",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -2717,19 +2747,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "Follow-Up After BMN 270 Infusion – Weeks"
+            "value": "Follow-Up After BMN 270 Infusion – Weeks",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Week",
-            "value": "6"
+            "value": "6",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "study_day",
             "property_name": "Study Day",
-            "value": "43"
+            "value": "43",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -2751,19 +2784,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "Follow-Up After BMN 270 Infusion – Weeks"
+            "value": "Follow-Up After BMN 270 Infusion – Weeks",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Week",
-            "value": "7"
+            "value": "7",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "study_day",
             "property_name": "Study Day",
-            "value": "50"
+            "value": "50",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -2785,19 +2821,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "Follow-Up After BMN 270 Infusion – Weeks"
+            "value": "Follow-Up After BMN 270 Infusion – Weeks",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Week",
-            "value": "8"
+            "value": "8",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "study_day",
             "property_name": "Study Day",
-            "value": "57"
+            "value": "57",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -2819,19 +2858,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "Follow-Up After BMN 270 Infusion – Weeks"
+            "value": "Follow-Up After BMN 270 Infusion – Weeks",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Week",
-            "value": "9"
+            "value": "9",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "study_day",
             "property_name": "Study Day",
-            "value": "64"
+            "value": "64",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -2853,19 +2895,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "Follow-Up After BMN 270 Infusion – Weeks"
+            "value": "Follow-Up After BMN 270 Infusion – Weeks",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Week",
-            "value": "10"
+            "value": "10",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "study_day",
             "property_name": "Study Day",
-            "value": "71"
+            "value": "71",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -2887,19 +2932,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "Follow-Up After BMN 270 Infusion – Weeks"
+            "value": "Follow-Up After BMN 270 Infusion – Weeks",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Week",
-            "value": "11"
+            "value": "11",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "study_day",
             "property_name": "Study Day",
-            "value": "78"
+            "value": "78",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -2921,19 +2969,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "Follow-Up After BMN 270 Infusion – Weeks"
+            "value": "Follow-Up After BMN 270 Infusion – Weeks",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Week",
-            "value": "12"
+            "value": "12",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "study_day",
             "property_name": "Study Day",
-            "value": "85"
+            "value": "85",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -2955,19 +3006,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "Follow-Up After BMN 270 Infusion – Weeks"
+            "value": "Follow-Up After BMN 270 Infusion – Weeks",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Week",
-            "value": "13"
+            "value": "13",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "study_day",
             "property_name": "Study Day",
-            "value": "92"
+            "value": "92",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -2989,19 +3043,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "Follow-Up After BMN 270 Infusion – Weeks"
+            "value": "Follow-Up After BMN 270 Infusion – Weeks",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Week",
-            "value": "14"
+            "value": "14",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "study_day",
             "property_name": "Study Day",
-            "value": "99"
+            "value": "99",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -3023,19 +3080,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "Follow-Up After BMN 270 Infusion – Weeks"
+            "value": "Follow-Up After BMN 270 Infusion – Weeks",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Week",
-            "value": "15"
+            "value": "15",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "study_day",
             "property_name": "Study Day",
-            "value": "106"
+            "value": "106",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -3057,19 +3117,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "Follow-Up After BMN 270 Infusion – Weeks"
+            "value": "Follow-Up After BMN 270 Infusion – Weeks",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Week",
-            "value": "16"
+            "value": "16",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "study_day",
             "property_name": "Study Day",
-            "value": "113"
+            "value": "113",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -3091,19 +3154,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "Follow-Up After BMN 270 Infusion – Weeks"
+            "value": "Follow-Up After BMN 270 Infusion – Weeks",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Week",
-            "value": "17"
+            "value": "17",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "study_day",
             "property_name": "Study Day",
-            "value": "120"
+            "value": "120",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -3125,19 +3191,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "Follow-Up After BMN 270 Infusion – Weeks"
+            "value": "Follow-Up After BMN 270 Infusion – Weeks",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Week",
-            "value": "18"
+            "value": "18",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "study_day",
             "property_name": "Study Day",
-            "value": "127"
+            "value": "127",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -3159,19 +3228,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "Follow-Up After BMN 270 Infusion – Weeks"
+            "value": "Follow-Up After BMN 270 Infusion – Weeks",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Week",
-            "value": "19"
+            "value": "19",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "study_day",
             "property_name": "Study Day",
-            "value": "134"
+            "value": "134",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -3193,19 +3265,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "Follow-Up After BMN 270 Infusion – Weeks"
+            "value": "Follow-Up After BMN 270 Infusion – Weeks",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Week",
-            "value": "20"
+            "value": "20",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "study_day",
             "property_name": "Study Day",
-            "value": "141"
+            "value": "141",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -3227,19 +3302,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "Follow-Up After BMN 270 Infusion-Weeks"
+            "value": "Follow-Up After BMN 270 Infusion-Weeks",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Week",
-            "value": "21"
+            "value": "21",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "study_day",
             "property_name": "Study Day",
-            "value": "148"
+            "value": "148",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -3261,19 +3339,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "Follow-Up After BMN 270 Infusion-Weeks"
+            "value": "Follow-Up After BMN 270 Infusion-Weeks",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Week",
-            "value": "22"
+            "value": "22",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "study_day",
             "property_name": "Study Day",
-            "value": "155"
+            "value": "155",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -3295,19 +3376,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "Follow-Up After BMN 270 Infusion-Weeks"
+            "value": "Follow-Up After BMN 270 Infusion-Weeks",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Week",
-            "value": "23"
+            "value": "23",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "study_day",
             "property_name": "Study Day",
-            "value": "162"
+            "value": "162",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -3329,19 +3413,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "Follow-Up After BMN 270 Infusion-Weeks"
+            "value": "Follow-Up After BMN 270 Infusion-Weeks",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Week",
-            "value": "24"
+            "value": "24",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "study_day",
             "property_name": "Study Day",
-            "value": "169"
+            "value": "169",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -3363,19 +3450,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "Follow-Up After BMN 270 Infusion-Weeks"
+            "value": "Follow-Up After BMN 270 Infusion-Weeks",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Week",
-            "value": "25"
+            "value": "25",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "study_day",
             "property_name": "Study Day",
-            "value": "176"
+            "value": "176",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -3397,19 +3487,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "Follow-Up After BMN 270 Infusion-Weeks"
+            "value": "Follow-Up After BMN 270 Infusion-Weeks",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Week",
-            "value": "26"
+            "value": "26",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "study_day",
             "property_name": "Study Day",
-            "value": "183"
+            "value": "183",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -3431,19 +3524,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "Follow-Up After BMN 270 Infusion-Weeks"
+            "value": "Follow-Up After BMN 270 Infusion-Weeks",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Week",
-            "value": "28"
+            "value": "28",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "study_day",
             "property_name": "Study Day",
-            "value": "197"
+            "value": "197",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -3465,19 +3561,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "Follow-Up After BMN 270 Infusion-Weeks"
+            "value": "Follow-Up After BMN 270 Infusion-Weeks",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Week",
-            "value": "30"
+            "value": "30",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "study_day",
             "property_name": "Study Day",
-            "value": "211"
+            "value": "211",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -3499,19 +3598,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "Follow-Up After BMN 270 Infusion-Weeks"
+            "value": "Follow-Up After BMN 270 Infusion-Weeks",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Week",
-            "value": "32"
+            "value": "32",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "study_day",
             "property_name": "Study Day",
-            "value": "225"
+            "value": "225",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -3533,19 +3635,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "Follow-Up After BMN 270 Infusion-Weeks"
+            "value": "Follow-Up After BMN 270 Infusion-Weeks",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Week",
-            "value": "34"
+            "value": "34",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "study_day",
             "property_name": "Study Day",
-            "value": "239"
+            "value": "239",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -3567,19 +3672,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "Follow-Up After BMN 270 Infusion-Weeks"
+            "value": "Follow-Up After BMN 270 Infusion-Weeks",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Week",
-            "value": "36"
+            "value": "36",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "study_day",
             "property_name": "Study Day",
-            "value": "253"
+            "value": "253",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -3601,19 +3709,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "Follow-Up After BMN 270 Infusion-Weeks"
+            "value": "Follow-Up After BMN 270 Infusion-Weeks",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Week",
-            "value": "40"
+            "value": "40",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "study_day",
             "property_name": "Study Day",
-            "value": "281"
+            "value": "281",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -3635,19 +3746,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "Follow-Up After BMN 270 Infusion-Weeks"
+            "value": "Follow-Up After BMN 270 Infusion-Weeks",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Week",
-            "value": "44"
+            "value": "44",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "study_day",
             "property_name": "Study Day",
-            "value": "309"
+            "value": "309",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -3669,19 +3783,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "Follow-Up After BMN 270 Infusion-Weeks"
+            "value": "Follow-Up After BMN 270 Infusion-Weeks",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Week",
-            "value": "48"
+            "value": "48",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "study_day",
             "property_name": "Study Day",
-            "value": "337"
+            "value": "337",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -3703,19 +3820,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "Follow-Up After BMN 270 Infusion-Weeks"
+            "value": "Follow-Up After BMN 270 Infusion-Weeks",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Week",
-            "value": "50"
+            "value": "50",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "study_day",
             "property_name": "Study Day",
-            "value": "351"
+            "value": "351",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -3737,19 +3857,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "Follow-Up After BMN 270 Infusion-Weeks"
+            "value": "Follow-Up After BMN 270 Infusion-Weeks",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "week",
             "property_name": "Week",
-            "value": "52"
+            "value": "52",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "study_day",
             "property_name": "Study Day",
-            "value": "365"
+            "value": "365",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -3771,19 +3894,22 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit",
-            "value": "Years 2-5"
+            "value": "Years 2-5",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "period",
             "property_name": "Period",
-            "value": "Years 2-5"
+            "value": "Years 2-5",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "week",
             "property_name": "Study Week",
-            "value": "Q12W"
+            "value": "Q12W",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -3805,19 +3931,22 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit",
-            "value": "Years 2-5"
+            "value": "Years 2-5",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "period",
             "property_name": "Period",
-            "value": "Year 2"
+            "value": "Year 2",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "week",
             "property_name": "Study Week",
-            "value": "Q4W"
+            "value": "Q4W",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -3839,19 +3968,22 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit",
-            "value": "Years 2-5"
+            "value": "Years 2-5",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "period",
             "property_name": "Period",
-            "value": "Year 3-5"
+            "value": "Year 3-5",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "week",
             "property_name": "Study Week",
-            "value": "Q6W"
+            "value": "Q6W",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -3873,19 +4005,22 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit",
-            "value": "End of Year Visit"
+            "value": "End of Year Visit",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "period",
             "property_name": "Period",
-            "value": "Year 2"
+            "value": "Year 2",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "week",
             "property_name": "Study Week",
-            "value": "W104"
+            "value": "W104",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -3907,19 +4042,22 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit",
-            "value": "End of Year Visit"
+            "value": "End of Year Visit",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "period",
             "property_name": "Period",
-            "value": "Year 3"
+            "value": "Year 3",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "week",
             "property_name": "Study Week",
-            "value": "W156"
+            "value": "W156",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -3941,19 +4079,22 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit",
-            "value": "End of Year Visit"
+            "value": "End of Year Visit",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "period",
             "property_name": "Period",
-            "value": "Year 4"
+            "value": "Year 4",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "week",
             "property_name": "Study Week",
-            "value": "W208"
+            "value": "W208",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -3975,19 +4116,22 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit",
-            "value": "End of Year Visit"
+            "value": "End of Year Visit",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "period",
             "property_name": "Period",
-            "value": "Year 5"
+            "value": "Year 5",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "week",
             "property_name": "Study Week",
-            "value": "W260"
+            "value": "W260",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -4009,19 +4153,22 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit",
-            "value": "ETV"
+            "value": "ETV",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "period",
             "property_name": "Period",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "week",
             "property_name": "Study Week",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -4043,19 +4190,22 @@
             "level": 1,
             "property_type": "period",
             "property_name": "Period",
-            "value": "Corticosteroid Treatment Period"
-          },
-          {
-            "level": 2,
-            "property_type": "week",
-            "property_name": "Week 2",
-            "value": "D1"
+            "value": "Corticosteroid Treatment Period",
+            "source_property_id": "prop-001"
           },
           {
             "level": null,
             "property_type": "week",
             "property_name": "Week 1",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-002"
+          },
+          {
+            "level": 2,
+            "property_type": "week",
+            "property_name": "Week 2",
+            "value": "D1",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -4077,19 +4227,22 @@
             "level": 1,
             "property_type": "period",
             "property_name": "Period",
-            "value": "Corticosteroid Treatment Period"
-          },
-          {
-            "level": 2,
-            "property_type": "week",
-            "property_name": "Week 2",
-            "value": "1"
+            "value": "Corticosteroid Treatment Period",
+            "source_property_id": "prop-001"
           },
           {
             "level": null,
             "property_type": "week",
             "property_name": "Week 1",
-            "value": "Week"
+            "value": "Week",
+            "source_property_id": "prop-002"
+          },
+          {
+            "level": 2,
+            "property_type": "week",
+            "property_name": "Week 2",
+            "value": "1",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -4111,19 +4264,22 @@
             "level": 1,
             "property_type": "period",
             "property_name": "Period",
-            "value": "Corticosteroid Treatment Period"
-          },
-          {
-            "level": 2,
-            "property_type": "week",
-            "property_name": "Week 2",
-            "value": "2"
+            "value": "Corticosteroid Treatment Period",
+            "source_property_id": "prop-001"
           },
           {
             "level": null,
             "property_type": "week",
             "property_name": "Week 1",
-            "value": "Week"
+            "value": "Week",
+            "source_property_id": "prop-002"
+          },
+          {
+            "level": 2,
+            "property_type": "week",
+            "property_name": "Week 2",
+            "value": "2",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -4145,19 +4301,22 @@
             "level": 1,
             "property_type": "period",
             "property_name": "Period",
-            "value": "Corticosteroid Treatment Period"
-          },
-          {
-            "level": 2,
-            "property_type": "week",
-            "property_name": "Week 2",
-            "value": "3"
+            "value": "Corticosteroid Treatment Period",
+            "source_property_id": "prop-001"
           },
           {
             "level": null,
             "property_type": "week",
             "property_name": "Week 1",
-            "value": "Week"
+            "value": "Week",
+            "source_property_id": "prop-002"
+          },
+          {
+            "level": 2,
+            "property_type": "week",
+            "property_name": "Week 2",
+            "value": "3",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -4179,19 +4338,22 @@
             "level": 1,
             "property_type": "period",
             "property_name": "Period",
-            "value": "Corticosteroid Treatment Period"
-          },
-          {
-            "level": 2,
-            "property_type": "week",
-            "property_name": "Week 2",
-            "value": "4"
+            "value": "Corticosteroid Treatment Period",
+            "source_property_id": "prop-001"
           },
           {
             "level": null,
             "property_type": "week",
             "property_name": "Week 1",
-            "value": "Week"
+            "value": "Week",
+            "source_property_id": "prop-002"
+          },
+          {
+            "level": 2,
+            "property_type": "week",
+            "property_name": "Week 2",
+            "value": "4",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -4213,19 +4375,22 @@
             "level": 1,
             "property_type": "period",
             "property_name": "Period",
-            "value": "Corticosteroid Treatment Period"
-          },
-          {
-            "level": 2,
-            "property_type": "week",
-            "property_name": "Week 2",
-            "value": "5"
+            "value": "Corticosteroid Treatment Period",
+            "source_property_id": "prop-001"
           },
           {
             "level": null,
             "property_type": "week",
             "property_name": "Week 1",
-            "value": "Week"
+            "value": "Week",
+            "source_property_id": "prop-002"
+          },
+          {
+            "level": 2,
+            "property_type": "week",
+            "property_name": "Week 2",
+            "value": "5",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -4247,19 +4412,22 @@
             "level": 1,
             "property_type": "period",
             "property_name": "Period",
-            "value": "Corticosteroid Treatment Period"
-          },
-          {
-            "level": 2,
-            "property_type": "week",
-            "property_name": "Week 2",
-            "value": "6"
+            "value": "Corticosteroid Treatment Period",
+            "source_property_id": "prop-001"
           },
           {
             "level": null,
             "property_type": "week",
             "property_name": "Week 1",
-            "value": "Week"
+            "value": "Week",
+            "source_property_id": "prop-002"
+          },
+          {
+            "level": 2,
+            "property_type": "week",
+            "property_name": "Week 2",
+            "value": "6",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -4281,19 +4449,22 @@
             "level": 1,
             "property_type": "period",
             "property_name": "Period",
-            "value": "Corticosteroid Treatment Period"
-          },
-          {
-            "level": 2,
-            "property_type": "week",
-            "property_name": "Week 2",
-            "value": "7"
+            "value": "Corticosteroid Treatment Period",
+            "source_property_id": "prop-001"
           },
           {
             "level": null,
             "property_type": "week",
             "property_name": "Week 1",
-            "value": "Week"
+            "value": "Week",
+            "source_property_id": "prop-002"
+          },
+          {
+            "level": 2,
+            "property_type": "week",
+            "property_name": "Week 2",
+            "value": "7",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -4315,19 +4486,22 @@
             "level": 1,
             "property_type": "period",
             "property_name": "Period",
-            "value": "Corticosteroid Treatment Period"
-          },
-          {
-            "level": 2,
-            "property_type": "week",
-            "property_name": "Week 2",
-            "value": "8"
+            "value": "Corticosteroid Treatment Period",
+            "source_property_id": "prop-001"
           },
           {
             "level": null,
             "property_type": "week",
             "property_name": "Week 1",
-            "value": "Week"
+            "value": "Week",
+            "source_property_id": "prop-002"
+          },
+          {
+            "level": 2,
+            "property_type": "week",
+            "property_name": "Week 2",
+            "value": "8",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -4349,19 +4523,22 @@
             "level": 1,
             "property_type": "period",
             "property_name": "Period",
-            "value": "Corticosteroid Treatment Period"
-          },
-          {
-            "level": 2,
-            "property_type": "week",
-            "property_name": "Week 2",
-            "value": "9"
+            "value": "Corticosteroid Treatment Period",
+            "source_property_id": "prop-001"
           },
           {
             "level": null,
             "property_type": "week",
             "property_name": "Week 1",
-            "value": "Week"
+            "value": "Week",
+            "source_property_id": "prop-002"
+          },
+          {
+            "level": 2,
+            "property_type": "week",
+            "property_name": "Week 2",
+            "value": "9",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -4383,19 +4560,22 @@
             "level": 1,
             "property_type": "period",
             "property_name": "Period",
-            "value": "Corticosteroid Treatment Period"
-          },
-          {
-            "level": 2,
-            "property_type": "week",
-            "property_name": "Week 2",
-            "value": "10"
+            "value": "Corticosteroid Treatment Period",
+            "source_property_id": "prop-001"
           },
           {
             "level": null,
             "property_type": "week",
             "property_name": "Week 1",
-            "value": "Week"
+            "value": "Week",
+            "source_property_id": "prop-002"
+          },
+          {
+            "level": 2,
+            "property_type": "week",
+            "property_name": "Week 2",
+            "value": "10",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -4417,19 +4597,22 @@
             "level": 1,
             "property_type": "period",
             "property_name": "Period",
-            "value": "Corticosteroid Treatment Period"
-          },
-          {
-            "level": 2,
-            "property_type": "week",
-            "property_name": "Week 2",
-            "value": "11"
+            "value": "Corticosteroid Treatment Period",
+            "source_property_id": "prop-001"
           },
           {
             "level": null,
             "property_type": "week",
             "property_name": "Week 1",
-            "value": "Week"
+            "value": "Week",
+            "source_property_id": "prop-002"
+          },
+          {
+            "level": 2,
+            "property_type": "week",
+            "property_name": "Week 2",
+            "value": "11",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -4451,19 +4634,22 @@
             "level": 1,
             "property_type": "period",
             "property_name": "Period",
-            "value": "Corticosteroid Treatment Period"
-          },
-          {
-            "level": 2,
-            "property_type": "week",
-            "property_name": "Week 2",
-            "value": "12"
+            "value": "Corticosteroid Treatment Period",
+            "source_property_id": "prop-001"
           },
           {
             "level": null,
             "property_type": "week",
             "property_name": "Week 1",
-            "value": "Week"
+            "value": "Week",
+            "source_property_id": "prop-002"
+          },
+          {
+            "level": 2,
+            "property_type": "week",
+            "property_name": "Week 2",
+            "value": "12",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -4485,19 +4671,22 @@
             "level": 1,
             "property_type": "period",
             "property_name": "Period",
-            "value": "Corticosteroid Treatment Period"
-          },
-          {
-            "level": 2,
-            "property_type": "week",
-            "property_name": "Week 2",
-            "value": "13"
+            "value": "Corticosteroid Treatment Period",
+            "source_property_id": "prop-001"
           },
           {
             "level": null,
             "property_type": "week",
             "property_name": "Week 1",
-            "value": "Week"
+            "value": "Week",
+            "source_property_id": "prop-002"
+          },
+          {
+            "level": 2,
+            "property_type": "week",
+            "property_name": "Week 2",
+            "value": "13",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -4519,19 +4708,22 @@
             "level": 1,
             "property_type": "period",
             "property_name": "Period",
-            "value": "Corticosteroid Treatment Period"
-          },
-          {
-            "level": 2,
-            "property_type": "week",
-            "property_name": "Week 2",
-            "value": "14"
+            "value": "Corticosteroid Treatment Period",
+            "source_property_id": "prop-001"
           },
           {
             "level": null,
             "property_type": "week",
             "property_name": "Week 1",
-            "value": "Week"
+            "value": "Week",
+            "source_property_id": "prop-002"
+          },
+          {
+            "level": 2,
+            "property_type": "week",
+            "property_name": "Week 2",
+            "value": "14",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -4553,19 +4745,22 @@
             "level": 1,
             "property_type": "period",
             "property_name": "Period",
-            "value": "Corticosteroid Treatment Period"
-          },
-          {
-            "level": 2,
-            "property_type": "week",
-            "property_name": "Week 2",
-            "value": "15"
+            "value": "Corticosteroid Treatment Period",
+            "source_property_id": "prop-001"
           },
           {
             "level": null,
             "property_type": "week",
             "property_name": "Week 1",
-            "value": "Week"
+            "value": "Week",
+            "source_property_id": "prop-002"
+          },
+          {
+            "level": 2,
+            "property_type": "week",
+            "property_name": "Week 2",
+            "value": "15",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -4587,19 +4782,22 @@
             "level": 1,
             "property_type": "period",
             "property_name": "Period",
-            "value": "Corticosteroid Treatment Period"
-          },
-          {
-            "level": 2,
-            "property_type": "week",
-            "property_name": "Week 2",
-            "value": "16"
+            "value": "Corticosteroid Treatment Period",
+            "source_property_id": "prop-001"
           },
           {
             "level": null,
             "property_type": "week",
             "property_name": "Week 1",
-            "value": "Week"
+            "value": "Week",
+            "source_property_id": "prop-002"
+          },
+          {
+            "level": 2,
+            "property_type": "week",
+            "property_name": "Week 2",
+            "value": "16",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -4621,19 +4819,22 @@
             "level": 1,
             "property_type": "period",
             "property_name": "Period",
-            "value": "Corticosteroid Treatment Period"
-          },
-          {
-            "level": 2,
-            "property_type": "week",
-            "property_name": "Week 2",
-            "value": "17"
+            "value": "Corticosteroid Treatment Period",
+            "source_property_id": "prop-001"
           },
           {
             "level": null,
             "property_type": "week",
             "property_name": "Week 1",
-            "value": "Week"
+            "value": "Week",
+            "source_property_id": "prop-002"
+          },
+          {
+            "level": 2,
+            "property_type": "week",
+            "property_name": "Week 2",
+            "value": "17",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -4655,19 +4856,22 @@
             "level": 1,
             "property_type": "period",
             "property_name": "Period",
-            "value": "Corticosteroid Treatment Period"
-          },
-          {
-            "level": 2,
-            "property_type": "week",
-            "property_name": "Week 2",
-            "value": "18"
+            "value": "Corticosteroid Treatment Period",
+            "source_property_id": "prop-001"
           },
           {
             "level": null,
             "property_type": "week",
             "property_name": "Week 1",
-            "value": "Week"
+            "value": "Week",
+            "source_property_id": "prop-002"
+          },
+          {
+            "level": 2,
+            "property_type": "week",
+            "property_name": "Week 2",
+            "value": "18",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -4689,19 +4893,22 @@
             "level": 1,
             "property_type": "period",
             "property_name": "Period",
-            "value": "Corticosteroid Treatment Period"
-          },
-          {
-            "level": 2,
-            "property_type": "week",
-            "property_name": "Week 2",
-            "value": "19"
+            "value": "Corticosteroid Treatment Period",
+            "source_property_id": "prop-001"
           },
           {
             "level": null,
             "property_type": "week",
             "property_name": "Week 1",
-            "value": "Week"
+            "value": "Week",
+            "source_property_id": "prop-002"
+          },
+          {
+            "level": 2,
+            "property_type": "week",
+            "property_name": "Week 2",
+            "value": "19",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -4723,19 +4930,22 @@
             "level": 1,
             "property_type": "period",
             "property_name": "Period",
-            "value": "Post-Corticosteroid Period"
-          },
-          {
-            "level": 2,
-            "property_type": "week",
-            "property_name": "Week 2",
-            "value": "20"
+            "value": "Post-Corticosteroid Period",
+            "source_property_id": "prop-001"
           },
           {
             "level": null,
             "property_type": "week",
             "property_name": "Week 1",
-            "value": "Week"
+            "value": "Week",
+            "source_property_id": "prop-002"
+          },
+          {
+            "level": 2,
+            "property_type": "week",
+            "property_name": "Week 2",
+            "value": "20",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -4757,19 +4967,22 @@
             "level": 1,
             "property_type": "period",
             "property_name": "Period",
-            "value": "Post-Corticosteroid Period"
-          },
-          {
-            "level": 2,
-            "property_type": "week",
-            "property_name": "Week 2",
-            "value": "21"
+            "value": "Post-Corticosteroid Period",
+            "source_property_id": "prop-001"
           },
           {
             "level": null,
             "property_type": "week",
             "property_name": "Week 1",
-            "value": "Week"
+            "value": "Week",
+            "source_property_id": "prop-002"
+          },
+          {
+            "level": 2,
+            "property_type": "week",
+            "property_name": "Week 2",
+            "value": "21",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -4791,19 +5004,22 @@
             "level": 1,
             "property_type": "period",
             "property_name": "Period",
-            "value": "Post-Corticosteroid Period"
-          },
-          {
-            "level": 2,
-            "property_type": "week",
-            "property_name": "Week 2",
-            "value": "22"
+            "value": "Post-Corticosteroid Period",
+            "source_property_id": "prop-001"
           },
           {
             "level": null,
             "property_type": "week",
             "property_name": "Week 1",
-            "value": "Week"
+            "value": "Week",
+            "source_property_id": "prop-002"
+          },
+          {
+            "level": 2,
+            "property_type": "week",
+            "property_name": "Week 2",
+            "value": "22",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -4825,19 +5041,22 @@
             "level": 1,
             "property_type": "period",
             "property_name": "Period",
-            "value": "Post-Corticosteroid Period"
-          },
-          {
-            "level": 2,
-            "property_type": "week",
-            "property_name": "Week 2",
-            "value": "23"
+            "value": "Post-Corticosteroid Period",
+            "source_property_id": "prop-001"
           },
           {
             "level": null,
             "property_type": "week",
             "property_name": "Week 1",
-            "value": "Week"
+            "value": "Week",
+            "source_property_id": "prop-002"
+          },
+          {
+            "level": 2,
+            "property_type": "week",
+            "property_name": "Week 2",
+            "value": "23",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -4859,19 +5078,22 @@
             "level": 1,
             "property_type": "period",
             "property_name": "Period",
-            "value": "Post-Corticosteroid Period"
-          },
-          {
-            "level": 2,
-            "property_type": "week",
-            "property_name": "Week 2",
-            "value": "32"
+            "value": "Post-Corticosteroid Period",
+            "source_property_id": "prop-001"
           },
           {
             "level": null,
             "property_type": "week",
             "property_name": "Week 1",
-            "value": "Week"
+            "value": "Week",
+            "source_property_id": "prop-002"
+          },
+          {
+            "level": 2,
+            "property_type": "week",
+            "property_name": "Week 2",
+            "value": "32",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -4895,7 +5117,8 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit",
-            "value": "Within 28 Days Before Biopsy Day"
+            "value": "Within 28 Days Before Biopsy Day",
+            "source_property_id": "prop-001"
           }
         ],
         "source_columns": [
@@ -4917,7 +5140,8 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit",
-            "value": "Within 7 Days Before Biopsy Day"
+            "value": "Within 7 Days Before Biopsy Day",
+            "source_property_id": "prop-001"
           }
         ],
         "source_columns": [
@@ -4939,7 +5163,8 @@
             "level": 1,
             "property_type": "visit",
             "property_name": "Visit",
-            "value": "Biopsy Day (BD)"
+            "value": "Biopsy Day (BD)",
+            "source_property_id": "prop-001"
           }
         ],
         "source_columns": [

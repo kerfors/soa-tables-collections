@@ -1,9 +1,9 @@
 {
   "schema_name": "soa-tables-consolidated",
-  "schema_version": "1.8",
+  "schema_version": "1.9",
   "protocol_id": "NCT03489291",
   "consolidation_metadata": {
-    "consolidated_at": "2026-11-24T10:09:06.672829+00:00",
+    "consolidated_at": "2026-12-03T18:47:04.935782+00:00",
     "consolidator": "soa_tables.consolidate v1.2",
     "source_tables": [
       {
@@ -182,13 +182,6 @@
       "property_comment": "Per-column timing labels mixing day labels (D0 pre IMP, D0 0h, D0 post IMP, D1, D3) and week labels/ranges (W-6, W1 to 12, W14 to 26, W31 to 48, W52); in-cell qualifiers (pre IMP, 0h, post IMP, visit frequency) kept in the value. No value spans several columns and day and week values are tied five to five; the printed label names both. Typed study_day for consistency with the same row in Table 2, where the multi-column value D0 post IMP decides the type (open call D1)."
     },
     {
-      "property_id": "prop-003-t2",
-      "property_type": "timepoint",
-      "property_name": "Hours After IMP Infusion Completed",
-      "hierarchical_level": 3,
-      "property_comment": "Hours after completion of the IMP infusion: 1h, 2h, 3h under D0 post IMP and 24h under D1. Typed timepoint (within-visit timing relative to dosing); needed to tell columns 4-6 apart."
-    },
-    {
       "property_id": "prop-003",
       "property_type": "window",
       "property_name": "Visit Window (Days)",
@@ -201,6 +194,13 @@
       "property_name": "Visit Window (Weeks)",
       "hierarchical_level": null,
       "property_comment": "Allowed visit window of ±2 weeks around each month visit. Window row: hierarchical_level null."
+    },
+    {
+      "property_id": "prop-003-t2",
+      "property_type": "timepoint",
+      "property_name": "Hours After IMP Infusion Completed",
+      "hierarchical_level": 3,
+      "property_comment": "Hours after completion of the IMP infusion: 1h, 2h, 3h under D0 post IMP and 24h under D1. Typed timepoint (within-visit timing relative to dosing); needed to tell columns 4-6 apart."
     }
   ],
   "review_queue": [],
@@ -1978,19 +1978,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Trial Period",
-            "value": "Screening"
+            "value": "Screening",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "study_day",
             "property_name": "Weeks/Day",
-            "value": "W-6"
+            "value": "W-6",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit Window (Days)",
-            "value": "0"
+            "value": "0",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -2012,19 +2015,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Trial Period",
-            "value": "IMP Administration"
+            "value": "IMP Administration",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "study_day",
             "property_name": "Weeks/Day",
-            "value": "D0 pre IMP"
+            "value": "D0 pre IMP",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit Window (Days)",
-            "value": "0"
+            "value": "0",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -2046,19 +2052,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Trial Period",
-            "value": "IMP Administration"
+            "value": "IMP Administration",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "study_day",
             "property_name": "Weeks/Day",
-            "value": "D0 0h"
+            "value": "D0 0h",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit Window (Days)",
-            "value": "0"
+            "value": "0",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -2080,19 +2089,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Trial Period",
-            "value": "IMP Administration"
+            "value": "IMP Administration",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "study_day",
             "property_name": "Weeks/Day",
-            "value": "D0 post IMP"
+            "value": "D0 post IMP",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit Window (Days)",
-            "value": "0"
+            "value": "0",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -2114,19 +2126,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Trial Period",
-            "value": "Post-treatment Follow-up"
+            "value": "Post-treatment Follow-up",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "study_day",
             "property_name": "Weeks/Day",
-            "value": "D1"
+            "value": "D1",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit Window (Days)",
-            "value": "0"
+            "value": "0",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -2148,19 +2163,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Trial Period",
-            "value": "Post-treatment Follow-up"
+            "value": "Post-treatment Follow-up",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "study_day",
             "property_name": "Weeks/Day",
-            "value": "D3"
+            "value": "D3",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit Window (Days)",
-            "value": "±1"
+            "value": "±1",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -2182,19 +2200,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Trial Period",
-            "value": "Post-treatment Follow-up"
+            "value": "Post-treatment Follow-up",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "study_day",
             "property_name": "Weeks/Day",
-            "value": "W1 to 12 (1 visit/W)"
+            "value": "W1 to 12 (1 visit/W)",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit Window (Days)",
-            "value": "±2"
+            "value": "±2",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -2216,19 +2237,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Trial Period",
-            "value": "Post-treatment Follow-up"
+            "value": "Post-treatment Follow-up",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "study_day",
             "property_name": "Weeks/Day",
-            "value": "W14 to 26 (every 2nd W)"
+            "value": "W14 to 26 (every 2nd W)",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit Window (Days)",
-            "value": "±3"
+            "value": "±3",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -2250,19 +2274,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Trial Period",
-            "value": "Post-treatment Follow-up"
+            "value": "Post-treatment Follow-up",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "study_day",
             "property_name": "Weeks/Day",
-            "value": "W31 to 48 (1 visit/month)"
+            "value": "W31 to 48 (1 visit/month)",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit Window (Days)",
-            "value": "±5"
+            "value": "±5",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -2284,19 +2311,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Trial Period",
-            "value": "Post-treatment Follow-up"
+            "value": "Post-treatment Follow-up",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "study_day",
             "property_name": "Weeks/Day",
-            "value": "W52"
+            "value": "W52",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit Window (Days)",
-            "value": "±5"
+            "value": "±5",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -2318,19 +2348,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Trial Period",
-            "value": "Additional Visits"
+            "value": "Additional Visits",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "study_day",
             "property_name": "Weeks/Day",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit Window (Days)",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -2352,19 +2385,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Trial Period",
-            "value": "Long-Term Follow-up"
+            "value": "Long-Term Follow-up",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "other",
             "property_name": "Months",
-            "value": "18"
+            "value": "18",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit Window (Weeks)",
-            "value": "±2"
+            "value": "±2",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -2392,19 +2428,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Trial Period",
-            "value": "Long-Term Follow-up"
+            "value": "Long-Term Follow-up",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "other",
             "property_name": "Months",
-            "value": "24"
+            "value": "24",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit Window (Weeks)",
-            "value": "±2"
+            "value": "±2",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -2432,19 +2471,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Trial Period",
-            "value": "Long-Term Follow-up"
+            "value": "Long-Term Follow-up",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "other",
             "property_name": "Months",
-            "value": "30"
+            "value": "30",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit Window (Weeks)",
-            "value": "±2"
+            "value": "±2",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -2472,19 +2514,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Trial Period",
-            "value": "Long-Term Follow-up"
+            "value": "Long-Term Follow-up",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "other",
             "property_name": "Months",
-            "value": "36"
+            "value": "36",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit Window (Weeks)",
-            "value": "±2"
+            "value": "±2",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -2512,19 +2557,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Trial Period",
-            "value": "Long-Term Follow-up"
+            "value": "Long-Term Follow-up",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "other",
             "property_name": "Months",
-            "value": "42"
+            "value": "42",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit Window (Weeks)",
-            "value": "±2"
+            "value": "±2",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -2552,19 +2600,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Trial Period",
-            "value": "Long-Term Follow-up"
+            "value": "Long-Term Follow-up",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "other",
             "property_name": "Months",
-            "value": "48"
+            "value": "48",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit Window (Weeks)",
-            "value": "±2"
+            "value": "±2",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -2592,19 +2643,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Trial Period",
-            "value": "Long-Term Follow-up"
+            "value": "Long-Term Follow-up",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "other",
             "property_name": "Months",
-            "value": "54"
+            "value": "54",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit Window (Weeks)",
-            "value": "±2"
+            "value": "±2",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -2632,19 +2686,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Trial Period",
-            "value": "Long-Term Follow-up"
+            "value": "Long-Term Follow-up",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "other",
             "property_name": "Months",
-            "value": "60"
+            "value": "60",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit Window (Weeks)",
-            "value": "±2"
+            "value": "±2",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -2672,19 +2729,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Trial Period",
-            "value": "Additional Visits"
+            "value": "Additional Visits",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "other",
             "property_name": "Months",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit Window (Weeks)",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -2714,25 +2774,29 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Trial Period",
-            "value": "Screening"
+            "value": "Screening",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "study_day",
             "property_name": "Weeks/Day",
-            "value": "W-6"
+            "value": "W-6",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "timepoint",
             "property_name": "Hours After IMP Infusion Completed",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit Window (Days)",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-004"
           }
         ],
         "source_columns": [
@@ -2754,25 +2818,29 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Trial Period",
-            "value": "IMP Administration"
+            "value": "IMP Administration",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "study_day",
             "property_name": "Weeks/Day",
-            "value": "D0 pre IMP"
+            "value": "D0 pre IMP",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "timepoint",
             "property_name": "Hours After IMP Infusion Completed",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit Window (Days)",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-004"
           }
         ],
         "source_columns": [
@@ -2794,25 +2862,29 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Trial Period",
-            "value": "IMP Administration"
+            "value": "IMP Administration",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "study_day",
             "property_name": "Weeks/Day",
-            "value": "D0 post IMP"
+            "value": "D0 post IMP",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "timepoint",
             "property_name": "Hours After IMP Infusion Completed",
-            "value": "1h"
+            "value": "1h",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit Window (Days)",
-            "value": "±15 minutes"
+            "value": "±15 minutes",
+            "source_property_id": "prop-004"
           }
         ],
         "source_columns": [
@@ -2834,25 +2906,29 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Trial Period",
-            "value": "IMP Administration"
+            "value": "IMP Administration",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "study_day",
             "property_name": "Weeks/Day",
-            "value": "D0 post IMP"
+            "value": "D0 post IMP",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "timepoint",
             "property_name": "Hours After IMP Infusion Completed",
-            "value": "2h"
+            "value": "2h",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit Window (Days)",
-            "value": "±15 minutes"
+            "value": "±15 minutes",
+            "source_property_id": "prop-004"
           }
         ],
         "source_columns": [
@@ -2874,25 +2950,29 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Trial Period",
-            "value": "IMP Administration"
+            "value": "IMP Administration",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "study_day",
             "property_name": "Weeks/Day",
-            "value": "D0 post IMP"
+            "value": "D0 post IMP",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "timepoint",
             "property_name": "Hours After IMP Infusion Completed",
-            "value": "3h"
+            "value": "3h",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit Window (Days)",
-            "value": "±15 minutes"
+            "value": "±15 minutes",
+            "source_property_id": "prop-004"
           }
         ],
         "source_columns": [
@@ -2914,25 +2994,29 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Trial Period",
-            "value": "Post-treatment Follow-up"
+            "value": "Post-treatment Follow-up",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "study_day",
             "property_name": "Weeks/Day",
-            "value": "D1"
+            "value": "D1",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "timepoint",
             "property_name": "Hours After IMP Infusion Completed",
-            "value": "24h"
+            "value": "24h",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit Window (Days)",
-            "value": "±15 minutes"
+            "value": "±15 minutes",
+            "source_property_id": "prop-004"
           }
         ],
         "source_columns": [
@@ -2954,25 +3038,29 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Trial Period",
-            "value": "Post-treatment Follow-up"
+            "value": "Post-treatment Follow-up",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "study_day",
             "property_name": "Weeks/Day",
-            "value": "D3"
+            "value": "D3",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "timepoint",
             "property_name": "Hours After IMP Infusion Completed",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit Window (Days)",
-            "value": "±1"
+            "value": "±1",
+            "source_property_id": "prop-004"
           }
         ],
         "source_columns": [
@@ -2994,25 +3082,29 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Trial Period",
-            "value": "Post-treatment Follow-up"
+            "value": "Post-treatment Follow-up",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "study_day",
             "property_name": "Weeks/Day",
-            "value": "W1 to 12 (1 visit/W)"
+            "value": "W1 to 12 (1 visit/W)",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "timepoint",
             "property_name": "Hours After IMP Infusion Completed",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit Window (Days)",
-            "value": "±2"
+            "value": "±2",
+            "source_property_id": "prop-004"
           }
         ],
         "source_columns": [
@@ -3034,25 +3126,29 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Trial Period",
-            "value": "Post-treatment Follow-up"
+            "value": "Post-treatment Follow-up",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "study_day",
             "property_name": "Weeks/Day",
-            "value": "W14 to 26 (every 2nd W)"
+            "value": "W14 to 26 (every 2nd W)",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "timepoint",
             "property_name": "Hours After IMP Infusion Completed",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit Window (Days)",
-            "value": "±3"
+            "value": "±3",
+            "source_property_id": "prop-004"
           }
         ],
         "source_columns": [
@@ -3074,25 +3170,29 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Trial Period",
-            "value": "Post-treatment Follow-up"
+            "value": "Post-treatment Follow-up",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "study_day",
             "property_name": "Weeks/Day",
-            "value": "W31 to 48 (1 visit/month)"
+            "value": "W31 to 48 (1 visit/month)",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "timepoint",
             "property_name": "Hours After IMP Infusion Completed",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit Window (Days)",
-            "value": "±5"
+            "value": "±5",
+            "source_property_id": "prop-004"
           }
         ],
         "source_columns": [
@@ -3114,25 +3214,29 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Trial Period",
-            "value": "Post-treatment Follow-up"
+            "value": "Post-treatment Follow-up",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "study_day",
             "property_name": "Weeks/Day",
-            "value": "W52"
+            "value": "W52",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "timepoint",
             "property_name": "Hours After IMP Infusion Completed",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit Window (Days)",
-            "value": "±5"
+            "value": "±5",
+            "source_property_id": "prop-004"
           }
         ],
         "source_columns": [
@@ -3154,25 +3258,29 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Trial Period",
-            "value": "Additional Visits"
+            "value": "Additional Visits",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "study_day",
             "property_name": "Weeks/Day",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "timepoint",
             "property_name": "Hours After IMP Infusion Completed",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit Window (Days)",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-004"
           }
         ],
         "source_columns": [

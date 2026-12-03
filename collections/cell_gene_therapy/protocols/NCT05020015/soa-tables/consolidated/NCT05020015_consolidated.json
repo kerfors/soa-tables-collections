@@ -1,9 +1,9 @@
 {
   "schema_name": "soa-tables-consolidated",
-  "schema_version": "1.8",
+  "schema_version": "1.9",
   "protocol_id": "NCT05020015",
   "consolidation_metadata": {
-    "consolidated_at": "2026-11-24T10:09:12.164124+00:00",
+    "consolidated_at": "2026-12-03T18:47:10.951484+00:00",
     "consolidator": "soa_tables.consolidate v1.2",
     "source_tables": [
       {
@@ -151,13 +151,6 @@
       "property_comment": "Row labelled \"Days\": a screening window (<=28 days Before LDC), the conditioning days (D -5, -4, -3), study days D0-D21, then D28/M1 and month labels M2, M3, M4, M6. The printed row label \"Days\" decides the type (section 3 Header bands - typing: a printed row label wins over the values), so study_day although the last five values are month labels."
     },
     {
-      "property_id": "prop-003-t2",
-      "property_type": "study_day",
-      "property_name": "Study Day",
-      "hierarchical_level": 3,
-      "property_comment": "Unlabelled third band: D -5 (before LDC Administration), D0, D1, D3, D7, D10, D14, D21, D28/M1, and one combined column \"M2, M3, M4 and M6\". Day values dominate -> study_day; name synthesised."
-    },
-    {
       "property_id": "prop-003",
       "property_type": "window",
       "property_name": "Visit window",
@@ -170,6 +163,13 @@
       "property_name": "Window",
       "hierarchical_level": null,
       "property_comment": "Third band: +-2 months (col 2), +-3 months (col 3) - allowed visit windows -> window, hierarchical_level null. The label cell prints \"Procedure\" (heading of the activity column) on this row, so the name is synthesised and \"Procedure\" kept as cell_value."
+    },
+    {
+      "property_id": "prop-003-t2",
+      "property_type": "study_day",
+      "property_name": "Study Day",
+      "hierarchical_level": 3,
+      "property_comment": "Unlabelled third band: D -5 (before LDC Administration), D0, D1, D3, D7, D10, D14, D21, D28/M1, and one combined column \"M2, M3, M4 and M6\". Day values dominate -> study_day; name synthesised."
     }
   ],
   "review_queue": [],
@@ -1199,19 +1199,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Phase",
-            "value": "Screening Phase"
+            "value": "Screening Phase",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "study_day",
             "property_name": "Days",
-            "value": "≤28 days Before LDC"
+            "value": "≤28 days Before LDC",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit window",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -1233,19 +1236,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Phase",
-            "value": "Conditioning Phase LDC"
+            "value": "Conditioning Phase LDC",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "study_day",
             "property_name": "Days",
-            "value": "D -5, -4, -3"
+            "value": "D -5, -4, -3",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit window",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -1267,19 +1273,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Phase",
-            "value": "Treatment and Primary Follow-up Phase"
+            "value": "Treatment and Primary Follow-up Phase",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "study_day",
             "property_name": "Days",
-            "value": "D0"
+            "value": "D0",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit window",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -1301,19 +1310,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Phase",
-            "value": "Treatment and Primary Follow-up Phase"
+            "value": "Treatment and Primary Follow-up Phase",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "study_day",
             "property_name": "Days",
-            "value": "D1"
+            "value": "D1",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit window",
-            "value": "±1 d"
+            "value": "±1 d",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -1335,19 +1347,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Phase",
-            "value": "Treatment and Primary Follow-up Phase"
+            "value": "Treatment and Primary Follow-up Phase",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "study_day",
             "property_name": "Days",
-            "value": "D3"
+            "value": "D3",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit window",
-            "value": "±1 d"
+            "value": "±1 d",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -1369,19 +1384,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Phase",
-            "value": "Treatment and Primary Follow-up Phase"
+            "value": "Treatment and Primary Follow-up Phase",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "study_day",
             "property_name": "Days",
-            "value": "D7"
+            "value": "D7",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit window",
-            "value": "±1 d"
+            "value": "±1 d",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -1403,19 +1421,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Phase",
-            "value": "Treatment and Primary Follow-up Phase"
+            "value": "Treatment and Primary Follow-up Phase",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "study_day",
             "property_name": "Days",
-            "value": "D10"
+            "value": "D10",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit window",
-            "value": "±1 d"
+            "value": "±1 d",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -1437,19 +1458,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Phase",
-            "value": "Treatment and Primary Follow-up Phase"
+            "value": "Treatment and Primary Follow-up Phase",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "study_day",
             "property_name": "Days",
-            "value": "D14"
+            "value": "D14",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit window",
-            "value": "±2 d"
+            "value": "±2 d",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -1471,19 +1495,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Phase",
-            "value": "Treatment and Primary Follow-up Phase"
+            "value": "Treatment and Primary Follow-up Phase",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "study_day",
             "property_name": "Days",
-            "value": "D21"
+            "value": "D21",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit window",
-            "value": "±2 d"
+            "value": "±2 d",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -1505,19 +1532,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Phase",
-            "value": "Treatment and Primary Follow-up Phase"
+            "value": "Treatment and Primary Follow-up Phase",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "study_day",
             "property_name": "Days",
-            "value": "D28/M1"
+            "value": "D28/M1",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit window",
-            "value": "±4 d"
+            "value": "±4 d",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -1539,19 +1569,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Phase",
-            "value": "Treatment and Primary Follow-up Phase"
+            "value": "Treatment and Primary Follow-up Phase",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "study_day",
             "property_name": "Days",
-            "value": "M2"
+            "value": "M2",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit window",
-            "value": "±4 d"
+            "value": "±4 d",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -1573,19 +1606,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Phase",
-            "value": "Treatment and Primary Follow-up Phase"
+            "value": "Treatment and Primary Follow-up Phase",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "study_day",
             "property_name": "Days",
-            "value": "M3"
+            "value": "M3",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit window",
-            "value": "±14 d"
+            "value": "±14 d",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -1607,19 +1643,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Phase",
-            "value": "Treatment and Primary Follow-up Phase"
+            "value": "Treatment and Primary Follow-up Phase",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "study_day",
             "property_name": "Days",
-            "value": "M4"
+            "value": "M4",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit window",
-            "value": "±14 d"
+            "value": "±14 d",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -1641,19 +1680,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Phase",
-            "value": "Treatment and Primary Follow-up Phase"
+            "value": "Treatment and Primary Follow-up Phase",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "study_day",
             "property_name": "Days",
-            "value": "M6"
+            "value": "M6",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit window",
-            "value": "±14 d"
+            "value": "±14 d",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -1675,25 +1717,29 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "Conditioning Phase"
+            "value": "Conditioning Phase",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "period",
             "property_name": "Period",
-            "value": "LDC"
+            "value": "LDC",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study Day",
-            "value": "D -5 (before LDC Administration)"
+            "value": "D -5 (before LDC Administration)",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit window",
-            "value": "-4d"
+            "value": "-4d",
+            "source_property_id": "prop-004"
           }
         ],
         "source_columns": [
@@ -1715,25 +1761,29 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "Treatment and Primary Follow-up Phase"
+            "value": "Treatment and Primary Follow-up Phase",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "period",
             "property_name": "Period",
-            "value": "TAK-007 Administration"
+            "value": "TAK-007 Administration",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study Day",
-            "value": "D0"
+            "value": "D0",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit window",
-            "value": ""
+            "value": "",
+            "source_property_id": "prop-004"
           }
         ],
         "source_columns": [
@@ -1755,25 +1805,29 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "Treatment and Primary Follow-up Phase"
+            "value": "Treatment and Primary Follow-up Phase",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "period",
             "property_name": "Period",
-            "value": "Post-treatment Follow-up"
+            "value": "Post-treatment Follow-up",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study Day",
-            "value": "D1"
+            "value": "D1",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit window",
-            "value": "±1 d"
+            "value": "±1 d",
+            "source_property_id": "prop-004"
           }
         ],
         "source_columns": [
@@ -1795,25 +1849,29 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "Treatment and Primary Follow-up Phase"
+            "value": "Treatment and Primary Follow-up Phase",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "period",
             "property_name": "Period",
-            "value": "Post-treatment Follow-up"
+            "value": "Post-treatment Follow-up",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study Day",
-            "value": "D3"
+            "value": "D3",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit window",
-            "value": "±1 d"
+            "value": "±1 d",
+            "source_property_id": "prop-004"
           }
         ],
         "source_columns": [
@@ -1835,25 +1893,29 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "Treatment and Primary Follow-up Phase"
+            "value": "Treatment and Primary Follow-up Phase",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "period",
             "property_name": "Period",
-            "value": "Post-treatment Follow-up"
+            "value": "Post-treatment Follow-up",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study Day",
-            "value": "D7"
+            "value": "D7",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit window",
-            "value": "±1 d"
+            "value": "±1 d",
+            "source_property_id": "prop-004"
           }
         ],
         "source_columns": [
@@ -1875,25 +1937,29 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "Treatment and Primary Follow-up Phase"
+            "value": "Treatment and Primary Follow-up Phase",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "period",
             "property_name": "Period",
-            "value": "Post-treatment Follow-up"
+            "value": "Post-treatment Follow-up",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study Day",
-            "value": "D10"
+            "value": "D10",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit window",
-            "value": "±1 d"
+            "value": "±1 d",
+            "source_property_id": "prop-004"
           }
         ],
         "source_columns": [
@@ -1915,25 +1981,29 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "Treatment and Primary Follow-up Phase"
+            "value": "Treatment and Primary Follow-up Phase",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "period",
             "property_name": "Period",
-            "value": "Post-treatment Follow-up"
+            "value": "Post-treatment Follow-up",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study Day",
-            "value": "D14"
+            "value": "D14",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit window",
-            "value": "±2 d"
+            "value": "±2 d",
+            "source_property_id": "prop-004"
           }
         ],
         "source_columns": [
@@ -1955,25 +2025,29 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "Treatment and Primary Follow-up Phase"
+            "value": "Treatment and Primary Follow-up Phase",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "period",
             "property_name": "Period",
-            "value": "Post-treatment Follow-up"
+            "value": "Post-treatment Follow-up",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study Day",
-            "value": "D21"
+            "value": "D21",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit window",
-            "value": "±2 d"
+            "value": "±2 d",
+            "source_property_id": "prop-004"
           }
         ],
         "source_columns": [
@@ -1995,25 +2069,29 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "Treatment and Primary Follow-up Phase"
+            "value": "Treatment and Primary Follow-up Phase",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "period",
             "property_name": "Period",
-            "value": "Post-treatment Follow-up"
+            "value": "Post-treatment Follow-up",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study Day",
-            "value": "D28/M1"
+            "value": "D28/M1",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit window",
-            "value": "±4 d"
+            "value": "±4 d",
+            "source_property_id": "prop-004"
           }
         ],
         "source_columns": [
@@ -2035,25 +2113,29 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "Treatment and Primary Follow-up Phase"
+            "value": "Treatment and Primary Follow-up Phase",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "period",
             "property_name": "Period",
-            "value": "Post-treatment Follow-up"
+            "value": "Post-treatment Follow-up",
+            "source_property_id": "prop-002"
           },
           {
             "level": 3,
             "property_type": "study_day",
             "property_name": "Study Day",
-            "value": "M2, M3, M4 and M6"
+            "value": "M2, M3, M4 and M6",
+            "source_property_id": "prop-003"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Visit window",
-            "value": "±4 d (M2 only)/±14 d"
+            "value": "±4 d (M2 only)/±14 d",
+            "source_property_id": "prop-004"
           }
         ],
         "source_columns": [
@@ -2075,19 +2157,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "Secondary Follow-up"
+            "value": "Secondary Follow-up",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "visit",
             "property_name": "Visit",
-            "value": "M12, M18, and M24"
+            "value": "M12, M18, and M24",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Window",
-            "value": "±2 months"
+            "value": "±2 months",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
@@ -2109,19 +2194,22 @@
             "level": 1,
             "property_type": "epoch",
             "property_name": "Epoch",
-            "value": "Long Term Follow-up"
+            "value": "Long Term Follow-up",
+            "source_property_id": "prop-001"
           },
           {
             "level": 2,
             "property_type": "visit",
             "property_name": "Visit",
-            "value": "Annually after M24 until 15 years"
+            "value": "Annually after M24 until 15 years",
+            "source_property_id": "prop-002"
           },
           {
             "level": null,
             "property_type": "window",
             "property_name": "Window",
-            "value": "±3 months"
+            "value": "±3 months",
+            "source_property_id": "prop-003"
           }
         ],
         "source_columns": [
