@@ -10,13 +10,103 @@
 <https://kerfors.github.io/soa-tables/id/sha256/2f43b90d2d9195314c84352f88f6b03b80662255cd6639157552ef3339b00a8f/soa-tables-v1> {
     <https://kerfors.github.io/soa-tables/id/sha256/2f43b90d2d9195314c84352f88f6b03b80662255cd6639157552ef3339b00a8f/soa-tables-v1> a prov:Entity,
             st:Transcription ;
-        prov:generatedAtTime "2026-12-03T18:47:10.951484+00:00"^^xsd:dateTime ;
+        prov:generatedAtTime "2026-12-04T16:56:10.091428+00:00"^^xsd:dateTime ;
         prov:hadPrimarySource <https://kerfors.github.io/soa-tables/id/sha256/2f43b90d2d9195314c84352f88f6b03b80662255cd6639157552ef3339b00a8f> ;
         st:aboutStudy <https://kerfors.github.io/soa-tables/id/study/NCT05020015> ;
-        st:codeCommit "c0486422695d348c5c96b18eff6109180f4481a8" ;
-        st:collectionsCommit "cdfa662289a48e91a722e0fbd33ad6d0f6f784f5" ;
+        st:codeCommit "86c4d41facd2f796e0b88fbca9b278465dfc6ec6" ;
+        st:collectionsCommit "b66b72e8962b65a824809d95adef77be9d672d54" ;
         st:consolidator "soa_tables.consolidate v1.2" ;
-        st:schemaVersion "1.9" .
+        st:schemaVersion "1.10" .
+
+    e:decision-ccorr-003 a prov:Activity,
+            st:Decision ;
+        prov:endedAtTime "2026-12-04T17:00:00Z"^^xsd:dateTime ;
+        st:decidedByPerson "Kerstin Forsberg" ;
+        st:decisionSource e:t02-c011 ;
+        st:decisionTarget e:u-t01-c012 ;
+        st:op st:DecisionOp-covers ;
+        st:reason "Table 2 prints one column 'M2, M3, M4 and M6' over Table 1's separate columns; it stands for Table 1's M2 column." .
+
+    e:decision-ccorr-004 a prov:Activity,
+            st:Decision ;
+        prov:endedAtTime "2026-12-04T17:00:00Z"^^xsd:dateTime ;
+        st:decidedByPerson "Kerstin Forsberg" ;
+        st:decisionSource e:t02-c011 ;
+        st:decisionTarget e:u-t01-c013 ;
+        st:op st:DecisionOp-covers ;
+        st:reason "Table 2 prints one column 'M2, M3, M4 and M6' over Table 1's separate columns; it stands for Table 1's M3 column." .
+
+    e:decision-ccorr-005 a prov:Activity,
+            st:Decision ;
+        prov:endedAtTime "2026-12-04T17:00:00Z"^^xsd:dateTime ;
+        st:decidedByPerson "Kerstin Forsberg" ;
+        st:decisionSource e:t02-c011 ;
+        st:decisionTarget e:u-t01-c014 ;
+        st:op st:DecisionOp-covers ;
+        st:reason "Table 2 prints one column 'M2, M3, M4 and M6' over Table 1's separate columns; it stands for Table 1's M4 column." .
+
+    e:decision-ccorr-006 a prov:Activity,
+            st:Decision ;
+        prov:endedAtTime "2026-12-04T17:00:00Z"^^xsd:dateTime ;
+        st:decidedByPerson "Kerstin Forsberg" ;
+        st:decisionSource e:t02-c011 ;
+        st:decisionTarget e:u-t01-c015 ;
+        st:op st:DecisionOp-covers ;
+        st:reason "Table 2 prints one column 'M2, M3, M4 and M6' over Table 1's separate columns; it stands for Table 1's M6 column." .
+
+    e:decision-ccorr-007 a prov:Activity,
+            st:Decision ;
+        prov:endedAtTime "2026-12-04T17:00:00Z"^^xsd:dateTime ;
+        st:decidedByPerson "Kerstin Forsberg" ;
+        st:decisionSource e:t02-r006-c011 ;
+        st:decisionTarget e:m-t02-r006-t02-c011 ;
+        st:op st:DecisionOp-cell_covers ;
+        st:reason "The cell prints 'M2 and M6': it applies to M2, M6 of the covered columns." .
+
+    e:decision-ccorr-008 a prov:Activity,
+            st:Decision ;
+        prov:endedAtTime "2026-12-04T17:00:00Z"^^xsd:dateTime ;
+        st:decidedByPerson "Kerstin Forsberg" ;
+        st:decisionSource e:t02-r008-c011 ;
+        st:decisionTarget e:m-t02-r008-t02-c011 ;
+        st:op st:DecisionOp-cell_covers ;
+        st:reason "The cell prints 'M3 and M6': it applies to M3, M6 of the covered columns." .
+
+    e:decision-ccorr-009 a prov:Activity,
+            st:Decision ;
+        prov:endedAtTime "2026-12-04T17:00:00Z"^^xsd:dateTime ;
+        st:decidedByPerson "Kerstin Forsberg" ;
+        st:decisionSource e:t02-r009-c011 ;
+        st:decisionTarget e:m-t02-r009-t02-c011 ;
+        st:op st:DecisionOp-cell_covers ;
+        st:reason "The cell prints 'M2, M3 and M6': it applies to M2, M3, M6 of the covered columns." .
+
+    e:decision-ccorr-010 a prov:Activity,
+            st:Decision ;
+        prov:endedAtTime "2026-12-04T17:00:00Z"^^xsd:dateTime ;
+        st:decidedByPerson "Kerstin Forsberg" ;
+        st:decisionSource e:t02-r010-c011 ;
+        st:decisionTarget e:m-t02-r010-t02-c011 ;
+        st:op st:DecisionOp-cell_covers ;
+        st:reason "The cell prints 'M3 and M6': it applies to M3, M6 of the covered columns." .
+
+    e:decision-ccorr-011 a prov:Activity,
+            st:Decision ;
+        prov:endedAtTime "2026-12-04T17:00:00Z"^^xsd:dateTime ;
+        st:decidedByPerson "Kerstin Forsberg" ;
+        st:decisionSource e:t02-r011-c011 ;
+        st:decisionTarget e:m-t02-r011-t02-c011 ;
+        st:op st:DecisionOp-cell_covers ;
+        st:reason "The cell prints 'M2 and M6': it applies to M2, M6 of the covered columns." .
+
+    e:decision-ccorr-012 a prov:Activity,
+            st:Decision ;
+        prov:endedAtTime "2026-12-04T17:00:00Z"^^xsd:dateTime ;
+        st:decidedByPerson "Kerstin Forsberg" ;
+        st:decisionSource e:t02-r013-c011 ;
+        st:decisionTarget e:m-t02-r013-t02-c011 ;
+        st:op st:DecisionOp-cell_covers ;
+        st:reason "The cell prints 'M3 and M6': it applies to M3, M6 of the covered columns." .
 
     e:m-t01-r004-t01-c002 a st:ConsolidatedCell ;
         prov:wasDerivedFrom e:t01-r004-c002 ;
@@ -838,6 +928,10 @@
         prov:wasDerivedFrom e:t02-r005-c011 ;
         st:activity e:u-t02-r005 ;
         st:column e:u-t02-c011 ;
+        st:coversColumn e:u-t01-c012,
+            e:u-t01-c013,
+            e:u-t01-c014,
+            e:u-t01-c015 ;
         st:value "X" .
 
     e:m-t02-r005-t03-c002 a st:ConsolidatedCell ;
@@ -905,12 +999,6 @@
         st:activity e:u-t02-r008 ;
         st:column e:u-t02-c002 ;
         st:value "X" .
-
-    e:m-t02-r008-t02-c011 a st:ConsolidatedCell ;
-        prov:wasDerivedFrom e:t02-r008-c011 ;
-        st:activity e:u-t02-r008 ;
-        st:column e:u-t02-c011 ;
-        st:value "M3 and M6" .
 
     e:m-t02-r009-t02-c002 a st:ConsolidatedCell ;
         prov:wasDerivedFrom e:t02-r009-c002 ;
@@ -1505,11 +1593,13 @@
         st:column e:u-t02-c003 ;
         st:value "X" .
 
-    e:m-t02-r006-t02-c011 a st:ConsolidatedCell ;
-        prov:wasDerivedFrom e:t02-r006-c011 ;
-        st:activity e:u-t02-r006 ;
+    e:m-t02-r008-t02-c011 a st:ConsolidatedCell ;
+        prov:wasDerivedFrom e:t02-r008-c011 ;
+        st:activity e:u-t02-r008 ;
         st:column e:u-t02-c011 ;
-        st:value "M2 and M6" .
+        st:coversColumn e:u-t01-c013,
+            e:u-t01-c015 ;
+        st:value "M3 and M6" .
 
     e:m-t02-r008-t03-c002 a st:ConsolidatedCell ;
         prov:wasDerivedFrom e:t03-r009-c002 ;
@@ -1523,40 +1613,24 @@
         st:column e:u-t03-c003 ;
         st:value "X" .
 
-    e:m-t02-r009-t02-c011 a st:ConsolidatedCell ;
-        prov:wasDerivedFrom e:t02-r009-c011 ;
-        st:activity e:u-t02-r009 ;
-        st:column e:u-t02-c011 ;
-        st:value "M2, M3 and M6" .
-
-    e:m-t02-r010-t02-c011 a st:ConsolidatedCell ;
-        prov:wasDerivedFrom e:t02-r010-c011 ;
-        st:activity e:u-t02-r010 ;
-        st:column e:u-t02-c011 ;
-        st:value "M3 and M6" .
-
-    e:m-t02-r011-t02-c011 a st:ConsolidatedCell ;
-        prov:wasDerivedFrom e:t02-r011-c011 ;
-        st:activity e:u-t02-r011 ;
-        st:column e:u-t02-c011 ;
-        st:value "M2 and M6" .
-
     e:m-t02-r012-t02-c011 a st:ConsolidatedCell ;
         prov:wasDerivedFrom e:t02-r012-c011 ;
         st:activity e:u-t02-r012 ;
         st:column e:u-t02-c011 ;
+        st:coversColumn e:u-t01-c012,
+            e:u-t01-c013,
+            e:u-t01-c014,
+            e:u-t01-c015 ;
         st:value "X" .
-
-    e:m-t02-r013-t02-c011 a st:ConsolidatedCell ;
-        prov:wasDerivedFrom e:t02-r013-c011 ;
-        st:activity e:u-t02-r013 ;
-        st:column e:u-t02-c011 ;
-        st:value "M3 and M6" .
 
     e:m-t02-r014-t02-c011 a st:ConsolidatedCell ;
         prov:wasDerivedFrom e:t02-r014-c011 ;
         st:activity e:u-t02-r014 ;
         st:column e:u-t02-c011 ;
+        st:coversColumn e:u-t01-c012,
+            e:u-t01-c013,
+            e:u-t01-c014,
+            e:u-t01-c015 ;
         st:value "X" .
 
     e:m-t03-r007-t03-c003 a st:ConsolidatedCell ;
@@ -2491,11 +2565,6 @@
         st:row e:t02-r006 ;
         st:value "X" .
 
-    e:t02-r006-c011 a st:SourceCell ;
-        st:column e:t02-c011 ;
-        st:row e:t02-r006 ;
-        st:value "M2 and M6" .
-
     e:t02-r007-c002 a st:SourceCell ;
         st:column e:t02-c002 ;
         st:row e:t02-r007 ;
@@ -2505,11 +2574,6 @@
         st:column e:t02-c002 ;
         st:row e:t02-r008 ;
         st:value "X" .
-
-    e:t02-r008-c011 a st:SourceCell ;
-        st:column e:t02-c011 ;
-        st:row e:t02-r008 ;
-        st:value "M3 and M6" .
 
     e:t02-r009-c002 a st:SourceCell ;
         st:column e:t02-c002 ;
@@ -2531,11 +2595,6 @@
         st:row e:t02-r009 ;
         st:value "X" .
 
-    e:t02-r009-c011 a st:SourceCell ;
-        st:column e:t02-c011 ;
-        st:row e:t02-r009 ;
-        st:value "M2, M3 and M6" .
-
     e:t02-r010-c002 a st:SourceCell ;
         st:column e:t02-c002 ;
         st:row e:t02-r010 ;
@@ -2555,11 +2614,6 @@
         st:column e:t02-c010 ;
         st:row e:t02-r010 ;
         st:value "X" .
-
-    e:t02-r010-c011 a st:SourceCell ;
-        st:column e:t02-c011 ;
-        st:row e:t02-r010 ;
-        st:value "M3 and M6" .
 
     e:t02-r011-c002 a st:SourceCell ;
         st:column e:t02-c002 ;
@@ -2596,11 +2650,6 @@
         st:row e:t02-r011 ;
         st:value "X" .
 
-    e:t02-r011-c011 a st:SourceCell ;
-        st:column e:t02-c011 ;
-        st:row e:t02-r011 ;
-        st:value "M2 and M6" .
-
     e:t02-r012-c002 a st:SourceCell ;
         st:column e:t02-c002 ;
         st:row e:t02-r012 ;
@@ -2635,11 +2684,6 @@
         st:column e:t02-c010 ;
         st:row e:t02-r013 ;
         st:value "X" .
-
-    e:t02-r013-c011 a st:SourceCell ;
-        st:column e:t02-c011 ;
-        st:row e:t02-r013 ;
-        st:value "M3 and M6" .
 
     e:t02-r014-c002 a st:SourceCell ;
         st:column e:t02-c002 ;
@@ -3539,6 +3583,47 @@
         st:op st:DecisionOp-keep ;
         st:reason "Same row: the names differ only in spelling, case, spacing, hyphen, number or wording (rule of 2026-10-04)." .
 
+    e:m-t02-r006-t02-c011 a st:ConsolidatedCell ;
+        prov:wasDerivedFrom e:t02-r006-c011 ;
+        st:activity e:u-t02-r006 ;
+        st:column e:u-t02-c011 ;
+        st:coversColumn e:u-t01-c012,
+            e:u-t01-c015 ;
+        st:value "M2 and M6" .
+
+    e:m-t02-r009-t02-c011 a st:ConsolidatedCell ;
+        prov:wasDerivedFrom e:t02-r009-c011 ;
+        st:activity e:u-t02-r009 ;
+        st:column e:u-t02-c011 ;
+        st:coversColumn e:u-t01-c012,
+            e:u-t01-c013,
+            e:u-t01-c015 ;
+        st:value "M2, M3 and M6" .
+
+    e:m-t02-r010-t02-c011 a st:ConsolidatedCell ;
+        prov:wasDerivedFrom e:t02-r010-c011 ;
+        st:activity e:u-t02-r010 ;
+        st:column e:u-t02-c011 ;
+        st:coversColumn e:u-t01-c013,
+            e:u-t01-c015 ;
+        st:value "M3 and M6" .
+
+    e:m-t02-r011-t02-c011 a st:ConsolidatedCell ;
+        prov:wasDerivedFrom e:t02-r011-c011 ;
+        st:activity e:u-t02-r011 ;
+        st:column e:u-t02-c011 ;
+        st:coversColumn e:u-t01-c012,
+            e:u-t01-c015 ;
+        st:value "M2 and M6" .
+
+    e:m-t02-r013-t02-c011 a st:ConsolidatedCell ;
+        prov:wasDerivedFrom e:t02-r013-c011 ;
+        st:activity e:u-t02-r013 ;
+        st:column e:u-t02-c011 ;
+        st:coversColumn e:u-t01-c013,
+            e:u-t01-c015 ;
+        st:value "M3 and M6" .
+
     e:t01-r004 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
@@ -3587,6 +3672,11 @@
         st:onPage page:99 ;
         st:rowPosition 26 .
 
+    e:t02-r006-c011 a st:SourceCell ;
+        st:column e:t02-c011 ;
+        st:row e:t02-r006 ;
+        st:value "M2 and M6" .
+
     e:t02-r007 a st:SourceActivityRow ;
         dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
@@ -3594,6 +3684,31 @@
         st:name "Blood (HLA and KIR typing)" ;
         st:onPage page:102 ;
         st:rowPosition 7 .
+
+    e:t02-r008-c011 a st:SourceCell ;
+        st:column e:t02-c011 ;
+        st:row e:t02-r008 ;
+        st:value "M3 and M6" .
+
+    e:t02-r009-c011 a st:SourceCell ;
+        st:column e:t02-c011 ;
+        st:row e:t02-r009 ;
+        st:value "M2, M3 and M6" .
+
+    e:t02-r010-c011 a st:SourceCell ;
+        st:column e:t02-c011 ;
+        st:row e:t02-r010 ;
+        st:value "M3 and M6" .
+
+    e:t02-r011-c011 a st:SourceCell ;
+        st:column e:t02-c011 ;
+        st:row e:t02-r011 ;
+        st:value "M2 and M6" .
+
+    e:t02-r013-c011 a st:SourceCell ;
+        st:column e:t02-c011 ;
+        st:row e:t02-r013 ;
+        st:value "M3 and M6" .
 
     e:u-t01-r024 a st:UnifiedActivity ;
         prov:wasDerivedFrom e:t01-r024 ;
@@ -4267,10 +4382,6 @@
         dct:isPartOf e:t02 ;
         st:columnPosition 2 .
 
-    e:t02-c011 a st:SourceColumn ;
-        dct:isPartOf e:t02 ;
-        st:columnPosition 11 .
-
     e:t02-r005 a st:SourceActivityRow ;
         dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
@@ -4287,14 +4398,6 @@
         st:onPage page:102 ;
         st:rowPosition 6 .
 
-    e:u-t01-c014 a st:UnifiedColumn ;
-        prov:wasDerivedFrom e:t01-c014 ;
-        st:compositeLabel "Treatment and Primary Follow-up Phase / M4 / ±14 d" ;
-        st:propertyValue e:u-t01-c014-r001,
-            e:u-t01-c014-r002,
-            e:u-t01-c014-r003 ;
-        st:segment st:Segment-main .
-
     e:u-t01-r031 a st:UnifiedActivity ;
         prov:wasDerivedFrom e:t01-r031 ;
         st:displayOrder 24 ;
@@ -4310,6 +4413,10 @@
     e:u-t02-c011 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t02-c011 ;
         st:compositeLabel "Treatment and Primary Follow-up Phase / Post-treatment Follow-up / M2, M3, M4 and M6 / ±4 d (M2 only)/±14 d" ;
+        st:coversColumn e:u-t01-c012,
+            e:u-t01-c013,
+            e:u-t01-c014,
+            e:u-t01-c015 ;
         st:propertyValue e:u-t02-c011-r001,
             e:u-t02-c011-r002,
             e:u-t02-c011-r003,
@@ -4375,14 +4482,6 @@
             e:u-t01-c003-r003 ;
         st:segment st:Segment-main .
 
-    e:u-t01-c012 a st:UnifiedColumn ;
-        prov:wasDerivedFrom e:t01-c012 ;
-        st:compositeLabel "Treatment and Primary Follow-up Phase / M2 / ±4 d" ;
-        st:propertyValue e:u-t01-c012-r001,
-            e:u-t01-c012-r002,
-            e:u-t01-c012-r003 ;
-        st:segment st:Segment-main .
-
     e:u-t02-r006 a st:UnifiedActivity ;
         prov:wasDerivedFrom e:t02-r006 ;
         st:displayOrder 26 ;
@@ -4424,14 +4523,6 @@
         dct:isPartOf e:t01 ;
         st:columnPosition 11 .
 
-    e:u-t01-c013 a st:UnifiedColumn ;
-        prov:wasDerivedFrom e:t01-c013 ;
-        st:compositeLabel "Treatment and Primary Follow-up Phase / M3 / ±14 d" ;
-        st:propertyValue e:u-t01-c013-r001,
-            e:u-t01-c013-r002,
-            e:u-t01-c013-r003 ;
-        st:segment st:Segment-main .
-
     e:u-t02-r005 a st:UnifiedActivity ;
         prov:wasDerivedFrom e:t02-r005,
             e:t03-r008 ;
@@ -4448,13 +4539,9 @@
         dct:isPartOf e:t01 ;
         st:columnPosition 13 .
 
-    e:u-t01-c015 a st:UnifiedColumn ;
-        prov:wasDerivedFrom e:t01-c015 ;
-        st:compositeLabel "Treatment and Primary Follow-up Phase / M6 / ±14 d" ;
-        st:propertyValue e:u-t01-c015-r001,
-            e:u-t01-c015-r002,
-            e:u-t01-c015-r003 ;
-        st:segment st:Segment-main .
+    e:t02-c011 a st:SourceColumn ;
+        dct:isPartOf e:t02 ;
+        st:columnPosition 11 .
 
     e:u-t01-r020 a st:UnifiedActivity ;
         prov:wasDerivedFrom e:t01-r020 ;
@@ -4555,6 +4642,14 @@
         st:onPage page:99 ;
         st:rowPosition 22 .
 
+    e:u-t01-c014 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c014 ;
+        st:compositeLabel "Treatment and Primary Follow-up Phase / M4 / ±14 d" ;
+        st:propertyValue e:u-t01-c014-r001,
+            e:u-t01-c014-r002,
+            e:u-t01-c014-r003 ;
+        st:segment st:Segment-main .
+
     e:u-t01-r013 a st:UnifiedActivity ;
         prov:wasDerivedFrom e:t01-r013 ;
         st:displayOrder 10 ;
@@ -4635,6 +4730,14 @@
             e:u-t01-c002-r003 ;
         st:segment st:Segment-main .
 
+    e:u-t01-c012 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c012 ;
+        st:compositeLabel "Treatment and Primary Follow-up Phase / M2 / ±4 d" ;
+        st:propertyValue e:u-t01-c012-r001,
+            e:u-t01-c012-r002,
+            e:u-t01-c012-r003 ;
+        st:segment st:Segment-main .
+
     e:t03 a doco:Table,
             st:SourceTable ;
         dct:title "Table A 3 Schedule of Events for All Patients from Month 6 onwards" ;
@@ -4643,6 +4746,22 @@
         st:purpose "Secondary follow-up (M12-M24) and long-term follow-up (annually after M24 until 15 years) for all patients." ;
         st:tableNumber 3 ;
         st:tableType st:TableType-main_soa .
+
+    e:u-t01-c013 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c013 ;
+        st:compositeLabel "Treatment and Primary Follow-up Phase / M3 / ±14 d" ;
+        st:propertyValue e:u-t01-c013-r001,
+            e:u-t01-c013-r002,
+            e:u-t01-c013-r003 ;
+        st:segment st:Segment-main .
+
+    e:u-t01-c015 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c015 ;
+        st:compositeLabel "Treatment and Primary Follow-up Phase / M6 / ±14 d" ;
+        st:propertyValue e:u-t01-c015-r001,
+            e:u-t01-c015-r002,
+            e:u-t01-c015-r003 ;
+        st:segment st:Segment-main .
 
     e:t02 a doco:Table,
             st:SourceTable ;
