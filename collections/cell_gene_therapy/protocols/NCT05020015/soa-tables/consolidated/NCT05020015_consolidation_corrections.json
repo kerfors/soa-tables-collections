@@ -1,6 +1,6 @@
 {
   "schema_name": "soa-consolidation-corrections",
-  "schema_version": "1.0",
+  "schema_version": "1.2",
   "protocol_id": "NCT05020015",
   "corrections": [
     {
@@ -36,6 +36,235 @@
       "reason": "Same row: the names differ only in spelling, case, spacing, hyphen, number or wording (rule of 2026-10-04).",
       "by": "Kerstin Forsberg",
       "at": "2026-11-01T15:35:00Z"
+    },
+    {
+      "id": "ccorr-003",
+      "op": "covers",
+      "source": {
+        "table_number": 2,
+        "column_position": 11,
+        "composite_label": "Treatment and Primary Follow-up Phase / Post-treatment Follow-up / M2, M3, M4 and M6 / ±4 d (M2 only)/±14 d"
+      },
+      "target": {
+        "table_number": 1,
+        "column_position": 12,
+        "composite_label": "Treatment and Primary Follow-up Phase / M2 / ±4 d"
+      },
+      "reason": "Table 2 prints one column 'M2, M3, M4 and M6' over Table 1's separate columns; it stands for Table 1's M2 column.",
+      "by": "Kerstin Forsberg",
+      "at": "2026-12-04T17:00:00Z"
+    },
+    {
+      "id": "ccorr-004",
+      "op": "covers",
+      "source": {
+        "table_number": 2,
+        "column_position": 11,
+        "composite_label": "Treatment and Primary Follow-up Phase / Post-treatment Follow-up / M2, M3, M4 and M6 / ±4 d (M2 only)/±14 d"
+      },
+      "target": {
+        "table_number": 1,
+        "column_position": 13,
+        "composite_label": "Treatment and Primary Follow-up Phase / M3 / ±14 d"
+      },
+      "reason": "Table 2 prints one column 'M2, M3, M4 and M6' over Table 1's separate columns; it stands for Table 1's M3 column.",
+      "by": "Kerstin Forsberg",
+      "at": "2026-12-04T17:00:00Z"
+    },
+    {
+      "id": "ccorr-005",
+      "op": "covers",
+      "source": {
+        "table_number": 2,
+        "column_position": 11,
+        "composite_label": "Treatment and Primary Follow-up Phase / Post-treatment Follow-up / M2, M3, M4 and M6 / ±4 d (M2 only)/±14 d"
+      },
+      "target": {
+        "table_number": 1,
+        "column_position": 14,
+        "composite_label": "Treatment and Primary Follow-up Phase / M4 / ±14 d"
+      },
+      "reason": "Table 2 prints one column 'M2, M3, M4 and M6' over Table 1's separate columns; it stands for Table 1's M4 column.",
+      "by": "Kerstin Forsberg",
+      "at": "2026-12-04T17:00:00Z"
+    },
+    {
+      "id": "ccorr-006",
+      "op": "covers",
+      "source": {
+        "table_number": 2,
+        "column_position": 11,
+        "composite_label": "Treatment and Primary Follow-up Phase / Post-treatment Follow-up / M2, M3, M4 and M6 / ±4 d (M2 only)/±14 d"
+      },
+      "target": {
+        "table_number": 1,
+        "column_position": 15,
+        "composite_label": "Treatment and Primary Follow-up Phase / M6 / ±14 d"
+      },
+      "reason": "Table 2 prints one column 'M2, M3, M4 and M6' over Table 1's separate columns; it stands for Table 1's M6 column.",
+      "by": "Kerstin Forsberg",
+      "at": "2026-12-04T17:00:00Z"
+    },
+    {
+      "id": "ccorr-007",
+      "op": "cell_covers",
+      "source": {
+        "table_number": 2,
+        "activity_id": "act-002",
+        "activity_name": "Blood for flow cytometry (CK)",
+        "column_position": 11,
+        "cell_value": "M2 and M6"
+      },
+      "target": [
+        {
+          "table_number": 1,
+          "column_position": 12,
+          "composite_label": "Treatment and Primary Follow-up Phase / M2 / ±4 d"
+        },
+        {
+          "table_number": 1,
+          "column_position": 15,
+          "composite_label": "Treatment and Primary Follow-up Phase / M6 / ±14 d"
+        }
+      ],
+      "reason": "The cell prints 'M2 and M6': it applies to M2, M6 of the covered columns.",
+      "by": "Kerstin Forsberg",
+      "at": "2026-12-04T17:00:00Z"
+    },
+    {
+      "id": "ccorr-008",
+      "op": "cell_covers",
+      "source": {
+        "table_number": 2,
+        "activity_id": "act-004",
+        "activity_name": "Blood for DNA (RCR)",
+        "column_position": 11,
+        "cell_value": "M3 and M6"
+      },
+      "target": [
+        {
+          "table_number": 1,
+          "column_position": 13,
+          "composite_label": "Treatment and Primary Follow-up Phase / M3 / ±14 d"
+        },
+        {
+          "table_number": 1,
+          "column_position": 15,
+          "composite_label": "Treatment and Primary Follow-up Phase / M6 / ±14 d"
+        }
+      ],
+      "reason": "The cell prints 'M3 and M6': it applies to M3, M6 of the covered columns.",
+      "by": "Kerstin Forsberg",
+      "at": "2026-12-04T17:00:00Z"
+    },
+    {
+      "id": "ccorr-009",
+      "op": "cell_covers",
+      "source": {
+        "table_number": 2,
+        "activity_id": "act-005",
+        "activity_name": "Blood for T/B/NK cells absolute counts",
+        "column_position": 11,
+        "cell_value": "M2, M3 and M6"
+      },
+      "target": [
+        {
+          "table_number": 1,
+          "column_position": 12,
+          "composite_label": "Treatment and Primary Follow-up Phase / M2 / ±4 d"
+        },
+        {
+          "table_number": 1,
+          "column_position": 13,
+          "composite_label": "Treatment and Primary Follow-up Phase / M3 / ±14 d"
+        },
+        {
+          "table_number": 1,
+          "column_position": 15,
+          "composite_label": "Treatment and Primary Follow-up Phase / M6 / ±14 d"
+        }
+      ],
+      "reason": "The cell prints 'M2, M3 and M6': it applies to M2, M3, M6 of the covered columns.",
+      "by": "Kerstin Forsberg",
+      "at": "2026-12-04T17:00:00Z"
+    },
+    {
+      "id": "ccorr-010",
+      "op": "cell_covers",
+      "source": {
+        "table_number": 2,
+        "activity_id": "act-006",
+        "activity_name": "Blood for immunophenotyping",
+        "column_position": 11,
+        "cell_value": "M3 and M6"
+      },
+      "target": [
+        {
+          "table_number": 1,
+          "column_position": 13,
+          "composite_label": "Treatment and Primary Follow-up Phase / M3 / ±14 d"
+        },
+        {
+          "table_number": 1,
+          "column_position": 15,
+          "composite_label": "Treatment and Primary Follow-up Phase / M6 / ±14 d"
+        }
+      ],
+      "reason": "The cell prints 'M3 and M6': it applies to M3, M6 of the covered columns.",
+      "by": "Kerstin Forsberg",
+      "at": "2026-12-04T17:00:00Z"
+    },
+    {
+      "id": "ccorr-011",
+      "op": "cell_covers",
+      "source": {
+        "table_number": 2,
+        "activity_id": "act-007",
+        "activity_name": "Plasma for IL-15 and cytokine panel",
+        "column_position": 11,
+        "cell_value": "M2 and M6"
+      },
+      "target": [
+        {
+          "table_number": 1,
+          "column_position": 12,
+          "composite_label": "Treatment and Primary Follow-up Phase / M2 / ±4 d"
+        },
+        {
+          "table_number": 1,
+          "column_position": 15,
+          "composite_label": "Treatment and Primary Follow-up Phase / M6 / ±14 d"
+        }
+      ],
+      "reason": "The cell prints 'M2 and M6': it applies to M2, M6 of the covered columns.",
+      "by": "Kerstin Forsberg",
+      "at": "2026-12-04T17:00:00Z"
+    },
+    {
+      "id": "ccorr-012",
+      "op": "cell_covers",
+      "source": {
+        "table_number": 2,
+        "activity_id": "act-009",
+        "activity_name": "Plasma for ctDNA",
+        "column_position": 11,
+        "cell_value": "M3 and M6"
+      },
+      "target": [
+        {
+          "table_number": 1,
+          "column_position": 13,
+          "composite_label": "Treatment and Primary Follow-up Phase / M3 / ±14 d"
+        },
+        {
+          "table_number": 1,
+          "column_position": 15,
+          "composite_label": "Treatment and Primary Follow-up Phase / M6 / ±14 d"
+        }
+      ],
+      "reason": "The cell prints 'M3 and M6': it applies to M3, M6 of the covered columns.",
+      "by": "Kerstin Forsberg",
+      "at": "2026-12-04T17:00:00Z"
     }
   ]
 }
