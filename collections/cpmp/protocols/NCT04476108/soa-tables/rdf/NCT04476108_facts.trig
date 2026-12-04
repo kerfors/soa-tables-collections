@@ -1,17 +1,21 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix doco: <http://purl.org/spar/doco/> .
 @prefix e: <https://kerfors.github.io/soa-tables/id/sha256/60c411f58797ac1d4f4145e82ae097bf9d5cda3bec31a3dd86c0dd6bfcc9cc28/soa-tables-v1/> .
+@prefix fabio: <http://purl.org/spar/fabio/> .
 @prefix page: <https://kerfors.github.io/soa-tables/id/sha256/60c411f58797ac1d4f4145e82ae097bf9d5cda3bec31a3dd86c0dd6bfcc9cc28/page/> .
 @prefix prov: <http://www.w3.org/ns/prov#> .
 @prefix st: <https://kerfors.github.io/soa-tables/id/terms/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://kerfors.github.io/soa-tables/id/sha256/60c411f58797ac1d4f4145e82ae097bf9d5cda3bec31a3dd86c0dd6bfcc9cc28/soa-tables-v1> {
-    <https://kerfors.github.io/soa-tables/id/sha256/60c411f58797ac1d4f4145e82ae097bf9d5cda3bec31a3dd86c0dd6bfcc9cc28/soa-tables-v1> a st:Transcription ;
+    <https://kerfors.github.io/soa-tables/id/sha256/60c411f58797ac1d4f4145e82ae097bf9d5cda3bec31a3dd86c0dd6bfcc9cc28/soa-tables-v1> a prov:Entity,
+            st:Transcription ;
+        prov:generatedAtTime "2026-12-03T18:46:40.166145+00:00"^^xsd:dateTime ;
+        prov:hadPrimarySource <https://kerfors.github.io/soa-tables/id/sha256/60c411f58797ac1d4f4145e82ae097bf9d5cda3bec31a3dd86c0dd6bfcc9cc28> ;
         st:aboutStudy <https://kerfors.github.io/soa-tables/id/study/NCT04476108> ;
-        st:codeCommit "f298168b79311b1cf59815f5de0a16e515f47b0f" ;
-        st:collectionsCommit "9305832f1c4a55a68185def131d5e9961a089c49" ;
-        st:consolidatedAt "2026-12-03T18:46:40.166145+00:00"^^xsd:dateTime ;
+        st:codeCommit "1690e19572e0d28b2abe652ce56cf76b37ba621e" ;
+        st:collectionsCommit "c056a884f9fcc032d8dbe23fff87d9fc125d88ce" ;
         st:consolidator "soa_tables.consolidate v1.2" ;
-        st:ofFile <https://kerfors.github.io/soa-tables/id/sha256/60c411f58797ac1d4f4145e82ae097bf9d5cda3bec31a3dd86c0dd6bfcc9cc28> ;
         st:schemaVersion "1.9" .
 
     e:m-t01-r005-t01-c002 a st:ConsolidatedCell ;
@@ -441,39 +445,39 @@
         st:value "X" .
 
     e:u-t01-n-g1 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-g1 ;
         st:annotationScope "table" ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-g1 ;
         st:text "This SoA shows visits and procedures unique to the intervention-specific appendix (ISA) H0P-MC-NP01 (NP01) for LY3016859. Please refer to master protocol H0P-MC-CPMP (CPMP) and the diabetic peripheral neuropathic pain (DPNP) disease-state addendum (DSA) H0P-MC-CPMP(3) SoAs for additional information." .
 
     e:u-t01-n-n1 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-n1 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-n1 ;
         st:refersToProperty e:u-t01-r004 ;
         st:text "Minimal interval between 2 doses cannot be shorter than 11 days." .
 
     e:u-t01-n-n10 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-n10 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-n10 ;
         st:refersToActivity e:u-t01-r018 ;
         st:text "Required if triggered by the Self-Harm Supplement Form per instructions." .
 
     e:u-t01-n-n11 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-n11 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-n11 ;
         st:refersToActivity e:u-t01-r023 ;
         st:text "For all premenopausal females or postmenopausal females <50 years of age" .
 
     e:u-t01-n-n12 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-n12 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-n12 ;
         st:refersToActivity e:u-t01-r023 ;
         st:refersToCell e:m-t01-r023-t01-c002 ;
         st:text "V3: collect sample before randomization" .
 
     e:u-t01-n-n13 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-n13 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-n13 ;
         st:refersToActivity e:u-t01-r026 ;
         st:refersToCell e:m-t01-r026-t01-c002,
             e:m-t01-r026-t01-c003,
@@ -482,8 +486,8 @@
         st:text "V3-6: collect samples before IV infusion starts and within 15 minutes after IV infusion is complete." .
 
     e:u-t01-n-n14 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-n14 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-n14 ;
         st:refersToActivity e:u-t01-r026 ;
         st:refersToCell e:m-t01-r026-t01-c006,
             e:m-t01-r026-t01-c007,
@@ -492,15 +496,15 @@
         st:text "V7 – V803: single sample collected at any time." .
 
     e:u-t01-n-n15 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-n15 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-n15 ;
         st:refersToActivity e:u-t01-r026 ;
         st:text """Obtain PK samples from opposite arm used for IV infusion.
 Record date and time of collection.""" .
 
     e:u-t01-n-n16 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-n16 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-n16 ;
         st:refersToActivity e:u-t01-r027 ;
         st:refersToCell e:m-t01-r027-t01-c002,
             e:m-t01-r027-t01-c003,
@@ -508,8 +512,8 @@ Record date and time of collection.""" .
         st:text "V3-6: collect sample before IV infusion starts" .
 
     e:u-t01-n-n17 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-n17 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-n17 ;
         st:refersToActivity e:u-t01-r028 ;
         st:refersToCell e:m-t01-r028-t01-c002,
             e:m-t01-r028-t01-c003,
@@ -517,8 +521,8 @@ Record date and time of collection.""" .
         st:text "V3-6: collect samples before IV infusion starts." .
 
     e:u-t01-n-n18 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-n18 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-n18 ;
         st:refersToActivity e:u-t01-r028 ;
         st:refersToCell e:m-t01-r028-t01-c006,
             e:m-t01-r028-t01-c007,
@@ -527,28 +531,28 @@ Record date and time of collection.""" .
         st:text "V7-V803: single sample collected at any time to match PK." .
 
     e:u-t01-n-n2 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-n2 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-n2 ;
         st:refersToActivity e:u-t01-r005 ;
         st:text "Targeted exam for skin, eyes, mouth, lungs and GI tract should be performed at each visit, in addition to any symptom driven exam." .
 
     e:u-t01-n-n3 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-n3 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-n3 ;
         st:refersToActivity e:u-t01-r005 ;
         st:refersToCell e:m-t01-r005-t01-c009,
             e:m-t01-r005-t01-c010 ;
         st:text "Full physical exam should be performed at Visit 803 or ED." .
 
     e:u-t01-n-n4 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-n4 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-n4 ;
         st:refersToActivity e:u-t01-r007 ;
         st:text "Includes respiratory rate, blood pressure, temperature and pulse rate." .
 
     e:u-t01-n-n5 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-n5 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-n5 ;
         st:refersToActivity e:u-t01-r007 ;
         st:refersToCell e:m-t01-r007-t01-c002,
             e:m-t01-r007-t01-c003,
@@ -557,21 +561,21 @@ Record date and time of collection.""" .
         st:text "All vital signs are collected before study intervention infusion on V3-6." .
 
     e:u-t01-n-n6 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-n6 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-n6 ;
         st:refersToActivity e:u-t01-r008 ;
         st:text "Single safety ECGs" .
 
     e:u-t01-n-n7 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-n7 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-n7 ;
         st:refersToActivity e:u-t01-r009 ;
         st:text """1 hour IV administration
 The timing between randomization and the first IV infusion may be up to, but not longer than 2 business days to reduce participant burden.""" .
 
     e:u-t01-n-n8 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-n8 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-n8 ;
         st:refersToActivity e:u-t01-r012,
             e:u-t01-r013,
             e:u-t01-r014,
@@ -579,31 +583,32 @@ The timing between randomization and the first IV infusion may be up to, but not
         st:text "If the participant discontinues after V801, this assessment is not needed for ED per the CPMP SoA." .
 
     e:u-t01-n-n9 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-n9 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-n9 ;
         st:refersToActivity e:u-t01-r016 ;
         st:text "Use C-SSRS Since Last Visit version." .
 
     e:u-t01-r001 a st:UnifiedProperty ;
+        prov:wasDerivedFrom e:t01-r001 ;
         st:level 1 ;
-        st:member e:t01-r001 ;
         st:propertyName "Epoch" ;
         st:propertyType "epoch" .
 
     e:u-t01-r002 a st:UnifiedProperty ;
+        prov:wasDerivedFrom e:t01-r002 ;
         st:level 2 ;
-        st:member e:t01-r002 ;
         st:propertyName "Visit Number" ;
         st:propertyType "visit" .
 
     e:u-t01-r003 a st:UnifiedProperty ;
+        prov:wasDerivedFrom e:t01-r003 ;
         st:level 3 ;
-        st:member e:t01-r003 ;
         st:propertyName "Study Week" ;
         st:propertyType "week" .
 
-    page:10 a st:Page ;
-        st:inFile <https://kerfors.github.io/soa-tables/id/sha256/60c411f58797ac1d4f4145e82ae097bf9d5cda3bec31a3dd86c0dd6bfcc9cc28> ;
+    page:10 a fabio:Page,
+            st:Page ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/60c411f58797ac1d4f4145e82ae097bf9d5cda3bec31a3dd86c0dd6bfcc9cc28> ;
         st:pageNumber 10 .
 
     e:m-t01-r005-t01-c009 a st:ConsolidatedCell ;
@@ -757,79 +762,79 @@ The timing between randomization and the first IV infusion may be up to, but not
         st:value "X" .
 
     e:t01-n-g1 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "g1" .
 
     e:t01-n-n1 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "n1" .
 
     e:t01-n-n10 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "n10" .
 
     e:t01-n-n11 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "n11" .
 
     e:t01-n-n12 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "n12" .
 
     e:t01-n-n13 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "n13" .
 
     e:t01-n-n14 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "n14" .
 
     e:t01-n-n15 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "n15" .
 
     e:t01-n-n16 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "n16" .
 
     e:t01-n-n17 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "n17" .
 
     e:t01-n-n18 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "n18" .
 
     e:t01-n-n2 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "n2" .
 
     e:t01-n-n3 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "n3" .
 
     e:t01-n-n4 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "n4" .
 
     e:t01-n-n5 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "n5" .
 
     e:t01-n-n6 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "n6" .
 
     e:t01-n-n7 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "n7" .
 
     e:t01-n-n8 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "n8" .
 
     e:t01-n-n9 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "n9" .
 
     e:t01-r005-c002 a st:SourceCell ;
@@ -1592,37 +1597,37 @@ The timing between randomization and the first IV infusion may be up to, but not
         st:value "" .
 
     e:u-t01-r004 a st:UnifiedProperty ;
-        st:member e:t01-r004 ;
+        prov:wasDerivedFrom e:t01-r004 ;
         st:propertyName "Visit Window (days)" ;
         st:propertyType "window" .
 
     e:u-t01-r006 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r006 ;
         st:displayOrder 2 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r006 ;
         st:name "Weight" ;
         st:parentName "" ;
         st:qualifiedKey "::Weight" .
 
     e:u-t01-r022 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r022 ;
         st:displayOrder 18 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r022 ;
         st:name "Urinalysis" ;
         st:parentName "" ;
         st:qualifiedKey "::Urinalysis" .
 
     <https://kerfors.github.io/soa-tables/id/study/NCT04476108> a st:Study ;
-        st:studyKey "NCT04476108" .
+        dct:identifier "NCT04476108" .
 
     e:t01-r006 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Weight" ;
@@ -1630,7 +1635,7 @@ The timing between randomization and the first IV infusion may be up to, but not
         st:rowPosition 6 .
 
     e:t01-r012 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Rescue medication usage reporting" ;
@@ -1638,7 +1643,7 @@ The timing between randomization and the first IV infusion may be up to, but not
         st:rowPosition 12 .
 
     e:t01-r013 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "NRS" ;
@@ -1646,7 +1651,7 @@ The timing between randomization and the first IV infusion may be up to, but not
         st:rowPosition 13 .
 
     e:t01-r014 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "PGI" ;
@@ -1654,7 +1659,7 @@ The timing between randomization and the first IV infusion may be up to, but not
         st:rowPosition 14 .
 
     e:t01-r015 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "BPI" ;
@@ -1662,7 +1667,7 @@ The timing between randomization and the first IV infusion may be up to, but not
         st:rowPosition 15 .
 
     e:t01-r022 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Urinalysis" ;
@@ -1670,62 +1675,62 @@ The timing between randomization and the first IV infusion may be up to, but not
         st:rowPosition 22 .
 
     e:u-t01-r012 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r012 ;
         st:displayOrder 8 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r012 ;
         st:name "Rescue medication usage reporting" ;
         st:parentName "" ;
         st:qualifiedKey "::Rescue medication usage reporting" .
 
     e:u-t01-r013 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r013 ;
         st:displayOrder 9 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r013 ;
         st:name "NRS" ;
         st:parentName "" ;
         st:qualifiedKey "::NRS" .
 
     e:u-t01-r014 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r014 ;
         st:displayOrder 10 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r014 ;
         st:name "PGI" ;
         st:parentName "" ;
         st:qualifiedKey "::PGI" .
 
     e:u-t01-r015 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r015 ;
         st:displayOrder 11 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r015 ;
         st:name "BPI" ;
         st:parentName "" ;
         st:qualifiedKey "::BPI" .
 
     e:u-t01-r017 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r017 ;
         st:displayOrder 13 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r017 ;
         st:name "Self-Harm Supplement Form" ;
         st:parentName "" ;
         st:qualifiedKey "::Self-Harm Supplement Form" .
 
     e:t01-r016 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "C-SSRS" ;
@@ -1733,7 +1738,7 @@ The timing between randomization and the first IV infusion may be up to, but not
         st:rowPosition 16 .
 
     e:t01-r017 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Self-Harm Supplement Form" ;
@@ -1741,7 +1746,7 @@ The timing between randomization and the first IV infusion may be up to, but not
         st:rowPosition 17 .
 
     e:t01-r018 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Self-Harm Follow-up Form" ;
@@ -1749,77 +1754,78 @@ The timing between randomization and the first IV infusion may be up to, but not
         st:rowPosition 18 .
 
     e:u-t01-r010 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r010 ;
         st:displayOrder 6 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r010 ;
         st:name "Adverse Events" ;
         st:parentName "" ;
         st:qualifiedKey "::Adverse Events" .
 
     e:u-t01-r011 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r011 ;
         st:displayOrder 7 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r011 ;
         st:name "Concomitant medication" ;
         st:parentName "" ;
         st:qualifiedKey "::Concomitant medication" .
 
     e:u-t01-r016 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r016 ;
         st:displayOrder 12 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r016 ;
         st:name "C-SSRS" ;
         st:parentName "" ;
         st:qualifiedKey "::C-SSRS" .
 
     e:u-t01-r018 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r018 ;
         st:displayOrder 14 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r018 ;
         st:name "Self-Harm Follow-up Form" ;
         st:parentName "" ;
         st:qualifiedKey "::Self-Harm Follow-up Form" .
 
     e:u-t01-r019 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r019 ;
         st:displayOrder 15 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r019 ;
         st:name "Hematology" ;
         st:parentName "" ;
         st:qualifiedKey "::Hematology" .
 
     e:u-t01-r024 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r024 ;
         st:displayOrder 20 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r024 ;
         st:name "Urine drug screen" ;
         st:parentName "" ;
         st:qualifiedKey "::Urine drug screen" .
 
-    page:13 a st:Page ;
-        st:inFile <https://kerfors.github.io/soa-tables/id/sha256/60c411f58797ac1d4f4145e82ae097bf9d5cda3bec31a3dd86c0dd6bfcc9cc28> ;
+    page:13 a fabio:Page,
+            st:Page ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/60c411f58797ac1d4f4145e82ae097bf9d5cda3bec31a3dd86c0dd6bfcc9cc28> ;
         st:pageNumber 13 .
 
     e:t01-r008 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "ECG" ;
@@ -1827,7 +1833,7 @@ The timing between randomization and the first IV infusion may be up to, but not
         st:rowPosition 8 .
 
     e:t01-r010 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Adverse Events" ;
@@ -1835,7 +1841,7 @@ The timing between randomization and the first IV infusion may be up to, but not
         st:rowPosition 10 .
 
     e:t01-r011 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Concomitant medication" ;
@@ -1843,7 +1849,7 @@ The timing between randomization and the first IV infusion may be up to, but not
         st:rowPosition 11 .
 
     e:t01-r019 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Hematology" ;
@@ -1851,7 +1857,7 @@ The timing between randomization and the first IV infusion may be up to, but not
         st:rowPosition 19 .
 
     e:t01-r024 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Urine drug screen" ;
@@ -1859,32 +1865,34 @@ The timing between randomization and the first IV infusion may be up to, but not
         st:rowPosition 24 .
 
     e:u-t01-r008 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r008 ;
         st:displayOrder 4 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r008 ;
         st:name "ECG" ;
         st:parentName "" ;
         st:qualifiedKey "::ECG" .
 
     e:u-t01-r025 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r025 ;
         st:displayOrder 21 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r025 ;
         st:name "Hemoglobin A1c" ;
         st:parentName "" ;
         st:qualifiedKey "::Hemoglobin A1c" .
 
-    <https://kerfors.github.io/soa-tables/id/sha256/60c411f58797ac1d4f4145e82ae097bf9d5cda3bec31a3dd86c0dd6bfcc9cc28> a st:File ;
+    <https://kerfors.github.io/soa-tables/id/sha256/60c411f58797ac1d4f4145e82ae097bf9d5cda3bec31a3dd86c0dd6bfcc9cc28> a fabio:DigitalManifestation,
+            prov:Entity,
+            st:File ;
         st:sha256 "60c411f58797ac1d4f4145e82ae097bf9d5cda3bec31a3dd86c0dd6bfcc9cc28" .
 
     e:t01-r009 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Study Intervention IV infusion" ;
@@ -1892,7 +1900,7 @@ The timing between randomization and the first IV infusion may be up to, but not
         st:rowPosition 9 .
 
     e:t01-r025 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Hemoglobin A1c" ;
@@ -1900,29 +1908,29 @@ The timing between randomization and the first IV infusion may be up to, but not
         st:rowPosition 25 .
 
     e:u-t01-r009 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r009 ;
         st:displayOrder 5 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r009 ;
         st:name "Study Intervention IV infusion" ;
         st:parentName "" ;
         st:qualifiedKey "::Study Intervention IV infusion" .
 
     e:u-t01-r020 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r020 ;
         st:displayOrder 16 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r020 ;
         st:name "Chemistry" ;
         st:parentName "" ;
         st:qualifiedKey "::Chemistry" .
 
     e:t01-r020 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Chemistry" ;
@@ -1930,8 +1938,8 @@ The timing between randomization and the first IV infusion may be up to, but not
         st:rowPosition 20 .
 
     e:u-t01-c005 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c005 ;
         st:compositeLabel "Double-Blind Treatment / V6 / 6 / ±3" ;
-        st:member e:t01-c005 ;
         st:propertyValue e:u-t01-c005-r001,
             e:u-t01-c005-r002,
             e:u-t01-c005-r003,
@@ -1939,8 +1947,8 @@ The timing between randomization and the first IV infusion may be up to, but not
         st:segment "main" .
 
     e:u-t01-c010 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c010 ;
         st:compositeLabel "Early Discontinuation / ED" ;
-        st:member e:t01-c010 ;
         st:propertyValue e:u-t01-c010-r001,
             e:u-t01-c010-r002,
             e:u-t01-c010-r003,
@@ -1948,15 +1956,15 @@ The timing between randomization and the first IV infusion may be up to, but not
         st:segment "main" .
 
     e:t01-c005 a st:SourceColumn ;
-        st:columnPosition 5 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 5 .
 
     e:t01-c010 a st:SourceColumn ;
-        st:columnPosition 10 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 10 .
 
     e:t01-r023 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Urine pregnancy" ;
@@ -1964,7 +1972,7 @@ The timing between randomization and the first IV infusion may be up to, but not
         st:rowPosition 23 .
 
     e:t01-r027 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Immunogenicity (ADA) sample" ;
@@ -1972,8 +1980,8 @@ The timing between randomization and the first IV infusion may be up to, but not
         st:rowPosition 27 .
 
     e:u-t01-c008 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c008 ;
         st:compositeLabel "Follow-up / V802 / 16 / ±7" ;
-        st:member e:t01-c008 ;
         st:propertyValue e:u-t01-c008-r001,
             e:u-t01-c008-r002,
             e:u-t01-c008-r003,
@@ -1981,33 +1989,33 @@ The timing between randomization and the first IV infusion may be up to, but not
         st:segment "main" .
 
     e:u-t01-r021 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r021 ;
         st:displayOrder 17 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r021 ;
         st:name "Urine Chemistries" ;
         st:parentName "" ;
         st:qualifiedKey "::Urine Chemistries" .
 
     e:u-t01-r027 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r027 ;
         st:displayOrder 23 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r027 ;
         st:name "Immunogenicity (ADA) sample" ;
         st:parentName "" ;
         st:qualifiedKey "::Immunogenicity (ADA) sample" .
 
     e:t01-c008 a st:SourceColumn ;
-        st:columnPosition 8 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 8 .
 
     e:t01-r007 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Vital signs" ;
@@ -2015,7 +2023,7 @@ The timing between randomization and the first IV infusion may be up to, but not
         st:rowPosition 7 .
 
     e:t01-r021 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Urine Chemistries" ;
@@ -2023,7 +2031,7 @@ The timing between randomization and the first IV infusion may be up to, but not
         st:rowPosition 21 .
 
     e:t01-r028 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Epiregulin sample" ;
@@ -2031,8 +2039,8 @@ The timing between randomization and the first IV infusion may be up to, but not
         st:rowPosition 28 .
 
     e:u-t01-c003 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c003 ;
         st:compositeLabel "Double-Blind Treatment / V4 / 2 / ±3" ;
-        st:member e:t01-c003 ;
         st:propertyValue e:u-t01-c003-r001,
             e:u-t01-c003-r002,
             e:u-t01-c003-r003,
@@ -2040,57 +2048,58 @@ The timing between randomization and the first IV infusion may be up to, but not
         st:segment "main" .
 
     e:u-t01-r023 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r023 ;
         st:displayOrder 19 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r023 ;
         st:name "Urine pregnancy" ;
         st:parentName "" ;
         st:qualifiedKey "::Urine pregnancy" .
 
-    page:11 a st:Page ;
-        st:inFile <https://kerfors.github.io/soa-tables/id/sha256/60c411f58797ac1d4f4145e82ae097bf9d5cda3bec31a3dd86c0dd6bfcc9cc28> ;
+    page:11 a fabio:Page,
+            st:Page ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/60c411f58797ac1d4f4145e82ae097bf9d5cda3bec31a3dd86c0dd6bfcc9cc28> ;
         st:pageNumber 11 .
 
     e:t01-c003 a st:SourceColumn ;
-        st:columnPosition 3 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 3 .
 
     e:t01-r001 a st:SourcePropertyRow ;
+        dct:isPartOf e:t01 ;
         st:hierarchyPosition 1 ;
-        st:inTable e:t01 ;
         st:level 1 ;
         st:propertyName "Epoch" ;
         st:propertyType "epoch" ;
         st:rowPosition 1 .
 
     e:t01-r002 a st:SourcePropertyRow ;
+        dct:isPartOf e:t01 ;
         st:hierarchyPosition 2 ;
-        st:inTable e:t01 ;
         st:level 2 ;
         st:propertyName "Visit Number" ;
         st:propertyType "visit" ;
         st:rowPosition 2 .
 
     e:t01-r003 a st:SourcePropertyRow ;
+        dct:isPartOf e:t01 ;
         st:hierarchyPosition 3 ;
-        st:inTable e:t01 ;
         st:level 3 ;
         st:propertyName "Study Week" ;
         st:propertyType "week" ;
         st:rowPosition 3 .
 
     e:t01-r004 a st:SourcePropertyRow ;
+        dct:isPartOf e:t01 ;
         st:hierarchyPosition 4 ;
-        st:inTable e:t01 ;
         st:propertyName "Visit Window (days)" ;
         st:propertyType "window" ;
         st:rowPosition 4 .
 
     e:t01-r005 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Physical examination" ;
@@ -2098,7 +2107,7 @@ The timing between randomization and the first IV infusion may be up to, but not
         st:rowPosition 5 .
 
     e:t01-r026 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "PK sample" ;
@@ -2106,8 +2115,8 @@ The timing between randomization and the first IV infusion may be up to, but not
         st:rowPosition 26 .
 
     e:u-t01-c002 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c002 ;
         st:compositeLabel "Randomization / V3 / 0" ;
-        st:member e:t01-c002 ;
         st:propertyValue e:u-t01-c002-r001,
             e:u-t01-c002-r002,
             e:u-t01-c002-r003,
@@ -2115,8 +2124,8 @@ The timing between randomization and the first IV infusion may be up to, but not
         st:segment "main" .
 
     e:u-t01-c004 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c004 ;
         st:compositeLabel "Double-Blind Treatment / V5 / 4 / ±3" ;
-        st:member e:t01-c004 ;
         st:propertyValue e:u-t01-c004-r001,
             e:u-t01-c004-r002,
             e:u-t01-c004-r003,
@@ -2124,8 +2133,8 @@ The timing between randomization and the first IV infusion may be up to, but not
         st:segment "main" .
 
     e:u-t01-c006 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c006 ;
         st:compositeLabel "Double-Blind Treatment / V7 / 8 / ±3" ;
-        st:member e:t01-c006 ;
         st:propertyValue e:u-t01-c006-r001,
             e:u-t01-c006-r002,
             e:u-t01-c006-r003,
@@ -2133,68 +2142,69 @@ The timing between randomization and the first IV infusion may be up to, but not
         st:segment "main" .
 
     e:u-t01-r007 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r007 ;
         st:displayOrder 3 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r007 ;
         st:name "Vital signs" ;
         st:parentName "" ;
         st:qualifiedKey "::Vital signs" .
 
     e:u-t01-r028 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r028 ;
         st:displayOrder 24 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r028 ;
         st:name "Epiregulin sample" ;
         st:parentName "" ;
         st:qualifiedKey "::Epiregulin sample" .
 
-    page:12 a st:Page ;
-        st:inFile <https://kerfors.github.io/soa-tables/id/sha256/60c411f58797ac1d4f4145e82ae097bf9d5cda3bec31a3dd86c0dd6bfcc9cc28> ;
+    page:12 a fabio:Page,
+            st:Page ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/60c411f58797ac1d4f4145e82ae097bf9d5cda3bec31a3dd86c0dd6bfcc9cc28> ;
         st:pageNumber 12 .
 
     e:t01-c002 a st:SourceColumn ;
-        st:columnPosition 2 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 2 .
 
     e:t01-c004 a st:SourceColumn ;
-        st:columnPosition 4 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 4 .
 
     e:t01-c006 a st:SourceColumn ;
-        st:columnPosition 6 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 6 .
 
     e:u-t01-r005 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r005 ;
         st:displayOrder 1 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r005 ;
         st:name "Physical examination" ;
         st:parentName "" ;
         st:qualifiedKey "::Physical examination" .
 
     e:u-t01-r026 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r026 ;
         st:displayOrder 22 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r026 ;
         st:name "PK sample" ;
         st:parentName "" ;
         st:qualifiedKey "::PK sample" .
 
     e:u-t01-c007 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c007 ;
         st:compositeLabel "Follow-up / V801 / 12 / ±5" ;
-        st:member e:t01-c007 ;
         st:propertyValue e:u-t01-c007-r001,
             e:u-t01-c007-r002,
             e:u-t01-c007-r003,
@@ -2202,12 +2212,12 @@ The timing between randomization and the first IV infusion may be up to, but not
         st:segment "main" .
 
     e:t01-c007 a st:SourceColumn ;
-        st:columnPosition 7 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 7 .
 
     e:u-t01-c009 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c009 ;
         st:compositeLabel "Follow-up / V803 / 26 / ±7" ;
-        st:member e:t01-c009 ;
         st:propertyValue e:u-t01-c009-r001,
             e:u-t01-c009-r002,
             e:u-t01-c009-r003,
@@ -2215,15 +2225,16 @@ The timing between randomization and the first IV infusion may be up to, but not
         st:segment "main" .
 
     e:t01-c009 a st:SourceColumn ;
-        st:columnPosition 9 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 9 .
 
-    e:t01 a st:SourceTable ;
+    e:t01 a doco:Table,
+            st:SourceTable ;
+        dct:title "Schedule of Activities (SoA)" ;
         st:firstPage page:10 ;
         st:lastPage page:13 ;
         st:purpose "ISA NP01 (LY3016859, diabetic peripheral neuropathic pain) schedule: visits and procedures unique to the ISA, on top of the master CPMP and DPNP DSA CPMP(3) SoAs; V3-V7 shared with the master, V801-V803 follow-up added" ;
         st:tableNumber 1 ;
-        st:tableType "main_soa" ;
-        st:title "Schedule of Activities (SoA)" .
+        st:tableType "main_soa" .
 }
 

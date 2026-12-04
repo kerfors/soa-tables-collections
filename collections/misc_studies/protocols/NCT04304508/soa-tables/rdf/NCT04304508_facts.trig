@@ -1,85 +1,98 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix doco: <http://purl.org/spar/doco/> .
 @prefix e: <https://kerfors.github.io/soa-tables/id/sha256/a3ead0a3d5aba97ddcc503b9effb4f100c905662818ebfec846e9b2361cfb816/soa-tables-v1/> .
+@prefix fabio: <http://purl.org/spar/fabio/> .
 @prefix page: <https://kerfors.github.io/soa-tables/id/sha256/a3ead0a3d5aba97ddcc503b9effb4f100c905662818ebfec846e9b2361cfb816/page/> .
 @prefix prov: <http://www.w3.org/ns/prov#> .
 @prefix st: <https://kerfors.github.io/soa-tables/id/terms/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://kerfors.github.io/soa-tables/id/sha256/a3ead0a3d5aba97ddcc503b9effb4f100c905662818ebfec846e9b2361cfb816/soa-tables-v1> {
-    <https://kerfors.github.io/soa-tables/id/sha256/a3ead0a3d5aba97ddcc503b9effb4f100c905662818ebfec846e9b2361cfb816/soa-tables-v1> a st:Transcription ;
+    <https://kerfors.github.io/soa-tables/id/sha256/a3ead0a3d5aba97ddcc503b9effb4f100c905662818ebfec846e9b2361cfb816/soa-tables-v1> a prov:Entity,
+            st:Transcription ;
+        prov:generatedAtTime "2026-12-03T18:44:18.854931+00:00"^^xsd:dateTime ;
+        prov:hadPrimarySource <https://kerfors.github.io/soa-tables/id/sha256/a3ead0a3d5aba97ddcc503b9effb4f100c905662818ebfec846e9b2361cfb816> ;
         st:aboutStudy <https://kerfors.github.io/soa-tables/id/study/NCT04304508> ;
-        st:codeCommit "f298168b79311b1cf59815f5de0a16e515f47b0f" ;
-        st:collectionsCommit "9305832f1c4a55a68185def131d5e9961a089c49" ;
-        st:consolidatedAt "2026-12-03T18:44:18.854931+00:00"^^xsd:dateTime ;
+        st:codeCommit "1690e19572e0d28b2abe652ce56cf76b37ba621e" ;
+        st:collectionsCommit "c056a884f9fcc032d8dbe23fff87d9fc125d88ce" ;
         st:consolidator "soa_tables.consolidate v1.2" ;
-        st:ofFile <https://kerfors.github.io/soa-tables/id/sha256/a3ead0a3d5aba97ddcc503b9effb4f100c905662818ebfec846e9b2361cfb816> ;
         st:schemaVersion "1.9" .
 
-    e:decision-ccorr-001 a st:Decision ;
-        st:decidedAt "2026-11-22T20:08:00Z"^^xsd:dateTime ;
+    e:decision-ccorr-001 a prov:Activity,
+            st:Decision ;
+        prov:endedAtTime "2026-11-22T20:08:00Z"^^xsd:dateTime ;
         st:decidedByPerson "Kerstin Forsberg" ;
         st:decisionSource e:t02 ;
         st:decisionTarget e:u-t01-r030 ;
         st:op "refines" ;
         st:reason "Footnote l on this row ('Refer to Table 1–1 PK, PD and Biomarker sampling.') points to Table 1–1, which gives the within-visit sampling timepoints for the row; the table details the row, nothing is merged. Not recorded for 'Study drug intake at the site' (also marked l): Table 1–1 gives sampling timepoints, not an intake schedule." .
 
-    e:decision-ccorr-002 a st:Decision ;
-        st:decidedAt "2026-11-22T20:08:00Z"^^xsd:dateTime ;
+    e:decision-ccorr-002 a prov:Activity,
+            st:Decision ;
+        prov:endedAtTime "2026-11-22T20:08:00Z"^^xsd:dateTime ;
         st:decidedByPerson "Kerstin Forsberg" ;
         st:decisionSource e:t02 ;
         st:decisionTarget e:u-t01-r031 ;
         st:op "refines" ;
         st:reason "Footnote l on this row ('Refer to Table 1–1 PK, PD and Biomarker sampling.') points to Table 1–1, which gives the within-visit sampling timepoints for the row; the table details the row, nothing is merged. Not recorded for 'Study drug intake at the site' (also marked l): Table 1–1 gives sampling timepoints, not an intake schedule." .
 
-    e:decision-ccorr-003 a st:Decision ;
-        st:decidedAt "2026-11-22T20:08:00Z"^^xsd:dateTime ;
+    e:decision-ccorr-003 a prov:Activity,
+            st:Decision ;
+        prov:endedAtTime "2026-11-22T20:08:00Z"^^xsd:dateTime ;
         st:decidedByPerson "Kerstin Forsberg" ;
         st:decisionSource e:t02 ;
         st:decisionTarget e:u-t01-r033 ;
         st:op "refines" ;
         st:reason "Footnote l on this row ('Refer to Table 1–1 PK, PD and Biomarker sampling.') points to Table 1–1, which gives the within-visit sampling timepoints for the row; the table details the row, nothing is merged. Not recorded for 'Study drug intake at the site' (also marked l): Table 1–1 gives sampling timepoints, not an intake schedule." .
 
-    e:decision-ccorr-004 a st:Decision ;
-        st:decidedAt "2026-11-24T10:08:00Z"^^xsd:dateTime ;
+    e:decision-ccorr-004 a prov:Activity,
+            st:Decision ;
+        prov:endedAtTime "2026-11-24T10:08:00Z"^^xsd:dateTime ;
         st:decidedByPerson "Kerstin Forsberg" ;
         st:decisionSource e:t02-c002 ;
         st:decisionTarget e:u-t01-c003 ;
         st:op "within" ;
         st:reason "T2 header 'Day 1 (Visit 2)' names Visit 2; T1 column 3 is Visit 2 (RND/W0, day 1). The timepoint is taken within that visit; nothing is merged." .
 
-    e:decision-ccorr-005 a st:Decision ;
-        st:decidedAt "2026-11-24T10:08:00Z"^^xsd:dateTime ;
+    e:decision-ccorr-005 a prov:Activity,
+            st:Decision ;
+        prov:endedAtTime "2026-11-24T10:08:00Z"^^xsd:dateTime ;
         st:decidedByPerson "Kerstin Forsberg" ;
         st:decisionSource e:t02-c003 ;
         st:decisionTarget e:u-t01-c005 ;
         st:op "within" ;
         st:reason "T2 header 'Week 4 (Visit 4)' names Visit 4; T1 column 5 is Visit 4 (W4, day 29±4). The timepoint is taken within that visit; nothing is merged." .
 
-    e:decision-ccorr-006 a st:Decision ;
-        st:decidedAt "2026-11-24T10:08:00Z"^^xsd:dateTime ;
+    e:decision-ccorr-006 a prov:Activity,
+            st:Decision ;
+        prov:endedAtTime "2026-11-24T10:08:00Z"^^xsd:dateTime ;
         st:decidedByPerson "Kerstin Forsberg" ;
         st:decisionSource e:t02-c004 ;
         st:decisionTarget e:u-t01-c005 ;
         st:op "within" ;
         st:reason "T2 header 'Week 4 (Visit 4)' names Visit 4; T1 column 5 is Visit 4 (W4, day 29±4). The timepoint is taken within that visit; nothing is merged." .
 
-    e:decision-ccorr-007 a st:Decision ;
-        st:decidedAt "2026-11-24T10:08:00Z"^^xsd:dateTime ;
+    e:decision-ccorr-007 a prov:Activity,
+            st:Decision ;
+        prov:endedAtTime "2026-11-24T10:08:00Z"^^xsd:dateTime ;
         st:decidedByPerson "Kerstin Forsberg" ;
         st:decisionSource e:t02-c005 ;
         st:decisionTarget e:u-t01-c005 ;
         st:op "within" ;
         st:reason "T2 header 'Week 4 (Visit 4)' names Visit 4; T1 column 5 is Visit 4 (W4, day 29±4). The timepoint is taken within that visit; nothing is merged." .
 
-    e:decision-ccorr-008 a st:Decision ;
-        st:decidedAt "2026-11-24T10:08:00Z"^^xsd:dateTime ;
+    e:decision-ccorr-008 a prov:Activity,
+            st:Decision ;
+        prov:endedAtTime "2026-11-24T10:08:00Z"^^xsd:dateTime ;
         st:decidedByPerson "Kerstin Forsberg" ;
         st:decisionSource e:t02-c007 ;
         st:decisionTarget e:u-t01-c009 ;
         st:op "within" ;
         st:reason "T2 header 'Week 26 (Visit 8) / ET' names two main columns: Visit 8 (T1 column 9, W26, day 183±4) here, early termination in ccorr-009. T2 column 6 ('Week 4 or later (Visit 4 or subsequent visit)') names no single main column and has no entry." .
 
-    e:decision-ccorr-009 a st:Decision ;
-        st:decidedAt "2026-11-24T10:08:00Z"^^xsd:dateTime ;
+    e:decision-ccorr-009 a prov:Activity,
+            st:Decision ;
+        prov:endedAtTime "2026-11-24T10:08:00Z"^^xsd:dateTime ;
         st:decidedByPerson "Kerstin Forsberg" ;
         st:decisionSource e:t02-c007 ;
         st:decisionTarget e:u-t01-c014 ;
@@ -723,28 +736,28 @@
         st:value "x" .
 
     e:u-t01-n-a a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-a ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-a ;
         st:refersToColumn e:u-t01-c002 ;
         st:text "Screening, randomization and intake of first study drug must occur within 48 hours of symptom onset." .
 
     e:u-t01-n-b a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-b ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-b ;
         st:refersToColumn e:u-t01-c014 ;
         st:text "The visit can be performed at a later time point if participant on inpatient rehabilitation facility and this visit cannot be arranged." .
 
     e:u-t01-n-c a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-c ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-c ;
         st:refersToActivity e:u-t01-r016 ;
         st:refersToCell e:m-t01-r016-t01-c002 ;
         st:refersToColumn e:u-t01-c015 ;
         st:text "Participants will perform their safety follow-up phone call 2 weeks after the EOT visit or the ET visit whichever occurs earlier. (i.e. in case of Early Termination 2 weeks after last study drug intake)." .
 
     e:u-t01-n-d a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-d ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-d ;
         st:refersToActivity e:u-t01-r010,
             e:u-t01-r013,
             e:u-t01-r015,
@@ -760,8 +773,8 @@
         st:text "In case screening and randomization are performed on the same day, this procedure does not need to be repeated." .
 
     e:u-t01-n-e a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-e ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-e ;
         st:refersToActivity e:u-t01-r013 ;
         st:refersToCell e:m-t01-r013-t01-c004,
             e:m-t01-r013-t01-c006,
@@ -771,53 +784,53 @@
         st:text "At Visit 3, 5, 7, 9 and 11: any new concomitant medication and AEs or outcome event will be captured during the calls." .
 
     e:u-t01-n-f a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-f ;
         st:annotationType "footnote" ;
         st:documentReference e:u-t01-n-f-d01,
             e:u-t01-n-f-d02 ;
-        st:occurrence e:t01-n-f ;
         st:refersToActivity e:u-t01-r015 ;
         st:refersToCell e:m-t01-r015-t01-c007 ;
         st:text "modified Ranking Score (mRS) (Section 10.10) and NIHSS (Section 10.11) should be assessed as follows: Index event: at time of screening and time of randomization (NIHSS), day 7 after the event (or at hospital discharge, if this occurs before day 7; NIHSS and mRS), at 3, 6 and 12 months visits (mRS). For recurrent stroke events: maximum score during hospitalization (NIHSS), day 7 after the event (or at hospital discharge, if this occurs before day 7: NIHSS and mRS); visit closest to 3 months after recurrent stroke (mRS)." .
 
     e:u-t01-n-g a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-g ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-g ;
         st:refersToActivity e:u-t01-r016 ;
         st:refersToColumn e:u-t01-c005 ;
         st:text "ECG machine that automatically calculates the heart rate and measures PR, QRS, QT and QTc intervals should be used." .
 
     e:u-t01-n-h a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-h ;
         st:annotationType "footnote" ;
         st:documentReference e:u-t01-n-h-d01 ;
-        st:occurrence e:t01-n-h ;
         st:refersToActivity e:u-t01-r019 ;
         st:text "outcome events including all bleeding, death, MI, recurrent stroke and systemic embolism as well as events indicative of a potential outcome (Section 10.1.5.4) need to be reported on dedicated forms in the eCRF on an ongoing basis, even if the participant is permanently discontinued from study treatment." .
 
     e:u-t01-n-i a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-i ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-i ;
         st:refersToActivity e:u-t01-r020 ;
         st:text "MRI is required before or latest within 72 after randomization." .
 
     e:u-t01-n-j a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-j ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-j ;
         st:refersToActivity e:u-t01-r020 ;
         st:refersToCell e:m-t01-r020-t01-c007 ;
         st:text "For part A only until Part B starts." .
 
     e:u-t01-n-k a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-k ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-k ;
         st:refersToActivity e:u-t01-r024 ;
         st:refersToCell e:m-t01-r024-t01-c002,
             e:m-t01-r024-t01-c003 ;
         st:text "Creatinine, eGFR results, AST and ALT values measured in the local laboratory for screening. Current local laboratory results available for the index hospitalization for the stroke can be used. Full safety laboratory assessments to be done at randomization in the central laboratory." .
 
     e:u-t01-n-l a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-l ;
         st:annotationType "source_note" ;
         st:documentReference e:u-t01-n-l-d01 ;
-        st:occurrence e:t01-n-l ;
         st:refersToActivity e:u-t01-r030,
             e:u-t01-r031,
             e:u-t01-r033,
@@ -825,9 +838,9 @@
         st:text "Refer to Table 1–1 PK, PD and Biomarker sampling." .
 
     e:u-t01-n-m a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-m ;
         st:annotationType "footnote" ;
         st:documentReference e:u-t01-n-m-d01 ;
-        st:occurrence e:t01-n-m ;
         st:refersToActivity e:u-t01-r034,
             e:u-t01-r035,
             e:u-t01-r036,
@@ -835,8 +848,8 @@
         st:text "“Study drug” refers to “study intervention’ as defined in Section 6.1." .
 
     e:u-t01-n-n a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-n ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-n ;
         st:refersToActivity e:u-t01-r035 ;
         st:refersToCell e:m-t01-r035-t01-c003,
             e:m-t01-r035-t01-c007,
@@ -845,84 +858,84 @@
         st:text "At each contact, participants should be again instructed regarding study drug compliance." .
 
     e:u-t01-r001 a st:UnifiedProperty ;
-        st:level 1 ;
-        st:member e:t01-r001,
+        prov:wasDerivedFrom e:t01-r001,
             e:t02-r001 ;
+        st:level 1 ;
         st:propertyName "Study periods" ;
         st:propertyType "epoch" .
 
     e:u-t01-r002 a st:UnifiedProperty ;
-        st:member e:t01-r002 ;
+        prov:wasDerivedFrom e:t01-r002 ;
         st:propertyName "Duration" ;
         st:propertyType "other" .
 
     e:u-t01-r003 a st:UnifiedProperty ;
-        st:level 2 ;
-        st:member e:t01-r003,
+        prov:wasDerivedFrom e:t01-r003,
             e:t02-r002 ;
+        st:level 2 ;
         st:propertyName "Visit number" ;
         st:propertyType "visit" .
 
     e:u-t01-r004 a st:UnifiedProperty ;
-        st:member e:t01-r004 ;
+        prov:wasDerivedFrom e:t01-r004 ;
         st:propertyName "Visit type" ;
         st:propertyType "modality" .
 
     e:u-t01-r005 a st:UnifiedProperty ;
+        prov:wasDerivedFrom e:t01-r005 ;
         st:level 3 ;
-        st:member e:t01-r005 ;
         st:propertyName "Week [W] Study day and allowed deviations" ;
         st:propertyType "week" .
 
     e:u-t01-r014 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r014 ;
         st:displayOrder 9 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader true ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r014 ;
         st:name "Clinical procedures / assessments" ;
         st:parentName "" ;
         st:qualifiedKey "::Clinical procedures / assessments" .
 
     e:u-t02-n-a a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t02-n-a ;
         st:annotationType "footnote" ;
-        st:occurrence e:t02-n-a ;
         st:refersToColumn e:u-t02-c003,
             e:u-t02-c004,
             e:u-t02-c005 ;
         st:text "At Visit 4: in order to collect pre-dose samples for PK and PD, participants should take their study drug at the site only after blood sampling. The investigator must record the time when the study drug is taken at the site. A phone call to remind the participants is recommended." .
 
     e:u-t02-n-b a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t02-n-b ;
         st:annotationType "footnote" ;
-        st:occurrence e:t02-n-b ;
         st:refersToColumn e:u-t02-c005,
             e:u-t02-c006 ;
         st:text "The minimum time between the 2-4 h post-dose and the 4-12 h post-dose samples, if collected the same day, should be at least 1 hour." .
 
     e:u-t02-n-c a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t02-n-c ;
         st:annotationType "footnote" ;
-        st:occurrence e:t02-n-c ;
         st:refersToColumn e:u-t02-c006 ;
         st:text "The late sample 4-12 hr post-dose can be taken at week 4 (visit 4) or at a later-on visit (e.g. Visit 6). The exact time of when the study drug was administered must be recorded as well as PK and PD post-dose sample collection time." .
 
     e:u-t02-n-d a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t02-n-d ;
         st:annotationType "footnote" ;
-        st:occurrence e:t02-n-d ;
         st:refersToColumn e:u-t02-c007 ;
         st:text "At Visit 8 (week 26) in order to collect pre-dose samples for PK and PD, participants should take their study drug at the site only after blood sampling. The investigator must record the time when the study drug is taken at the site. A phone call to remind the participants is recommended. However, in case Visit 8 is also the EOT visit as well as in case the sample is taken at ET visit, no study drug will be administered." .
 
     e:u-t02-n-e a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t02-n-e ;
         st:annotationType "footnote" ;
         st:documentReference e:u-t02-n-e-d01 ;
-        st:occurrence e:t02-n-e ;
         st:refersToActivity e:u-t02-r003,
             e:u-t02-r004 ;
         st:text "If study drug is temporarily stopped, PK / PD blood samples should only be obtained if study drug has been restarted and sustained for at least 4 days, see Section 7.1.1." .
 
     e:u-t02-n-n1 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t02-n-n1 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t02-n-n1 ;
         st:refersToActivity e:u-t02-r003,
             e:u-t02-r004,
             e:u-t02-r005,
@@ -1038,63 +1051,63 @@
         st:value "X" .
 
     e:t01-n-a a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "a" .
 
     e:t01-n-b a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "b" .
 
     e:t01-n-c a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "c" .
 
     e:t01-n-d a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "d" .
 
     e:t01-n-e a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "e" .
 
     e:t01-n-f a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "f" .
 
     e:t01-n-g a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "g" .
 
     e:t01-n-h a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "h" .
 
     e:t01-n-i a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "i" .
 
     e:t01-n-j a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "j" .
 
     e:t01-n-k a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "k" .
 
     e:t01-n-l a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "l" .
 
     e:t01-n-m a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "m" .
 
     e:t01-n-n a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "n" .
 
     e:t01-r006 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Administrative procedures" ;
@@ -1207,7 +1220,7 @@
         st:value "X" .
 
     e:t01-r014 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Clinical procedures / assessments" ;
@@ -1460,7 +1473,7 @@
         st:value "A,B (+7)" .
 
     e:t01-r021 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "IxRS" ;
@@ -1503,7 +1516,7 @@
         st:value "X" .
 
     e:t01-r023 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Laboratory assessments" ;
@@ -1606,7 +1619,7 @@
         st:value "X" .
 
     e:t01-r034 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Study drug administration" ;
@@ -1679,27 +1692,27 @@
         st:value "X" .
 
     e:t02-n-a a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "a" .
 
     e:t02-n-b a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "b" .
 
     e:t02-n-c a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "c" .
 
     e:t02-n-d a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "d" .
 
     e:t02-n-e a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "e" .
 
     e:t02-n-n1 a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "n1" .
 
     e:t02-r003-c003 a st:SourceCell ;
@@ -2341,83 +2354,83 @@
         st:target "6.1" .
 
     e:u-t01-r007 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r007 ;
         st:displayOrder 2 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r007 ;
         st:name "Signed informed consent" ;
         st:parent e:u-t01-r006 ;
         st:parentName "Administrative procedures" ;
         st:qualifiedKey "Administrative procedures::Signed informed consent" .
 
     e:u-t01-r008 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r008 ;
         st:displayOrder 3 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r008 ;
         st:name "Pharmacogenetic consent" ;
         st:parent e:u-t01-r006 ;
         st:parentName "Administrative procedures" ;
         st:qualifiedKey "Administrative procedures::Pharmacogenetic consent" .
 
     e:u-t01-r009 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r009 ;
         st:displayOrder 4 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r009 ;
         st:name "Dispense study contact card" ;
         st:parent e:u-t01-r006 ;
         st:parentName "Administrative procedures" ;
         st:qualifiedKey "Administrative procedures::Dispense study contact card" .
 
     e:u-t01-r011 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r011 ;
         st:displayOrder 6 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r011 ;
         st:name "Demographics and biometrics" ;
         st:parent e:u-t01-r006 ;
         st:parentName "Administrative procedures" ;
         st:qualifiedKey "Administrative procedures::Demographics and biometrics" .
 
     e:u-t01-r012 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r012 ;
         st:displayOrder 7 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r012 ;
         st:name "Medical history" ;
         st:parent e:u-t01-r006 ;
         st:parentName "Administrative procedures" ;
         st:qualifiedKey "Administrative procedures::Medical history" .
 
     e:u-t01-r021 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r021 ;
         st:displayOrder 16 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader true ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r021 ;
         st:name "IxRS" ;
         st:parentName "" ;
         st:qualifiedKey "::IxRS" .
 
     e:u-t01-r032 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r032 ;
         st:displayOrder 22 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r032 ;
         st:name "Pharmacogenetic sample" ;
         st:parent e:u-t01-r023 ;
         st:parentName "Laboratory assessments" ;
@@ -2525,18 +2538,18 @@
         st:target "7.1.1" .
 
     e:u-t02-r007 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t02-r007 ;
         st:displayOrder 32 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t02-r007 ;
         st:name "Genetics" ;
         st:parentName "" ;
         st:qualifiedKey "::Genetics" .
 
     <https://kerfors.github.io/soa-tables/id/study/NCT04304508> a st:Study ;
-        st:studyKey "NCT04304508" .
+        dct:identifier "NCT04304508" .
 
     e:m-t01-r024-t01-c003 a st:ConsolidatedCell ;
         prov:wasDerivedFrom e:t01-r024-c003 ;
@@ -2545,7 +2558,7 @@
         st:value "X" .
 
     e:t01-r007 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Signed informed consent" ;
@@ -2553,7 +2566,7 @@
         st:rowPosition 7 .
 
     e:t01-r008 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Pharmacogenetic consent" ;
@@ -2561,7 +2574,7 @@
         st:rowPosition 8 .
 
     e:t01-r009 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Dispense study contact card" ;
@@ -2569,7 +2582,7 @@
         st:rowPosition 9 .
 
     e:t01-r011 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Demographics and biometrics" ;
@@ -2577,7 +2590,7 @@
         st:rowPosition 11 .
 
     e:t01-r012 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Medical history" ;
@@ -2585,7 +2598,7 @@
         st:rowPosition 12 .
 
     e:t01-r032 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Pharmacogenetic sample" ;
@@ -2593,7 +2606,7 @@
         st:rowPosition 32 .
 
     e:t02-r007 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Genetics" ;
@@ -2601,7 +2614,7 @@
         st:rowPosition 7 .
 
     e:t01-r010 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Inclusion and exclusion criteria" ;
@@ -2609,11 +2622,11 @@
         st:rowPosition 10 .
 
     e:t02-c006 a st:SourceColumn ;
-        st:columnPosition 6 ;
-        st:inTable e:t02 .
+        dct:isPartOf e:t02 ;
+        st:columnPosition 6 .
 
     e:t02-r005 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Biomarkers Plasma" ;
@@ -2621,7 +2634,7 @@
         st:rowPosition 5 .
 
     e:t02-r006 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Biomarkers Serum" ;
@@ -2629,8 +2642,8 @@
         st:rowPosition 6 .
 
     e:u-t01-c004 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c004 ;
         st:compositeLabel "Intervention period / (from RND until End of Treatment visit [EOT], 26 to 52 weeks) / 3 / ☎ / W2 15±4" ;
-        st:member e:t01-c004 ;
         st:propertyValue e:u-t01-c004-r001,
             e:u-t01-c004-r002,
             e:u-t01-c004-r003,
@@ -2639,8 +2652,8 @@
         st:segment "main" .
 
     e:u-t01-c006 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c006 ;
         st:compositeLabel "Intervention period / (from RND until End of Treatment visit [EOT], 26 to 52 weeks) / 5 / ☎ / W8 57±4" ;
-        st:member e:t01-c006 ;
         st:propertyValue e:u-t01-c006-r001,
             e:u-t01-c006-r002,
             e:u-t01-c006-r003,
@@ -2649,8 +2662,8 @@
         st:segment "main" .
 
     e:u-t01-c008 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c008 ;
         st:compositeLabel "Intervention period / (from RND until End of Treatment visit [EOT], 26 to 52 weeks) / 7 / ☎ / W20 141±4" ;
-        st:member e:t01-c008 ;
         st:propertyValue e:u-t01-c008-r001,
             e:u-t01-c008-r002,
             e:u-t01-c008-r003,
@@ -2659,8 +2672,8 @@
         st:segment "main" .
 
     e:u-t01-c010 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c010 ;
         st:compositeLabel "Intervention period / (from RND until End of Treatment visit [EOT], 26 to 52 weeks) / 9 / ☎ / W32 225±4" ;
-        st:member e:t01-c010 ;
         st:propertyValue e:u-t01-c010-r001,
             e:u-t01-c010-r002,
             e:u-t01-c010-r003,
@@ -2669,8 +2682,8 @@
         st:segment "main" .
 
     e:u-t01-c012 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c012 ;
         st:compositeLabel "Intervention period / (from RND until End of Treatment visit [EOT], 26 to 52 weeks) / 11 / ☎ / W46 323±4" ;
-        st:member e:t01-c012 ;
         st:propertyValue e:u-t01-c012-r001,
             e:u-t01-c012-r002,
             e:u-t01-c012-r003,
@@ -2679,84 +2692,86 @@
         st:segment "main" .
 
     e:u-t01-r010 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r010 ;
         st:displayOrder 5 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r010 ;
         st:name "Inclusion and exclusion criteria" ;
         st:parent e:u-t01-r006 ;
         st:parentName "Administrative procedures" ;
         st:qualifiedKey "Administrative procedures::Inclusion and exclusion criteria" .
 
     e:u-t02-c003 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t02-c003 ;
         st:compositeLabel "Week 4 (Visit 4) / Predose" ;
-        st:member e:t02-c003 ;
         st:propertyValue e:u-t02-c003-r001,
             e:u-t02-c003-r002 ;
         st:segment "subsidiary" ;
         st:withinColumn e:u-t01-c005 .
 
     e:u-t02-c004 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t02-c004 ;
         st:compositeLabel "Week 4 (Visit 4) / 0.5-1.5h Postdose" ;
-        st:member e:t02-c004 ;
         st:propertyValue e:u-t02-c004-r001,
             e:u-t02-c004-r002 ;
         st:segment "subsidiary" ;
         st:withinColumn e:u-t01-c005 .
 
     e:u-t02-r005 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t02-r005 ;
         st:displayOrder 30 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t02-r005 ;
         st:name "Biomarkers Plasma" ;
         st:parentName "" ;
         st:qualifiedKey "::Biomarkers Plasma" .
 
     e:u-t02-r006 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t02-r006 ;
         st:displayOrder 31 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t02-r006 ;
         st:name "Biomarkers Serum" ;
         st:parentName "" ;
         st:qualifiedKey "::Biomarkers Serum" .
 
-    <https://kerfors.github.io/soa-tables/id/sha256/a3ead0a3d5aba97ddcc503b9effb4f100c905662818ebfec846e9b2361cfb816> a st:File ;
+    <https://kerfors.github.io/soa-tables/id/sha256/a3ead0a3d5aba97ddcc503b9effb4f100c905662818ebfec846e9b2361cfb816> a fabio:DigitalManifestation,
+            prov:Entity,
+            st:File ;
         st:sha256 "a3ead0a3d5aba97ddcc503b9effb4f100c905662818ebfec846e9b2361cfb816" .
 
     e:t01-c004 a st:SourceColumn ;
-        st:columnPosition 4 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 4 .
 
     e:t01-c006 a st:SourceColumn ;
-        st:columnPosition 6 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 6 .
 
     e:t01-c008 a st:SourceColumn ;
-        st:columnPosition 8 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 8 .
 
     e:t01-c010 a st:SourceColumn ;
-        st:columnPosition 10 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 10 .
 
     e:t01-c012 a st:SourceColumn ;
-        st:columnPosition 12 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 12 .
 
     e:t01-c015 a st:SourceColumn ;
-        st:columnPosition 15 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 15 .
 
     e:t01-r030 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Pharmacokinetic sample" ;
@@ -2764,7 +2779,7 @@
         st:rowPosition 30 .
 
     e:t01-r033 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Biomarker sampling" ;
@@ -2772,20 +2787,20 @@
         st:rowPosition 33 .
 
     e:t02-c003 a st:SourceColumn ;
-        st:columnPosition 3 ;
-        st:inTable e:t02 .
+        dct:isPartOf e:t02 ;
+        st:columnPosition 3 .
 
     e:t02-c004 a st:SourceColumn ;
-        st:columnPosition 4 ;
-        st:inTable e:t02 .
+        dct:isPartOf e:t02 ;
+        st:columnPosition 4 .
 
     e:t02-c005 a st:SourceColumn ;
-        st:columnPosition 5 ;
-        st:inTable e:t02 .
+        dct:isPartOf e:t02 ;
+        st:columnPosition 5 .
 
     e:u-t01-c015 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c015 ;
         st:compositeLabel "Safety Follow-up (SFU) / (14 days after EOT or ET) / 13 / ☎ (site) / EOT or ET +2 weeks 379+7" ;
-        st:member e:t01-c015 ;
         st:propertyValue e:u-t01-c015-r001,
             e:u-t01-c015-r002,
             e:u-t01-c015-r003,
@@ -2794,41 +2809,41 @@
         st:segment "main" .
 
     e:u-t01-r034 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r034 ;
         st:displayOrder 24 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader true ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r034 ;
         st:name "Study drug administration" ;
         st:parentName "" ;
         st:qualifiedKey "::Study drug administration" .
 
     e:u-t02-c002 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t02-c002 ;
         st:compositeLabel "Day 1 (Visit 2) / Predose Day 1" ;
-        st:member e:t02-c002 ;
         st:propertyValue e:u-t02-c002-r001,
             e:u-t02-c002-r002 ;
         st:segment "subsidiary" ;
         st:withinColumn e:u-t01-c003 .
 
     e:u-t02-c005 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t02-c005 ;
         st:compositeLabel "Week 4 (Visit 4) / 2-4 h Postdose" ;
-        st:member e:t02-c005 ;
         st:propertyValue e:u-t02-c005-r001,
             e:u-t02-c005-r002 ;
         st:segment "subsidiary" ;
         st:withinColumn e:u-t01-c005 .
 
     e:u-t02-c006 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t02-c006 ;
         st:compositeLabel "Week 4 or later (Visit 4 or subsequent visit) / 4-12 h postdose" ;
-        st:member e:t02-c006 ;
         st:propertyValue e:u-t02-c006-r001,
             e:u-t02-c006-r002 ;
         st:segment "subsidiary" .
 
     e:t01-r020 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "bMRI [Part A and/or B] (study day and allowed time window)" ;
@@ -2836,7 +2851,7 @@
         st:rowPosition 20 .
 
     e:t01-r031 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Pharmacodynamic sampling" ;
@@ -2844,7 +2859,7 @@
         st:rowPosition 31 .
 
     e:t01-r035 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Study drug dispensation" ;
@@ -2852,7 +2867,7 @@
         st:rowPosition 35 .
 
     e:t01-r036 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Study drug intake at the site" ;
@@ -2860,43 +2875,43 @@
         st:rowPosition 36 .
 
     e:u-t01-r023 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r023 ;
         st:displayOrder 18 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader true ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r023 ;
         st:name "Laboratory assessments" ;
         st:parentName "" ;
         st:qualifiedKey "::Laboratory assessments" .
 
     e:u-t01-r030 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r030 ;
         st:displayOrder 20 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r030 ;
         st:name "Pharmacokinetic sample" ;
         st:parent e:u-t01-r023 ;
         st:parentName "Laboratory assessments" ;
         st:qualifiedKey "Laboratory assessments::Pharmacokinetic sample" .
 
     e:u-t01-r033 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r033 ;
         st:displayOrder 23 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r033 ;
         st:name "Biomarker sampling" ;
         st:parent e:u-t01-r023 ;
         st:parentName "Laboratory assessments" ;
         st:qualifiedKey "Laboratory assessments::Biomarker sampling" .
 
     e:u-t02-c007 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t02-c007 ;
         st:compositeLabel "Week 26 (Visit 8) / ET / Predose" ;
-        st:member e:t02-c007 ;
         st:propertyValue e:u-t02-c007-r001,
             e:u-t02-c007-r002 ;
         st:segment "subsidiary" ;
@@ -2904,7 +2919,7 @@
             e:u-t01-c014 .
 
     e:t01-r016 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "12-lead ECG" ;
@@ -2912,7 +2927,7 @@
         st:rowPosition 16 .
 
     e:t01-r037 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Stud drug collection and accountability" ;
@@ -2920,11 +2935,11 @@
         st:rowPosition 37 .
 
     e:t02-c002 a st:SourceColumn ;
-        st:columnPosition 2 ;
-        st:inTable e:t02 .
+        dct:isPartOf e:t02 ;
+        st:columnPosition 2 .
 
     e:t02-r003 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "PK" ;
@@ -2932,70 +2947,71 @@
         st:rowPosition 3 .
 
     e:u-t01-r020 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r020 ;
         st:displayOrder 15 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r020 ;
         st:name "bMRI [Part A and/or B] (study day and allowed time window)" ;
         st:parentName "Clinical procedures / assessments" ;
         st:qualifiedKey "Clinical procedures / assessments::bMRI [Part A and/or B] (study day and allowed time window)" .
 
     e:u-t01-r031 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r031 ;
         st:displayOrder 21 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r031 ;
         st:name "Pharmacodynamic sampling" ;
         st:parent e:u-t01-r023 ;
         st:parentName "Laboratory assessments" ;
         st:qualifiedKey "Laboratory assessments::Pharmacodynamic sampling" .
 
     e:u-t01-r035 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r035 ;
         st:displayOrder 25 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r035 ;
         st:name "Study drug dispensation" ;
         st:parent e:u-t01-r034 ;
         st:parentName "Study drug administration" ;
         st:qualifiedKey "Study drug administration::Study drug dispensation" .
 
     e:u-t01-r036 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r036 ;
         st:displayOrder 26 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r036 ;
         st:name "Study drug intake at the site" ;
         st:parent e:u-t01-r034 ;
         st:parentName "Study drug administration" ;
         st:qualifiedKey "Study drug administration::Study drug intake at the site" .
 
     e:u-t01-r037 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r037 ;
         st:displayOrder 27 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r037 ;
         st:name "Stud drug collection and accountability" ;
         st:parent e:u-t01-r034 ;
         st:parentName "Study drug administration" ;
         st:qualifiedKey "Study drug administration::Stud drug collection and accountability" .
 
-    page:15 a st:Page ;
-        st:inFile <https://kerfors.github.io/soa-tables/id/sha256/a3ead0a3d5aba97ddcc503b9effb4f100c905662818ebfec846e9b2361cfb816> ;
+    page:15 a fabio:Page,
+            st:Page ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/a3ead0a3d5aba97ddcc503b9effb4f100c905662818ebfec846e9b2361cfb816> ;
         st:pageNumber 15 .
 
     e:t01-r015 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "mRS, NIHSS assessment" ;
@@ -3003,27 +3019,27 @@
         st:rowPosition 15 .
 
     e:t02-c007 a st:SourceColumn ;
-        st:columnPosition 7 ;
-        st:inTable e:t02 .
+        dct:isPartOf e:t02 ;
+        st:columnPosition 7 .
 
     e:t02-r001 a st:SourcePropertyRow ;
+        dct:isPartOf e:t02 ;
         st:hierarchyPosition 1 ;
-        st:inTable e:t02 ;
         st:level 1 ;
         st:propertyName "Week" ;
         st:propertyType "week" ;
         st:rowPosition 1 .
 
     e:t02-r002 a st:SourcePropertyRow ;
+        dct:isPartOf e:t02 ;
         st:hierarchyPosition 2 ;
-        st:inTable e:t02 ;
         st:level 2 ;
         st:propertyName "Timepoint" ;
         st:propertyType "timepoint" ;
         st:rowPosition 2 .
 
     e:t02-r004 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "PD" ;
@@ -3031,41 +3047,41 @@
         st:rowPosition 4 .
 
     e:u-t01-r006 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r006 ;
         st:displayOrder 1 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader true ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r006 ;
         st:name "Administrative procedures" ;
         st:parentName "" ;
         st:qualifiedKey "::Administrative procedures" .
 
     e:u-t01-r022 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r022 ;
         st:displayOrder 17 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r022 ;
         st:name "Randomization / Visit registration via IxRS" ;
         st:parent e:u-t01-r021 ;
         st:parentName "IxRS" ;
         st:qualifiedKey "IxRS::Randomization / Visit registration via IxRS" .
 
     e:u-t02-r003 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t02-r003 ;
         st:displayOrder 28 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t02-r003 ;
         st:name "PK" ;
         st:parentName "" ;
         st:qualifiedKey "::PK" .
 
     e:t01-r022 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Randomization / Visit registration via IxRS" ;
@@ -3073,8 +3089,8 @@
         st:rowPosition 22 .
 
     e:u-t01-c011 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c011 ;
         st:compositeLabel "Intervention period / (from RND until End of Treatment visit [EOT], 26 to 52 weeks) / 10 / site / W39 274±4" ;
-        st:member e:t01-c011 ;
         st:propertyValue e:u-t01-c011-r001,
             e:u-t01-c011-r002,
             e:u-t01-c011-r003,
@@ -3083,52 +3099,53 @@
         st:segment "main" .
 
     e:u-t01-r015 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r015 ;
         st:displayOrder 10 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r015 ;
         st:name "mRS, NIHSS assessment" ;
         st:parentName "Clinical procedures / assessments" ;
         st:qualifiedKey "Clinical procedures / assessments::mRS, NIHSS assessment" .
 
     e:u-t01-r016 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r016 ;
         st:displayOrder 11 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r016 ;
         st:name "12-lead ECG" ;
         st:parentName "Clinical procedures / assessments" ;
         st:qualifiedKey "Clinical procedures / assessments::12-lead ECG" .
 
     e:u-t02-r004 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t02-r004 ;
         st:displayOrder 29 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t02-r004 ;
         st:name "PD" ;
         st:parentName "" ;
         st:qualifiedKey "::PD" .
 
-    page:13 a st:Page ;
-        st:inFile <https://kerfors.github.io/soa-tables/id/sha256/a3ead0a3d5aba97ddcc503b9effb4f100c905662818ebfec846e9b2361cfb816> ;
+    page:13 a fabio:Page,
+            st:Page ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/a3ead0a3d5aba97ddcc503b9effb4f100c905662818ebfec846e9b2361cfb816> ;
         st:pageNumber 13 .
 
     e:t01-c005 a st:SourceColumn ;
-        st:columnPosition 5 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 5 .
 
     e:t01-c011 a st:SourceColumn ;
-        st:columnPosition 11 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 11 .
 
     e:t01-r017 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Vital signs (BP and HR)" ;
@@ -3136,7 +3153,7 @@
         st:rowPosition 17 .
 
     e:t01-r024 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Safety blood sample" ;
@@ -3144,19 +3161,19 @@
         st:rowPosition 24 .
 
     e:u-t01-r017 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r017 ;
         st:displayOrder 12 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r017 ;
         st:name "Vital signs (BP and HR)" ;
         st:parentName "Clinical procedures / assessments" ;
         st:qualifiedKey "Clinical procedures / assessments::Vital signs (BP and HR)" .
 
     e:u-t01-c013 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c013 ;
         st:compositeLabel "Intervention period / (from RND until End of Treatment visit [EOT], 26 to 52 weeks) / 12 / site / W52/EOT 365±4" ;
-        st:member e:t01-c013 ;
         st:propertyValue e:u-t01-c013-r001,
             e:u-t01-c013-r002,
             e:u-t01-c013-r003,
@@ -3165,24 +3182,24 @@
         st:segment "main" .
 
     e:u-t01-r024 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r024 ;
         st:displayOrder 19 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r024 ;
         st:name "Safety blood sample" ;
         st:parent e:u-t01-r023 ;
         st:parentName "Laboratory assessments" ;
         st:qualifiedKey "Laboratory assessments::Safety blood sample" .
 
     e:t01-c013 a st:SourceColumn ;
-        st:columnPosition 13 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 13 .
 
     e:u-t01-c007 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c007 ;
         st:compositeLabel "Intervention period / (from RND until End of Treatment visit [EOT], 26 to 52 weeks) / 6 / site / W13 92±4" ;
-        st:member e:t01-c007 ;
         st:propertyValue e:u-t01-c007-r001,
             e:u-t01-c007-r002,
             e:u-t01-c007-r003,
@@ -3191,16 +3208,16 @@
         st:segment "main" .
 
     e:t01-c007 a st:SourceColumn ;
-        st:columnPosition 7 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 7 .
 
     e:t01-c002 a st:SourceColumn ;
-        st:columnPosition 2 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 2 .
 
     e:u-t01-c002 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c002 ;
         st:compositeLabel "Screening (SCR) / 1 / site / SCR -2 → 1" ;
-        st:member e:t01-c002 ;
         st:propertyValue e:u-t01-c002-r001,
             e:u-t01-c002-r002,
             e:u-t01-c002-r003,
@@ -3209,22 +3226,22 @@
         st:segment "main" .
 
     e:u-t01-r018 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r018 ;
         st:displayOrder 13 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r018 ;
         st:name "Adverse events" ;
         st:parentName "Clinical procedures / assessments" ;
         st:qualifiedKey "Clinical procedures / assessments::Adverse events" .
 
     e:t01-c014 a st:SourceColumn ;
-        st:columnPosition 14 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 14 .
 
     e:t01-r018 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Adverse events" ;
@@ -3232,7 +3249,7 @@
         st:rowPosition 18 .
 
     e:t01-r019 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Outcome events" ;
@@ -3240,60 +3257,60 @@
         st:rowPosition 19 .
 
     e:u-t01-r019 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r019 ;
         st:displayOrder 14 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r019 ;
         st:name "Outcome events" ;
         st:parentName "Clinical procedures / assessments" ;
         st:qualifiedKey "Clinical procedures / assessments::Outcome events" .
 
     e:t01-c009 a st:SourceColumn ;
-        st:columnPosition 9 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 9 .
 
     e:t01-r001 a st:SourcePropertyRow ;
+        dct:isPartOf e:t01 ;
         st:hierarchyPosition 1 ;
-        st:inTable e:t01 ;
         st:level 1 ;
         st:propertyName "Study periods" ;
         st:propertyType "epoch" ;
         st:rowPosition 1 .
 
     e:t01-r002 a st:SourcePropertyRow ;
+        dct:isPartOf e:t01 ;
         st:hierarchyPosition 2 ;
-        st:inTable e:t01 ;
         st:propertyName "Duration" ;
         st:propertyType "other" ;
         st:rowPosition 2 .
 
     e:t01-r003 a st:SourcePropertyRow ;
+        dct:isPartOf e:t01 ;
         st:hierarchyPosition 3 ;
-        st:inTable e:t01 ;
         st:level 2 ;
         st:propertyName "Visit number" ;
         st:propertyType "visit" ;
         st:rowPosition 3 .
 
     e:t01-r004 a st:SourcePropertyRow ;
+        dct:isPartOf e:t01 ;
         st:hierarchyPosition 4 ;
-        st:inTable e:t01 ;
         st:propertyName "Visit type" ;
         st:propertyType "modality" ;
         st:rowPosition 4 .
 
     e:t01-r005 a st:SourcePropertyRow ;
+        dct:isPartOf e:t01 ;
         st:hierarchyPosition 5 ;
-        st:inTable e:t01 ;
         st:level 3 ;
         st:propertyName "Week [W] Study day and allowed deviations" ;
         st:propertyType "week" ;
         st:rowPosition 5 .
 
     e:t01-r013 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Prior and Concomitant medication" ;
@@ -3301,8 +3318,8 @@
         st:rowPosition 13 .
 
     e:u-t01-c005 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c005 ;
         st:compositeLabel "Intervention period / (from RND until End of Treatment visit [EOT], 26 to 52 weeks) / 4 / site / W4 29±4" ;
-        st:member e:t01-c005 ;
         st:propertyValue e:u-t01-c005-r001,
             e:u-t01-c005-r002,
             e:u-t01-c005-r003,
@@ -3311,12 +3328,12 @@
         st:segment "main" .
 
     e:t01-c003 a st:SourceColumn ;
-        st:columnPosition 3 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 3 .
 
     e:u-t01-c009 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c009 ;
         st:compositeLabel "Intervention period / (from RND until End of Treatment visit [EOT], 26 to 52 weeks) / 8 / site / W26 183±4" ;
-        st:member e:t01-c009 ;
         st:propertyValue e:u-t01-c009-r001,
             e:u-t01-c009-r002,
             e:u-t01-c009-r003,
@@ -3325,8 +3342,8 @@
         st:segment "main" .
 
     e:u-t01-c014 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c014 ;
         st:compositeLabel "Intervention period / Early termination (ET) / 12a / Site / Any time ET+7" ;
-        st:member e:t01-c014 ;
         st:propertyValue e:u-t01-c014-r001,
             e:u-t01-c014-r002,
             e:u-t01-c014-r003,
@@ -3335,20 +3352,20 @@
         st:segment "main" .
 
     e:u-t01-r013 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r013 ;
         st:displayOrder 8 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r013 ;
         st:name "Prior and Concomitant medication" ;
         st:parent e:u-t01-r006 ;
         st:parentName "Administrative procedures" ;
         st:qualifiedKey "Administrative procedures::Prior and Concomitant medication" .
 
     e:u-t01-c003 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c003 ;
         st:compositeLabel "Intervention period / (from RND until End of Treatment visit [EOT], 26 to 52 weeks) / 2 / site / RND/W0 1" ;
-        st:member e:t01-c003 ;
         st:propertyValue e:u-t01-c003-r001,
             e:u-t01-c003-r002,
             e:u-t01-c003-r003,
@@ -3356,24 +3373,27 @@
             e:u-t01-c003-r005 ;
         st:segment "main" .
 
-    page:12 a st:Page ;
-        st:inFile <https://kerfors.github.io/soa-tables/id/sha256/a3ead0a3d5aba97ddcc503b9effb4f100c905662818ebfec846e9b2361cfb816> ;
+    page:12 a fabio:Page,
+            st:Page ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/a3ead0a3d5aba97ddcc503b9effb4f100c905662818ebfec846e9b2361cfb816> ;
         st:pageNumber 12 .
 
-    e:t02 a st:SourceTable ;
+    e:t02 a doco:Table,
+            st:SourceTable ;
+        dct:title "Table 1–1 PK, PD and Biomarker Sampling" ;
         st:firstPage page:15 ;
         st:lastPage page:15 ;
         st:purpose "Within-visit timing of PK, PD, biomarker and genetics samples at Visits 2, 4 (or later), 8 / ET" ;
         st:tableNumber 2 ;
-        st:tableType "subsidiary" ;
-        st:title "Table 1–1 PK, PD and Biomarker Sampling" .
+        st:tableType "subsidiary" .
 
-    e:t01 a st:SourceTable ;
+    e:t01 a doco:Table,
+            st:SourceTable ;
+        dct:title "Schedule of Activities (SoA)" ;
         st:firstPage page:12 ;
         st:lastPage page:13 ;
         st:purpose "Main study schedule: screening, intervention period (Visits 2-12, early termination 12a) and safety follow-up (Visit 13)" ;
         st:tableNumber 1 ;
-        st:tableType "main_soa" ;
-        st:title "Schedule of Activities (SoA)" .
+        st:tableType "main_soa" .
 }
 

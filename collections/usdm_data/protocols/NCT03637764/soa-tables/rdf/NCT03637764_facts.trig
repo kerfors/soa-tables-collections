@@ -1,53 +1,62 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix doco: <http://purl.org/spar/doco/> .
 @prefix e: <https://kerfors.github.io/soa-tables/id/sha256/50c1d6b5f6fd373e632efe858b5bdaa2e00f21f5d8e9cd03d8a0935cd0dd153a/soa-tables-v1/> .
+@prefix fabio: <http://purl.org/spar/fabio/> .
 @prefix page: <https://kerfors.github.io/soa-tables/id/sha256/50c1d6b5f6fd373e632efe858b5bdaa2e00f21f5d8e9cd03d8a0935cd0dd153a/page/> .
 @prefix prov: <http://www.w3.org/ns/prov#> .
 @prefix st: <https://kerfors.github.io/soa-tables/id/terms/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://kerfors.github.io/soa-tables/id/sha256/50c1d6b5f6fd373e632efe858b5bdaa2e00f21f5d8e9cd03d8a0935cd0dd153a/soa-tables-v1> {
-    <https://kerfors.github.io/soa-tables/id/sha256/50c1d6b5f6fd373e632efe858b5bdaa2e00f21f5d8e9cd03d8a0935cd0dd153a/soa-tables-v1> a st:Transcription ;
+    <https://kerfors.github.io/soa-tables/id/sha256/50c1d6b5f6fd373e632efe858b5bdaa2e00f21f5d8e9cd03d8a0935cd0dd153a/soa-tables-v1> a prov:Entity,
+            st:Transcription ;
+        prov:generatedAtTime "2026-12-03T18:47:38.340811+00:00"^^xsd:dateTime ;
+        prov:hadPrimarySource <https://kerfors.github.io/soa-tables/id/sha256/50c1d6b5f6fd373e632efe858b5bdaa2e00f21f5d8e9cd03d8a0935cd0dd153a> ;
         st:aboutStudy <https://kerfors.github.io/soa-tables/id/study/NCT03637764> ;
-        st:codeCommit "f298168b79311b1cf59815f5de0a16e515f47b0f" ;
-        st:collectionsCommit "9305832f1c4a55a68185def131d5e9961a089c49" ;
-        st:consolidatedAt "2026-12-03T18:47:38.340811+00:00"^^xsd:dateTime ;
+        st:codeCommit "1690e19572e0d28b2abe652ce56cf76b37ba621e" ;
+        st:collectionsCommit "c056a884f9fcc032d8dbe23fff87d9fc125d88ce" ;
         st:consolidator "soa_tables.consolidate v1.2" ;
-        st:ofFile <https://kerfors.github.io/soa-tables/id/sha256/50c1d6b5f6fd373e632efe858b5bdaa2e00f21f5d8e9cd03d8a0935cd0dd153a> ;
         st:schemaVersion "1.9" .
 
-    e:decision-ccorr-001 a st:Decision ;
-        st:decidedAt "2026-10-03T08:53:15Z"^^xsd:dateTime ;
+    e:decision-ccorr-001 a prov:Activity,
+            st:Decision ;
+        prov:endedAtTime "2026-10-03T08:53:15Z"^^xsd:dateTime ;
         st:decidedByPerson "Kerstin Forsberg" ;
         st:decisionSource e:t02-r011 ;
         st:decisionTarget e:u-t01-r028 ;
         st:op "refines" ;
         st:reason "Table 1 note pr7 on this row: 'See Pharmacokinetics and immunogenicity Flow Chart'; Table 2 gives the per-sample timing." .
 
-    e:decision-ccorr-002 a st:Decision ;
-        st:decidedAt "2026-10-03T08:53:15Z"^^xsd:dateTime ;
+    e:decision-ccorr-002 a prov:Activity,
+            st:Decision ;
+        prov:endedAtTime "2026-10-03T08:53:15Z"^^xsd:dateTime ;
         st:decidedByPerson "Kerstin Forsberg" ;
         st:decisionSource e:t02-r014 ;
         st:decisionTarget e:u-t01-r029 ;
         st:op "refines" ;
         st:reason "Table 1 note pr7 on this row: 'See Pharmacokinetics and immunogenicity Flow Chart'; Table 2 gives the per-sample timing." .
 
-    e:decision-ccorr-003 a st:Decision ;
-        st:decidedAt "2026-10-03T08:53:15Z"^^xsd:dateTime ;
+    e:decision-ccorr-003 a prov:Activity,
+            st:Decision ;
+        prov:endedAtTime "2026-10-03T08:53:15Z"^^xsd:dateTime ;
         st:decidedByPerson "Kerstin Forsberg" ;
         st:decisionSource e:t03 ;
         st:decisionTarget e:u-t01-r030 ;
         st:op "refines" ;
         st:reason "Table 1 note pr8 on this row: 'See Biomarker Flow Chart'; Table 3 gives the collections by cycle." .
 
-    e:decision-ccorr-004 a st:Decision ;
-        st:decidedAt "2026-10-03T08:53:15Z"^^xsd:dateTime ;
+    e:decision-ccorr-004 a prov:Activity,
+            st:Decision ;
+        prov:endedAtTime "2026-10-03T08:53:15Z"^^xsd:dateTime ;
         st:decidedByPerson "Kerstin Forsberg" ;
         st:decisionSource e:t02-r010 ;
         st:decisionTarget e:u-t01-r024 ;
         st:op "refines" ;
         st:reason "Table 2 gives the infusion timing for the administration row of Table 1; no source note." .
 
-    e:decision-ccorr-005 a st:Decision ;
-        st:decidedAt "2026-10-03T08:53:15Z"^^xsd:dateTime ;
+    e:decision-ccorr-005 a prov:Activity,
+            st:Decision ;
+        prov:endedAtTime "2026-10-03T08:53:15Z"^^xsd:dateTime ;
         st:decidedByPerson "Kerstin Forsberg" ;
         st:decisionSource e:t02-r009 ;
         st:decisionTarget e:u-t01-r025 ;
@@ -1435,8 +1444,8 @@
         st:value "X (if clinically feasible)" .
 
     e:u-t01-n-a a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-a ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-a ;
         st:refersToColumn e:u-t01-c004,
             e:u-t01-c005,
             e:u-t01-c006,
@@ -1444,14 +1453,14 @@
         st:text "A cycle is 21 days" .
 
     e:u-t01-n-b a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-b ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-b ;
         st:refersToActivity e:u-t01-r012 ;
         st:text "Women of child bearing potential must have a negative serum pregnancy test result within 7 days prior to first IMP administration." .
 
     e:u-t01-n-c a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-c ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-c ;
         st:refersToActivity e:u-t01-r006,
             e:u-t01-r007,
             e:u-t01-r008,
@@ -1479,53 +1488,53 @@
         st:text "evaluation not applicable for Cohort E" .
 
     e:u-t01-n-n1 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-n1 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-n1 ;
         st:refersToActivity e:u-t01-r004 ;
         st:text "Informed Consent: Informed consent may be signed prior to D -28." .
 
     e:u-t01-n-n2 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-n2 ;
         st:annotationType "footnote" ;
         st:documentReference e:u-t01-n-n2-d01 ;
-        st:occurrence e:t01-n-n2 ;
         st:refersToActivity e:u-t01-r017 ;
         st:text "Section 10.3 Before each transfusion." .
 
     e:u-t01-n-pr1 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-pr1 ;
         st:annotationType "source_note" ;
         st:documentReference e:u-t01-n-pr1-d01 ;
-        st:occurrence e:t01-n-pr1 ;
         st:refersToActivity e:u-t01-r006,
             e:u-t01-r007 ;
         st:text "Section 8.2.1" .
 
     e:u-t01-n-pr2 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-pr2 ;
         st:annotationType "source_note" ;
         st:documentReference e:u-t01-n-pr2-d01 ;
-        st:occurrence e:t01-n-pr2 ;
         st:refersToActivity e:u-t01-r008,
             e:u-t01-r009 ;
         st:text "See Section 8.2.2" .
 
     e:u-t01-n-pr3 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-pr3 ;
         st:annotationType "source_note" ;
         st:documentReference e:u-t01-n-pr3-d01 ;
-        st:occurrence e:t01-n-pr3 ;
         st:refersToActivity e:u-t01-r010 ;
         st:text "See Section 8.2.3" .
 
     e:u-t01-n-pr4 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-pr4 ;
         st:annotationType "source_note" ;
         st:documentReference e:u-t01-n-pr4-d01,
             e:u-t01-n-pr4-d02 ;
-        st:occurrence e:t01-n-pr4 ;
         st:refersToActivity e:u-t01-r013 ;
         st:text "See Section 10.3 Table 12" .
 
     e:u-t01-n-pr5 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-pr5 ;
         st:annotationType "source_note" ;
         st:documentReference e:u-t01-n-pr5-d01 ;
-        st:occurrence e:t01-n-pr5 ;
         st:refersToActivity e:u-t01-r014,
             e:u-t01-r015,
             e:u-t01-r016,
@@ -1534,61 +1543,61 @@
         st:text "Section 10.3" .
 
     e:u-t01-n-pr6 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-pr6 ;
         st:annotationType "source_note" ;
         st:documentReference e:u-t01-n-pr6-d01 ;
-        st:occurrence e:t01-n-pr6 ;
         st:refersToActivity e:u-t01-r021,
             e:u-t01-r022,
             e:u-t01-r023 ;
         st:text "Section 8.1" .
 
     e:u-t01-n-pr7 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-pr7 ;
         st:annotationType "source_note" ;
-        st:occurrence e:t01-n-pr7 ;
         st:refersToActivity e:u-t01-r028,
             e:u-t01-r029 ;
         st:text "See Pharmacokinetics and immunogenicity Flow Chart" .
 
     e:u-t01-n-pr8 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-pr8 ;
         st:annotationType "source_note" ;
-        st:occurrence e:t01-n-pr8 ;
         st:refersToActivity e:u-t01-r030 ;
         st:text "See Biomarker Flow Chart" .
 
     e:u-t01-r001 a st:UnifiedProperty ;
-        st:level 1 ;
-        st:member e:t01-r001,
+        prov:wasDerivedFrom e:t01-r001,
             e:t02-r001,
             e:t03-r001 ;
+        st:level 1 ;
         st:propertyName "Study Phase" ;
         st:propertyType "epoch" .
 
     e:u-t01-r002 a st:UnifiedProperty ;
-        st:level 2 ;
-        st:member e:t01-r002,
+        prov:wasDerivedFrom e:t01-r002,
             e:t02-r002,
             e:t03-r002 ;
+        st:level 2 ;
         st:propertyName "Cycle / Follow-up Period" ;
         st:propertyType "period" .
 
     e:u-t01-r003 a st:UnifiedProperty ;
-        st:level 3 ;
-        st:member e:t01-r003,
+        prov:wasDerivedFrom e:t01-r003,
             e:t02-r003,
             e:t03-r003 ;
+        st:level 3 ;
         st:propertyName "Study Day / Visit Timing" ;
         st:propertyType "study_day" .
 
     e:u-t02-n-a a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t02-n-a ;
         st:annotationType "source_note" ;
-        st:occurrence e:t02-n-a ;
         st:refersToActivity e:u-t02-r011,
             e:u-t02-r014 ;
         st:text "Refer to the laboratory manual for sample collection, processing and shipping." .
 
     e:u-t02-n-b a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t02-n-b ;
         st:annotationType "footnote" ;
-        st:occurrence e:t02-n-b ;
         st:refersToActivity e:u-t02-r013,
             e:u-t02-r016 ;
         st:refersToCell e:m-t02-r013-t02-c002,
@@ -1604,8 +1613,8 @@
         st:text "Isatuximab PK or ADA predose samples should be collected before isatuximab administration and at the same time as atezolizumab predose samples when applicable." .
 
     e:u-t02-n-c a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t02-n-c ;
         st:annotationType "footnote" ;
-        st:occurrence e:t02-n-c ;
         st:refersToActivity e:u-t02-r015 ;
         st:refersToCell e:m-t02-r012-t02-c011,
             e:m-t02-r012-t02-c014,
@@ -1614,21 +1623,21 @@
         st:text "Atezolizumab sample collected strictly before the start of atezolizumab infusion (during treatment phase)." .
 
     e:u-t02-n-d a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t02-n-d ;
         st:annotationType "footnote" ;
-        st:occurrence e:t02-n-d ;
         st:refersToActivity e:u-t02-r013 ;
         st:refersToCell e:m-t02-r013-t02-c008 ;
         st:text "P04 sample must be collected even if the participant withdraws the study without receiving the second administration of isatuximab." .
 
     e:u-t02-n-e a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t02-n-e ;
         st:annotationType "footnote" ;
-        st:occurrence e:t02-n-e ;
         st:refersToActivity e:u-t02-r014 ;
         st:text "After start of study treatment, if 1 drug is prematurely discontinued, ADA samples for this drug will be collected and tested on Day 1 of the 2 next cycles. The ADA sample collection for other drug should be done as planned." .
 
     e:u-t02-n-f a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t02-n-f ;
         st:annotationType "footnote" ;
-        st:occurrence e:t02-n-f ;
         st:refersToActivity e:u-t02-r013 ;
         st:refersToCell e:m-t02-r013-t02-c005,
             e:m-t02-r013-t02-c010,
@@ -1637,8 +1646,8 @@
         st:text "Sample collected just before actual end of infusion of isatuximab." .
 
     e:u-t02-n-g a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t02-n-g ;
         st:annotationType "footnote" ;
-        st:occurrence e:t02-n-g ;
         st:refersToActivity e:u-t02-r016 ;
         st:refersToCell e:m-t02-r013-t02-c008,
             e:m-t02-r013-t02-c009,
@@ -1649,15 +1658,15 @@
         st:text "Isatuximab sample collected strictly before the start of isatuximab infusion (during treatment phase)." .
 
     e:u-t02-n-h a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t02-n-h ;
         st:annotationType "footnote" ;
-        st:occurrence e:t02-n-h ;
         st:refersToActivity e:u-t02-r016 ;
         st:refersToCell e:m-t02-r016-t02-c023 ;
         st:text "After FUP 90(±7) days after last isatuximab administration no further ADA will be sampled even if the status is positive or inconclusive." .
 
     e:u-t02-n-i a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t02-n-i ;
         st:annotationType "footnote" ;
-        st:occurrence e:t02-n-i ;
         st:refersToActivity e:u-t02-r011,
             e:u-t02-r013,
             e:u-t02-r014,
@@ -1665,8 +1674,8 @@
         st:text "Isatuximab PK and ADA samples to be collected each cycle until the last study treatment for PK and until FUP 90(±7) days after last IMP administration for ADA or at the cut-off date, whichever comes first. However, collection can be reduced or stopped earlier upon notification from the Sponsor based on the updated knowledge of isatuximab on PK/ADA." .
 
     e:u-t02-n-j a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t02-n-j ;
         st:annotationType "footnote" ;
-        st:occurrence e:t02-n-j ;
         st:refersToActivity e:u-t02-r012,
             e:u-t02-r015 ;
         st:refersToCell e:m-t02-r012-t02-c020,
@@ -1674,63 +1683,64 @@
         st:text "For subsequent cycles, atezolizumab PK and ADA samples (pre-dose) are to be collected at Cycle 8 Day 1 and Cycle 16 Day 1 only." .
 
     e:u-t02-r004 a st:UnifiedProperty ;
+        prov:wasDerivedFrom e:t02-r004 ;
         st:level 4 ;
-        st:member e:t02-r004 ;
         st:propertyName "Sample RNT (h) Ref: SOI Atezolizumab" ;
         st:propertyType "timepoint" .
 
     e:u-t02-r005 a st:UnifiedProperty ;
-        st:member e:t02-r005 ;
+        prov:wasDerivedFrom e:t02-r005 ;
         st:propertyName "Sample time window Atezolizumab" ;
         st:propertyType "window" .
 
     e:u-t02-r006 a st:UnifiedProperty ;
+        prov:wasDerivedFrom e:t02-r006 ;
         st:level 5 ;
-        st:member e:t02-r006 ;
         st:propertyName "Sample RNT (h) Ref: SOI Isatuximab" ;
         st:propertyType "timepoint" .
 
     e:u-t02-r007 a st:UnifiedProperty ;
-        st:member e:t02-r007 ;
+        prov:wasDerivedFrom e:t02-r007 ;
         st:propertyName "Sample time window Isatuximab" ;
         st:propertyType "window" .
 
     e:u-t03-n-a a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t03-n-a ;
         st:annotationType "footnote" ;
-        st:occurrence e:t03-n-a ;
         st:refersToColumn e:u-t03-c005 ;
         st:text "Biomarker blood draw may be performed within 1 working day prior to IMP administration." .
 
     e:u-t03-n-n1 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t03-n-n1 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t03-n-n1 ;
         st:refersToActivity e:u-t03-r007,
             e:u-t03-r008 ;
         st:text "Only for Phase 2 Stage 2 participants" .
 
     e:u-t03-n-n2 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t03-n-n2 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t03-n-n2 ;
         st:refersToActivity e:u-t03-r009,
             e:u-t03-r010 ;
         st:text "Only Phase 2 Stage 2 participants, if sufficient clinical response is observable in Phase 1 and Phase 2 Stage 1 participants" .
 
     e:u-t03-n-n3 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t03-n-n3 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t03-n-n3 ;
         st:refersToActivity e:u-t03-r012 ;
         st:text "Mandatory for all GBM participants. For HCC, SCCHN, and EOC participants, provision of adequate archival tumor tissue is allowed to replace mandatory baseline biopsy" .
 
     e:u-t03-n-n4 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t03-n-n4 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t03-n-n4 ;
         st:refersToActivity e:u-t03-r015,
             e:u-t03-r017,
             e:u-t03-r019 ;
         st:text "Refer to I 02 for details. At least 1 tumor core is required, but 3 cores are optimal. Refer to Laboratory Manual for details." .
 
-    page:23 a st:Page ;
-        st:inFile <https://kerfors.github.io/soa-tables/id/sha256/50c1d6b5f6fd373e632efe858b5bdaa2e00f21f5d8e9cd03d8a0935cd0dd153a> ;
+    page:23 a fabio:Page,
+            st:Page ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/50c1d6b5f6fd373e632efe858b5bdaa2e00f21f5d8e9cd03d8a0935cd0dd153a> ;
         st:pageNumber 23 .
 
     e:m-t01-r006-t01-c005 a st:ConsolidatedCell ;
@@ -1926,55 +1936,55 @@
         st:value "APF00" .
 
     e:t01-n-a a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "a" .
 
     e:t01-n-b a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "b" .
 
     e:t01-n-c a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "c" .
 
     e:t01-n-n1 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "n1" .
 
     e:t01-n-n2 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "n2" .
 
     e:t01-n-pr1 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "pr1" .
 
     e:t01-n-pr2 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "pr2" .
 
     e:t01-n-pr3 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "pr3" .
 
     e:t01-n-pr4 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "pr4" .
 
     e:t01-n-pr5 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "pr5" .
 
     e:t01-n-pr6 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "pr6" .
 
     e:t01-n-pr7 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "pr7" .
 
     e:t01-n-pr8 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "pr8" .
 
     e:t01-r004-c002 a st:SourceCell ;
@@ -2178,7 +2188,7 @@
         st:value "As clinically indicated" .
 
     e:t01-r011 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Laboratory Assessments" ;
@@ -2396,7 +2406,7 @@
         st:value "X" .
 
     e:t01-r020 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Disease Assessment" ;
@@ -2614,7 +2624,7 @@
         st:value "X (related to AE/SAEs listed above)" .
 
     e:t01-r028 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "PK" ;
@@ -2622,7 +2632,7 @@
         st:rowPosition 28 .
 
     e:t01-r029 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "ADA" ;
@@ -2630,7 +2640,7 @@
         st:rowPosition 29 .
 
     e:t01-r030 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Tumor Biopsy, Archival Tumor Tissue Collection, Biomarker Blood Draw" ;
@@ -2663,47 +2673,47 @@
         st:value "X" .
 
     e:t02-n-a a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "a" .
 
     e:t02-n-b a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "b" .
 
     e:t02-n-c a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "c" .
 
     e:t02-n-d a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "d" .
 
     e:t02-n-e a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "e" .
 
     e:t02-n-f a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "f" .
 
     e:t02-n-g a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "g" .
 
     e:t02-n-h a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "h" .
 
     e:t02-n-i a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "i" .
 
     e:t02-n-j a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "j" .
 
     e:t02-r008 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "IMP administration (IV infusion)" ;
@@ -3236,27 +3246,27 @@
         st:value "APF00" .
 
     e:t03-n-a a st:SourceAnnotation ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:marker "a" .
 
     e:t03-n-n1 a st:SourceAnnotation ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:marker "n1" .
 
     e:t03-n-n2 a st:SourceAnnotation ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:marker "n2" .
 
     e:t03-n-n3 a st:SourceAnnotation ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:marker "n3" .
 
     e:t03-n-n4 a st:SourceAnnotation ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:marker "n4" .
 
     e:t03-r004 a st:SourceActivityRow ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Peripheral Blood" ;
@@ -3399,7 +3409,7 @@
         st:value "X" .
 
     e:t03-r011 a st:SourceActivityRow ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Archival Pre-Treatment Tumor Tissue Collection (for HCC, SCCHN, EOC and GBM)" ;
@@ -3412,7 +3422,7 @@
         st:value "X" .
 
     e:t03-r013 a st:SourceActivityRow ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Baseline or on treatment tumor biopsy core in order of priority (Biopsy to be performed for HCC, SCCHN, and EOC if adequate archival tissue is not available)" ;
@@ -3420,7 +3430,7 @@
         st:rowPosition 13 .
 
     e:t03-r014 a st:SourceActivityRow ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Core 1" ;
@@ -3438,7 +3448,7 @@
         st:value "X (if clinically feasible)" .
 
     e:t03-r016 a st:SourceActivityRow ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Core 2" ;
@@ -3456,7 +3466,7 @@
         st:value "X (if clinically feasible)" .
 
     e:t03-r018 a st:SourceActivityRow ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Core 3" ;
@@ -3754,12 +3764,12 @@
         st:target "8.1" .
 
     e:u-t01-r032 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r032 ;
         st:displayOrder 29 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r032 ;
         st:name "Survival Status" ;
         st:parentName "" ;
         st:qualifiedKey "::Survival Status" .
@@ -5097,66 +5107,66 @@
         st:value "60 (±7) days after last IMP admin" .
 
     e:u-t03-r005 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t03-r005 ;
         st:displayOrder 40 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t03-r005 ;
         st:name "Immune genetic markers" ;
         st:parent e:u-t03-r004 ;
         st:parentName "Peripheral Blood" ;
         st:qualifiedKey "Peripheral Blood::Immune genetic markers" .
 
     e:u-t03-r011 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t03-r011 ;
         st:displayOrder 46 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader true ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t03-r011 ;
         st:name "Archival Pre-Treatment Tumor Tissue Collection (for HCC, SCCHN, EOC and GBM)" ;
         st:parentName "" ;
         st:qualifiedKey "::Archival Pre-Treatment Tumor Tissue Collection (for HCC, SCCHN, EOC and GBM)" .
 
     e:u-t03-r014 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t03-r014 ;
         st:displayOrder 49 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t03-r014 ;
         st:name "Core 1" ;
         st:parent e:u-t03-r013 ;
         st:parentName "Baseline or on treatment tumor biopsy core in order of priority (Biopsy to be performed for HCC, SCCHN, and EOC if adequate archival tissue is not available)" ;
         st:qualifiedKey "Baseline or on treatment tumor biopsy core in order of priority (Biopsy to be performed for HCC, SCCHN, and EOC if adequate archival tissue is not available)::Core 1" .
 
     e:u-t03-r016 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t03-r016 ;
         st:displayOrder 51 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t03-r016 ;
         st:name "Core 2" ;
         st:parent e:u-t03-r013 ;
         st:parentName "Baseline or on treatment tumor biopsy core in order of priority (Biopsy to be performed for HCC, SCCHN, and EOC if adequate archival tissue is not available)" ;
         st:qualifiedKey "Baseline or on treatment tumor biopsy core in order of priority (Biopsy to be performed for HCC, SCCHN, and EOC if adequate archival tissue is not available)::Core 2" .
 
     e:u-t03-r018 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t03-r018 ;
         st:displayOrder 53 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t03-r018 ;
         st:name "Core 3" ;
         st:parent e:u-t03-r013 ;
         st:parentName "Baseline or on treatment tumor biopsy core in order of priority (Biopsy to be performed for HCC, SCCHN, and EOC if adequate archival tissue is not available)" ;
         st:qualifiedKey "Baseline or on treatment tumor biopsy core in order of priority (Biopsy to be performed for HCC, SCCHN, and EOC if adequate archival tissue is not available)::Core 3" .
 
     <https://kerfors.github.io/soa-tables/id/study/NCT03637764> a st:Study ;
-        st:studyKey "NCT03637764" .
+        dct:identifier "NCT03637764" .
 
     e:m-t02-r012-t02-c020 a st:ConsolidatedCell ;
         prov:wasDerivedFrom e:t02-r012-c020 ;
@@ -5195,7 +5205,7 @@
         st:value "P00" .
 
     e:t01-r032 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Survival Status" ;
@@ -5203,7 +5213,7 @@
         st:rowPosition 32 .
 
     e:t02-r011 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Pharmacokinetics" ;
@@ -5211,7 +5221,7 @@
         st:rowPosition 11 .
 
     e:t02-r014 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Immunogenicity (ADA)" ;
@@ -5219,7 +5229,7 @@
         st:rowPosition 14 .
 
     e:t03-r005 a st:SourceActivityRow ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Immune genetic markers" ;
@@ -5227,7 +5237,7 @@
         st:rowPosition 5 .
 
     e:t03-r012 a st:SourceActivityRow ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "If feasible, biomarker analyses listed below for “Baseline or on treatment tumor biopsy core”" ;
@@ -5235,82 +5245,82 @@
         st:rowPosition 12 .
 
     e:u-t01-r005 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r005 ;
         st:displayOrder 2 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r005 ;
         st:name "Demography, Medical/Surgical and Disease History" ;
         st:parentName "" ;
         st:qualifiedKey "::Demography, Medical/Surgical and Disease History" .
 
     e:u-t01-r028 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r028 ;
         st:displayOrder 25 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r028 ;
         st:name "PK" ;
         st:parentName "" ;
         st:qualifiedKey "::PK" .
 
     e:u-t01-r029 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r029 ;
         st:displayOrder 26 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r029 ;
         st:name "ADA" ;
         st:parentName "" ;
         st:qualifiedKey "::ADA" .
 
     e:u-t01-r030 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r030 ;
         st:displayOrder 27 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r030 ;
         st:name "Tumor Biopsy, Archival Tumor Tissue Collection, Biomarker Blood Draw" ;
         st:parentName "" ;
         st:qualifiedKey "::Tumor Biopsy, Archival Tumor Tissue Collection, Biomarker Blood Draw" .
 
     e:u-t02-r008 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t02-r008 ;
         st:displayOrder 30 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader true ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t02-r008 ;
         st:name "IMP administration (IV infusion)" ;
         st:parentName "" ;
         st:qualifiedKey "::IMP administration (IV infusion)" .
 
     e:u-t03-c010 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t03-c010 ;
         st:compositeLabel "Post-Treatment Phase / Follow-up / 60 (±7) days after last IMP admin" ;
-        st:member e:t03-c010 ;
         st:propertyValue e:u-t03-c010-r001,
             e:u-t03-c010-r002,
             e:u-t03-c010-r003 ;
         st:segment "subsidiary" .
 
     e:u-t03-r012 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t03-r012 ;
         st:displayOrder 47 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t03-r012 ;
         st:name "If feasible, biomarker analyses listed below for “Baseline or on treatment tumor biopsy core”" ;
         st:parent e:u-t03-r011 ;
         st:parentName "Archival Pre-Treatment Tumor Tissue Collection (for HCC, SCCHN, EOC and GBM)" ;
         st:qualifiedKey "Archival Pre-Treatment Tumor Tissue Collection (for HCC, SCCHN, EOC and GBM)::If feasible, biomarker analyses listed below for “Baseline or on treatment tumor biopsy core”" .
 
     e:t01-r004 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Informed consent/ Inclusion and exclusion criteria" ;
@@ -5318,7 +5328,7 @@
         st:rowPosition 4 .
 
     e:t01-r005 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Demography, Medical/Surgical and Disease History" ;
@@ -5326,7 +5336,7 @@
         st:rowPosition 5 .
 
     e:t01-r017 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Blood Typing Interference Test" ;
@@ -5334,7 +5344,7 @@
         st:rowPosition 17 .
 
     e:t01-r018 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Serology HBV and HCV (for HCC only)" ;
@@ -5342,7 +5352,7 @@
         st:rowPosition 18 .
 
     e:t01-r025 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Atezolizumab Administration" ;
@@ -5350,11 +5360,11 @@
         st:rowPosition 25 .
 
     e:t03-c010 a st:SourceColumn ;
-        st:columnPosition 10 ;
-        st:inTable e:t03 .
+        dct:isPartOf e:t03 ;
+        st:columnPosition 10 .
 
     e:t03-r015 a st:SourceActivityRow ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "CD38 and PD-L1 expression, immune contexture (IHC analyses)" ;
@@ -5362,7 +5372,7 @@
         st:rowPosition 15 .
 
     e:t03-r017 a st:SourceActivityRow ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "CD38 and PD-L1 expression, immune contexture (IHC analyses)" ;
@@ -5370,7 +5380,7 @@
         st:rowPosition 17 .
 
     e:t03-r019 a st:SourceActivityRow ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Transcriptomic analysis" ;
@@ -5378,111 +5388,111 @@
         st:rowPosition 19 .
 
     e:u-t01-r004 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r004 ;
         st:displayOrder 1 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r004 ;
         st:name "Informed consent/ Inclusion and exclusion criteria" ;
         st:parentName "" ;
         st:qualifiedKey "::Informed consent/ Inclusion and exclusion criteria" .
 
     e:u-t01-r017 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r017 ;
         st:displayOrder 14 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r017 ;
         st:name "Blood Typing Interference Test" ;
         st:parent e:u-t01-r011 ;
         st:parentName "Laboratory Assessments" ;
         st:qualifiedKey "Laboratory Assessments::Blood Typing Interference Test" .
 
     e:u-t01-r018 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r018 ;
         st:displayOrder 15 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r018 ;
         st:name "Serology HBV and HCV (for HCC only)" ;
         st:parent e:u-t01-r011 ;
         st:parentName "Laboratory Assessments" ;
         st:qualifiedKey "Laboratory Assessments::Serology HBV and HCV (for HCC only)" .
 
     e:u-t01-r020 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r020 ;
         st:displayOrder 17 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader true ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r020 ;
         st:name "Disease Assessment" ;
         st:parentName "" ;
         st:qualifiedKey "::Disease Assessment" .
 
     e:u-t01-r025 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r025 ;
         st:displayOrder 22 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r025 ;
         st:name "Atezolizumab Administration" ;
         st:parentName "" ;
         st:qualifiedKey "::Atezolizumab Administration" .
 
     e:u-t03-r013 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t03-r013 ;
         st:displayOrder 48 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader true ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t03-r013 ;
         st:name "Baseline or on treatment tumor biopsy core in order of priority (Biopsy to be performed for HCC, SCCHN, and EOC if adequate archival tissue is not available)" ;
         st:parentName "" ;
         st:qualifiedKey "::Baseline or on treatment tumor biopsy core in order of priority (Biopsy to be performed for HCC, SCCHN, and EOC if adequate archival tissue is not available)" .
 
     e:u-t03-r015 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t03-r015 ;
         st:displayOrder 50 ;
         st:hierarchyLevel 2 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t03-r015 ;
         st:name "CD38 and PD-L1 expression, immune contexture (IHC analyses)" ;
         st:parent e:u-t03-r014 ;
         st:parentName "Core 1" ;
         st:qualifiedKey "Core 1::CD38 and PD-L1 expression, immune contexture (IHC analyses)" .
 
     e:u-t03-r017 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t03-r017 ;
         st:displayOrder 52 ;
         st:hierarchyLevel 2 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t03-r017 ;
         st:name "CD38 and PD-L1 expression, immune contexture (IHC analyses)" ;
         st:parent e:u-t03-r016 ;
         st:parentName "Core 2" ;
         st:qualifiedKey "Core 2::CD38 and PD-L1 expression, immune contexture (IHC analyses)" .
 
     e:u-t03-r019 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t03-r019 ;
         st:displayOrder 54 ;
         st:hierarchyLevel 2 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t03-r019 ;
         st:name "Transcriptomic analysis" ;
         st:parent e:u-t03-r018 ;
         st:parentName "Core 3" ;
         st:qualifiedKey "Core 3::Transcriptomic analysis" .
 
     e:t01-r016 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Coagulation (for HCC, SCCHN, and EOC)" ;
@@ -5490,31 +5500,31 @@
         st:rowPosition 16 .
 
     e:u-t01-r016 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r016 ;
         st:displayOrder 13 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r016 ;
         st:name "Coagulation (for HCC, SCCHN, and EOC)" ;
         st:parent e:u-t01-r011 ;
         st:parentName "Laboratory Assessments" ;
         st:qualifiedKey "Laboratory Assessments::Coagulation (for HCC, SCCHN, and EOC)" .
 
     e:u-t01-r031 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r031 ;
         st:displayOrder 28 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r031 ;
         st:name "Subsequent Anticancer Therapy Status" ;
         st:parentName "" ;
         st:qualifiedKey "::Subsequent Anticancer Therapy Status" .
 
     e:u-t02-c006 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t02-c006 ;
         st:compositeLabel "Treatment Phase / Cycle 1 / D1 / - / - / EOI +4h / ±30 min" ;
-        st:member e:t02-c006 ;
         st:propertyValue e:u-t02-c006-r001,
             e:u-t02-c006-r002,
             e:u-t02-c006-r003,
@@ -5525,8 +5535,8 @@
         st:segment "subsidiary" .
 
     e:u-t02-c007 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t02-c007 ;
         st:compositeLabel "Treatment Phase / Cycle 1 / D1 / - / - / 72h / ±5 h" ;
-        st:member e:t02-c007 ;
         st:propertyValue e:u-t02-c007-r001,
             e:u-t02-c007-r002,
             e:u-t02-c007-r003,
@@ -5537,8 +5547,8 @@
         st:segment "subsidiary" .
 
     e:u-t02-c019 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t02-c019 ;
         st:compositeLabel "Treatment Phase / Cycle 4 / D1 / - / - / EOI +1h / ±10 min" ;
-        st:member e:t02-c019 ;
         st:propertyValue e:u-t02-c019-r001,
             e:u-t02-c019-r002,
             e:u-t02-c019-r003,
@@ -5549,8 +5559,8 @@
         st:segment "subsidiary" .
 
     e:u-t02-c022 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t02-c022 ;
         st:compositeLabel "Post-treatment / EOT / - / - / - / -" ;
-        st:member e:t02-c022 ;
         st:propertyValue e:u-t02-c022-r001,
             e:u-t02-c022-r002,
             e:u-t02-c022-r004,
@@ -5560,8 +5570,8 @@
         st:segment "subsidiary" .
 
     e:u-t02-c023 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t02-c023 ;
         st:compositeLabel "Post-treatment / FUP (90±7 days) / - / - / - / -" ;
-        st:member e:t02-c023 ;
         st:propertyValue e:u-t02-c023-r001,
             e:u-t02-c023-r002,
             e:u-t02-c023-r004,
@@ -5571,46 +5581,46 @@
         st:segment "subsidiary" .
 
     e:u-t02-r011 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t02-r011 ;
         st:displayOrder 33 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader true ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t02-r011 ;
         st:name "Pharmacokinetics" ;
         st:parentName "" ;
         st:qualifiedKey "::Pharmacokinetics" .
 
     e:u-t03-c008 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t03-c008 ;
         st:compositeLabel "Treatment Phase / Cycle 5 and Beyond / D1" ;
-        st:member e:t03-c008 ;
         st:propertyValue e:u-t03-c008-r001,
             e:u-t03-c008-r002,
             e:u-t03-c008-r003 ;
         st:segment "subsidiary" .
 
     e:u-t03-c009 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t03-c009 ;
         st:compositeLabel "Post-Treatment Phase / EOT / 30 (±7) days after last IMP admin" ;
-        st:member e:t03-c009 ;
         st:propertyValue e:u-t03-c009-r001,
             e:u-t03-c009-r002,
             e:u-t03-c009-r003 ;
         st:segment "subsidiary" .
 
     e:u-t03-r006 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t03-r006 ;
         st:displayOrder 41 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t03-r006 ;
         st:name "Tumor mutational profile (plasma cell free DNA)" ;
         st:parent e:u-t03-r004 ;
         st:parentName "Peripheral Blood" ;
         st:qualifiedKey "Peripheral Blood::Tumor mutational profile (plasma cell free DNA)" .
 
     e:t01-r010 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "12-Lead ECG" ;
@@ -5618,7 +5628,7 @@
         st:rowPosition 10 .
 
     e:t01-r024 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Isatuximab Administration" ;
@@ -5626,7 +5636,7 @@
         st:rowPosition 24 .
 
     e:t01-r031 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Subsequent Anticancer Therapy Status" ;
@@ -5634,35 +5644,35 @@
         st:rowPosition 31 .
 
     e:t02-c006 a st:SourceColumn ;
-        st:columnPosition 6 ;
-        st:inTable e:t02 .
+        dct:isPartOf e:t02 ;
+        st:columnPosition 6 .
 
     e:t02-c007 a st:SourceColumn ;
-        st:columnPosition 7 ;
-        st:inTable e:t02 .
+        dct:isPartOf e:t02 ;
+        st:columnPosition 7 .
 
     e:t02-c019 a st:SourceColumn ;
-        st:columnPosition 19 ;
-        st:inTable e:t02 .
+        dct:isPartOf e:t02 ;
+        st:columnPosition 19 .
 
     e:t02-c022 a st:SourceColumn ;
-        st:columnPosition 22 ;
-        st:inTable e:t02 .
+        dct:isPartOf e:t02 ;
+        st:columnPosition 22 .
 
     e:t02-c023 a st:SourceColumn ;
-        st:columnPosition 23 ;
-        st:inTable e:t02 .
+        dct:isPartOf e:t02 ;
+        st:columnPosition 23 .
 
     e:t03-c008 a st:SourceColumn ;
-        st:columnPosition 8 ;
-        st:inTable e:t03 .
+        dct:isPartOf e:t03 ;
+        st:columnPosition 8 .
 
     e:t03-c009 a st:SourceColumn ;
-        st:columnPosition 9 ;
-        st:inTable e:t03 .
+        dct:isPartOf e:t03 ;
+        st:columnPosition 9 .
 
     e:t03-r006 a st:SourceActivityRow ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Tumor mutational profile (plasma cell free DNA)" ;
@@ -5670,7 +5680,7 @@
         st:rowPosition 6 .
 
     e:t03-r009 a st:SourceActivityRow ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Adaptive immunity" ;
@@ -5678,19 +5688,19 @@
         st:rowPosition 9 .
 
     e:u-t01-r010 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r010 ;
         st:displayOrder 7 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r010 ;
         st:name "12-Lead ECG" ;
         st:parentName "" ;
         st:qualifiedKey "::12-Lead ECG" .
 
     e:u-t02-c002 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t02-c002 ;
         st:compositeLabel "Treatment Phase / Cycle 1 / D1 / SOI / [-24h, SOI] / SOI / -" ;
-        st:member e:t02-c002 ;
         st:propertyValue e:u-t02-c002-r001,
             e:u-t02-c002-r002,
             e:u-t02-c002-r003,
@@ -5701,8 +5711,8 @@
         st:segment "subsidiary" .
 
     e:u-t02-c003 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t02-c003 ;
         st:compositeLabel "Treatment Phase / Cycle 1 / D1 / EOI / ±5 min / - / -" ;
-        st:member e:t02-c003 ;
         st:propertyValue e:u-t02-c003-r001,
             e:u-t02-c003-r002,
             e:u-t02-c003-r003,
@@ -5713,8 +5723,8 @@
         st:segment "subsidiary" .
 
     e:u-t02-c004 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t02-c004 ;
         st:compositeLabel "Treatment Phase / Cycle 1 / D1 / EOI +30 min / ±10 min / - / -" ;
-        st:member e:t02-c004 ;
         st:propertyValue e:u-t02-c004-r001,
             e:u-t02-c004-r002,
             e:u-t02-c004-r003,
@@ -5725,8 +5735,8 @@
         st:segment "subsidiary" .
 
     e:u-t02-c005 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t02-c005 ;
         st:compositeLabel "Treatment Phase / Cycle 1 / D1 / - / - / EOI / ±10 min" ;
-        st:member e:t02-c005 ;
         st:propertyValue e:u-t02-c005-r001,
             e:u-t02-c005-r002,
             e:u-t02-c005-r003,
@@ -5737,8 +5747,8 @@
         st:segment "subsidiary" .
 
     e:u-t02-c008 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t02-c008 ;
         st:compositeLabel "Treatment Phase / Cycle 1 / D1 / - / - / 168h (SOI of Day 8) / [-24h, SOI]" ;
-        st:member e:t02-c008 ;
         st:propertyValue e:u-t02-c008-r001,
             e:u-t02-c008-r002,
             e:u-t02-c008-r003,
@@ -5749,8 +5759,8 @@
         st:segment "subsidiary" .
 
     e:u-t02-c009 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t02-c009 ;
         st:compositeLabel "Treatment Phase / Cycle 1 / D15 / - / - / SOI / [-24h, SOI]" ;
-        st:member e:t02-c009 ;
         st:propertyValue e:u-t02-c009-r001,
             e:u-t02-c009-r002,
             e:u-t02-c009-r003,
@@ -5761,8 +5771,8 @@
         st:segment "subsidiary" .
 
     e:u-t02-c010 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t02-c010 ;
         st:compositeLabel "Treatment Phase / Cycle 1 / D15 / - / - / EOI / ±10 min" ;
-        st:member e:t02-c010 ;
         st:propertyValue e:u-t02-c010-r001,
             e:u-t02-c010-r002,
             e:u-t02-c010-r003,
@@ -5773,8 +5783,8 @@
         st:segment "subsidiary" .
 
     e:u-t02-c011 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t02-c011 ;
         st:compositeLabel "Treatment Phase / Cycle 2 / D1 / SOI / [-24h, SOI] / SOI / -" ;
-        st:member e:t02-c011 ;
         st:propertyValue e:u-t02-c011-r001,
             e:u-t02-c011-r002,
             e:u-t02-c011-r003,
@@ -5785,8 +5795,8 @@
         st:segment "subsidiary" .
 
     e:u-t02-c012 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t02-c012 ;
         st:compositeLabel "Treatment Phase / Cycle 2 / D1 / - / - / - / -" ;
-        st:member e:t02-c012 ;
         st:propertyValue e:u-t02-c012-r001,
             e:u-t02-c012-r002,
             e:u-t02-c012-r003,
@@ -5797,8 +5807,8 @@
         st:segment "subsidiary" .
 
     e:u-t02-c013 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t02-c013 ;
         st:compositeLabel "Treatment Phase / Cycle 2 / D1 / - / - / EOI / ±10 min" ;
-        st:member e:t02-c013 ;
         st:propertyValue e:u-t02-c013-r001,
             e:u-t02-c013-r002,
             e:u-t02-c013-r003,
@@ -5809,8 +5819,8 @@
         st:segment "subsidiary" .
 
     e:u-t02-c014 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t02-c014 ;
         st:compositeLabel "Treatment Phase / Cycle 3 / D1 / SOI / [-24h, SOI] / SOI / -" ;
-        st:member e:t02-c014 ;
         st:propertyValue e:u-t02-c014-r001,
             e:u-t02-c014-r002,
             e:u-t02-c014-r003,
@@ -5821,8 +5831,8 @@
         st:segment "subsidiary" .
 
     e:u-t02-c015 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t02-c015 ;
         st:compositeLabel "Treatment Phase / Cycle 3 / D1 / - / - / - / -" ;
-        st:member e:t02-c015 ;
         st:propertyValue e:u-t02-c015-r001,
             e:u-t02-c015-r002,
             e:u-t02-c015-r003,
@@ -5833,8 +5843,8 @@
         st:segment "subsidiary" .
 
     e:u-t02-c016 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t02-c016 ;
         st:compositeLabel "Treatment Phase / Cycle 4 / D1 / SOI / [-24h, SOI] / SOI / -" ;
-        st:member e:t02-c016 ;
         st:propertyValue e:u-t02-c016-r001,
             e:u-t02-c016-r002,
             e:u-t02-c016-r003,
@@ -5845,8 +5855,8 @@
         st:segment "subsidiary" .
 
     e:u-t02-c017 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t02-c017 ;
         st:compositeLabel "Treatment Phase / Cycle 4 / D1 / - / - / - / -" ;
-        st:member e:t02-c017 ;
         st:propertyValue e:u-t02-c017-r001,
             e:u-t02-c017-r002,
             e:u-t02-c017-r003,
@@ -5857,8 +5867,8 @@
         st:segment "subsidiary" .
 
     e:u-t02-c018 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t02-c018 ;
         st:compositeLabel "Treatment Phase / Cycle 4 / D1 / - / - / EOI / ±10 min" ;
-        st:member e:t02-c018 ;
         st:propertyValue e:u-t02-c018-r001,
             e:u-t02-c018-r002,
             e:u-t02-c018-r003,
@@ -5869,8 +5879,8 @@
         st:segment "subsidiary" .
 
     e:u-t02-c020 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t02-c020 ;
         st:compositeLabel "Treatment Phase / Subsequent Cycles / D1 / SOI / [-24h, SOI] / SOI / -" ;
-        st:member e:t02-c020 ;
         st:propertyValue e:u-t02-c020-r001,
             e:u-t02-c020-r002,
             e:u-t02-c020-r003,
@@ -5881,8 +5891,8 @@
         st:segment "subsidiary" .
 
     e:u-t02-c021 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t02-c021 ;
         st:compositeLabel "Treatment Phase / Subsequent Cycles / D1 / - / - / - / -" ;
-        st:member e:t02-c021 ;
         st:propertyValue e:u-t02-c021-r001,
             e:u-t02-c021-r002,
             e:u-t02-c021-r003,
@@ -5893,45 +5903,45 @@
         st:segment "subsidiary" .
 
     e:u-t02-r014 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t02-r014 ;
         st:displayOrder 36 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader true ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t02-r014 ;
         st:name "Immunogenicity (ADA)" ;
         st:parentName "" ;
         st:qualifiedKey "::Immunogenicity (ADA)" .
 
     e:u-t03-c004 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t03-c004 ;
         st:compositeLabel "Screening / D-28 to D-1" ;
-        st:member e:t03-c004 ;
         st:propertyValue e:u-t03-c004-r001,
             e:u-t03-c004-r003 ;
         st:segment "subsidiary" .
 
     e:u-t03-c007 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t03-c007 ;
         st:compositeLabel "Treatment Phase / Cycle 3 / D1" ;
-        st:member e:t03-c007 ;
         st:propertyValue e:u-t03-c007-r001,
             e:u-t03-c007-r002,
             e:u-t03-c007-r003 ;
         st:segment "subsidiary" .
 
     e:u-t03-r009 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t03-r009 ;
         st:displayOrder 44 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t03-r009 ;
         st:name "Adaptive immunity" ;
         st:parent e:u-t03-r004 ;
         st:parentName "Peripheral Blood" ;
         st:qualifiedKey "Peripheral Blood::Adaptive immunity" .
 
     e:t01-r012 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Pregnancy test (WOCBP only)" ;
@@ -5939,7 +5949,7 @@
         st:rowPosition 12 .
 
     e:t01-r022 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Brain MRI (for GBM only)" ;
@@ -5947,7 +5957,7 @@
         st:rowPosition 22 .
 
     e:t01-r023 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "AFP (for HCC) / CA125 (for EOC)" ;
@@ -5955,83 +5965,83 @@
         st:rowPosition 23 .
 
     e:t02-c002 a st:SourceColumn ;
-        st:columnPosition 2 ;
-        st:inTable e:t02 .
+        dct:isPartOf e:t02 ;
+        st:columnPosition 2 .
 
     e:t02-c003 a st:SourceColumn ;
-        st:columnPosition 3 ;
-        st:inTable e:t02 .
+        dct:isPartOf e:t02 ;
+        st:columnPosition 3 .
 
     e:t02-c004 a st:SourceColumn ;
-        st:columnPosition 4 ;
-        st:inTable e:t02 .
+        dct:isPartOf e:t02 ;
+        st:columnPosition 4 .
 
     e:t02-c005 a st:SourceColumn ;
-        st:columnPosition 5 ;
-        st:inTable e:t02 .
+        dct:isPartOf e:t02 ;
+        st:columnPosition 5 .
 
     e:t02-c008 a st:SourceColumn ;
-        st:columnPosition 8 ;
-        st:inTable e:t02 .
+        dct:isPartOf e:t02 ;
+        st:columnPosition 8 .
 
     e:t02-c009 a st:SourceColumn ;
-        st:columnPosition 9 ;
-        st:inTable e:t02 .
+        dct:isPartOf e:t02 ;
+        st:columnPosition 9 .
 
     e:t02-c010 a st:SourceColumn ;
-        st:columnPosition 10 ;
-        st:inTable e:t02 .
+        dct:isPartOf e:t02 ;
+        st:columnPosition 10 .
 
     e:t02-c011 a st:SourceColumn ;
-        st:columnPosition 11 ;
-        st:inTable e:t02 .
+        dct:isPartOf e:t02 ;
+        st:columnPosition 11 .
 
     e:t02-c012 a st:SourceColumn ;
-        st:columnPosition 12 ;
-        st:inTable e:t02 .
+        dct:isPartOf e:t02 ;
+        st:columnPosition 12 .
 
     e:t02-c013 a st:SourceColumn ;
-        st:columnPosition 13 ;
-        st:inTable e:t02 .
+        dct:isPartOf e:t02 ;
+        st:columnPosition 13 .
 
     e:t02-c014 a st:SourceColumn ;
-        st:columnPosition 14 ;
-        st:inTable e:t02 .
+        dct:isPartOf e:t02 ;
+        st:columnPosition 14 .
 
     e:t02-c015 a st:SourceColumn ;
-        st:columnPosition 15 ;
-        st:inTable e:t02 .
+        dct:isPartOf e:t02 ;
+        st:columnPosition 15 .
 
     e:t02-c016 a st:SourceColumn ;
-        st:columnPosition 16 ;
-        st:inTable e:t02 .
+        dct:isPartOf e:t02 ;
+        st:columnPosition 16 .
 
     e:t02-c017 a st:SourceColumn ;
-        st:columnPosition 17 ;
-        st:inTable e:t02 .
+        dct:isPartOf e:t02 ;
+        st:columnPosition 17 .
 
     e:t02-c018 a st:SourceColumn ;
-        st:columnPosition 18 ;
-        st:inTable e:t02 .
+        dct:isPartOf e:t02 ;
+        st:columnPosition 18 .
 
     e:t02-c020 a st:SourceColumn ;
-        st:columnPosition 20 ;
-        st:inTable e:t02 .
+        dct:isPartOf e:t02 ;
+        st:columnPosition 20 .
 
     e:t02-c021 a st:SourceColumn ;
-        st:columnPosition 21 ;
-        st:inTable e:t02 .
+        dct:isPartOf e:t02 ;
+        st:columnPosition 21 .
 
     e:t03-c004 a st:SourceColumn ;
-        st:columnPosition 4 ;
-        st:inTable e:t03 .
+        dct:isPartOf e:t03 ;
+        st:columnPosition 4 .
 
     e:t03-c007 a st:SourceColumn ;
-        st:columnPosition 7 ;
-        st:inTable e:t03 .
+        dct:isPartOf e:t03 ;
+        st:columnPosition 7 .
 
     e:t03-r010 a st:SourceActivityRow ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Plasma or serum Metabolites" ;
@@ -6039,97 +6049,99 @@
         st:rowPosition 10 .
 
     e:u-t01-r012 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r012 ;
         st:displayOrder 9 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r012 ;
         st:name "Pregnancy test (WOCBP only)" ;
         st:parent e:u-t01-r011 ;
         st:parentName "Laboratory Assessments" ;
         st:qualifiedKey "Laboratory Assessments::Pregnancy test (WOCBP only)" .
 
     e:u-t01-r022 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r022 ;
         st:displayOrder 19 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r022 ;
         st:name "Brain MRI (for GBM only)" ;
         st:parent e:u-t01-r020 ;
         st:parentName "Disease Assessment" ;
         st:qualifiedKey "Disease Assessment::Brain MRI (for GBM only)" .
 
     e:u-t01-r023 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r023 ;
         st:displayOrder 20 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r023 ;
         st:name "AFP (for HCC) / CA125 (for EOC)" ;
         st:parent e:u-t01-r020 ;
         st:parentName "Disease Assessment" ;
         st:qualifiedKey "Disease Assessment::AFP (for HCC) / CA125 (for EOC)" .
 
     e:u-t01-r024 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r024 ;
         st:displayOrder 21 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r024 ;
         st:name "Isatuximab Administration" ;
         st:parentName "" ;
         st:qualifiedKey "::Isatuximab Administration" .
 
     e:u-t02-r009 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t02-r009 ;
         st:displayOrder 31 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t02-r009 ;
         st:name "Atezolizumab" ;
         st:parent e:u-t02-r008 ;
         st:parentName "IMP administration (IV infusion)" ;
         st:qualifiedKey "IMP administration (IV infusion)::Atezolizumab" .
 
     e:u-t03-r004 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t03-r004 ;
         st:displayOrder 39 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader true ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t03-r004 ;
         st:name "Peripheral Blood" ;
         st:parentName "" ;
         st:qualifiedKey "::Peripheral Blood" .
 
     e:u-t03-r010 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t03-r010 ;
         st:displayOrder 45 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t03-r010 ;
         st:name "Plasma or serum Metabolites" ;
         st:parent e:u-t03-r004 ;
         st:parentName "Peripheral Blood" ;
         st:qualifiedKey "Peripheral Blood::Plasma or serum Metabolites" .
 
-    page:18 a st:Page ;
-        st:inFile <https://kerfors.github.io/soa-tables/id/sha256/50c1d6b5f6fd373e632efe858b5bdaa2e00f21f5d8e9cd03d8a0935cd0dd153a> ;
+    page:18 a fabio:Page,
+            st:Page ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/50c1d6b5f6fd373e632efe858b5bdaa2e00f21f5d8e9cd03d8a0935cd0dd153a> ;
         st:pageNumber 18 .
 
-    page:19 a st:Page ;
-        st:inFile <https://kerfors.github.io/soa-tables/id/sha256/50c1d6b5f6fd373e632efe858b5bdaa2e00f21f5d8e9cd03d8a0935cd0dd153a> ;
+    page:19 a fabio:Page,
+            st:Page ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/50c1d6b5f6fd373e632efe858b5bdaa2e00f21f5d8e9cd03d8a0935cd0dd153a> ;
         st:pageNumber 19 .
 
     e:t01-r015 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Coagulation(GBM)" ;
@@ -6137,7 +6149,7 @@
         st:rowPosition 15 .
 
     e:t01-r021 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "CT/MRI (for HCC, SCCHN, and EOC)" ;
@@ -6145,19 +6157,19 @@
         st:rowPosition 21 .
 
     e:t03-c005 a st:SourceColumn ;
-        st:columnPosition 5 ;
-        st:inTable e:t03 .
+        dct:isPartOf e:t03 ;
+        st:columnPosition 5 .
 
     e:t03-r002 a st:SourcePropertyRow ;
+        dct:isPartOf e:t03 ;
         st:hierarchyPosition 2 ;
-        st:inTable e:t03 ;
         st:level 2 ;
         st:propertyName "Cycle / visit" ;
         st:propertyType "cycle" ;
         st:rowPosition 2 .
 
     e:t03-r007 a st:SourceActivityRow ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Immunophenotyping" ;
@@ -6165,58 +6177,61 @@
         st:rowPosition 7 .
 
     e:u-t01-c011 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c011 ;
         st:compositeLabel "Post Treatment Follow-up Phase / Survival follow-up / Every 90 days (±7) after last safety follow-up" ;
-        st:member e:t01-c011 ;
         st:propertyValue e:u-t01-c011-r001,
             e:u-t01-c011-r002,
             e:u-t01-c011-r003 ;
         st:segment "main" .
 
     e:u-t01-r021 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r021 ;
         st:displayOrder 18 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r021 ;
         st:name "CT/MRI (for HCC, SCCHN, and EOC)" ;
         st:parent e:u-t01-r020 ;
         st:parentName "Disease Assessment" ;
         st:qualifiedKey "Disease Assessment::CT/MRI (for HCC, SCCHN, and EOC)" .
 
     e:u-t03-c005 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t03-c005 ;
         st:compositeLabel "Treatment Phase / Cycle 1 / D1 (-1 day)" ;
-        st:member e:t03-c005 ;
         st:propertyValue e:u-t03-c005-r001,
             e:u-t03-c005-r002,
             e:u-t03-c005-r003 ;
         st:segment "subsidiary" .
 
     e:u-t03-r007 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t03-r007 ;
         st:displayOrder 42 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t03-r007 ;
         st:name "Immunophenotyping" ;
         st:parent e:u-t03-r004 ;
         st:parentName "Peripheral Blood" ;
         st:qualifiedKey "Peripheral Blood::Immunophenotyping" .
 
-    <https://kerfors.github.io/soa-tables/id/sha256/50c1d6b5f6fd373e632efe858b5bdaa2e00f21f5d8e9cd03d8a0935cd0dd153a> a st:File ;
+    <https://kerfors.github.io/soa-tables/id/sha256/50c1d6b5f6fd373e632efe858b5bdaa2e00f21f5d8e9cd03d8a0935cd0dd153a> a fabio:DigitalManifestation,
+            prov:Entity,
+            st:File ;
         st:sha256 "50c1d6b5f6fd373e632efe858b5bdaa2e00f21f5d8e9cd03d8a0935cd0dd153a" .
 
-    page:21 a st:Page ;
-        st:inFile <https://kerfors.github.io/soa-tables/id/sha256/50c1d6b5f6fd373e632efe858b5bdaa2e00f21f5d8e9cd03d8a0935cd0dd153a> ;
+    page:21 a fabio:Page,
+            st:Page ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/50c1d6b5f6fd373e632efe858b5bdaa2e00f21f5d8e9cd03d8a0935cd0dd153a> ;
         st:pageNumber 21 .
 
     e:t01-c011 a st:SourceColumn ;
-        st:columnPosition 11 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 11 .
 
     e:t01-r006 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Physical examination" ;
@@ -6224,7 +6239,7 @@
         st:rowPosition 6 .
 
     e:t01-r009 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Resting O2 saturation for SCCHN" ;
@@ -6232,7 +6247,7 @@
         st:rowPosition 9 .
 
     e:t02-r009 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Atezolizumab" ;
@@ -6240,23 +6255,23 @@
         st:rowPosition 9 .
 
     e:t03-r001 a st:SourcePropertyRow ;
+        dct:isPartOf e:t03 ;
         st:hierarchyPosition 1 ;
-        st:inTable e:t03 ;
         st:level 1 ;
         st:propertyName "Study phase" ;
         st:propertyType "epoch" ;
         st:rowPosition 1 .
 
     e:t03-r003 a st:SourcePropertyRow ;
+        dct:isPartOf e:t03 ;
         st:hierarchyPosition 3 ;
-        st:inTable e:t03 ;
         st:level 3 ;
         st:propertyName "Day / timing" ;
         st:propertyType "study_day" ;
         st:rowPosition 3 .
 
     e:t03-r008 a st:SourceActivityRow ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Plasma or serum cytokines" ;
@@ -6264,54 +6279,55 @@
         st:rowPosition 8 .
 
     e:u-t01-r011 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r011 ;
         st:displayOrder 8 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader true ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r011 ;
         st:name "Laboratory Assessments" ;
         st:parentName "" ;
         st:qualifiedKey "::Laboratory Assessments" .
 
     e:u-t01-r015 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r015 ;
         st:displayOrder 12 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r015 ;
         st:name "Coagulation(GBM)" ;
         st:parent e:u-t01-r011 ;
         st:parentName "Laboratory Assessments" ;
         st:qualifiedKey "Laboratory Assessments::Coagulation(GBM)" .
 
     e:u-t03-c006 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t03-c006 ;
         st:compositeLabel "Treatment Phase / Cycle 2 / D1" ;
-        st:member e:t03-c006 ;
         st:propertyValue e:u-t03-c006-r001,
             e:u-t03-c006-r002,
             e:u-t03-c006-r003 ;
         st:segment "subsidiary" .
 
     e:u-t03-r008 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t03-r008 ;
         st:displayOrder 43 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t03-r008 ;
         st:name "Plasma or serum cytokines" ;
         st:parent e:u-t03-r004 ;
         st:parentName "Peripheral Blood" ;
         st:qualifiedKey "Peripheral Blood::Plasma or serum cytokines" .
 
-    page:20 a st:Page ;
-        st:inFile <https://kerfors.github.io/soa-tables/id/sha256/50c1d6b5f6fd373e632efe858b5bdaa2e00f21f5d8e9cd03d8a0935cd0dd153a> ;
+    page:20 a fabio:Page,
+            st:Page ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/50c1d6b5f6fd373e632efe858b5bdaa2e00f21f5d8e9cd03d8a0935cd0dd153a> ;
         st:pageNumber 20 .
 
     e:t01-r013 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Blood Chemistry" ;
@@ -6319,7 +6335,7 @@
         st:rowPosition 13 .
 
     e:t01-r014 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Hematology" ;
@@ -6327,7 +6343,7 @@
         st:rowPosition 14 .
 
     e:t01-r019 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Urinalysis (at baseline and if required) /urine dipstick" ;
@@ -6335,49 +6351,50 @@
         st:rowPosition 19 .
 
     e:t03-c006 a st:SourceColumn ;
-        st:columnPosition 6 ;
-        st:inTable e:t03 .
+        dct:isPartOf e:t03 ;
+        st:columnPosition 6 .
 
     e:u-t01-r006 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r006 ;
         st:displayOrder 3 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r006 ;
         st:name "Physical examination" ;
         st:parentName "" ;
         st:qualifiedKey "::Physical examination" .
 
     e:u-t01-r009 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r009 ;
         st:displayOrder 6 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r009 ;
         st:name "Resting O2 saturation for SCCHN" ;
         st:parentName "" ;
         st:qualifiedKey "::Resting O2 saturation for SCCHN" .
 
     e:u-t01-r019 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r019 ;
         st:displayOrder 16 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r019 ;
         st:name "Urinalysis (at baseline and if required) /urine dipstick" ;
         st:parent e:u-t01-r011 ;
         st:parentName "Laboratory Assessments" ;
         st:qualifiedKey "Laboratory Assessments::Urinalysis (at baseline and if required) /urine dipstick" .
 
-    page:22 a st:Page ;
-        st:inFile <https://kerfors.github.io/soa-tables/id/sha256/50c1d6b5f6fd373e632efe858b5bdaa2e00f21f5d8e9cd03d8a0935cd0dd153a> ;
+    page:22 a fabio:Page,
+            st:Page ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/50c1d6b5f6fd373e632efe858b5bdaa2e00f21f5d8e9cd03d8a0935cd0dd153a> ;
         st:pageNumber 22 .
 
     e:t01-r007 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Height (at baseline only) /Weight/ ECOG (HCC,SCCHN,EOC) or Karnofsky PS (GBM)" ;
@@ -6385,7 +6402,7 @@
         st:rowPosition 7 .
 
     e:t01-r008 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Vital Signs" ;
@@ -6393,101 +6410,101 @@
         st:rowPosition 8 .
 
     e:u-t01-c002 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c002 ;
         st:compositeLabel "Screening (up to 28 days before Day 1) / Screening (up to 28 days before Day 1) / D-28 to D-15" ;
-        st:member e:t01-c002 ;
         st:propertyValue e:u-t01-c002-r001,
             e:u-t01-c002-r002,
             e:u-t01-c002-r003 ;
         st:segment "main" .
 
     e:u-t01-c009 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c009 ;
         st:compositeLabel "Post Treatment Follow-up Phase / Safety follow-up Period / At 60 (±7) days after last IMPs admin" ;
-        st:member e:t01-c009 ;
         st:propertyValue e:u-t01-c009-r001,
             e:u-t01-c009-r002,
             e:u-t01-c009-r003 ;
         st:segment "main" .
 
     e:u-t01-r013 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r013 ;
         st:displayOrder 10 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r013 ;
         st:name "Blood Chemistry" ;
         st:parent e:u-t01-r011 ;
         st:parentName "Laboratory Assessments" ;
         st:qualifiedKey "Laboratory Assessments::Blood Chemistry" .
 
     e:u-t01-r014 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r014 ;
         st:displayOrder 11 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r014 ;
         st:name "Hematology" ;
         st:parent e:u-t01-r011 ;
         st:parentName "Laboratory Assessments" ;
         st:qualifiedKey "Laboratory Assessments::Hematology" .
 
     e:u-t01-r026 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r026 ;
         st:displayOrder 23 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r026 ;
         st:name "AE/SAE Assessment" ;
         st:parentName "" ;
         st:qualifiedKey "::AE/SAE Assessment" .
 
     e:u-t01-r027 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r027 ;
         st:displayOrder 24 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r027 ;
         st:name "Prior/Concomitant Medication" ;
         st:parentName "" ;
         st:qualifiedKey "::Prior/Concomitant Medication" .
 
     e:t01-c002 a st:SourceColumn ;
-        st:columnPosition 2 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 2 .
 
     e:t01-c009 a st:SourceColumn ;
-        st:columnPosition 9 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 9 .
 
     e:t01-r001 a st:SourcePropertyRow ;
+        dct:isPartOf e:t01 ;
         st:hierarchyPosition 1 ;
-        st:inTable e:t01 ;
         st:level 1 ;
         st:propertyName "Study Phase" ;
         st:propertyType "epoch" ;
         st:rowPosition 1 .
 
     e:t01-r002 a st:SourcePropertyRow ;
+        dct:isPartOf e:t01 ;
         st:hierarchyPosition 2 ;
-        st:inTable e:t01 ;
         st:level 2 ;
         st:propertyName "Cycle / Follow-up Period" ;
         st:propertyType "period" ;
         st:rowPosition 2 .
 
     e:t01-r003 a st:SourcePropertyRow ;
+        dct:isPartOf e:t01 ;
         st:hierarchyPosition 3 ;
-        st:inTable e:t01 ;
         st:level 3 ;
         st:propertyName "Study Day / Visit Timing" ;
         st:propertyType "study_day" ;
         st:rowPosition 3 .
 
     e:t01-r026 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "AE/SAE Assessment" ;
@@ -6495,7 +6512,7 @@
         st:rowPosition 26 .
 
     e:t01-r027 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Prior/Concomitant Medication" ;
@@ -6503,69 +6520,69 @@
         st:rowPosition 27 .
 
     e:u-t01-r007 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r007 ;
         st:displayOrder 4 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r007 ;
         st:name "Height (at baseline only) /Weight/ ECOG (HCC,SCCHN,EOC) or Karnofsky PS (GBM)" ;
         st:parentName "" ;
         st:qualifiedKey "::Height (at baseline only) /Weight/ ECOG (HCC,SCCHN,EOC) or Karnofsky PS (GBM)" .
 
     e:u-t01-r008 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r008 ;
         st:displayOrder 5 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r008 ;
         st:name "Vital Signs" ;
         st:parentName "" ;
         st:qualifiedKey "::Vital Signs" .
 
     e:u-t02-r010 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t02-r010 ;
         st:displayOrder 32 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t02-r010 ;
         st:name "Isatuximab" ;
         st:parent e:u-t02-r008 ;
         st:parentName "IMP administration (IV infusion)" ;
         st:qualifiedKey "IMP administration (IV infusion)::Isatuximab" .
 
     e:t01-c005 a st:SourceColumn ;
-        st:columnPosition 5 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 5 .
 
     e:t01-c006 a st:SourceColumn ;
-        st:columnPosition 6 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 6 .
 
     e:u-t01-c005 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c005 ;
         st:compositeLabel "Treatment Phase / Cycle 1 / D8 (± 1)" ;
-        st:member e:t01-c005 ;
         st:propertyValue e:u-t01-c005-r001,
             e:u-t01-c005-r002,
             e:u-t01-c005-r003 ;
         st:segment "main" .
 
     e:u-t01-c006 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c006 ;
         st:compositeLabel "Treatment Phase / Cycle 1 / D15 (±1)" ;
-        st:member e:t01-c006 ;
         st:propertyValue e:u-t01-c006-r001,
             e:u-t01-c006-r002,
             e:u-t01-c006-r003 ;
         st:segment "main" .
 
     e:t01-c004 a st:SourceColumn ;
-        st:columnPosition 4 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 4 .
 
     e:t02-r010 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Isatuximab" ;
@@ -6573,121 +6590,122 @@
         st:rowPosition 10 .
 
     e:u-t01-c004 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c004 ;
         st:compositeLabel "Treatment Phase / Cycle 1 / D1 (±1)" ;
-        st:member e:t01-c004 ;
         st:propertyValue e:u-t01-c004-r001,
             e:u-t01-c004-r002,
             e:u-t01-c004-r003 ;
         st:segment "main" .
 
     e:u-t01-c010 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c010 ;
         st:compositeLabel "Post Treatment Follow-up Phase / Safety follow-up Period / At 90 (±7) days after last IMPs admin" ;
-        st:member e:t01-c010 ;
         st:propertyValue e:u-t01-c010-r001,
             e:u-t01-c010-r002,
             e:u-t01-c010-r003 ;
         st:segment "main" .
 
     e:t01-c010 a st:SourceColumn ;
-        st:columnPosition 10 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 10 .
 
     e:u-t01-c008 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c008 ;
         st:compositeLabel "End of Treatment (EOT) / 30 (±7) days after last IMPs admin" ;
-        st:member e:t01-c008 ;
         st:propertyValue e:u-t01-c008-r001,
             e:u-t01-c008-r002,
             e:u-t01-c008-r003 ;
         st:segment "main" .
 
-    page:24 a st:Page ;
-        st:inFile <https://kerfors.github.io/soa-tables/id/sha256/50c1d6b5f6fd373e632efe858b5bdaa2e00f21f5d8e9cd03d8a0935cd0dd153a> ;
+    page:24 a fabio:Page,
+            st:Page ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/50c1d6b5f6fd373e632efe858b5bdaa2e00f21f5d8e9cd03d8a0935cd0dd153a> ;
         st:pageNumber 24 .
 
     e:t01-c008 a st:SourceColumn ;
-        st:columnPosition 8 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 8 .
 
     e:u-t01-c003 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c003 ;
         st:compositeLabel "Screening (up to 28 days before Day 1) / Screening (up to 28 days before Day 1) / D-14 to D-1" ;
-        st:member e:t01-c003 ;
         st:propertyValue e:u-t01-c003-r001,
             e:u-t01-c003-r002,
             e:u-t01-c003-r003 ;
         st:segment "main" .
 
     e:t01-c003 a st:SourceColumn ;
-        st:columnPosition 3 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 3 .
 
     e:t01-c007 a st:SourceColumn ;
-        st:columnPosition 7 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 7 .
 
     e:u-t01-c007 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c007 ;
         st:compositeLabel "Treatment Phase / Cycle 2 and Beyond / D1 (± 2)" ;
-        st:member e:t01-c007 ;
         st:propertyValue e:u-t01-c007-r001,
             e:u-t01-c007-r002,
             e:u-t01-c007-r003 ;
         st:segment "main" .
 
     e:t02-r003 a st:SourcePropertyRow ;
+        dct:isPartOf e:t02 ;
         st:hierarchyPosition 3 ;
-        st:inTable e:t02 ;
         st:level 3 ;
         st:propertyName "Day within the Cycle" ;
         st:propertyType "study_day" ;
         st:rowPosition 3 .
 
     e:t02-r001 a st:SourcePropertyRow ;
+        dct:isPartOf e:t02 ;
         st:hierarchyPosition 1 ;
-        st:inTable e:t02 ;
         st:level 1 ;
         st:propertyName "Study Phase" ;
         st:propertyType "epoch" ;
         st:rowPosition 1 .
 
     e:t02-r002 a st:SourcePropertyRow ;
+        dct:isPartOf e:t02 ;
         st:hierarchyPosition 2 ;
-        st:inTable e:t02 ;
         st:level 2 ;
         st:propertyName "Cycle" ;
         st:propertyType "cycle" ;
         st:rowPosition 2 .
 
     e:t02-r004 a st:SourcePropertyRow ;
+        dct:isPartOf e:t02 ;
         st:hierarchyPosition 4 ;
-        st:inTable e:t02 ;
         st:level 4 ;
         st:propertyName "Sample RNT (h) Ref: SOI Atezolizumab" ;
         st:propertyType "timepoint" ;
         st:rowPosition 4 .
 
     e:t02-r005 a st:SourcePropertyRow ;
+        dct:isPartOf e:t02 ;
         st:hierarchyPosition 5 ;
-        st:inTable e:t02 ;
         st:propertyName "Sample time window Atezolizumab" ;
         st:propertyType "window" ;
         st:rowPosition 5 .
 
     e:t02-r006 a st:SourcePropertyRow ;
+        dct:isPartOf e:t02 ;
         st:hierarchyPosition 6 ;
-        st:inTable e:t02 ;
         st:level 5 ;
         st:propertyName "Sample RNT (h) Ref: SOI Isatuximab" ;
         st:propertyType "timepoint" ;
         st:rowPosition 6 .
 
     e:t02-r007 a st:SourcePropertyRow ;
+        dct:isPartOf e:t02 ;
         st:hierarchyPosition 7 ;
-        st:inTable e:t02 ;
         st:propertyName "Sample time window Isatuximab" ;
         st:propertyType "window" ;
         st:rowPosition 7 .
 
     e:t02-r012 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Atezolizumab Sample ID" ;
@@ -6695,7 +6713,7 @@
         st:rowPosition 12 .
 
     e:t02-r013 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Isatuximab Sample ID" ;
@@ -6703,7 +6721,7 @@
         st:rowPosition 13 .
 
     e:t02-r015 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Atezolizumab" ;
@@ -6711,7 +6729,7 @@
         st:rowPosition 15 .
 
     e:t02-r016 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Isatuximab" ;
@@ -6719,75 +6737,78 @@
         st:rowPosition 16 .
 
     e:u-t02-r012 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t02-r012 ;
         st:displayOrder 34 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t02-r012 ;
         st:name "Atezolizumab Sample ID" ;
         st:parent e:u-t02-r011 ;
         st:parentName "Pharmacokinetics" ;
         st:qualifiedKey "Pharmacokinetics::Atezolizumab Sample ID" .
 
     e:u-t02-r015 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t02-r015 ;
         st:displayOrder 37 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t02-r015 ;
         st:name "Atezolizumab" ;
         st:parent e:u-t02-r014 ;
         st:parentName "Immunogenicity (ADA)" ;
         st:qualifiedKey "Immunogenicity (ADA)::Atezolizumab" .
 
     e:u-t02-r013 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t02-r013 ;
         st:displayOrder 35 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t02-r013 ;
         st:name "Isatuximab Sample ID" ;
         st:parent e:u-t02-r011 ;
         st:parentName "Pharmacokinetics" ;
         st:qualifiedKey "Pharmacokinetics::Isatuximab Sample ID" .
 
     e:u-t02-r016 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t02-r016 ;
         st:displayOrder 38 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t02-r016 ;
         st:name "Isatuximab" ;
         st:parent e:u-t02-r014 ;
         st:parentName "Immunogenicity (ADA)" ;
         st:qualifiedKey "Immunogenicity (ADA)::Isatuximab" .
 
-    e:t03 a st:SourceTable ;
+    e:t03 a doco:Table,
+            st:SourceTable ;
+        dct:title "EXPLORATORY BIOMARKER FLOW CHART" ;
         st:firstPage page:24 ;
         st:lastPage page:24 ;
         st:purpose "Exploratory biomarker blood draws and tumor tissue/biopsy collection by cycle" ;
         st:tableNumber 3 ;
-        st:tableType "subsidiary" ;
-        st:title "EXPLORATORY BIOMARKER FLOW CHART" .
+        st:tableType "subsidiary" .
 
-    e:t02 a st:SourceTable ;
+    e:t02 a doco:Table,
+            st:SourceTable ;
+        dct:title "PHARMACOKINETICS AND IMMUNOGENICITY FLOW CHART" ;
         st:firstPage page:22 ;
         st:lastPage page:23 ;
         st:purpose "Per-sample PK and ADA timing (relative to start/end of infusion) for atezolizumab and isatuximab, with IMP infusion timing" ;
         st:tableNumber 2 ;
-        st:tableType "subsidiary" ;
-        st:title "PHARMACOKINETICS AND IMMUNOGENICITY FLOW CHART" .
+        st:tableType "subsidiary" .
 
-    e:t01 a st:SourceTable ;
+    e:t01 a doco:Table,
+            st:SourceTable ;
+        dct:title "SCHEDULE OF ACTIVITIES (SOA)" ;
         st:firstPage page:18 ;
         st:lastPage page:21 ;
         st:purpose "Main study schedule: screening, treatment cycles, end of treatment and post-treatment follow-up" ;
         st:tableNumber 1 ;
-        st:tableType "main_soa" ;
-        st:title "SCHEDULE OF ACTIVITIES (SOA)" .
+        st:tableType "main_soa" .
 }
 

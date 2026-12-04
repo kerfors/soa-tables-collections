@@ -1,17 +1,21 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix doco: <http://purl.org/spar/doco/> .
 @prefix e: <https://kerfors.github.io/soa-tables/id/sha256/c98d5c6e51cbaa2e283bd93a4485f47082a2c91aec33db9dc44dcb0363b0e4ce/soa-tables-v1/> .
+@prefix fabio: <http://purl.org/spar/fabio/> .
 @prefix page: <https://kerfors.github.io/soa-tables/id/sha256/c98d5c6e51cbaa2e283bd93a4485f47082a2c91aec33db9dc44dcb0363b0e4ce/page/> .
 @prefix prov: <http://www.w3.org/ns/prov#> .
 @prefix st: <https://kerfors.github.io/soa-tables/id/terms/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://kerfors.github.io/soa-tables/id/sha256/c98d5c6e51cbaa2e283bd93a4485f47082a2c91aec33db9dc44dcb0363b0e4ce/soa-tables-v1> {
-    <https://kerfors.github.io/soa-tables/id/sha256/c98d5c6e51cbaa2e283bd93a4485f47082a2c91aec33db9dc44dcb0363b0e4ce/soa-tables-v1> a st:Transcription ;
+    <https://kerfors.github.io/soa-tables/id/sha256/c98d5c6e51cbaa2e283bd93a4485f47082a2c91aec33db9dc44dcb0363b0e4ce/soa-tables-v1> a prov:Entity,
+            st:Transcription ;
+        prov:generatedAtTime "2026-12-03T18:47:35.172448+00:00"^^xsd:dateTime ;
+        prov:hadPrimarySource <https://kerfors.github.io/soa-tables/id/sha256/c98d5c6e51cbaa2e283bd93a4485f47082a2c91aec33db9dc44dcb0363b0e4ce> ;
         st:aboutStudy <https://kerfors.github.io/soa-tables/id/study/NCT03283098> ;
-        st:codeCommit "f298168b79311b1cf59815f5de0a16e515f47b0f" ;
-        st:collectionsCommit "9305832f1c4a55a68185def131d5e9961a089c49" ;
-        st:consolidatedAt "2026-12-03T18:47:35.172448+00:00"^^xsd:dateTime ;
+        st:codeCommit "1690e19572e0d28b2abe652ce56cf76b37ba621e" ;
+        st:collectionsCommit "c056a884f9fcc032d8dbe23fff87d9fc125d88ce" ;
         st:consolidator "soa_tables.consolidate v1.2" ;
-        st:ofFile <https://kerfors.github.io/soa-tables/id/sha256/c98d5c6e51cbaa2e283bd93a4485f47082a2c91aec33db9dc44dcb0363b0e4ce> ;
         st:schemaVersion "1.9" .
 
     e:m-t01-r003-t01-c002 a st:ConsolidatedCell ;
@@ -1077,78 +1081,78 @@
         st:value "X" .
 
     e:u-t01-n-a a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-a ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-a ;
         st:refersToColumn e:u-t01-c018 ;
         st:text "If a treated subject withdraws before completion of dosing, the investigator will make every effort to perform Day 29 assessments as close to 2 days after the last dose of investigational product as possible." .
 
     e:u-t01-n-b a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-b ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-b ;
         st:refersToActivity e:u-t01-r008,
             e:u-t01-r009,
             e:u-t01-r010 ;
         st:text "A physical examination will be performed at screening. Abbreviated physical examinations will be performed on day 1 (unless day 1 occurred more than 2 weeks after screening physical examination), Days 15, 29 and 55. Height will be captured once at screening. Weight will be recorded before dialysis." .
 
     e:u-t01-n-c a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-c ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-c ;
         st:refersToActivity e:u-t01-r011 ;
         st:text "Common symptoms associated with hemodialysis will be captured at screening. Any worsening of hemodialysis symptoms will be reported as an adverse event." .
 
     e:u-t01-n-d a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-d ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-d ;
         st:refersToActivity e:u-t01-r012 ;
         st:text "Investigational product will be administered by intravenous (IV) injection over approximately 30 seconds into the venous line with dialysis rinse back at the end of the dialysis session." .
 
     e:u-t01-n-e a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-e ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-e ;
         st:refersToActivity e:u-t01-r013 ;
         st:text "Subjects will remain seated for at least 10 minutes prior to measurement of predialysis heart rate and blood pressure. Vital signs will include blood pressure, heart rate, respiratory rate, and oral or ear temperature. Vital signs will be obtained pre-dialysis treatments on scheduled dialysis days, and at ET and on Day 55 (EOS)." .
 
     e:u-t01-n-f a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-f ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-f ;
         st:refersToActivity e:u-t01-r014 ;
         st:text "Subjects will remain supine for at least 5 minutes prior to recording 12-lead electrocardiogram (ECG). Screening 12-lead ECG will be recorded prior to hemodialysis. The Day -2 12-lead ECG will be recorded within 4 hours after hemodialysis rinse back. After the last dose of investigational product on Day 27, 12-lead ECGs will be recorded between 18 and 30 hours (recorded on day 28) post-dose." .
 
     e:u-t01-n-g a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-g ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-g ;
         st:refersToActivity e:u-t01-r015 ;
         st:text "Adverse events will be monitored and recorded from the dose of investigational product (AMG 416) or placebo. Serious adverse events will be monitored and recorded from the time of informed consent through Day 55." .
 
     e:u-t01-n-h a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-h ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-h ;
         st:refersToColumn e:u-t01-c018 ;
         st:text "After Day 28, hemodialysis will continue on study days 29, 31, 34, 36, 38, 41, 43, 45, 48, 50, 52 and 55; data collection and study procedures will only occur on hemodialysis days 29, 34, 41, and 55(EOS)." .
 
     e:u-t01-n-i a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-i ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-i ;
         st:refersToActivity e:u-t01-r006 ;
         st:text "Demographic information collected at screening includes sex, age, race, and ethnicity." .
 
     e:u-t01-r002 a st:UnifiedProperty ;
-        st:level 1 ;
-        st:member e:t01-r002,
+        prov:wasDerivedFrom e:t01-r002,
             e:t02-r002,
             e:t03-r002 ;
+        st:level 1 ;
         st:propertyName "Study Visit (Day)" ;
         st:propertyType "study_day" .
 
     e:u-t02-n-a a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t02-n-a ;
         st:annotationType "footnote" ;
-        st:occurrence e:t02-n-a ;
         st:refersToColumn e:u-t01-c018 ;
         st:text "If a treated subject withdraws from study before completion of dosing, the investigator will make every effort to obtain day 29 samples as close to 2 days after the last dose of investigational product as possible." .
 
     e:u-t02-n-b a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t02-n-b ;
         st:annotationType "footnote" ;
-        st:occurrence e:t02-n-b ;
         st:refersToActivity e:u-t02-r006,
             e:u-t02-r007,
             e:u-t02-r008,
@@ -1162,40 +1166,40 @@
         st:text "If screening albumin, phosphorus, cCa, pregnancy, and iPTH tests occur within 7 days prior to start of IP, then Day -2 lab tests can be waived" .
 
     e:u-t02-n-c a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t02-n-c ;
         st:annotationType "footnote" ;
-        st:occurrence e:t02-n-c ;
         st:refersToActivity e:u-t02-r004 ;
         st:text "Blood sample for PT and aPTT will be drawn prior to heparin administration for dialysis. Day 1 hematology and coagulation tests will be performed only if day 1 occurs more than 2 weeks after the screening hematology and coagulation tests." .
 
     e:u-t02-n-d a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t02-n-d ;
         st:annotationType "footnote" ;
-        st:occurrence e:t02-n-d ;
         st:refersToActivity e:u-t02-r006,
             e:u-t02-r008 ;
         st:text "Serum samples for albumin and calcium for screening and routine monitoring of predialysis cCa. When albumin is less than 4.0 g/dL, the calcium level will be corrected according to the formula: cCa (mg/dL) = total Ca (mg/dL) + (4 – albumin (g/dL))*0.8. Corrected calcium results will inform dosing/dose withholding at the next hemodialysis treatment." .
 
     e:u-t02-n-e a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t02-n-e ;
         st:annotationType "footnote" ;
-        st:occurrence e:t02-n-e ;
         st:refersToActivity e:u-t02-r015 ;
         st:text "Perform Kt/V or URR assessment at screening unless a qualifying Kt/V or URR measurement from within 4 weeks prior to screening assessments is available." .
 
     e:u-t02-n-f a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t02-n-f ;
         st:annotationType "footnote" ;
-        st:occurrence e:t02-n-f ;
         st:refersToActivity e:u-t02-r016 ;
         st:text "Serum samples for anti-drug antibodies will be collected predialysis on days 1, 29, and 55. Any subjects with positive titers for antibodies to AMG 416 may be asked to return to the clinical research unit to provide additional serum samples." .
 
     e:u-t02-n-g a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t02-n-g ;
         st:annotationType "footnote" ;
         st:documentReference e:u-t02-n-g-d01 ;
-        st:occurrence e:t02-n-g ;
         st:refersToActivity e:u-t02-r010 ;
         st:text "Luteinizing hormone and estradiol levels may additionally be collected if deemed necessary for confirmation of postmenopausal status as described in exclusion criteria section 4.2.4" .
 
     e:u-t02-n-t1 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t02-n-t1 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t02-n-t1 ;
         st:refersToActivity e:u-t02-r004,
             e:u-t02-r005,
             e:u-t02-r006,
@@ -1212,19 +1216,21 @@
         st:text "Time: Pre HD" .
 
     e:u-t03-n-a a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t03-n-a ;
         st:annotationType "placeholder" ;
-        st:occurrence e:t03-n-a ;
         st:placeholderReason "not_printed" ;
         st:refersToColumn e:u-t01-c018 ;
         st:reviewNote "Probable equivalent (NOT source content for this table): Table 1b footnote a - 'If a treated subject withdraws from study before completion of dosing, the investigator will make every effort to obtain day 29 samples as close to 2 days after the last dose of investigational product as possible.'" ;
         st:text "" .
 
-    page:33 a st:Page ;
-        st:inFile <https://kerfors.github.io/soa-tables/id/sha256/c98d5c6e51cbaa2e283bd93a4485f47082a2c91aec33db9dc44dcb0363b0e4ce> ;
+    page:33 a fabio:Page,
+            st:Page ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/c98d5c6e51cbaa2e283bd93a4485f47082a2c91aec33db9dc44dcb0363b0e4ce> ;
         st:pageNumber 33 .
 
-    page:35 a st:Page ;
-        st:inFile <https://kerfors.github.io/soa-tables/id/sha256/c98d5c6e51cbaa2e283bd93a4485f47082a2c91aec33db9dc44dcb0363b0e4ce> ;
+    page:35 a fabio:Page,
+            st:Page ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/c98d5c6e51cbaa2e283bd93a4485f47082a2c91aec33db9dc44dcb0363b0e4ce> ;
         st:pageNumber 35 .
 
     e:m-t02-r006-t01-c003 a st:ConsolidatedCell ;
@@ -1258,39 +1264,39 @@
         st:value "X" .
 
     e:t01-n-a a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "a" .
 
     e:t01-n-b a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "b" .
 
     e:t01-n-c a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "c" .
 
     e:t01-n-d a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "d" .
 
     e:t01-n-e a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "e" .
 
     e:t01-n-f a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "f" .
 
     e:t01-n-g a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "g" .
 
     e:t01-n-h a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "h" .
 
     e:t01-n-i a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "i" .
 
     e:t01-r003-c002 a st:SourceCell ;
@@ -1764,79 +1770,79 @@
         st:value "X" .
 
     e:t02-c006 a st:SourceColumn ;
-        st:columnPosition 6 ;
-        st:inTable e:t02 .
+        dct:isPartOf e:t02 ;
+        st:columnPosition 6 .
 
     e:t02-c008 a st:SourceColumn ;
-        st:columnPosition 8 ;
-        st:inTable e:t02 .
+        dct:isPartOf e:t02 ;
+        st:columnPosition 8 .
 
     e:t02-c010 a st:SourceColumn ;
-        st:columnPosition 10 ;
-        st:inTable e:t02 .
+        dct:isPartOf e:t02 ;
+        st:columnPosition 10 .
 
     e:t02-c011 a st:SourceColumn ;
-        st:columnPosition 11 ;
-        st:inTable e:t02 .
+        dct:isPartOf e:t02 ;
+        st:columnPosition 11 .
 
     e:t02-c013 a st:SourceColumn ;
-        st:columnPosition 13 ;
-        st:inTable e:t02 .
+        dct:isPartOf e:t02 ;
+        st:columnPosition 13 .
 
     e:t02-c014 a st:SourceColumn ;
-        st:columnPosition 14 ;
-        st:inTable e:t02 .
+        dct:isPartOf e:t02 ;
+        st:columnPosition 14 .
 
     e:t02-c016 a st:SourceColumn ;
-        st:columnPosition 16 ;
-        st:inTable e:t02 .
+        dct:isPartOf e:t02 ;
+        st:columnPosition 16 .
 
     e:t02-c018 a st:SourceColumn ;
-        st:columnPosition 18 ;
-        st:inTable e:t02 .
+        dct:isPartOf e:t02 ;
+        st:columnPosition 18 .
 
     e:t02-n-a a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "a" .
 
     e:t02-n-b a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "b" .
 
     e:t02-n-c a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "c" .
 
     e:t02-n-d a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "d" .
 
     e:t02-n-e a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "e" .
 
     e:t02-n-f a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "f" .
 
     e:t02-n-g a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "g" .
 
     e:t02-n-t1 a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "t1" .
 
     e:t02-r002 a st:SourcePropertyRow ;
+        dct:isPartOf e:t02 ;
         st:hierarchyPosition 1 ;
-        st:inTable e:t02 ;
         st:level 1 ;
         st:propertyName "Study Visit (Day)" ;
         st:propertyType "study_day" ;
         st:rowPosition 2 .
 
     e:t02-r003 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Laboratory Assessments" ;
@@ -2169,51 +2175,51 @@
         st:value "X" .
 
     e:t03-c003 a st:SourceColumn ;
-        st:columnPosition 3 ;
-        st:inTable e:t03 .
+        dct:isPartOf e:t03 ;
+        st:columnPosition 3 .
 
     e:t03-c004 a st:SourceColumn ;
-        st:columnPosition 4 ;
-        st:inTable e:t03 .
+        dct:isPartOf e:t03 ;
+        st:columnPosition 4 .
 
     e:t03-c008 a st:SourceColumn ;
-        st:columnPosition 8 ;
-        st:inTable e:t03 .
+        dct:isPartOf e:t03 ;
+        st:columnPosition 8 .
 
     e:t03-c010 a st:SourceColumn ;
-        st:columnPosition 10 ;
-        st:inTable e:t03 .
+        dct:isPartOf e:t03 ;
+        st:columnPosition 10 .
 
     e:t03-c011 a st:SourceColumn ;
-        st:columnPosition 11 ;
-        st:inTable e:t03 .
+        dct:isPartOf e:t03 ;
+        st:columnPosition 11 .
 
     e:t03-c013 a st:SourceColumn ;
-        st:columnPosition 13 ;
-        st:inTable e:t03 .
+        dct:isPartOf e:t03 ;
+        st:columnPosition 13 .
 
     e:t03-c014 a st:SourceColumn ;
-        st:columnPosition 14 ;
-        st:inTable e:t03 .
+        dct:isPartOf e:t03 ;
+        st:columnPosition 14 .
 
     e:t03-c016 a st:SourceColumn ;
-        st:columnPosition 16 ;
-        st:inTable e:t03 .
+        dct:isPartOf e:t03 ;
+        st:columnPosition 16 .
 
     e:t03-n-a a st:SourceAnnotation ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:marker "a" .
 
     e:t03-r002 a st:SourcePropertyRow ;
+        dct:isPartOf e:t03 ;
         st:hierarchyPosition 1 ;
-        st:inTable e:t03 ;
         st:level 1 ;
         st:propertyName "Study Visit (Day)" ;
         st:propertyType "study_day" ;
         st:rowPosition 2 .
 
     e:t03-r003 a st:SourceActivityRow ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Central Laboratory" ;
@@ -2496,34 +2502,34 @@
         st:value "55 (HD)" .
 
     e:u-t01-r003 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r003 ;
         st:displayOrder 1 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r003 ;
         st:name "Informed consent" ;
         st:parentName "" ;
         st:qualifiedKey "::Informed consent" .
 
     e:u-t01-r004 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r004 ;
         st:displayOrder 2 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r004 ;
         st:name "Eligibility" ;
         st:parentName "" ;
         st:qualifiedKey "::Eligibility" .
 
     e:u-t01-r005 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r005 ;
         st:displayOrder 3 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r005 ;
         st:name "Medical and surgical history" ;
         st:parentName "" ;
         st:qualifiedKey "::Medical and surgical history" .
@@ -2534,10 +2540,10 @@
         st:target "4.2.4" .
 
     <https://kerfors.github.io/soa-tables/id/study/NCT03283098> a st:Study ;
-        st:studyKey "NCT03283098" .
+        dct:identifier "NCT03283098" .
 
     e:t01-r003 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Informed consent" ;
@@ -2545,7 +2551,7 @@
         st:rowPosition 3 .
 
     e:t01-r004 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Eligibility" ;
@@ -2553,7 +2559,7 @@
         st:rowPosition 4 .
 
     e:t01-r005 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Medical and surgical history" ;
@@ -2561,7 +2567,7 @@
         st:rowPosition 5 .
 
     e:t01-r006 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Demographics" ;
@@ -2569,7 +2575,7 @@
         st:rowPosition 6 .
 
     e:t01-r008 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Body Height" ;
@@ -2577,7 +2583,7 @@
         st:rowPosition 8 .
 
     e:t01-r011 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Hemodialysis symptoms" ;
@@ -2585,7 +2591,7 @@
         st:rowPosition 11 .
 
     e:t02-r010 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Serum FSH (female only)" ;
@@ -2593,7 +2599,7 @@
         st:rowPosition 10 .
 
     e:t02-r012 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "HIV, Hep C Ab, HBsAg" ;
@@ -2601,7 +2607,7 @@
         st:rowPosition 12 .
 
     e:t02-r014 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "25(OH) vitamin D" ;
@@ -2609,7 +2615,7 @@
         st:rowPosition 14 .
 
     e:t02-r015 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Kt/V or URR" ;
@@ -2617,151 +2623,151 @@
         st:rowPosition 15 .
 
     e:t03-c006 a st:SourceColumn ;
-        st:columnPosition 6 ;
-        st:inTable e:t03 .
+        dct:isPartOf e:t03 ;
+        st:columnPosition 6 .
 
     e:t03-c007 a st:SourceColumn ;
-        st:columnPosition 7 ;
-        st:inTable e:t03 .
+        dct:isPartOf e:t03 ;
+        st:columnPosition 7 .
 
     e:t03-c018 a st:SourceColumn ;
-        st:columnPosition 18 ;
-        st:inTable e:t03 .
+        dct:isPartOf e:t03 ;
+        st:columnPosition 18 .
 
     e:t03-c019 a st:SourceColumn ;
-        st:columnPosition 19 ;
-        st:inTable e:t03 .
+        dct:isPartOf e:t03 ;
+        st:columnPosition 19 .
 
     e:t03-c020 a st:SourceColumn ;
-        st:columnPosition 20 ;
-        st:inTable e:t03 .
+        dct:isPartOf e:t03 ;
+        st:columnPosition 20 .
 
     e:t03-c021 a st:SourceColumn ;
-        st:columnPosition 21 ;
-        st:inTable e:t03 .
+        dct:isPartOf e:t03 ;
+        st:columnPosition 21 .
 
     e:t03-c022 a st:SourceColumn ;
-        st:columnPosition 22 ;
-        st:inTable e:t03 .
+        dct:isPartOf e:t03 ;
+        st:columnPosition 22 .
 
     e:u-t01-r006 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r006 ;
         st:displayOrder 4 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r006 ;
         st:name "Demographics" ;
         st:parentName "" ;
         st:qualifiedKey "::Demographics" .
 
     e:u-t01-r007 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r007 ;
         st:displayOrder 5 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r007 ;
         st:name "Prior medications" ;
         st:parentName "" ;
         st:qualifiedKey "::Prior medications" .
 
     e:u-t01-r008 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r008 ;
         st:displayOrder 6 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r008 ;
         st:name "Body Height" ;
         st:parentName "" ;
         st:qualifiedKey "::Body Height" .
 
     e:u-t01-r011 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r011 ;
         st:displayOrder 9 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r011 ;
         st:name "Hemodialysis symptoms" ;
         st:parentName "" ;
         st:qualifiedKey "::Hemodialysis symptoms" .
 
     e:u-t02-r012 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t02-r012 ;
         st:displayOrder 24 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t02-r012 ;
         st:name "HIV, Hep C Ab, HBsAg" ;
         st:parent e:u-t02-r003 ;
         st:parentName "Laboratory Assessments" ;
         st:qualifiedKey "Laboratory Assessments::HIV, Hep C Ab, HBsAg" .
 
     e:u-t02-r014 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t02-r014 ;
         st:displayOrder 26 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t02-r014 ;
         st:name "25(OH) vitamin D" ;
         st:parent e:u-t02-r003 ;
         st:parentName "Laboratory Assessments" ;
         st:qualifiedKey "Laboratory Assessments::25(OH) vitamin D" .
 
     e:u-t03-r006 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t03-r006 ;
         st:displayOrder 32 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t03-r006 ;
         st:name "PK (SDA + 30 min)" ;
         st:parent e:u-t03-r003 ;
         st:parentName "Central Laboratory" ;
         st:qualifiedKey "Central Laboratory::PK (SDA + 30 min)" .
 
     e:u-t03-r007 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t03-r007 ;
         st:displayOrder 33 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t03-r007 ;
         st:name "PK (SDA + 60 min)" ;
         st:parent e:u-t03-r003 ;
         st:parentName "Central Laboratory" ;
         st:qualifiedKey "Central Laboratory::PK (SDA + 60 min)" .
 
     e:u-t03-r008 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t03-r008 ;
         st:displayOrder 34 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t03-r008 ;
         st:name "PK (SDA + 90 min)" ;
         st:parent e:u-t03-r003 ;
         st:parentName "Central Laboratory" ;
         st:qualifiedKey "Central Laboratory::PK (SDA + 90 min)" .
 
     e:u-t03-r009 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t03-r009 ;
         st:displayOrder 35 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t03-r009 ;
         st:name "PK (SDA + 18 to 30 hr)" ;
         st:parent e:u-t03-r003 ;
         st:parentName "Central Laboratory" ;
         st:qualifiedKey "Central Laboratory::PK (SDA + 18 to 30 hr)" .
 
     e:t01-r007 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Prior medications" ;
@@ -2769,11 +2775,11 @@
         st:rowPosition 7 .
 
     e:t02-c007 a st:SourceColumn ;
-        st:columnPosition 7 ;
-        st:inTable e:t02 .
+        dct:isPartOf e:t02 ;
+        st:columnPosition 7 .
 
     e:t02-r011 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Breath Alcohol Screen" ;
@@ -2781,19 +2787,19 @@
         st:rowPosition 11 .
 
     e:t03-c009 a st:SourceColumn ;
-        st:columnPosition 9 ;
-        st:inTable e:t03 .
+        dct:isPartOf e:t03 ;
+        st:columnPosition 9 .
 
     e:t03-c012 a st:SourceColumn ;
-        st:columnPosition 12 ;
-        st:inTable e:t03 .
+        dct:isPartOf e:t03 ;
+        st:columnPosition 12 .
 
     e:t03-c015 a st:SourceColumn ;
-        st:columnPosition 15 ;
-        st:inTable e:t03 .
+        dct:isPartOf e:t03 ;
+        st:columnPosition 15 .
 
     e:t03-r006 a st:SourceActivityRow ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "PK (SDA + 30 min)" ;
@@ -2801,7 +2807,7 @@
         st:rowPosition 6 .
 
     e:t03-r007 a st:SourceActivityRow ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "PK (SDA + 60 min)" ;
@@ -2809,7 +2815,7 @@
         st:rowPosition 7 .
 
     e:t03-r008 a st:SourceActivityRow ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "PK (SDA + 90 min)" ;
@@ -2817,7 +2823,7 @@
         st:rowPosition 8 .
 
     e:t03-r009 a st:SourceActivityRow ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "PK (SDA + 18 to 30 hr)" ;
@@ -2825,55 +2831,55 @@
         st:rowPosition 9 .
 
     e:u-t02-r010 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t02-r010 ;
         st:displayOrder 22 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t02-r010 ;
         st:name "Serum FSH (female only)" ;
         st:parent e:u-t02-r003 ;
         st:parentName "Laboratory Assessments" ;
         st:qualifiedKey "Laboratory Assessments::Serum FSH (female only)" .
 
     e:u-t02-r011 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t02-r011 ;
         st:displayOrder 23 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t02-r011 ;
         st:name "Breath Alcohol Screen" ;
         st:parent e:u-t02-r003 ;
         st:parentName "Laboratory Assessments" ;
         st:qualifiedKey "Laboratory Assessments::Breath Alcohol Screen" .
 
     e:u-t02-r015 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t02-r015 ;
         st:displayOrder 27 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t02-r015 ;
         st:name "Kt/V or URR" ;
         st:parent e:u-t02-r003 ;
         st:parentName "Laboratory Assessments" ;
         st:qualifiedKey "Laboratory Assessments::Kt/V or URR" .
 
     e:t01-c005 a st:SourceColumn ;
-        st:columnPosition 5 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 5 .
 
     e:t01-c019 a st:SourceColumn ;
-        st:columnPosition 19 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 19 .
 
     e:t01-c020 a st:SourceColumn ;
-        st:columnPosition 20 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 20 .
 
     e:t02-r009 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Serum or Urine Pregnancy (females only)" ;
@@ -2881,7 +2887,7 @@
         st:rowPosition 9 .
 
     e:t02-r016 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Anti-drug antibodies" ;
@@ -2889,107 +2895,107 @@
         st:rowPosition 16 .
 
     e:u-t01-c005 a st:UnifiedColumn ;
-        st:compositeLabel "2" ;
-        st:member e:t01-c005,
+        prov:wasDerivedFrom e:t01-c005,
             e:t02-c006,
             e:t03-c006 ;
+        st:compositeLabel "2" ;
         st:propertyValue e:u-t01-c005-r002 ;
         st:segment "main" .
 
     e:u-t01-c007 a st:UnifiedColumn ;
-        st:compositeLabel "6 (HD)" ;
-        st:member e:t01-c007,
+        prov:wasDerivedFrom e:t01-c007,
             e:t02-c008,
             e:t03-c008 ;
+        st:compositeLabel "6 (HD)" ;
         st:propertyValue e:u-t01-c007-r002 ;
         st:segment "main" .
 
     e:u-t01-c009 a st:UnifiedColumn ;
-        st:compositeLabel "10 (HD)" ;
-        st:member e:t01-c009,
+        prov:wasDerivedFrom e:t01-c009,
             e:t02-c010,
             e:t03-c010 ;
+        st:compositeLabel "10 (HD)" ;
         st:propertyValue e:u-t01-c009-r002 ;
         st:segment "main" .
 
     e:u-t01-c010 a st:UnifiedColumn ;
-        st:compositeLabel "13 (HD)" ;
-        st:member e:t01-c010,
+        prov:wasDerivedFrom e:t01-c010,
             e:t02-c011,
             e:t03-c011 ;
+        st:compositeLabel "13 (HD)" ;
         st:propertyValue e:u-t01-c010-r002 ;
         st:segment "main" .
 
     e:u-t01-c012 a st:UnifiedColumn ;
-        st:compositeLabel "17 (HD)" ;
-        st:member e:t01-c012,
+        prov:wasDerivedFrom e:t01-c012,
             e:t02-c013,
             e:t03-c013 ;
+        st:compositeLabel "17 (HD)" ;
         st:propertyValue e:u-t01-c012-r002 ;
         st:segment "main" .
 
     e:u-t01-c013 a st:UnifiedColumn ;
-        st:compositeLabel "20 (HD)" ;
-        st:member e:t01-c013,
+        prov:wasDerivedFrom e:t01-c013,
             e:t02-c014,
             e:t03-c014 ;
+        st:compositeLabel "20 (HD)" ;
         st:propertyValue e:u-t01-c013-r002 ;
         st:segment "main" .
 
     e:u-t01-c015 a st:UnifiedColumn ;
-        st:compositeLabel "24 (HD)" ;
-        st:member e:t01-c015,
+        prov:wasDerivedFrom e:t01-c015,
             e:t02-c016,
             e:t03-c016 ;
+        st:compositeLabel "24 (HD)" ;
         st:propertyValue e:u-t01-c015-r002 ;
         st:segment "main" .
 
     e:t01-c006 a st:SourceColumn ;
-        st:columnPosition 6 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 6 .
 
     e:t01-c007 a st:SourceColumn ;
-        st:columnPosition 7 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 7 .
 
     e:t01-c008 a st:SourceColumn ;
-        st:columnPosition 8 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 8 .
 
     e:t01-c009 a st:SourceColumn ;
-        st:columnPosition 9 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 9 .
 
     e:t01-c010 a st:SourceColumn ;
-        st:columnPosition 10 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 10 .
 
     e:t01-c012 a st:SourceColumn ;
-        st:columnPosition 12 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 12 .
 
     e:t01-c013 a st:SourceColumn ;
-        st:columnPosition 13 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 13 .
 
     e:t01-c014 a st:SourceColumn ;
-        st:columnPosition 14 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 14 .
 
     e:t01-c015 a st:SourceColumn ;
-        st:columnPosition 15 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 15 .
 
     e:t01-c016 a st:SourceColumn ;
-        st:columnPosition 16 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 16 .
 
     e:t01-c017 a st:SourceColumn ;
-        st:columnPosition 17 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 17 .
 
     e:t01-r014 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "12-lead electrocardiogram" ;
@@ -2997,89 +3003,91 @@
         st:rowPosition 14 .
 
     e:t02-c009 a st:SourceColumn ;
-        st:columnPosition 9 ;
-        st:inTable e:t02 .
+        dct:isPartOf e:t02 ;
+        st:columnPosition 9 .
 
     e:t02-c015 a st:SourceColumn ;
-        st:columnPosition 15 ;
-        st:inTable e:t02 .
+        dct:isPartOf e:t02 ;
+        st:columnPosition 15 .
 
     e:t02-c017 a st:SourceColumn ;
-        st:columnPosition 17 ;
-        st:inTable e:t02 .
+        dct:isPartOf e:t02 ;
+        st:columnPosition 17 .
 
     e:t02-c021 a st:SourceColumn ;
-        st:columnPosition 21 ;
-        st:inTable e:t02 .
+        dct:isPartOf e:t02 ;
+        st:columnPosition 21 .
 
     e:u-t01-c017 a st:UnifiedColumn ;
-        st:compositeLabel "28" ;
-        st:member e:t01-c017,
+        prov:wasDerivedFrom e:t01-c017,
             e:t02-c018,
             e:t03-c018 ;
+        st:compositeLabel "28" ;
         st:propertyValue e:u-t01-c017-r002 ;
         st:segment "main" .
 
     e:u-t01-r014 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r014 ;
         st:displayOrder 12 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r014 ;
         st:name "12-lead electrocardiogram" ;
         st:parentName "" ;
         st:qualifiedKey "::12-lead electrocardiogram" .
 
     e:u-t02-r009 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t02-r009 ;
         st:displayOrder 21 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t02-r009 ;
         st:name "Serum or Urine Pregnancy (females only)" ;
         st:parent e:u-t02-r003 ;
         st:parentName "Laboratory Assessments" ;
         st:qualifiedKey "Laboratory Assessments::Serum or Urine Pregnancy (females only)" .
 
     e:u-t02-r016 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t02-r016 ;
         st:displayOrder 28 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t02-r016 ;
         st:name "Anti-drug antibodies" ;
         st:parent e:u-t02-r003 ;
         st:parentName "Laboratory Assessments" ;
         st:qualifiedKey "Laboratory Assessments::Anti-drug antibodies" .
 
     e:u-t03-r005 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t03-r005 ;
         st:displayOrder 31 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t03-r005 ;
         st:name "PK (SDA + 10 min)" ;
         st:parent e:u-t03-r003 ;
         st:parentName "Central Laboratory" ;
         st:qualifiedKey "Central Laboratory::PK (SDA + 10 min)" .
 
-    <https://kerfors.github.io/soa-tables/id/sha256/c98d5c6e51cbaa2e283bd93a4485f47082a2c91aec33db9dc44dcb0363b0e4ce> a st:File ;
+    <https://kerfors.github.io/soa-tables/id/sha256/c98d5c6e51cbaa2e283bd93a4485f47082a2c91aec33db9dc44dcb0363b0e4ce> a fabio:DigitalManifestation,
+            prov:Entity,
+            st:File ;
         st:sha256 "c98d5c6e51cbaa2e283bd93a4485f47082a2c91aec33db9dc44dcb0363b0e4ce" .
 
     e:t01-c011 a st:SourceColumn ;
-        st:columnPosition 11 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 11 .
 
     e:t01-c018 a st:SourceColumn ;
-        st:columnPosition 18 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 18 .
 
     e:t01-r009 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Body Weight" ;
@@ -3087,7 +3095,7 @@
         st:rowPosition 9 .
 
     e:t01-r010 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Physical exam" ;
@@ -3095,15 +3103,15 @@
         st:rowPosition 10 .
 
     e:t02-c019 a st:SourceColumn ;
-        st:columnPosition 19 ;
-        st:inTable e:t02 .
+        dct:isPartOf e:t02 ;
+        st:columnPosition 19 .
 
     e:t02-c020 a st:SourceColumn ;
-        st:columnPosition 20 ;
-        st:inTable e:t02 .
+        dct:isPartOf e:t02 ;
+        st:columnPosition 20 .
 
     e:t02-r004 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Hematology, PT, aPTT" ;
@@ -3111,7 +3119,7 @@
         st:rowPosition 4 .
 
     e:t02-r005 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Clinical Chemistry" ;
@@ -3119,15 +3127,15 @@
         st:rowPosition 5 .
 
     e:t03-c005 a st:SourceColumn ;
-        st:columnPosition 5 ;
-        st:inTable e:t03 .
+        dct:isPartOf e:t03 ;
+        st:columnPosition 5 .
 
     e:t03-c017 a st:SourceColumn ;
-        st:columnPosition 17 ;
-        st:inTable e:t03 .
+        dct:isPartOf e:t03 ;
+        st:columnPosition 17 .
 
     e:t03-r005 a st:SourceActivityRow ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "PK (SDA + 10 min)" ;
@@ -3135,148 +3143,149 @@
         st:rowPosition 5 .
 
     e:u-t01-r009 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r009 ;
         st:displayOrder 7 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r009 ;
         st:name "Body Weight" ;
         st:parentName "" ;
         st:qualifiedKey "::Body Weight" .
 
     e:u-t01-r010 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r010 ;
         st:displayOrder 8 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r010 ;
         st:name "Physical exam" ;
         st:parentName "" ;
         st:qualifiedKey "::Physical exam" .
 
     e:u-t02-r005 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t02-r005 ;
         st:displayOrder 17 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t02-r005 ;
         st:name "Clinical Chemistry" ;
         st:parent e:u-t02-r003 ;
         st:parentName "Laboratory Assessments" ;
         st:qualifiedKey "Laboratory Assessments::Clinical Chemistry" .
 
     e:u-t03-r003 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t03-r003 ;
         st:displayOrder 29 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader true ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t03-r003 ;
         st:name "Central Laboratory" ;
         st:parentName "" ;
         st:qualifiedKey "::Central Laboratory" .
 
     e:t01-c003 a st:SourceColumn ;
-        st:columnPosition 3 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 3 .
 
     e:t01-c004 a st:SourceColumn ;
-        st:columnPosition 4 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 4 .
 
     e:t01-c021 a st:SourceColumn ;
-        st:columnPosition 21 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 21 .
 
     e:t02-c004 a st:SourceColumn ;
-        st:columnPosition 4 ;
-        st:inTable e:t02 .
+        dct:isPartOf e:t02 ;
+        st:columnPosition 4 .
 
     e:t02-c005 a st:SourceColumn ;
-        st:columnPosition 5 ;
-        st:inTable e:t02 .
+        dct:isPartOf e:t02 ;
+        st:columnPosition 5 .
 
     e:t02-c012 a st:SourceColumn ;
-        st:columnPosition 12 ;
-        st:inTable e:t02 .
+        dct:isPartOf e:t02 ;
+        st:columnPosition 12 .
 
     e:u-t01-c006 a st:UnifiedColumn ;
-        st:compositeLabel "3 (HD)" ;
-        st:member e:t01-c006,
+        prov:wasDerivedFrom e:t01-c006,
             e:t02-c007,
             e:t03-c007 ;
+        st:compositeLabel "3 (HD)" ;
         st:propertyValue e:u-t01-c006-r002 ;
         st:segment "main" .
 
     e:u-t02-r004 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t02-r004 ;
         st:displayOrder 16 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t02-r004 ;
         st:name "Hematology, PT, aPTT" ;
         st:parent e:u-t02-r003 ;
         st:parentName "Laboratory Assessments" ;
         st:qualifiedKey "Laboratory Assessments::Hematology, PT, aPTT" .
 
     e:t02-c022 a st:SourceColumn ;
-        st:columnPosition 22 ;
-        st:inTable e:t02 .
+        dct:isPartOf e:t02 ;
+        st:columnPosition 22 .
 
     e:u-t01-c020 a st:UnifiedColumn ;
-        st:compositeLabel "41 (HD)" ;
-        st:member e:t01-c020,
+        prov:wasDerivedFrom e:t01-c020,
             e:t02-c021,
             e:t03-c021 ;
+        st:compositeLabel "41 (HD)" ;
         st:propertyValue e:u-t01-c020-r002 ;
         st:segment "main" .
 
-    page:36 a st:Page ;
-        st:inFile <https://kerfors.github.io/soa-tables/id/sha256/c98d5c6e51cbaa2e283bd93a4485f47082a2c91aec33db9dc44dcb0363b0e4ce> ;
+    page:36 a fabio:Page,
+            st:Page ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/c98d5c6e51cbaa2e283bd93a4485f47082a2c91aec33db9dc44dcb0363b0e4ce> ;
         st:pageNumber 36 .
 
     e:u-t01-c019 a st:UnifiedColumn ;
-        st:compositeLabel "34 (HD)" ;
-        st:member e:t01-c019,
+        prov:wasDerivedFrom e:t01-c019,
             e:t02-c020,
             e:t03-c020 ;
+        st:compositeLabel "34 (HD)" ;
         st:propertyValue e:u-t01-c019-r002 ;
         st:segment "main" .
 
     e:u-t01-c008 a st:UnifiedColumn ;
-        st:compositeLabel "8 (HD)" ;
-        st:member e:t01-c008,
+        prov:wasDerivedFrom e:t01-c008,
             e:t02-c009,
             e:t03-c009 ;
+        st:compositeLabel "8 (HD)" ;
         st:propertyValue e:u-t01-c008-r002 ;
         st:segment "main" .
 
     e:u-t01-c014 a st:UnifiedColumn ;
-        st:compositeLabel "22 (HD)" ;
-        st:member e:t01-c014,
+        prov:wasDerivedFrom e:t01-c014,
             e:t02-c015,
             e:t03-c015 ;
+        st:compositeLabel "22 (HD)" ;
         st:propertyValue e:u-t01-c014-r002 ;
         st:segment "main" .
 
     e:u-t03-r004 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t03-r004 ;
         st:displayOrder 30 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t03-r004 ;
         st:name "PK (Pre HD)" ;
         st:parent e:u-t03-r003 ;
         st:parentName "Central Laboratory" ;
         st:qualifiedKey "Central Laboratory::PK (Pre HD)" .
 
     e:t02-r007 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Phosphorus" ;
@@ -3284,7 +3293,7 @@
         st:rowPosition 7 .
 
     e:t02-r013 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "iPTH" ;
@@ -3292,7 +3301,7 @@
         st:rowPosition 13 .
 
     e:t03-r004 a st:SourceActivityRow ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "PK (Pre HD)" ;
@@ -3300,7 +3309,7 @@
         st:rowPosition 4 .
 
     e:t02-r008 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Calcium (cCa)" ;
@@ -3308,39 +3317,39 @@
         st:rowPosition 8 .
 
     e:u-t01-c003 a st:UnifiedColumn ;
-        st:compositeLabel "-2" ;
-        st:member e:t01-c003,
+        prov:wasDerivedFrom e:t01-c003,
             e:t02-c004,
             e:t03-c004 ;
+        st:compositeLabel "-2" ;
         st:propertyValue e:u-t01-c003-r002 ;
         st:segment "main" .
 
     e:u-t02-r007 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t02-r007 ;
         st:displayOrder 19 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t02-r007 ;
         st:name "Phosphorus" ;
         st:parent e:u-t02-r003 ;
         st:parentName "Laboratory Assessments" ;
         st:qualifiedKey "Laboratory Assessments::Phosphorus" .
 
     e:u-t02-r013 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t02-r013 ;
         st:displayOrder 25 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t02-r013 ;
         st:name "iPTH" ;
         st:parent e:u-t02-r003 ;
         st:parentName "Laboratory Assessments" ;
         st:qualifiedKey "Laboratory Assessments::iPTH" .
 
     e:t01-r012 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Investigational product administration" ;
@@ -3348,11 +3357,11 @@
         st:rowPosition 12 .
 
     e:t02-c003 a st:SourceColumn ;
-        st:columnPosition 3 ;
-        st:inTable e:t02 .
+        dct:isPartOf e:t02 ;
+        st:columnPosition 3 .
 
     e:t02-r006 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Albumin" ;
@@ -3360,124 +3369,126 @@
         st:rowPosition 6 .
 
     e:u-t01-c011 a st:UnifiedColumn ;
-        st:compositeLabel "15 (HD)" ;
-        st:member e:t01-c011,
+        prov:wasDerivedFrom e:t01-c011,
             e:t02-c012,
             e:t03-c012 ;
+        st:compositeLabel "15 (HD)" ;
         st:propertyValue e:u-t01-c011-r002 ;
         st:segment "main" .
 
     e:u-t01-c016 a st:UnifiedColumn ;
-        st:compositeLabel "27 (HD)" ;
-        st:member e:t01-c016,
+        prov:wasDerivedFrom e:t01-c016,
             e:t02-c017,
             e:t03-c017 ;
+        st:compositeLabel "27 (HD)" ;
         st:propertyValue e:u-t01-c016-r002 ;
         st:segment "main" .
 
     e:u-t01-r012 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r012 ;
         st:displayOrder 10 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r012 ;
         st:name "Investigational product administration" ;
         st:parentName "" ;
         st:qualifiedKey "::Investigational product administration" .
 
     e:u-t02-r003 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t02-r003 ;
         st:displayOrder 15 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader true ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t02-r003 ;
         st:name "Laboratory Assessments" ;
         st:parentName "" ;
         st:qualifiedKey "::Laboratory Assessments" .
 
     e:t01-c002 a st:SourceColumn ;
-        st:columnPosition 2 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 2 .
 
     e:u-t01-c021 a st:UnifiedColumn ;
-        st:compositeLabel "55 (HD)" ;
-        st:member e:t01-c021,
+        prov:wasDerivedFrom e:t01-c021,
             e:t02-c022,
             e:t03-c022 ;
+        st:compositeLabel "55 (HD)" ;
         st:propertyValue e:u-t01-c021-r002 ;
         st:segment "main" .
 
     e:u-t02-r008 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t02-r008 ;
         st:displayOrder 20 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t02-r008 ;
         st:name "Calcium (cCa)" ;
         st:parent e:u-t02-r003 ;
         st:parentName "Laboratory Assessments" ;
         st:qualifiedKey "Laboratory Assessments::Calcium (cCa)" .
 
-    page:32 a st:Page ;
-        st:inFile <https://kerfors.github.io/soa-tables/id/sha256/c98d5c6e51cbaa2e283bd93a4485f47082a2c91aec33db9dc44dcb0363b0e4ce> ;
+    page:32 a fabio:Page,
+            st:Page ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/c98d5c6e51cbaa2e283bd93a4485f47082a2c91aec33db9dc44dcb0363b0e4ce> ;
         st:pageNumber 32 .
 
-    page:34 a st:Page ;
-        st:inFile <https://kerfors.github.io/soa-tables/id/sha256/c98d5c6e51cbaa2e283bd93a4485f47082a2c91aec33db9dc44dcb0363b0e4ce> ;
+    page:34 a fabio:Page,
+            st:Page ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/c98d5c6e51cbaa2e283bd93a4485f47082a2c91aec33db9dc44dcb0363b0e4ce> ;
         st:pageNumber 34 .
 
     e:u-t01-c018 a st:UnifiedColumn ;
-        st:compositeLabel "29/ET (HD)" ;
-        st:member e:t01-c018,
+        prov:wasDerivedFrom e:t01-c018,
             e:t02-c019,
             e:t03-c019 ;
+        st:compositeLabel "29/ET (HD)" ;
         st:propertyValue e:u-t01-c018-r002 ;
         st:segment "main" .
 
     e:u-t02-r006 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t02-r006 ;
         st:displayOrder 18 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t02-r006 ;
         st:name "Albumin" ;
         st:parent e:u-t02-r003 ;
         st:parentName "Laboratory Assessments" ;
         st:qualifiedKey "Laboratory Assessments::Albumin" .
 
     e:u-t01-c004 a st:UnifiedColumn ;
-        st:compositeLabel "1 (HD)" ;
-        st:member e:t01-c004,
+        prov:wasDerivedFrom e:t01-c004,
             e:t02-c005,
             e:t03-c005 ;
+        st:compositeLabel "1 (HD)" ;
         st:propertyValue e:u-t01-c004-r002 ;
         st:segment "main" .
 
     e:u-t01-r016 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r016 ;
         st:displayOrder 14 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r016 ;
         st:name "Concomitant Medications" ;
         st:parentName "" ;
         st:qualifiedKey "::Concomitant Medications" .
 
     e:t01-r002 a st:SourcePropertyRow ;
+        dct:isPartOf e:t01 ;
         st:hierarchyPosition 1 ;
-        st:inTable e:t01 ;
         st:level 1 ;
         st:propertyName "Study Visit (Day)" ;
         st:propertyType "study_day" ;
         st:rowPosition 2 .
 
     e:t01-r013 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Vital Signs (BP, HR, RR, TEMP)" ;
@@ -3485,7 +3496,7 @@
         st:rowPosition 13 .
 
     e:t01-r015 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Adverse Event Monitoring" ;
@@ -3493,7 +3504,7 @@
         st:rowPosition 15 .
 
     e:t01-r016 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Concomitant Medications" ;
@@ -3501,57 +3512,60 @@
         st:rowPosition 16 .
 
     e:u-t01-r013 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r013 ;
         st:displayOrder 11 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r013 ;
         st:name "Vital Signs (BP, HR, RR, TEMP)" ;
         st:parentName "" ;
         st:qualifiedKey "::Vital Signs (BP, HR, RR, TEMP)" .
 
     e:u-t01-r015 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r015 ;
         st:displayOrder 13 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r015 ;
         st:name "Adverse Event Monitoring" ;
         st:parentName "" ;
         st:qualifiedKey "::Adverse Event Monitoring" .
 
     e:u-t01-c002 a st:UnifiedColumn ;
-        st:compositeLabel "Screening" ;
-        st:member e:t01-c002,
+        prov:wasDerivedFrom e:t01-c002,
             e:t02-c003,
             e:t03-c003 ;
+        st:compositeLabel "Screening" ;
         st:propertyValue e:u-t01-c002-r002 ;
         st:segment "main" .
 
-    e:t03 a st:SourceTable ;
+    e:t03 a doco:Table,
+            st:SourceTable ;
+        dct:title "Table 1c. Schedule of Pharmacokinetic Assessments" ;
         st:firstPage page:36 ;
         st:lastPage page:36 ;
         st:purpose "Pharmacokinetic sampling by time relative to hemodialysis / study drug administration, on the shared Screening-Day 55 timeline" ;
         st:tableNumber 3 ;
-        st:tableType "domain" ;
-        st:title "Table 1c. Schedule of Pharmacokinetic Assessments" .
+        st:tableType "domain" .
 
-    e:t02 a st:SourceTable ;
+    e:t02 a doco:Table,
+            st:SourceTable ;
+        dct:title "Table 1b. Schedule of Laboratory Assessments" ;
         st:firstPage page:34 ;
         st:lastPage page:35 ;
         st:purpose "Laboratory assessments on the shared Screening-Day 55 timeline" ;
         st:tableNumber 2 ;
-        st:tableType "domain" ;
-        st:title "Table 1b. Schedule of Laboratory Assessments" .
+        st:tableType "domain" .
 
-    e:t01 a st:SourceTable ;
+    e:t01 a doco:Table,
+            st:SourceTable ;
+        dct:title "Table 1a. Schedule of Non-laboratory Assessments" ;
         st:firstPage page:32 ;
         st:lastPage page:33 ;
         st:purpose "Main schedule: non-laboratory assessments across screening, dosing (Days 1-27) and follow-up to Day 55 (EOS)" ;
         st:tableNumber 1 ;
-        st:tableType "main_soa" ;
-        st:title "Table 1a. Schedule of Non-laboratory Assessments" .
+        st:tableType "main_soa" .
 }
 

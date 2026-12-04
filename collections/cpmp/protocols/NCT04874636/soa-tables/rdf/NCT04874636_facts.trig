@@ -1,17 +1,21 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix doco: <http://purl.org/spar/doco/> .
 @prefix e: <https://kerfors.github.io/soa-tables/id/sha256/2a35577a2ddcedd7a7c1a72601970570ee6ae942080417f9b08e7bb65124a748/soa-tables-v1/> .
+@prefix fabio: <http://purl.org/spar/fabio/> .
 @prefix page: <https://kerfors.github.io/soa-tables/id/sha256/2a35577a2ddcedd7a7c1a72601970570ee6ae942080417f9b08e7bb65124a748/page/> .
 @prefix prov: <http://www.w3.org/ns/prov#> .
 @prefix st: <https://kerfors.github.io/soa-tables/id/terms/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://kerfors.github.io/soa-tables/id/sha256/2a35577a2ddcedd7a7c1a72601970570ee6ae942080417f9b08e7bb65124a748/soa-tables-v1> {
-    <https://kerfors.github.io/soa-tables/id/sha256/2a35577a2ddcedd7a7c1a72601970570ee6ae942080417f9b08e7bb65124a748/soa-tables-v1> a st:Transcription ;
+    <https://kerfors.github.io/soa-tables/id/sha256/2a35577a2ddcedd7a7c1a72601970570ee6ae942080417f9b08e7bb65124a748/soa-tables-v1> a prov:Entity,
+            st:Transcription ;
+        prov:generatedAtTime "2026-12-03T18:46:42.548318+00:00"^^xsd:dateTime ;
+        prov:hadPrimarySource <https://kerfors.github.io/soa-tables/id/sha256/2a35577a2ddcedd7a7c1a72601970570ee6ae942080417f9b08e7bb65124a748> ;
         st:aboutStudy <https://kerfors.github.io/soa-tables/id/study/NCT04874636> ;
-        st:codeCommit "f298168b79311b1cf59815f5de0a16e515f47b0f" ;
-        st:collectionsCommit "9305832f1c4a55a68185def131d5e9961a089c49" ;
-        st:consolidatedAt "2026-12-03T18:46:42.548318+00:00"^^xsd:dateTime ;
+        st:codeCommit "1690e19572e0d28b2abe652ce56cf76b37ba621e" ;
+        st:collectionsCommit "c056a884f9fcc032d8dbe23fff87d9fc125d88ce" ;
         st:consolidator "soa_tables.consolidate v1.2" ;
-        st:ofFile <https://kerfors.github.io/soa-tables/id/sha256/2a35577a2ddcedd7a7c1a72601970570ee6ae942080417f9b08e7bb65124a748> ;
         st:schemaVersion "1.9" .
 
     e:m-t01-r007-t01-c002 a st:ConsolidatedCell ;
@@ -333,33 +337,33 @@
         st:value "X" .
 
     e:u-t01-n-a a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-a ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-a ;
         st:refersToColumn e:u-t01-c002 ;
         st:text "Visit occurs 4 days after Visit 3 [remainder redacted in source]" .
 
     e:u-t01-n-b a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-b ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-b ;
         st:refersToColumn e:u-t01-c002 ;
         st:text "Visit occurs 8 days after Visit 3 [remainder redacted in source]" .
 
     e:u-t01-n-g1 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-g1 ;
         st:annotationScope "table" ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-g1 ;
         st:text "This SoA shows visits and procedures unique to the intervention-specific appendix (ISA) H0P-MC-BP03 (BP03) for LY3556050. Please refer to master protocol and the CLBP DSA SoAs for additional information." .
 
     e:u-t01-n-n1 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-n1 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-n1 ;
         st:refersToProperty e:u-t01-r005 ;
         st:text """Visit window +2 days
 There will be 2 telephone visits between Visit 3 and Visit 4:""" .
 
     e:u-t01-n-n10 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-n10 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-n10 ;
         st:refersToActivity e:u-t01-r011 ;
         st:refersToCell e:m-t01-r011-t01-c002,
             e:m-t01-r011-t01-c004,
@@ -367,8 +371,8 @@ There will be 2 telephone visits between Visit 3 and Visit 4:""" .
         st:text "V3, V5, and V7: Participants take the morning dose in the clinic." .
 
     e:u-t01-n-n11 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-n11 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-n11 ;
         st:refersToActivity e:u-t01-r014,
             e:u-t01-r015 ;
         st:refersToCell e:m-t01-r014-t01-c002,
@@ -376,42 +380,42 @@ There will be 2 telephone visits between Visit 3 and Visit 4:""" .
         st:text "V3: Collect laboratory tests before dosing." .
 
     e:u-t01-n-n12 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-n12 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-n12 ;
         st:refersToActivity e:u-t01-r016 ;
         st:text "Performed at investigator discretion." .
 
     e:u-t01-n-n13 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-n13 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-n13 ;
         st:refersToActivity e:u-t01-r017 ;
         st:text "For WOCBP only" .
 
     e:u-t01-n-n14 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-n14 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-n14 ;
         st:refersToActivity e:u-t01-r018 ;
         st:text """For WOCBP only
 Collect sample within 24 hours prior to first dose.""" .
 
     e:u-t01-n-n15 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-n15 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-n15 ;
         st:refersToActivity e:u-t01-r023 ;
         st:refersToCell e:m-t01-r023-t01-c002 ;
         st:text "V3: Collect at 3 hours ±15 minutes after dosing." .
 
     e:u-t01-n-n16 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-n16 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-n16 ;
         st:refersToActivity e:u-t01-r023 ;
         st:refersToCell e:m-t01-r023-t01-c004,
             e:m-t01-r023-t01-c006 ;
         st:text "V5 and V7: Collect samples before dosing and at 3 hours ±15 minutes after dosing." .
 
     e:u-t01-n-n17 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-n17 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-n17 ;
         st:refersToActivity e:u-t01-r023 ;
         st:refersToCell e:m-t01-r023-t01-c003,
             e:m-t01-r023-t01-c005,
@@ -419,21 +423,21 @@ Collect sample within 24 hours prior to first dose.""" .
         st:text "V4, V6, and ED: Collect single sample at any time." .
 
     e:u-t01-n-n18 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-n18 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-n18 ;
         st:refersToActivity e:u-t01-r023 ;
         st:text "Record date and time of collection." .
 
     e:u-t01-n-n19 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-n19 ;
         st:annotationType "placeholder" ;
-        st:occurrence e:t01-n-n19 ;
         st:placeholderReason "redacted" ;
         st:refersToActivity e:u-t01-r027 ;
         st:text "" .
 
     e:u-t01-n-n2 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-n2 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-n2 ;
         st:refersToActivity e:u-t01-r008 ;
         st:refersToCell e:m-t01-r008-t01-c002,
             e:m-t01-r008-t01-c003,
@@ -443,8 +447,8 @@ Collect sample within 24 hours prior to first dose.""" .
         st:text "V3-V7: Do symptom-directed physical examination" .
 
     e:u-t01-n-n3 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-n3 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-n3 ;
         st:refersToActivity e:u-t01-r009 ;
         st:refersToCell e:m-t01-r009-t01-c002,
             e:m-t01-r009-t01-c004,
@@ -452,8 +456,8 @@ Collect sample within 24 hours prior to first dose.""" .
         st:text "V3, V5, and V7: Single ECG before in-clinic dosing and at 3 hours after dosing" .
 
     e:u-t01-n-n4 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-n4 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-n4 ;
         st:refersToActivity e:u-t01-r009 ;
         st:refersToCell e:m-t01-r009-t01-c003,
             e:m-t01-r009-t01-c005,
@@ -461,14 +465,14 @@ Collect sample within 24 hours prior to first dose.""" .
         st:text "V4, V6 and ED: Single ECG" .
 
     e:u-t01-n-n5 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-n5 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-n5 ;
         st:refersToActivity e:u-t01-r009 ;
         st:text "ECG includes collection of PR interval, QRS duration and interval, and heart rate." .
 
     e:u-t01-n-n6 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-n6 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-n6 ;
         st:refersToActivity e:u-t01-r010 ;
         st:text """Blood Pressure and Pulse Rate
 Collect orthostatic blood pressure after 5 minutes supine and then 2-3 minutes after standing and collect pulse after supine and standing blood pressure.
@@ -476,8 +480,8 @@ Temperature and Respiratory Rate
 Collect once at each visit""" .
 
     e:u-t01-n-n7 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-n7 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-n7 ;
         st:refersToActivity e:u-t01-r010 ;
         st:refersToCell e:m-t01-r010-t01-c002,
             e:m-t01-r010-t01-c004,
@@ -485,8 +489,8 @@ Collect once at each visit""" .
         st:text "V3, V5, and V7: Collect blood pressure and pulse in supine and standing position before in-clinic dosing and at 3 hours after dosing" .
 
     e:u-t01-n-n8 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-n8 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-n8 ;
         st:refersToActivity e:u-t01-r010 ;
         st:refersToCell e:m-t01-r010-t01-c003,
             e:m-t01-r010-t01-c005,
@@ -494,38 +498,39 @@ Collect once at each visit""" .
         st:text "V4, V6, and ED: Collect blood pressure once" .
 
     e:u-t01-n-n9 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-n9 ;
         st:annotationType "footnote" ;
         st:documentReference e:u-t01-n-n9-d01 ;
-        st:occurrence e:t01-n-n9 ;
         st:refersToActivity e:u-t01-r011 ;
         st:text """Intervention is taken orally, twice daily, approximately every 12 hours.
 Refer to Section 6.6 for dose titration scheme.""" .
 
     e:u-t01-r001 a st:UnifiedProperty ;
+        prov:wasDerivedFrom e:t01-r001 ;
         st:level 1 ;
-        st:member e:t01-r001 ;
         st:propertyName "Epoch" ;
         st:propertyType "epoch" .
 
     e:u-t01-r002 a st:UnifiedProperty ;
+        prov:wasDerivedFrom e:t01-r002 ;
         st:level 2 ;
-        st:member e:t01-r002 ;
         st:propertyName "Visit Number" ;
         st:propertyType "visit" .
 
     e:u-t01-r003 a st:UnifiedProperty ;
+        prov:wasDerivedFrom e:t01-r003 ;
         st:level 3 ;
-        st:member e:t01-r003 ;
         st:propertyName "Study Week" ;
         st:propertyType "week" .
 
     e:u-t01-r004 a st:UnifiedProperty ;
-        st:member e:t01-r004 ;
+        prov:wasDerivedFrom e:t01-r004 ;
         st:propertyName "Visit Window (days)" ;
         st:propertyType "window" .
 
-    page:8 a st:Page ;
-        st:inFile <https://kerfors.github.io/soa-tables/id/sha256/2a35577a2ddcedd7a7c1a72601970570ee6ae942080417f9b08e7bb65124a748> ;
+    page:8 a fabio:Page,
+            st:Page ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/2a35577a2ddcedd7a7c1a72601970570ee6ae942080417f9b08e7bb65124a748> ;
         st:pageNumber 8 .
 
     e:m-t01-r008-t01-c002 a st:ConsolidatedCell ;
@@ -697,91 +702,91 @@ Refer to Section 6.6 for dose titration scheme.""" .
         st:value "X" .
 
     e:t01-n-a a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "a" .
 
     e:t01-n-b a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "b" .
 
     e:t01-n-g1 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "g1" .
 
     e:t01-n-n1 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "n1" .
 
     e:t01-n-n10 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "n10" .
 
     e:t01-n-n11 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "n11" .
 
     e:t01-n-n12 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "n12" .
 
     e:t01-n-n13 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "n13" .
 
     e:t01-n-n14 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "n14" .
 
     e:t01-n-n15 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "n15" .
 
     e:t01-n-n16 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "n16" .
 
     e:t01-n-n17 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "n17" .
 
     e:t01-n-n18 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "n18" .
 
     e:t01-n-n19 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "n19" .
 
     e:t01-n-n2 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "n2" .
 
     e:t01-n-n3 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "n3" .
 
     e:t01-n-n4 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "n4" .
 
     e:t01-n-n5 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "n5" .
 
     e:t01-n-n6 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "n6" .
 
     e:t01-n-n7 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "n7" .
 
     e:t01-n-n8 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "n8" .
 
     e:t01-n-n9 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "n9" .
 
     e:t01-r007-c002 a st:SourceCell ;
@@ -930,7 +935,7 @@ Refer to Section 6.6 for dose titration scheme.""" .
         st:value "X" .
 
     e:t01-r013 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Laboratory Tests and Sample Collection" ;
@@ -998,7 +1003,7 @@ Refer to Section 6.6 for dose titration scheme.""" .
         st:value "X" .
 
     e:t01-r016 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Urine drug screen" ;
@@ -1196,7 +1201,7 @@ Refer to Section 6.6 for dose titration scheme.""" .
         st:value "X" .
 
     e:t01-r026 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Participant Device" ;
@@ -1447,49 +1452,49 @@ Refer to Section 6.6 for dose titration scheme.""" .
         st:target "6.6" .
 
     e:u-t01-r005 a st:UnifiedProperty ;
-        st:member e:t01-r005 ;
+        prov:wasDerivedFrom e:t01-r005 ;
         st:propertyName "Telephone Visit" ;
         st:propertyType "visit_attribute" .
 
     e:u-t01-r007 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r007 ;
         st:displayOrder 1 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r007 ;
         st:name "Evaluate all I/E criteria" ;
         st:parentName "" ;
         st:qualifiedKey "::Evaluate all I/E criteria" .
 
     e:u-t01-r016 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r016 ;
         st:displayOrder 10 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r016 ;
         st:name "Urine drug screen" ;
         st:parent e:u-t01-r013 ;
         st:parentName "Laboratory Tests and Sample Collection" ;
         st:qualifiedKey "Laboratory Tests and Sample Collection::Urine drug screen" .
 
     e:u-t01-r026 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r026 ;
         st:displayOrder 19 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader true ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r026 ;
         st:name "Participant Device" ;
         st:parentName "" ;
         st:qualifiedKey "::Participant Device" .
 
     <https://kerfors.github.io/soa-tables/id/study/NCT04874636> a st:Study ;
-        st:studyKey "NCT04874636" .
+        dct:identifier "NCT04874636" .
 
     e:t01-r007 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Evaluate all I/E criteria" ;
@@ -1497,7 +1502,7 @@ Refer to Section 6.6 for dose titration scheme.""" .
         st:rowPosition 7 .
 
     e:t01-r018 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Urine pregnancy" ;
@@ -1505,31 +1510,31 @@ Refer to Section 6.6 for dose titration scheme.""" .
         st:rowPosition 18 .
 
     e:u-t01-r018 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r018 ;
         st:displayOrder 12 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r018 ;
         st:name "Urine pregnancy" ;
         st:parent e:u-t01-r013 ;
         st:parentName "Laboratory Tests and Sample Collection" ;
         st:qualifiedKey "Laboratory Tests and Sample Collection::Urine pregnancy" .
 
     e:u-t01-r022 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r022 ;
         st:displayOrder 16 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r022 ;
         st:name "HbA1c" ;
         st:parent e:u-t01-r013 ;
         st:parentName "Laboratory Tests and Sample Collection" ;
         st:qualifiedKey "Laboratory Tests and Sample Collection::HbA1c" .
 
     e:t01-r022 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "HbA1c" ;
@@ -1537,7 +1542,7 @@ Refer to Section 6.6 for dose titration scheme.""" .
         st:rowPosition 22 .
 
     e:t01-r027 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Participant returns device" ;
@@ -1545,41 +1550,45 @@ Refer to Section 6.6 for dose titration scheme.""" .
         st:rowPosition 27 .
 
     e:u-t01-r027 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r027 ;
         st:displayOrder 20 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r027 ;
         st:name "Participant returns device" ;
         st:parent e:u-t01-r026 ;
         st:parentName "Participant Device" ;
         st:qualifiedKey "Participant Device::Participant returns device" .
 
-    <https://kerfors.github.io/soa-tables/id/sha256/2a35577a2ddcedd7a7c1a72601970570ee6ae942080417f9b08e7bb65124a748> a st:File ;
+    <https://kerfors.github.io/soa-tables/id/sha256/2a35577a2ddcedd7a7c1a72601970570ee6ae942080417f9b08e7bb65124a748> a fabio:DigitalManifestation,
+            prov:Entity,
+            st:File ;
         st:sha256 "2a35577a2ddcedd7a7c1a72601970570ee6ae942080417f9b08e7bb65124a748" .
 
-    page:11 a st:Page ;
-        st:inFile <https://kerfors.github.io/soa-tables/id/sha256/2a35577a2ddcedd7a7c1a72601970570ee6ae942080417f9b08e7bb65124a748> ;
+    page:11 a fabio:Page,
+            st:Page ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/2a35577a2ddcedd7a7c1a72601970570ee6ae942080417f9b08e7bb65124a748> ;
         st:pageNumber 11 .
 
-    page:9 a st:Page ;
-        st:inFile <https://kerfors.github.io/soa-tables/id/sha256/2a35577a2ddcedd7a7c1a72601970570ee6ae942080417f9b08e7bb65124a748> ;
+    page:9 a fabio:Page,
+            st:Page ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/2a35577a2ddcedd7a7c1a72601970570ee6ae942080417f9b08e7bb65124a748> ;
         st:pageNumber 9 .
 
     e:u-t01-r012 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r012 ;
         st:displayOrder 6 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r012 ;
         st:name "Intervention compliance" ;
         st:parentName "" ;
         st:qualifiedKey "::Intervention compliance" .
 
     e:t01-r011 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Study intervention" ;
@@ -1587,7 +1596,7 @@ Refer to Section 6.6 for dose titration scheme.""" .
         st:rowPosition 11 .
 
     e:t01-r012 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Intervention compliance" ;
@@ -1595,7 +1604,7 @@ Refer to Section 6.6 for dose titration scheme.""" .
         st:rowPosition 12 .
 
     e:t01-r017 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Serum pregnancy" ;
@@ -1603,105 +1612,105 @@ Refer to Section 6.6 for dose titration scheme.""" .
         st:rowPosition 17 .
 
     e:u-t01-r017 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r017 ;
         st:displayOrder 11 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r017 ;
         st:name "Serum pregnancy" ;
         st:parent e:u-t01-r013 ;
         st:parentName "Laboratory Tests and Sample Collection" ;
         st:qualifiedKey "Laboratory Tests and Sample Collection::Serum pregnancy" .
 
     e:u-t01-r019 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r019 ;
         st:displayOrder 13 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r019 ;
         st:name "Lipid panel" ;
         st:parent e:u-t01-r013 ;
         st:parentName "Laboratory Tests and Sample Collection" ;
         st:qualifiedKey "Laboratory Tests and Sample Collection::Lipid panel" .
 
     e:u-t01-r020 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r020 ;
         st:displayOrder 14 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r020 ;
         st:name "Thyroid panel" ;
         st:parent e:u-t01-r013 ;
         st:parentName "Laboratory Tests and Sample Collection" ;
         st:qualifiedKey "Laboratory Tests and Sample Collection::Thyroid panel" .
 
     e:u-t01-r021 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r021 ;
         st:displayOrder 15 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r021 ;
         st:name "Cystatin C" ;
         st:parent e:u-t01-r013 ;
         st:parentName "Laboratory Tests and Sample Collection" ;
         st:qualifiedKey "Laboratory Tests and Sample Collection::Cystatin C" .
 
     e:u-t01-r024 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r024 ;
         st:displayOrder 18 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r024 ;
         st:name "Somatostatin-regulated hormone sample" ;
         st:parent e:u-t01-r013 ;
         st:parentName "Laboratory Tests and Sample Collection" ;
         st:qualifiedKey "Laboratory Tests and Sample Collection::Somatostatin-regulated hormone sample" .
 
     e:t01-r001 a st:SourcePropertyRow ;
+        dct:isPartOf e:t01 ;
         st:hierarchyPosition 1 ;
-        st:inTable e:t01 ;
         st:level 1 ;
         st:propertyName "Epoch" ;
         st:propertyType "epoch" ;
         st:rowPosition 1 .
 
     e:t01-r002 a st:SourcePropertyRow ;
+        dct:isPartOf e:t01 ;
         st:hierarchyPosition 2 ;
-        st:inTable e:t01 ;
         st:level 2 ;
         st:propertyName "Visit Number" ;
         st:propertyType "visit" ;
         st:rowPosition 2 .
 
     e:t01-r003 a st:SourcePropertyRow ;
+        dct:isPartOf e:t01 ;
         st:hierarchyPosition 3 ;
-        st:inTable e:t01 ;
         st:level 3 ;
         st:propertyName "Study Week" ;
         st:propertyType "week" ;
         st:rowPosition 3 .
 
     e:t01-r004 a st:SourcePropertyRow ;
+        dct:isPartOf e:t01 ;
         st:hierarchyPosition 4 ;
-        st:inTable e:t01 ;
         st:propertyName "Visit Window (days)" ;
         st:propertyType "window" ;
         st:rowPosition 4 .
 
     e:t01-r005 a st:SourcePropertyRow ;
+        dct:isPartOf e:t01 ;
         st:hierarchyPosition 5 ;
-        st:inTable e:t01 ;
         st:propertyName "Telephone Visit" ;
         st:propertyType "visit_attribute" ;
         st:rowPosition 5 .
 
     e:t01-r008 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Physical examination" ;
@@ -1709,7 +1718,7 @@ Refer to Section 6.6 for dose titration scheme.""" .
         st:rowPosition 8 .
 
     e:t01-r009 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "ECG" ;
@@ -1717,7 +1726,7 @@ Refer to Section 6.6 for dose titration scheme.""" .
         st:rowPosition 9 .
 
     e:t01-r010 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Vital signs" ;
@@ -1725,7 +1734,7 @@ Refer to Section 6.6 for dose titration scheme.""" .
         st:rowPosition 10 .
 
     e:t01-r014 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Hematology" ;
@@ -1733,7 +1742,7 @@ Refer to Section 6.6 for dose titration scheme.""" .
         st:rowPosition 14 .
 
     e:t01-r015 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Chemistry" ;
@@ -1741,7 +1750,7 @@ Refer to Section 6.6 for dose titration scheme.""" .
         st:rowPosition 15 .
 
     e:t01-r019 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Lipid panel" ;
@@ -1749,7 +1758,7 @@ Refer to Section 6.6 for dose titration scheme.""" .
         st:rowPosition 19 .
 
     e:t01-r020 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Thyroid panel" ;
@@ -1757,7 +1766,7 @@ Refer to Section 6.6 for dose titration scheme.""" .
         st:rowPosition 20 .
 
     e:t01-r021 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Cystatin C" ;
@@ -1765,7 +1774,7 @@ Refer to Section 6.6 for dose titration scheme.""" .
         st:rowPosition 21 .
 
     e:t01-r023 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "PK sample" ;
@@ -1773,7 +1782,7 @@ Refer to Section 6.6 for dose titration scheme.""" .
         st:rowPosition 23 .
 
     e:t01-r024 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Somatostatin-regulated hormone sample" ;
@@ -1781,103 +1790,104 @@ Refer to Section 6.6 for dose titration scheme.""" .
         st:rowPosition 24 .
 
     e:u-t01-r008 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r008 ;
         st:displayOrder 2 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r008 ;
         st:name "Physical examination" ;
         st:parentName "" ;
         st:qualifiedKey "::Physical examination" .
 
     e:u-t01-r011 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r011 ;
         st:displayOrder 5 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r011 ;
         st:name "Study intervention" ;
         st:parentName "" ;
         st:qualifiedKey "::Study intervention" .
 
     e:u-t01-r014 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r014 ;
         st:displayOrder 8 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r014 ;
         st:name "Hematology" ;
         st:parent e:u-t01-r013 ;
         st:parentName "Laboratory Tests and Sample Collection" ;
         st:qualifiedKey "Laboratory Tests and Sample Collection::Hematology" .
 
     e:u-t01-r015 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r015 ;
         st:displayOrder 9 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r015 ;
         st:name "Chemistry" ;
         st:parent e:u-t01-r013 ;
         st:parentName "Laboratory Tests and Sample Collection" ;
         st:qualifiedKey "Laboratory Tests and Sample Collection::Chemistry" .
 
     e:u-t01-r009 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r009 ;
         st:displayOrder 3 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r009 ;
         st:name "ECG" ;
         st:parentName "" ;
         st:qualifiedKey "::ECG" .
 
     e:u-t01-r010 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r010 ;
         st:displayOrder 4 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r010 ;
         st:name "Vital signs" ;
         st:parentName "" ;
         st:qualifiedKey "::Vital signs" .
 
     e:u-t01-r023 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r023 ;
         st:displayOrder 17 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r023 ;
         st:name "PK sample" ;
         st:parent e:u-t01-r013 ;
         st:parentName "Laboratory Tests and Sample Collection" ;
         st:qualifiedKey "Laboratory Tests and Sample Collection::PK sample" .
 
-    page:10 a st:Page ;
-        st:inFile <https://kerfors.github.io/soa-tables/id/sha256/2a35577a2ddcedd7a7c1a72601970570ee6ae942080417f9b08e7bb65124a748> ;
+    page:10 a fabio:Page,
+            st:Page ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/2a35577a2ddcedd7a7c1a72601970570ee6ae942080417f9b08e7bb65124a748> ;
         st:pageNumber 10 .
 
     e:u-t01-r013 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r013 ;
         st:displayOrder 7 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader true ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r013 ;
         st:name "Laboratory Tests and Sample Collection" ;
         st:parentName "" ;
         st:qualifiedKey "::Laboratory Tests and Sample Collection" .
 
     e:u-t01-c003 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c003 ;
         st:compositeLabel "Double-Blind Treatment / V4 / 2 / ±3" ;
-        st:member e:t01-c003 ;
         st:propertyValue e:u-t01-c003-r001,
             e:u-t01-c003-r002,
             e:u-t01-c003-r003,
@@ -1886,8 +1896,8 @@ Refer to Section 6.6 for dose titration scheme.""" .
         st:segment "main" .
 
     e:u-t01-c004 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c004 ;
         st:compositeLabel "Double-Blind Treatment / V5 / 4 / ±3" ;
-        st:member e:t01-c004 ;
         st:propertyValue e:u-t01-c004-r001,
             e:u-t01-c004-r002,
             e:u-t01-c004-r003,
@@ -1896,8 +1906,8 @@ Refer to Section 6.6 for dose titration scheme.""" .
         st:segment "main" .
 
     e:u-t01-c005 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c005 ;
         st:compositeLabel "Double-Blind Treatment / V6 / 6 / ±3" ;
-        st:member e:t01-c005 ;
         st:propertyValue e:u-t01-c005-r001,
             e:u-t01-c005-r002,
             e:u-t01-c005-r003,
@@ -1906,24 +1916,24 @@ Refer to Section 6.6 for dose titration scheme.""" .
         st:segment "main" .
 
     e:t01-c002 a st:SourceColumn ;
-        st:columnPosition 2 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 2 .
 
     e:t01-c003 a st:SourceColumn ;
-        st:columnPosition 3 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 3 .
 
     e:t01-c004 a st:SourceColumn ;
-        st:columnPosition 4 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 4 .
 
     e:t01-c005 a st:SourceColumn ;
-        st:columnPosition 5 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 5 .
 
     e:u-t01-c007 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c007 ;
         st:compositeLabel "Early Discontinuation / ED" ;
-        st:member e:t01-c007 ;
         st:propertyValue e:u-t01-c007-r001,
             e:u-t01-c007-r002,
             e:u-t01-c007-r003,
@@ -1932,12 +1942,12 @@ Refer to Section 6.6 for dose titration scheme.""" .
         st:segment "main" .
 
     e:t01-c007 a st:SourceColumn ;
-        st:columnPosition 7 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 7 .
 
     e:u-t01-c002 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c002 ;
         st:compositeLabel "Randomization / V3 / 0 / X" ;
-        st:member e:t01-c002 ;
         st:propertyValue e:u-t01-c002-r001,
             e:u-t01-c002-r002,
             e:u-t01-c002-r003,
@@ -1946,8 +1956,8 @@ Refer to Section 6.6 for dose titration scheme.""" .
         st:segment "main" .
 
     e:u-t01-c006 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c006 ;
         st:compositeLabel "Double-Blind Treatment / V7 / 8 / ±3" ;
-        st:member e:t01-c006 ;
         st:propertyValue e:u-t01-c006-r001,
             e:u-t01-c006-r002,
             e:u-t01-c006-r003,
@@ -1956,15 +1966,16 @@ Refer to Section 6.6 for dose titration scheme.""" .
         st:segment "main" .
 
     e:t01-c006 a st:SourceColumn ;
-        st:columnPosition 6 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 6 .
 
-    e:t01 a st:SourceTable ;
+    e:t01 a doco:Table,
+            st:SourceTable ;
+        dct:title "Schedule of Activities (SoA)" ;
         st:firstPage page:8 ;
         st:lastPage page:11 ;
         st:purpose "ISA BP03 (LY3556050, chronic low back pain) schedule: visits and procedures unique to the ISA, on top of the master CPMP and CLBP DSA CPMP(2) SoAs; V3-V7 and ED shared with the master, two telephone visits after V3 added, no follow-up visits" ;
         st:tableNumber 1 ;
-        st:tableType "main_soa" ;
-        st:title "Schedule of Activities (SoA)" .
+        st:tableType "main_soa" .
 }
 

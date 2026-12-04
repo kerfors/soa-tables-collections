@@ -1,17 +1,21 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix doco: <http://purl.org/spar/doco/> .
 @prefix e: <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/soa-tables-v1/> .
+@prefix fabio: <http://purl.org/spar/fabio/> .
 @prefix page: <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/page/> .
 @prefix prov: <http://www.w3.org/ns/prov#> .
 @prefix st: <https://kerfors.github.io/soa-tables/id/terms/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/soa-tables-v1> {
-    <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/soa-tables-v1> a st:Transcription ;
+    <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/soa-tables-v1> a prov:Entity,
+            st:Transcription ;
+        prov:generatedAtTime "2026-12-03T18:47:32.279710+00:00"^^xsd:dateTime ;
+        prov:hadPrimarySource <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6> ;
         st:aboutStudy <https://kerfors.github.io/soa-tables/id/study/NCT02291289> ;
-        st:codeCommit "f298168b79311b1cf59815f5de0a16e515f47b0f" ;
-        st:collectionsCommit "9305832f1c4a55a68185def131d5e9961a089c49" ;
-        st:consolidatedAt "2026-12-03T18:47:32.279710+00:00"^^xsd:dateTime ;
+        st:codeCommit "1690e19572e0d28b2abe652ce56cf76b37ba621e" ;
+        st:collectionsCommit "c056a884f9fcc032d8dbe23fff87d9fc125d88ce" ;
         st:consolidator "soa_tables.consolidate v1.2" ;
-        st:ofFile <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6> ;
         st:schemaVersion "1.9" .
 
     e:m-t01-r004-t01-c002 a st:ConsolidatedCell ;
@@ -1385,204 +1389,204 @@
         st:score 0.8 .
 
     e:u-t01-n-a a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-a ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-a ;
         st:refersToColumn e:u-t01-c004,
             e:u-t01-c005 ;
         st:text "With the exception of Cycle 1, all other study visits and assessments should be performed within ± 7 days of the scheduled date." .
 
     e:u-t01-n-b a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-b ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-b ;
         st:refersToColumn e:u-t01-c006 ;
         st:text "Patients who experience PD during or at the end of the Induction Treatment Phase, or who refuse to go into the Maintenance Treatment Phase or who are not eligible for any study cohort, will undergo a Study Treatment Discontinuation Visit within 30 days after the last dose of study medication. These patients will then enter the Post-Treatment Follow-up Phase. All patients need to be evaluated for potential resection of metastasis at completion of the induction period. This is of particular importance for patients with liver metastases. If the patient is found to be resectable they will undergo a Study Treatment Discontinuation Visit within 30 days after the last dose of study treatment and will then enter the Post-Treatment Follow-up Phase." .
 
     e:u-t01-n-c a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-c ;
         st:annotationType "footnote" ;
         st:documentReference e:u-t01-n-c-d01,
             e:u-t01-n-c-d02 ;
-        st:occurrence e:t01-n-c ;
         st:refersToActivity e:u-t01-r023,
             e:u-t01-r024 ;
         st:refersToColumn e:u-t01-c007 ;
         st:text "Patients in the Post-Treatment Follow-up Phase will be followed up every 3 months after their Study Treatment Discontinuation Visit. During post-treatment follow-up subsequent anti-cancer therapies will be recorded and survival assessed up to May 31, 2019 only. Refer to Appendix 19 for management of patients based on their study status on May 31, 2019. Treatment during the Post-Treatment Follow-up Phase is at the Investigator’s discretion; BRAFmut/MSS patients experiencing early disease progression during induction treatment will have the option of proceeding immediately to receive second-line treatment with 5-FU/LV, cetuximab and vemurafenib; BRAFmut/MSI-H patients experiencing early disease progression during induction treatment will have the option of proceeding immediately to receive second-line treatment with a fluoropyrimidine (5-FU/LV or capecitabine), bevacizumab and atezolizumab. See Section 3.1.1.1 for further details including if disease progression occurs prior to availability of study biomarker test results in a patient with a previous BRAF mutation-positive result (e.g. by local test). Patients who discontinue study treatment during the Induction Treatment Phase prior to disease progression will also continue to be followed for PFS, with disease status followed according to local practice until progression or May 31, 2019, whichever comes first. Disease status will not be collected for the study after May 31, 2019." .
 
     e:u-t01-n-d a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-d ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-d ;
         st:refersToActivity e:u-t01-r004 ;
         st:text "Written informed consent for participation in the study must be obtained before performing any study-specific screening tests or evaluations and before shipping primary tumour blocks or slides to the Sponsor-designated laboratory. However, results from routine assessments conducted prior to informed consent signature may be used as screening assessments as long as they were done within 7 days prior to informed consent signature." .
 
     e:u-t01-n-e a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-e ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-e ;
         st:refersToActivity e:u-t01-r005 ;
         st:text "The “All Cohort” eligibility criteria are evaluated prior to initiating the first cycle of study treatment during the Induction Treatment Phase." .
 
     e:u-t01-n-f a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-f ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-f ;
         st:refersToActivity e:u-t01-r006 ;
         st:text "Medical history includes clinically significant diseases, surgeries, cancer history (including prior cancer therapies and procedures), reproductive status, smoking history, use of alcohol and drugs of abuse, and all medications (e.g., prescription drugs, over-the-counter drugs, herbal or homeopathic remedies, nutritional supplements) used by the patient within 7 days prior to the Screening visit. Demographic data will include age, sex, and self-reported race/ethnicity (where permitted by federal regulations)." .
 
     e:u-t01-n-g a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-g ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-g ;
         st:refersToActivity e:u-t01-r007 ;
         st:text "Vital signs include measurements of systolic and diastolic blood pressure while the patient is in a seated position, and temperature. During Screening, weight only required ≤ 7 days." .
 
     e:u-t01-n-h a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-h ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-h ;
         st:refersToActivity e:u-t01-r008 ;
         st:text "Baseline assessment requires a complete physical exam. A complete physical examination should include an evaluation of the head, eyes, ears, nose, and throat, and the cardiovascular, dermatological, musculoskeletal, respiratory, gastrointestinal, genitourinary, and neurological systems. Abnormalities identified at Screening / Baseline will be recorded as baseline conditions. At subsequent visits (or as clinically indicated), limited, symptom-directed physical examinations should be performed. Changes from Baseline, with new or worsened clinically significant abnormalities, should be reported as AEs if appropriate." .
 
     e:u-t01-n-i a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-i ;
         st:annotationType "footnote" ;
         st:documentReference e:u-t01-n-i-d01 ;
-        st:occurrence e:t01-n-i ;
         st:refersToActivity e:u-t01-r009 ;
         st:text "ECOG status assessed within 7 days prior to Day 1 of Cycle 1 (Induction Treatment Phase) for eligibility determination. See Appendix 8." .
 
     e:u-t01-n-j a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-j ;
         st:annotationType "footnote" ;
         st:documentReference e:u-t01-n-j-d01 ;
-        st:occurrence e:t01-n-j ;
         st:refersToActivity e:u-t01-r010 ;
         st:text "Concomitant medication includes any prescription medications or over-the-counter preparations used by a patient between the 7 days prior to the date of informed consent up until the date of study discontinuation. Only concomitant medications used for supportive care, to alleviate symptoms of mCRC, or to treat adverse drug reactions should be recorded on the Concomitant Medications eCRF. At subsequent visits, only changes to current medications or medications used since the last documentation of medications will be recorded. Concomitant medications for treatment of AEs related to study medication will continue to be recorded while the AE is being followed. For permitted and prohibited concomitant medications, see Section 4.4." .
 
     e:u-t01-n-k a st:UnifiedAnnotation ;
-        st:annotationType "footnote" ;
-        st:occurrence e:t01-n-k,
+        prov:wasDerivedFrom e:t01-n-k,
             e:t03-n-k ;
+        st:annotationType "footnote" ;
         st:refersToActivity e:u-t01-r011 ;
         st:text "Haematology includes haemoglobin, haematocrit, platelet count, red blood cell count, white blood cell count, and differential. Blood chemistry includes ALT, AST, alkaline phosphatase, total bilirubin, total protein, albumin, blood urea nitrogen or urea, LDH, creatinine, glucose, calcium, phosphorus, sodium, potassium, chloride, and bicarbonate. Hematology and blood chemistry tests must be conducted prior to each treatment cycle, with the results available for review prior to start of treatment according to local standards for treatment management. However, only tests conducted every second treatment cycle will be recorded in the eCRF. Clinical laboratory results constituting a clinically significant AE should be recorded as such." .
 
     e:u-t01-n-l a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-l ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-l ;
         st:refersToActivity e:u-t01-r012 ;
         st:text "INR and aPTT are required for all patients at screening but only for patients receiving anticoagulants while on protocol-specified treatment." .
 
     e:u-t01-n-m a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-m ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-m ;
         st:refersToActivity e:u-t01-r013 ;
         st:text "Urinalysis must be performed by dipstick at Baseline and within 48 hours prior to every cycle. A 24-hour urine collection is needed in the event of proteinuria ≥ ± 2 by dipstick test." .
 
     e:u-t01-n-n a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-n ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-n ;
         st:refersToActivity e:u-t01-r014 ;
         st:text "Urine or blood pregnancy test, only for women of childbearing potential (i.e. not post-menopausal as indicated by < 12 months of non-therapy-induced amenorrhea, nor surgically sterile [absence of ovaries and/or uterus]), including those who have had a tubal ligation. A serum pregnancy test is required within 7 days prior to start of study induction treatment, or within 14 days with a confirmatory urine pregnancy test within 7 days prior start of study induction treatment" .
 
     e:u-t01-n-n1 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-n1 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-n1 ;
         st:refersToActivity e:u-t01-r017 ;
         st:text "Collection of these samples discontinued as of May 2018" .
 
     e:u-t01-n-n2 a st:UnifiedAnnotation ;
-        st:annotationType "footnote" ;
-        st:occurrence e:t01-n-n2,
+        prov:wasDerivedFrom e:t01-n-n2,
             e:t02-n-n1,
             e:t03-n-n1,
             e:t04-n-n1,
             e:t05-n-n1 ;
+        st:annotationType "footnote" ;
         st:refersToActivity e:u-t01-r017,
             e:u-t01-r020 ;
         st:text "Supplemental Biomarker Program closed as of May 2018. Collection of these samples has been discontinued." .
 
     e:u-t01-n-o a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-o ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-o ;
         st:refersToActivity e:u-t01-r015 ;
         st:text "Will include radiology, chest and abdominal CT or MRI, and other scans to document all sites of disease. Include upper abdomen at Baseline. A CT or MRI scan of the brain is required if there is clinical suspicion of CNS metastases at screening/Baseline or at any time during the Induction Treatment Phase. Subsequent tumour assessments will be done according to standard of care at each study centre, with the exception that all patients must have a tumour assessment at the end of the Induction Treatment Phase. Tumour assessments are not required for study purposes after disease progression has been documented. Patients who discontinue study treatment during the Induction Treatment Phase prior to disease progression will also continue to be followed for progressive disease, with disease status followed according to local practice until progression or May 31, 2019, whichever comes first. After May 31, 2019, disease status will not be collected for the study." .
 
     e:u-t01-n-p a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-p ;
         st:annotationType "footnote" ;
         st:documentReference e:u-t01-n-p-d01 ;
-        st:occurrence e:t01-n-p ;
         st:refersToActivity e:u-t01-r016 ;
         st:text "Archival tumour tissue (FFPET) block from the primary tumour obtained at the time of the initial diagnosis. If the tumour block is not available, ≥ 20 slides cut from the primary tumour sample will be accepted as an alternative. Before a patient can be enrolled, the sample (block or slides) must be shipped to the designated laboratory with the corresponding pathology report and receipt of the shipment must be confirmed by the laboratory. See Appendix 17." .
 
     e:u-t01-n-pr1 a st:UnifiedAnnotation ;
-        st:annotationType "source_note" ;
-        st:documentReference e:u-t01-n-pr1-d01 ;
-        st:occurrence e:t01-n-pr1,
+        prov:wasDerivedFrom e:t01-n-pr1,
             e:t03-n-pr1,
             e:t04-n-pr1 ;
+        st:annotationType "source_note" ;
+        st:documentReference e:u-t01-n-pr1-d01 ;
         st:refersToColumn e:u-t01-c007,
             e:u-t03-c005,
             e:u-t04-c005 ;
         st:text "See Appendix 19" .
 
     e:u-t01-n-q a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-q ;
         st:annotationType "footnote" ;
         st:documentReference e:u-t01-n-q-d01 ;
-        st:occurrence e:t01-n-q ;
         st:refersToActivity e:u-t01-r017 ;
         st:text "Collection of the optional core biopsy of metastatic tumours was discontinued as of May 2018. (See Appendix 18)." .
 
     e:u-t01-n-r a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-r ;
         st:annotationType "footnote" ;
         st:documentReference e:u-t01-n-r-d01 ;
-        st:occurrence e:t01-n-r ;
         st:refersToActivity e:u-t01-r018,
             e:u-t01-r019 ;
         st:text "Whole blood and plasma samples will be collected from all study patients for exploratory biomarker analyses unless genomic analysis is not allowed per local regulations. In such instances, only plasma samples will be collected. All samples will be sent to a designated laboratory. Samples during treatment should be taken within 48 hours prior to study treatment Day 1 of each cycle indicated, unless otherwise specified (see Appendix 17 and Laboratory Manual)." .
 
     e:u-t01-n-s a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-s ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-s ;
         st:refersToActivity e:u-t01-r021 ;
         st:text "After the signing of the informed consent form, and prior to Day 1 of Cycle 1 (Induction Treatment Phase), any SAEs thought to be related to a protocol-mandated intervention should be reported. Adverse events will be documented at every cycle during treatment. All patients will be followed for new AEs for 28 days following the discontinuation of study treatment. At the time of treatment discontinuation, any ongoing AE/SAE will be followed until the event resolves, the Investigator assesses the event as stable, the patient is lost to follow-up, dies or withdraws consent. Death related to disease progression is not considered to be an SAE. The Sponsor should be notified if the Investigator becomes aware of any SAE or AEs of special interest occurring after the end of the adverse event reporting period if the event is believed to be related to prior study treatment." .
 
     e:u-t01-n-t a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-t ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-t ;
         st:refersToActivity e:u-t01-r022 ;
         st:text "Eligible patients will enter a 4-month Induction Treatment Phase. Treatment during this phase, based on Investigator’s choice, will be either eight 2-week cycles of 5-FU, LV and oxaliplatin (FOLFOX) in combination with bevacizumab or six 2-week cycles of FOLFOX in combination with bevacizumab, followed by two 2-week cycles of 5-FU/LV with bevacizumab." .
 
     e:u-t01-r001 a st:UnifiedProperty ;
-        st:member e:t01-r001 ;
+        prov:wasDerivedFrom e:t01-r001 ;
         st:propertyName "Population condition" ;
         st:propertyType "condition" .
 
     e:u-t01-r002 a st:UnifiedProperty ;
-        st:level 1 ;
-        st:member e:t01-r002,
+        prov:wasDerivedFrom e:t01-r002,
             e:t02-r001,
             e:t03-r001,
             e:t04-r001,
             e:t05-r001 ;
+        st:level 1 ;
         st:propertyName "Study phase" ;
         st:propertyType "epoch" .
 
     e:u-t01-r003 a st:UnifiedProperty ;
-        st:level 2 ;
-        st:member e:t01-r003,
+        prov:wasDerivedFrom e:t01-r003,
             e:t02-r002,
             e:t03-r002,
             e:t04-r002,
             e:t05-r002 ;
+        st:level 2 ;
         st:propertyName "Visit timing" ;
         st:propertyType "other" .
 
     e:u-t02-n-a a st:UnifiedAnnotation ;
-        st:annotationType "footnote" ;
-        st:occurrence e:t02-n-a,
+        prov:wasDerivedFrom e:t02-n-a,
             e:t05-n-a ;
+        st:annotationType "footnote" ;
         st:refersToColumn e:u-t02-c003,
             e:u-t05-c003 ;
         st:text "With the exception of Cycle 1, all other study visits and assessments should be performed within ± 7 days of the scheduled date. If a control arm patient receives capecitabine administered according to a 3- week cycle, timing of all study procedures and assessments scheduled according to 2-week treatment cycles (e.g. ECOG performance status) will be defined by the treatment cycles of concurrently administered bevacizumab." .
 
     e:u-t02-n-b a st:UnifiedAnnotation ;
-        st:annotationType "footnote" ;
-        st:occurrence e:t02-n-b,
+        prov:wasDerivedFrom e:t02-n-b,
             e:t03-n-b,
             e:t04-n-b,
             e:t05-n-b ;
+        st:annotationType "footnote" ;
         st:refersToColumn e:u-t02-c004,
             e:u-t03-c004,
             e:u-t04-c004,
@@ -1590,98 +1594,98 @@
         st:text "Patients who experience PD at any time during the Maintenance Treatment Phase, or who need to permanently discontinue study medication for any reason, will undergo a Study Treatment Discontinuation Visit within 30 days after the last dose of study medication. These patients will then enter the Post-Treatment Follow-up." .
 
     e:u-t02-n-c a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t02-n-c ;
         st:annotationType "footnote" ;
-        st:occurrence e:t02-n-c ;
         st:refersToActivity e:u-t01-r023,
             e:u-t01-r024 ;
         st:refersToColumn e:u-t02-c005 ;
         st:text "After discontinuation of study treatment and the Study Discontinuation Visit, patients will enter the Post-Treatment Follow-up Phase. Beginning after the Study Treatment Discontinuation visit, patients will be followed up every 3 months. Up to and including May 31, 2019, follow-up will include disease status (patients discontinuing study treatment prior to disease progression only) in addition to safety evaluations and recording of subsequent anti-cancer therapies and survival. After May 31, 2019, disease status will not be documented for study purposes. Treatment during the Post-Treatment Follow-up Phase is at the Investigator’s discretion. Patients who discontinue study treatment prior to disease progression will be followed for PFS, with disease status followed every 8 weeks until progression or May 31, 2019, whichever comes first." .
 
     e:u-t02-n-d a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t02-n-d ;
         st:annotationType "footnote" ;
-        st:occurrence e:t02-n-d ;
         st:refersToActivity e:u-t02-r003 ;
         st:text "Patients completing the Induction Treatment Phase, and who have not experienced PD can then proceed to the Maintenance Treatment Phase. Depending on the patient’s biomarker status (based on the archival sample from initial diagnosis), these patients will be assigned to a maintenance treatment cohort. Cohorts 2 and 4 are closed to further enrolment. Patients with an adequate tumour sample but with unknown biomarker status due to lack of determinant result (e.g. due to technical issues) may still be included in the study depending on the addition of future cohorts." .
 
     e:u-t02-n-e a st:UnifiedAnnotation ;
-        st:annotationType "footnote" ;
-        st:occurrence e:t02-n-e,
+        prov:wasDerivedFrom e:t02-n-e,
             e:t03-n-e,
             e:t04-n-e,
             e:t05-n-e ;
+        st:annotationType "footnote" ;
         st:refersToActivity e:u-t02-r005 ;
         st:text "The cohort-specific exclusion criteria must be assessed prior to randomization to study maintenance treatment but assessment of cohort-specific eligibility can only be completed after the biomarker analysis results from the patient’s archival tumour tissue from initial diagnosis are known. Patients found ineligible for any cohort will undergo a Study Treatment Discontinuation Visit and enter the Post-Treatment Follow-up Phase." .
 
     e:u-t02-n-f a st:UnifiedAnnotation ;
-        st:annotationType "footnote" ;
-        st:documentReference e:u-t02-n-f-d01 ;
-        st:occurrence e:t02-n-f,
+        prov:wasDerivedFrom e:t02-n-f,
             e:t03-n-f,
             e:t04-n-f,
             e:t05-n-f ;
+        st:annotationType "footnote" ;
+        st:documentReference e:u-t02-n-f-d01 ;
         st:refersToActivity e:u-t02-r006 ;
         st:text "Each cohort will consist of an experimental treatment arm and a control arm. Randomised on a 2:1 (experimental:control) basis to either the experimental treatment arm or the control arm of that cohort. See Section 4.2." .
 
     e:u-t02-n-g a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t02-n-g ;
         st:annotationType "footnote" ;
-        st:occurrence e:t02-n-g ;
         st:refersToActivity e:u-t01-r007 ;
         st:text "Vital signs include measurements of systolic and diastolic blood pressure while the patient is in a seated position, and temperature." .
 
     e:u-t02-n-h a st:UnifiedAnnotation ;
-        st:annotationType "footnote" ;
-        st:occurrence e:t02-n-h,
+        prov:wasDerivedFrom e:t02-n-h,
             e:t03-n-h,
             e:t04-n-h,
             e:t05-n-h ;
+        st:annotationType "footnote" ;
         st:refersToActivity e:u-t01-r008 ;
         st:text "Physical examinations will be symptom-directed, and will include changes from Baseline (pre-Induction) with new or worsened clinically significant abnormalities being reported as AEs if appropriate." .
 
     e:u-t02-n-i a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t02-n-i ;
         st:annotationType "footnote" ;
-        st:occurrence e:t02-n-i ;
         st:refersToActivity e:u-t02-r009 ;
         st:text "To be performed by the Investigator or other qualified physician as part of the evaluation for SCC. The head and neck examination will consist of at least a visual inspection of the oral mucosa and lymph node palpation. Any suspicious findings will be referred to an appropriate specialist." .
 
     e:u-t02-n-j a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t02-n-j ;
         st:annotationType "footnote" ;
-        st:occurrence e:t02-n-j ;
         st:refersToActivity e:u-t02-r010 ;
         st:text "The routinely scheduled radiographic assessment for tumour burden may be used (if available) as the chest CT for the evaluation of non-cutaneous SCC. MRI may be used if a CT scan is contra-indicated for the patient." .
 
     e:u-t02-n-k a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t02-n-k ;
         st:annotationType "footnote" ;
-        st:occurrence e:t02-n-k ;
         st:refersToActivity e:u-t02-r011 ;
         st:text "Evaluation to be performed by a dermatologist, the Investigator or other qualified physician." .
 
     e:u-t02-n-l a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t02-n-l ;
         st:annotationType "footnote" ;
-        st:occurrence e:t02-n-l ;
         st:refersToActivity e:u-t02-r012 ;
         st:text "Pelvic examinations for women (with special attention to cervix) and anal examinations for all patients will be performed by the Investigator or other qualified physician prior to start of Experimental Therapy and at the Study Treatment Discontinuation Visit for the evaluation of SCC. The pelvic examination should include a complete external and internal examination (internal examination of uterine cervix may include a Pap smear, which would be a decision of the Investigator). The anal examination should include external examination, digital anorectal examination and anoscopy or proctoscopy. However, if in opinion of the Investigator the presence of “abnormal lesions including SCC” can be excluded by the external inspection and the manual examination, this is acceptable. However, if the presence of a lesion is suspected, an anoscopy or proctoscopy are recommended." .
 
     e:u-t02-n-m a st:UnifiedAnnotation ;
-        st:annotationType "source_note" ;
-        st:documentReference e:u-t02-n-m-d01 ;
-        st:occurrence e:t02-n-m,
+        prov:wasDerivedFrom e:t02-n-m,
             e:t03-n-i,
             e:t04-n-i,
             e:t05-n-i ;
+        st:annotationType "source_note" ;
+        st:documentReference e:u-t02-n-m-d01 ;
         st:refersToActivity e:u-t01-r009 ;
         st:text "See Appendix 8." .
 
     e:u-t02-n-n a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t02-n-n ;
         st:annotationType "footnote" ;
-        st:occurrence e:t02-n-n ;
         st:refersToActivity e:u-t02-r014 ;
         st:text "ECG to determine Cohort 1 eligibility must conducted within 3 weeks of randomization. During maintenance treatment, ECGs will be required in experimental arm patients only. Measurements include heart rate, PR interval, QRS duration, and QT and QTc intervals." .
 
     e:u-t02-n-n2 a st:UnifiedAnnotation ;
-        st:annotationType "footnote" ;
-        st:occurrence e:t02-n-n2,
+        prov:wasDerivedFrom e:t02-n-n2,
             e:t03-n-n2,
             e:t05-n-n2 ;
+        st:annotationType "footnote" ;
         st:refersToActivity e:u-t02-r009,
             e:u-t02-r010,
             e:u-t02-r011,
@@ -1691,318 +1695,325 @@
         st:text "Experimental Arm only" .
 
     e:u-t02-n-o a st:UnifiedAnnotation ;
-        st:annotationType "footnote" ;
-        st:documentReference e:u-t02-n-o-d01 ;
-        st:occurrence e:t02-n-o,
+        prov:wasDerivedFrom e:t02-n-o,
             e:t03-n-j,
             e:t04-n-j,
             e:t05-n-j ;
+        st:annotationType "footnote" ;
+        st:documentReference e:u-t02-n-o-d01 ;
         st:refersToActivity e:u-t01-r010 ;
         st:text "Concomitant medication includes any prescription medications or over-the-counter preparations used by a patient between the 7 days prior to the date of informed consent up until the Study Treatment Discontinuation visit. Only concomitant medications used for supportive care, to alleviate symptoms of mCRC, or to treat adverse drug reactions should be recorded on the Concomitant Medications eCRF. At subsequent visits, only changes to current medications or medications used since the last documentation of medications will be recorded. Concomitant medications for treatment of AEs related to study medication will continue to be recorded while the AE is being followed. For permitted and prohibited concomitant medications, see Section 4.4." .
 
     e:u-t02-n-p a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t02-n-p ;
         st:annotationType "footnote" ;
-        st:occurrence e:t02-n-p ;
         st:refersToActivity e:u-t01-r011 ;
         st:text "Haematology includes haemoglobin, haematocrit, platelet count, red blood cell count, white blood cell count, and differential. Blood chemistry includes ALT, AST, alkaline phosphatase, total bilirubin, total protein, albumin, blood urea nitrogen or urea, LDH, creatinine, glucose, calcium, phosphorus, sodium, potassium, chloride and bicarbonate. Patients in the experimental arm will also have magnesium, amylase and lipase tested. Haematology and blood chemistry tests must be conducted prior to each treatment cycle, with the results available for review prior to start of treatment according to local standards for treatment management. However, only tests conducted every second treatment cycle will be recorded in the eCRF. Clinical laboratory results constituting a clinically significant AE should be recorded as such." .
 
     e:u-t02-n-q a st:UnifiedAnnotation ;
-        st:annotationType "footnote" ;
-        st:occurrence e:t02-n-q,
+        prov:wasDerivedFrom e:t02-n-q,
             e:t03-n-l,
             e:t04-n-l,
             e:t05-n-l ;
+        st:annotationType "footnote" ;
         st:refersToActivity e:u-t01-r012 ;
         st:text "INR and aPTT only for patients receiving anticoagulants while on protocol-specified treatment." .
 
     e:u-t02-n-r a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t02-n-r ;
         st:annotationType "footnote" ;
-        st:occurrence e:t02-n-r ;
         st:refersToActivity e:u-t01-r013 ;
         st:text "Urinalysis must be performed by dipstick within 48 hours prior to every cycle. A 24-hour urine collection is needed in the event of proteinuria ≥ ± 2 by dipstick test. Urinalysis results from every second cycle only will be recorded in the CRF." .
 
     e:u-t02-n-s a st:UnifiedAnnotation ;
-        st:annotationType "footnote" ;
-        st:occurrence e:t02-n-s,
+        prov:wasDerivedFrom e:t02-n-s,
             e:t03-n-n,
             e:t05-n-n ;
+        st:annotationType "footnote" ;
         st:refersToActivity e:u-t01-r014 ;
         st:text "Urine or blood pregnancy test, only for women of childbearing potential (i.e. not post-menopausal as indicated by < 12 months of non-therapy-induced amenorrhea, nor surgically sterile [absence of ovaries and/or uterus]), including those who have had a tubal ligation. If urine pregnancy test is positive, it must be confirmed by a serum pregnancy test." .
 
     e:u-t02-n-t a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t02-n-t ;
         st:annotationType "footnote" ;
-        st:occurrence e:t02-n-t ;
         st:refersToActivity e:u-t01-r015 ;
         st:text "Up to and including May 31, 2019, tumour assessments will be conducted according to RECIST 1.1 for Cohort 1 with disease status during maintenance treatment determined based on comparison with the tumour assessment done at the end of induction treatment. Assessments will include radiology, chest and abdominal CT or MRI, and other scans to document all sites of disease. A CT or MRI scan of the brain is required if there is a clinical suspicion of CNS metastases. Up to and including May 31, 2019, tumour assessments will be conducted every eight weeks from the start of maintenance treatment regardless of treatment delays. After May 31, 2019, disease status will not be collected for the study and tumour assessments may be conducted per local practice. Patients who discontinue study treatment during the Maintenance Treatment Phase prior to disease progression will also continue to be followed for progressive disease, with disease assessments per RECIST 1.1 conducted every eight weeks until progression or May 31, 2019, whichever comes first." .
 
     e:u-t02-n-u a st:UnifiedAnnotation ;
-        st:annotationType "footnote" ;
-        st:documentReference e:u-t02-n-u-d01 ;
-        st:occurrence e:t02-n-u,
+        prov:wasDerivedFrom e:t02-n-u,
             e:t03-n-r,
             e:t04-n-r,
             e:t05-n-t ;
+        st:annotationType "footnote" ;
+        st:documentReference e:u-t02-n-u-d01 ;
         st:refersToActivity e:u-t01-r017 ;
         st:text "Supplemental Biomarker Program closed as of May 2018. Collection of these samples has been discontinued (see Appendix 18)." .
 
     e:u-t02-n-v a st:UnifiedAnnotation ;
-        st:annotationType "footnote" ;
-        st:documentReference e:u-t02-n-v-d01 ;
-        st:occurrence e:t02-n-v,
+        prov:wasDerivedFrom e:t02-n-v,
             e:t03-n-s,
             e:t04-n-s ;
+        st:annotationType "footnote" ;
+        st:documentReference e:u-t02-n-v-d01 ;
         st:refersToActivity e:u-t01-r019 ;
         st:text "Plasma samples will be collected from all patients for exploratory biomarker analyses. These samples will be sent to a designated laboratory. Samples during treatment should be taken within 48 hours prior to study treatment Day 1 of each cycle indicated, unless otherwise specified (see Appendix 17 and the Laboratory Manual)." .
 
     e:u-t02-n-w a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t02-n-w ;
         st:annotationType "footnote" ;
-        st:occurrence e:t02-n-w ;
         st:refersToActivity e:u-t01-r021 ;
         st:text "Adverse events will be documented at every cycle during treatment. All patients will be followed for new AEs for 28 days following the discontinuation of study treatment. At the time of treatment discontinuation, any ongoing AE/SAE will be followed until the event resolves, the Investigator assesses the event as stable, the patient is lost to follow-up, dies or withdraws consent. Death related to disease progression is not considered to be an SAE. The Sponsor should be notified if the Investigator becomes aware of any SAE or AEs of special interest occurring after the end of the adverse event reporting period if the event is believed to be related to prior study treatment." .
 
     e:u-t02-n-x a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t02-n-x ;
         st:annotationType "footnote" ;
-        st:occurrence e:t02-n-x ;
         st:refersToActivity e:u-t01-r022 ;
         st:text "Patients in the Experimental Arm will receive: The first six patients in this cohort received 1,600 mg/m2 5-FU administered via 46-hour IV infusion, in combination with LV 400 mg/m2 administered via 2-hour infusion, on Day 1 of every 2-week cycle. Based on results of February 2016 iDMC recommendations, subsequent patients in this cohort will receive 1,600 - 2,400 mg/m2 5-FU administered via 46-hour IV infusion (IV bolus is not permitted), in combination with LV 400 mg/m2 administered via 2-hour infusion, on Day 1 of every 2-week cycle. In addition, patients will receive cetuximab 500 mg/m2 via IV infusion on Day 1 of every 2-week cycle and vemurafenib 960 mg b.i.d. orally. Patients in the Control arm will receive: 5-FU or capecitabine, dose and schedule will be according to local label, where applicable, or otherwise will be determined per the Investigator’s discretion, with bevacizumab 5 mg/kg via 15 – 30 minute IV infusion on Day 1 of every 2-week cycle. If a control arm patient receives capecitabine administered according to a 3- week cycle, timing of all study procedures and assessments scheduled according to 2-week treatment cycles (e.g. ECOG performance status) will be defined by the treatment cycles of concurrently administered bevacizumab." .
 
     e:u-t03-n-a a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t03-n-a ;
         st:annotationType "footnote" ;
-        st:occurrence e:t03-n-a ;
         st:refersToColumn e:u-t03-c003 ;
         st:text "With the exception of Cycle 1, all other study visits and assessments should be performed within ± 7 days of the scheduled date. If a patient receives capecitabine administered according to a 3-week cycle, timing of all study procedures and assessments scheduled according to 2-week treatment cycles (e.g. ECOG performance status) will be defined by the treatment cycles of concurrently administered bevacizumab (control arm) or the treatment cycles of concurrently administered bevacizumab and atezolizumab (experimental arm)." .
 
     e:u-t03-n-c a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t03-n-c ;
         st:annotationType "footnote" ;
         st:documentReference e:u-t03-n-c-d01 ;
-        st:occurrence e:t03-n-c ;
         st:refersToActivity e:u-t01-r023,
             e:u-t01-r024 ;
         st:refersToColumn e:u-t03-c005 ;
         st:text "After discontinuation of study treatment and the Study Treatment Discontinuation Visit, patients will enter the Post-Treatment Follow-up Phase. Beginning after the Study Treatment Discontinuation Visit, patients will be followed up every 3 months. Up to and including May 31, 2019, follow-up will include recording subsequent anti-cancer therapies, disease status (until progression as applicable), survival and safety evaluations. Patients who have completed the adverse event reporting period will be discontinued from the study at the post-treatment follow-up visit within the 3 months prior to and including May 31, 2019 (i.e. at the visit on/after March 1, 2019). After May 31, 2019, patients who have not yet completed the adverse event reporting period will be discontinued from the study after completion of the adverse event reporting period. Refer to Appendix 19 for the management of patients based on their study status as of May 31, 2019. Treatment during the Post-Treatment Follow-up Phase is at the Investigator’s discretion, however, patients treated with atezolizumab should not receive other immunomodulatory agents for 10 weeks after study treatment discontinuation. Patients who discontinue study treatment prior to disease progression will be followed for PFS, with disease status followed every 8 weeks until progression or May 31, 2019, whichever comes first." .
 
     e:u-t03-n-d a st:UnifiedAnnotation ;
-        st:annotationType "footnote" ;
-        st:occurrence e:t03-n-d,
+        prov:wasDerivedFrom e:t03-n-d,
             e:t04-n-d,
             e:t05-n-d ;
+        st:annotationType "footnote" ;
         st:refersToActivity e:u-t02-r003 ;
         st:text "Patients completing the Induction Treatment Phase, and who have not experienced PD can then proceed to the Maintenance Treatment Phase. Depending on the patient’s biomarker status (based on the archival sample from initial diagnosis), these patients will be assigned to a maintenance treatment cohort. Cohorts 2 and 4 are closed to further accrual. Patients with an adequate tumour sample but with unknown biomarker status due to lack of determinant result (e.g. due to technical issues) may still be included in the study depending on the addition of future cohorts." .
 
     e:u-t03-n-g a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t03-n-g ;
         st:annotationType "footnote" ;
-        st:occurrence e:t03-n-g ;
         st:refersToActivity e:u-t01-r007 ;
         st:text "Vital signs include measurements of systolic and diastolic blood pressure while the patient is in a seated position, and temperature. Experimental arm only: For the first atezolizumab infusion, the patient’s vital signs (heart rate, respiratory rate, blood pressures, and temperature) should be determined within 60 minutes before the infusion, every 15 ± 5 minutes during the infusion, and 30 ± 10 minutes after the infusion. For subsequent infusions, vital signs will be collected within 60 minutes before the infusion and should be collected during or after the infusion if clinically indicated or if symptoms occurred in the prior infusion. Vital sign measurements from every second treatment cycle only will be recorded in the CRF." .
 
     e:u-t03-n-m a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t03-n-m ;
         st:annotationType "footnote" ;
-        st:occurrence e:t03-n-m ;
         st:refersToActivity e:u-t01-r013 ;
         st:text "Urinalysis must be performed by dipstick within 48 hours prior to every cycle. A 24-hour urine collection is needed in the event of proteinuria ≥ ± 2 by dipstick test. Results from every second cycle only will be recorded in the CRF." .
 
     e:u-t03-n-o a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t03-n-o ;
         st:annotationType "footnote" ;
-        st:occurrence e:t03-n-o ;
         st:refersToActivity e:u-t03-r017 ;
         st:text "Patients with active tuberculosis are not eligible for Cohort 2 and will be excluded from entering the Maintenance Phase of the study. Investigators must confirm absence of active disease in patients with a positive test." .
 
     e:u-t03-n-p a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t03-n-p ;
         st:annotationType "footnote" ;
-        st:occurrence e:t03-n-p ;
         st:refersToActivity e:u-t03-r018 ;
         st:text "HIV testing performed in accordance with national and/or institutional guidelines. HBV serology includes HBsAg and anti-HBc. HCV serology includes anti-HCV. Results required to determine eligibility for Cohort 2." .
 
     e:u-t03-n-q a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t03-n-q ;
         st:annotationType "footnote" ;
-        st:occurrence e:t03-n-q ;
         st:refersToActivity e:u-t01-r015 ;
         st:text "Up to and including May 31, 2019, tumour assessments will be conducted according to RECIST1.1 for Cohort 2, and additionally according to mRECIST for the experimental arm of Cohort 2. Assessments will include radiology, chest and abdominal CT or MRI, and other scans to document all sites of disease. A CT or MRI scan of the brain is required if there is a clinical suspicion of CNS metastases. Disease status during maintenance treatment will be determined based on comparison with the tumour assessment done at the end of induction treatment. Up to and including May 31, 2019, tumour assessments will be conducted every 8 weeks from the start of maintenance treatment regardless of treatment cycle delays. After May 31, 2019, disease status will not be collected for the study and tumour assessments may be conducting per local practice. Tumour assessments for Cohort 2 control arm patients will not be collected for study purposes after disease progression per RECIST 1.1 has been documented or May 31, 2019, whichever occurs first. Tumour assessments for Cohort 2 experimental arm patients will not be collected for study purposes after disease progression per mRECIST has been documented or May 31, 2019, whichever occurs first. Patients who discontinue study treatment during the Maintenance Treatment Phase prior to disease progression will also continue to be followed for progressive disease, with disease assessments per RECIST 1.1 or mRECIST (as described above) conducted every 8 weeks until progression or May 31, 2019, whichever comes first." .
 
     e:u-t03-n-t a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t03-n-t ;
         st:annotationType "footnote" ;
-        st:occurrence e:t03-n-t ;
         st:refersToActivity e:u-t01-r021 ;
         st:text "Adverse events will be documented at every cycle during treatment. Patients in the experimental arm of Cohort 2 will be followed for new AEs for 90 days following the discontinuation of study treatment. Patients in the control arm will be followed for new AEs for 28 days following the discontinuation of study treatment. At the time of treatment discontinuation, any ongoing AE/SAE will be followed until the event resolves, the Investigator assesses the event as stable, the patient is lost to follow-up, dies or withdraws consent. Death related to disease progression is not considered to be an SAE. The Sponsor should be notified if the Investigator becomes aware of any SAE or AEs of special interest occurring after the end of the adverse event reporting period if the event is believed to be related to prior study treatment." .
 
     e:u-t03-n-u a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t03-n-u ;
         st:annotationType "footnote" ;
-        st:occurrence e:t03-n-u ;
         st:refersToActivity e:u-t01-r022 ;
         st:text "Patients in the Experimental Arm will receive 5-FU or capecitabine 1,600 – 2,400 mg/m2 5-FU administered via 46-hour IV infusion (IV bolus is not permitted) and LV 400 mg/m2 administered via a 2-hour infusion given day 1 every 2 weeks; or 1000 mg/m2 b.i.d. capecitabine given days 1-14 every 2 weeks followed by a one-week treatment break. Atezolizumab at a fixed dose of 800 mg administered via 60-minute IV infusion on Day 1 of every 2-week cycle (if initial infusion is well tolerated, subsequent infusions will be done over a 30-minute time period) and bevacizumab 5 mg/kg via 15 – 30 minute IV infusion on Day 1 of every 2-week cycle. Patients in the Control arm will receive: 5-FU or capecitabine, dose and schedule will be according to local label, where applicable, or otherwise will be determined per the Investigator’s discretion, with bevacizumab 5 mg/kg via 15 – 30 minute IV infusion on Day 1 of every 2-week cycle. If a patient receives capecitabine administered according to a 3-week cycle, timing of all study procedures and assessments scheduled according to 2-week treatment cycles (e.g. ECOG performance status) will be defined by the treatment cycles of concurrently administered bevacizumab (control arm) or concurrently administered bevacizumab and atezolizumab (experimental arm)." .
 
     e:u-t04-n-a a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t04-n-a ;
         st:annotationType "footnote" ;
-        st:occurrence e:t04-n-a ;
         st:refersToColumn e:u-t04-c003 ;
         st:text "With the exception of Cycle 1, all other study visits and assessments should be performed within ± 7 days of the scheduled date. If a control arm patient receives capecitabine administered according to a 3- week cycle, timing of all study procedures and assessments scheduled according to 2-week control arm treatment cycles (e.g. ECOG performance status) will be defined by the treatment cycles of concurrently administered bevacizumab." .
 
     e:u-t04-n-c a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t04-n-c ;
         st:annotationType "footnote" ;
         st:documentReference e:u-t04-n-c-d01 ;
-        st:occurrence e:t04-n-c ;
         st:refersToActivity e:u-t01-r023,
             e:u-t01-r024 ;
         st:refersToColumn e:u-t04-c005 ;
         st:text "After discontinuation of study treatment and the Study Treatment Discontinuation Visit, patients will enter the Post-Treatment Follow-up Phase. Beginning after the Study Treatment Discontinuation Visit, patients will be followed up every 3 months. Up to and including May 31, 2019, follow-up will include recording subsequent anti-cancer therapies, disease status (until progression as applicable), survival and safety evaluations. Patients who have completed the adverse event reporting period and, if applicable, 7 month post-treatment pregnancy test will be discontinued from the study at the post-treatment follow-up visit within the 3 months prior to and including May 31, 2019 (i.e. at the visit on/after March 1, 2019). After May 31, 2019, patients who have not yet completed the adverse event reporting period (and 7 month pregnancy test as applicable) will be discontinued from the study after completion of the adverse event reporting period (and 7 month pregnancy test as applicable). Refer to Appendix 19 for the management of patients based on their study status as of May 31, 2019. Treatment during the Post-Treatment Follow-up Phase is at the Investigator’s discretion. Patients who discontinue study treatment prior to disease progression will be followed for PFS, with disease status followed every 8 weeks until progression or May 31, 2019, whichever comes first." .
 
     e:u-t04-n-g a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t04-n-g ;
         st:annotationType "footnote" ;
-        st:occurrence e:t04-n-g ;
         st:refersToActivity e:u-t01-r007 ;
         st:text "Vital signs include measurements of systolic and diastolic blood pressure while the patient is in a seated position, and temperature. For the control arm only, vitals conducted every second treatment cycle only will be recorded in the eCRF." .
 
     e:u-t04-n-k a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t04-n-k ;
         st:annotationType "footnote" ;
-        st:occurrence e:t04-n-k ;
         st:refersToActivity e:u-t01-r011 ;
         st:text "Haematology includes haemoglobin, haematocrit, platelet count, red blood cell count, white blood cell count, and differential. Blood chemistry includes ALT, AST, alkaline phosphatase, total bilirubin, total protein, albumin, blood urea nitrogen or urea, LDH, creatinine, glucose, calcium, phosphorus, sodium, potassium, chloride, and bicarbonate. Haematology and blood chemistry tests must be conducted prior to each treatment cycle, with the results available for review prior to start of treatment according to local standards for treatment management. For the control arm only, tests conducted every second treatment cycle only will be recorded in the eCRF. Clinical laboratory results constituting a clinically significant AE should be recorded as such." .
 
     e:u-t04-n-m a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t04-n-m ;
         st:annotationType "footnote" ;
-        st:occurrence e:t04-n-m ;
         st:refersToActivity e:u-t01-r013 ;
         st:text "Urinalysis must be performed by dipstick within 48 hours prior to every cycle. A 24-hour urine collection is needed in the event of proteinuria ≥ ± 2 by dipstick test. For the control arm only, tests conducted every second treatment cycle only will be recorded in the eCRF." .
 
     e:u-t04-n-n a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t04-n-n ;
         st:annotationType "footnote" ;
-        st:occurrence e:t04-n-n ;
         st:refersToActivity e:u-t01-r014 ;
         st:text "Urine or blood pregnancy test, only for women of childbearing potential (i.e. not post-menopausal as indicated by < 12 months of non-therapy-induced amenorrhea, nor surgically sterile [absence of ovaries and/or uterus]), including those who have had a tubal ligation. If a urine pregnancy test is positive, it must be confirmed by a serum pregnancy test. In the experimental arm, a serum pregnancy test must be done ≤ 7 days from maintenance treatment start. Urine pregnancy tests must also be done every 3 cycles during treatment (with result available prior to Day 1 dose of the next cycle), and every 3 months until 7 months after the last doses of trastuzumab and pertuzumab." .
 
     e:u-t04-n-o a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t04-n-o ;
         st:annotationType "footnote" ;
-        st:occurrence e:t04-n-o ;
         st:refersToActivity e:u-t03-r018 ;
         st:text "HIV testing performed in accordance with national and/or institutional guidelines. HBV serology includes HBsAg and anti-HBc. HCV serology includes anti-HCV. Results required to determine eligibility for Cohort 3." .
 
     e:u-t04-n-p a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t04-n-p ;
         st:annotationType "footnote" ;
-        st:occurrence e:t04-n-p ;
         st:refersToActivity e:u-t04-r016 ;
         st:text "LVEF must be assessed in all Cohort 3 patients prior to randomization. Only experimental arm patients require subsequent LVEF monitoring. Subsequent LVEF measurements (using the same method as at baseline) will be conducted every third cycle until Cycle 6 and then every fourth cycle until termination of study treatment (i.e., during Cycles 3, 6, 10, 14, etc.), with the results made available prior to administration of the subsequent treatment cycle (i.e., prior to Cycles 4, 7, 11, 15, etc.). For patients who stop study drug(s) because of a decrease in LVEF, LVEF should be assessed at least every 6 weeks to determine recovery/stabilization (until LVEF recovers to ≥ 50% or 2 years, whichever occurs first). In patients who required a repeat LVEF assessment to ensure an acceptable LVEF before continuing trastuzumab/pertuzumab treatment, an additional LVEF assessment is to be performed at the next treatment cycle. Note: approval of the Medical Monitor must be obtained before continuation of study treatment after delays > 21 days." .
 
     e:u-t04-n-q a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t04-n-q ;
         st:annotationType "footnote" ;
-        st:occurrence e:t04-n-q ;
         st:refersToActivity e:u-t01-r015 ;
         st:text "Up to and including May 31, 2019, tumour assessments will be conducted according to RECIST1.1 and will include radiology, chest and abdominal CT or MRI, and other scans to document all sites of disease. A CT or MRI scan of the brain is required if there is a clinical suspicion of CNS metastases. Disease status during maintenance treatment will be determined based on comparison with the tumour assessment done at the end of induction treatment. Up to and including May 31, 2019, tumour assessments will be conducted every 8 weeks from the start of maintenance treatment regardless of treatment delays. After May 31, 2019, disease status will not be collected for the study and tumour assessments may be conducting per local practice. Patients who discontinue study treatment during the Maintenance Treatment Phase prior to disease progression will also continue to be followed for progressive disease, with disease assessments per RECIST 1.1 conducted every 8 weeks until progression or May 31, 2019, whichever comes first." .
 
     e:u-t04-n-t a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t04-n-t ;
         st:annotationType "footnote" ;
-        st:occurrence e:t04-n-t ;
         st:refersToActivity e:u-t01-r021 ;
         st:text "Adverse events will be documented at every cycle during treatment. Patients in the experimental arm of Cohort 3 will be followed for new AEs for 90 days following the discontinuation of study treatment. Patients in the control arm will be followed for new AEs for 28 days following the discontinuation of study treatment. At the time of treatment discontinuation, any ongoing AE/SAE will be followed until the event resolves, the Investigator assesses the event as stable, the patient is lost to follow-up, dies or withdraws consent. Death related to disease progression is not considered to be an SAE. The Sponsor should be notified if the Investigator becomes aware of any SAE or AEs of special interest occurring after the end of the adverse event reporting period if the event is believed to be related to prior study treatment." .
 
     e:u-t04-n-u a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t04-n-u ;
         st:annotationType "footnote" ;
         st:documentReference e:u-t04-n-u-d01 ;
-        st:occurrence e:t04-n-u ;
         st:refersToActivity e:u-t01-r022 ;
         st:text "Patients in the experimental arm will receive capecitabine 1000 mg/m2 b.i.d. Days 1-14 followed by a one-week treatment break for every 3-week treatment cycle. Capecitabine dose calculations by body surface area with corresponding tablet counts are provided in Appendix 7. Trastuzumab will be administered by IV infusion on Day 1 of every 3-week treatment cycle at an initial loading dose of 8 mg/kg followed by 6 mg/kg for subsequent doses. Pertuzumab will be administered by IV infusion on Day 1 of each 3-week treatment cycle at an initial fixed loading dose of 840 mg followed by 420 mg for subsequent doses. Patients in the control arm will receive: 5-FU or capecitabine, dose and schedule will be according to local label, where applicable, or otherwise will be determined per the Investigator’s discretion, with bevacizumab 5 mg/kg via 15 – 30 minute IV infusion on Day 1 of every 2-week cycle. If a control arm patient receives capecitabine administered according to a 3- week cycle, timing of all study procedures and assessments scheduled according to 2-week control arm treatment cycles (e.g. ECOG performance status) will be defined by the treatment cycles of concurrently administered bevacizumab." .
 
     e:u-t05-n-c a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t05-n-c ;
         st:annotationType "footnote" ;
-        st:occurrence e:t05-n-c ;
         st:refersToActivity e:u-t01-r023,
             e:u-t01-r024 ;
         st:refersToColumn e:u-t05-c005 ;
         st:text "After discontinuation of study treatment and the Study Treatment Discontinuation Visit, patients will enter the Post-Treatment Follow-up Phase. Beginning after the Study Treatment Discontinuation Visit, patients will be followed up every 3 months. Up to and including May 31, 2019, follow-up will include disease status (patients discontinuing study treatment prior to disease progression only), in addition to safety evaluations and recording of subsequent anti-cancer therapies and survival. After May 31, 2019, disease status will not be collected for the study. Treatment during the Post-Treatment Follow-up Phase is at the Investigator’s discretion, however, patients treated with atezolizumab should not receive other immunomodulatory agents for 10 weeks after study treatment discontinuation. Patients who discontinue study treatment prior to disease progression will be followed for PFS, with disease status followed every 8 weeks until progression or May 31, 2019, whichever comes first." .
 
     e:u-t05-n-g a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t05-n-g ;
         st:annotationType "footnote" ;
-        st:occurrence e:t05-n-g ;
         st:refersToActivity e:u-t01-r007 ;
         st:text "Vital signs include measurements of systolic and diastolic blood pressure while the patient is in a seated position, and temperature. Experimental arm only: For the first atezolizumab infusion, the patient’s vital signs (heart rate, respiratory rate, blood pressures, and temperature) should be determined within 60 minutes before the infusion, every 15 ± 5 minutes during the infusion, and 30 ± 10 minutes after the infusion. For subsequent infusions, vital signs will be collected within 60 minutes before the infusion and should be collected during or after the infusion if clinically indicated or if symptoms occurred in the prior infusion. Vital sign measurements from every second treatment cycle only will be recorded in the eCRF." .
 
     e:u-t05-n-k a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t05-n-k ;
         st:annotationType "footnote" ;
-        st:occurrence e:t05-n-k ;
         st:refersToActivity e:u-t01-r011 ;
         st:text "Haematology includes haemoglobin, haematocrit, platelet count, red blood cell count, white blood cell count, and differential. Blood chemistry includes ALT, AST, alkaline phosphatase, total bilirubin, total protein, albumin, blood urea nitrogen or urea, LDH, creatinine, glucose, calcium, phosphorus, sodium, potassium, chloride, bicarbonate. For experimental arm only patients, blood chemistry will also include magnesium, creatine phosphokinase, lipase and amylase. Haematology and blood chemistry tests must be conducted prior to treatment administration on Day 1 of each treatment cycle with the results available for review prior to start of treatment according to local standards for treatment management. Clinical laboratory results from every second cycle only will be recorded in the CRF. Clinical laboratory results constituting a clinically significant AE should be recorded as such." .
 
     e:u-t05-n-m a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t05-n-m ;
         st:annotationType "footnote" ;
-        st:occurrence e:t05-n-m ;
         st:refersToActivity e:u-t01-r013 ;
         st:text "Urinalysis must be performed by dipstick within 48 hours prior to every treatment cycle. A 24-hour urine collection is needed in the event of proteinuria ≥ ± 2 by dipstick test. Urinalysis results from every second cycle only will be recorded in the CRF." .
 
     e:u-t05-n-o a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t05-n-o ;
         st:annotationType "footnote" ;
-        st:occurrence e:t05-n-o ;
         st:refersToActivity e:u-t03-r017 ;
         st:text "Patients with active tuberculosis are not eligible for Cohort 4 and will be excluded from entering the Maintenance Phase of the study. Investigators must confirm absence of active disease in patients with a positive test." .
 
     e:u-t05-n-p a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t05-n-p ;
         st:annotationType "footnote" ;
-        st:occurrence e:t05-n-p ;
         st:refersToActivity e:u-t03-r018 ;
         st:text "HIV testing performed in accordance with national and/or institutional guidelines. HBV serology includes HBsAg and anti-HBc. HCV serology includes anti-HCV. Results required to determine eligibility for Cohort 4." .
 
     e:u-t05-n-q a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t05-n-q ;
         st:annotationType "footnote" ;
         st:documentReference e:u-t05-n-q-d01 ;
-        st:occurrence e:t05-n-q ;
         st:refersToActivity e:u-t04-r016 ;
         st:text "LVEF must be assessed in all Cohort 4 patients prior to randomization. Only experimental arm patients require subsequent LVEF monitoring which should be conducted every 6 cycles after Cycle 4. In addition, if any experimental arm patient develops clinical signs or symptoms suspicious of cardiac failure they should undergo an LVEF assessment without delaying until the next scheduled assessment (i.e. if indicated prior to the next scheduled assessment). For experimental arm patients who restart cobimetinib following a delay due to asymptomatic or symptomatic LVEF decrease, LVEF must be assessed at 2, 4, 10, and 16 weeks, then every 6 cycles after restarting treatment (see Appendix 16). Evaluation of LVEF must be performed by the same method (ECHO or MUGA) for each patient. It is strongly encouraged that the same laboratory and operator perform ECHO/MUGA scans for each individual patient. The treatment discontinuation visit evaluation of LVEF does not need to be performed at the treatment discontinuation visit if an evaluation has been performed within the last 12 weeks and there are no clinically significant findings and/or changes from baseline." .
 
     e:u-t05-n-r a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t05-n-r ;
         st:annotationType "footnote" ;
-        st:occurrence e:t05-n-r ;
         st:refersToActivity e:u-t05-r020 ;
         st:text "If an ophthalmology exam was done within 12 weeks of the discontinuation visit and was normal, it does not need to be repeated." .
 
     e:u-t05-n-s a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t05-n-s ;
         st:annotationType "footnote" ;
-        st:occurrence e:t05-n-s ;
         st:refersToActivity e:u-t01-r015 ;
         st:text "Up to and including May 31, 2019, tumour assessments will be conducted according to RECIST1.1, and additionally according to mRECIST for patients in the experimental arm. Assessments will include radiology, chest and abdominal CT or MRI, and other scans to document all sites of disease. A CT or MRI scan of the brain is required if there is a clinical suspicion of CNS metastases. Disease status during maintenance treatment will be determined based on comparison with the tumour assessment done at the end of induction treatment. Up to and including May 31, 2019, tumour assessments will be conducted every 8 weeks from the start of maintenance treatment regardless of treatment cycle delays. After May 31, 2019, disease status will not be collected for the study and tumour assessments may be conducting per local practice. Tumour assessments for control arm patients will not be collected for study purposes after disease progression per RECIST 1.1 has been documented or May 31, 2019, whichever occurs first. Tumour assessments for experimental arm patients will not be collected for study purposes after disease progression per mRECIST has been documented or May 31, 2019, whichever occurs first. Patients who discontinue study treatment during the Maintenance Treatment Phase prior to disease progression will also continue to be followed for progressive disease, with disease assessments per RECIST 1.1 or mRECIST (as described above) conducted every 8 weeks until progression or May 31, 2019, whichever comes first." .
 
     e:u-t05-n-u a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t05-n-u ;
         st:annotationType "footnote" ;
         st:documentReference e:u-t05-n-u-d01 ;
-        st:occurrence e:t05-n-u ;
         st:refersToActivity e:u-t01-r019 ;
         st:text "Plasma samples will be collected from all patients for exploratory biomarker analyses. These samples will be sent to a designated laboratory. Samples during treatment should be taken within 48 hours prior to study treatment on the days indicated, unless otherwise specified (see Appendix 17 and the Laboratory Manual)." .
 
     e:u-t05-n-v a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t05-n-v ;
         st:annotationType "footnote" ;
-        st:occurrence e:t05-n-v ;
         st:refersToActivity e:u-t01-r021 ;
         st:text "Patients in the experimental arm of Cohort 4 will be followed for new AEs for 90 days following the discontinuation of study treatment. Patients in the control arm will be followed for new AEs for 28 days following the discontinuation of study treatment. At the time of treatment discontinuation, any ongoing AE/SAE will be followed until the event resolves, the Investigator assesses the event as stable, the patient is lost to follow-up, dies or withdraws consent. Death related to disease progression is not considered to be an SAE. The Sponsor should be notified if the Investigator becomes aware of any SAE or AEs of special interest occurring after the end of the adverse event reporting period if the event is believed to be related to prior study treatment." .
 
     e:u-t05-n-w a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t05-n-w ;
         st:annotationType "footnote" ;
-        st:occurrence e:t05-n-w ;
         st:refersToActivity e:u-t01-r022 ;
         st:text "Patients in the experimental arm will receive cobimetinib 60 mg orally once daily for 3 weeks followed by a 1 week treatment break (21/7 schedule). Treatment cycle length in this arm is 2 weeks. Cobimetinib will be administered daily every day of each odd numbered 2-week treatment cycle, and for the first 7 days only of each even numbered 2-week treatment cycle. Atezolizumab will be administered at a fixed dose of 840 mg administered via 60-minute IV infusion on Day 1 of every 2-week cycle (if initial infusion is well tolerated, subsequent infusions will be done over a 30-minute time period). Patients in the control arm will receive: 5-FU or capecitabine, dose and schedule will be according to local label, where applicable, or otherwise will be determined per the Investigator’s discretion, with bevacizumab 5 mg/kg via 15 – 30 minute IV infusion on Day 1 of every 2-week cycle. If a control arm patient receives capecitabine administered according to a 3- week cycle, timing of all study procedures and assessments scheduled according to 2-week treatment cycles (e.g. ECOG performance status) will be defined by the treatment cycles of concurrently administered bevacizumab." .
 
-    page:174 a st:Page ;
-        st:inFile <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6> ;
+    page:174 a fabio:Page,
+            st:Page ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6> ;
         st:pageNumber 174 .
 
-    page:177 a st:Page ;
-        st:inFile <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6> ;
+    page:177 a fabio:Page,
+            st:Page ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6> ;
         st:pageNumber 177 .
 
-    page:179 a st:Page ;
-        st:inFile <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6> ;
+    page:179 a fabio:Page,
+            st:Page ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6> ;
         st:pageNumber 179 .
 
-    page:184 a st:Page ;
-        st:inFile <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6> ;
+    page:184 a fabio:Page,
+            st:Page ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6> ;
         st:pageNumber 184 .
 
-    page:189 a st:Page ;
-        st:inFile <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6> ;
+    page:189 a fabio:Page,
+            st:Page ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6> ;
         st:pageNumber 189 .
 
-    page:194 a st:Page ;
-        st:inFile <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6> ;
+    page:194 a fabio:Page,
+            st:Page ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6> ;
         st:pageNumber 194 .
 
-    e:decision-ccorr-001 a st:Decision ;
-        st:decidedAt "2026-10-04T08:20:00Z"^^xsd:dateTime ;
+    e:decision-ccorr-001 a prov:Activity,
+            st:Decision ;
+        prov:endedAtTime "2026-10-04T08:20:00Z"^^xsd:dateTime ;
         st:decidedByPerson "Kerstin Forsberg" ;
         st:decisionSource e:t02-r004 ;
         st:decisionTarget e:t01-r004 ;
@@ -2010,95 +2021,95 @@
         st:reason "A second, cohort-specific consent." .
 
     e:t01-n-a a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "a" .
 
     e:t01-n-b a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "b" .
 
     e:t01-n-c a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "c" .
 
     e:t01-n-d a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "d" .
 
     e:t01-n-e a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "e" .
 
     e:t01-n-f a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "f" .
 
     e:t01-n-g a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "g" .
 
     e:t01-n-h a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "h" .
 
     e:t01-n-i a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "i" .
 
     e:t01-n-j a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "j" .
 
     e:t01-n-k a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "k" .
 
     e:t01-n-l a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "l" .
 
     e:t01-n-m a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "m" .
 
     e:t01-n-n a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "n" .
 
     e:t01-n-n1 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "n1" .
 
     e:t01-n-n2 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "n2" .
 
     e:t01-n-o a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "o" .
 
     e:t01-n-p a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "p" .
 
     e:t01-n-pr1 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "pr1" .
 
     e:t01-n-q a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "q" .
 
     e:t01-n-r a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "r" .
 
     e:t01-n-s a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "s" .
 
     e:t01-n-t a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "t" .
 
     e:t01-r004-c002 a st:SourceCell ;
@@ -2382,107 +2393,107 @@
         st:value "x" .
 
     e:t02-n-a a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "a" .
 
     e:t02-n-b a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "b" .
 
     e:t02-n-c a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "c" .
 
     e:t02-n-d a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "d" .
 
     e:t02-n-e a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "e" .
 
     e:t02-n-f a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "f" .
 
     e:t02-n-g a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "g" .
 
     e:t02-n-h a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "h" .
 
     e:t02-n-i a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "i" .
 
     e:t02-n-j a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "j" .
 
     e:t02-n-k a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "k" .
 
     e:t02-n-l a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "l" .
 
     e:t02-n-m a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "m" .
 
     e:t02-n-n a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "n" .
 
     e:t02-n-n1 a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "n1" .
 
     e:t02-n-n2 a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "n2" .
 
     e:t02-n-o a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "o" .
 
     e:t02-n-p a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "p" .
 
     e:t02-n-q a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "q" .
 
     e:t02-n-r a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "r" .
 
     e:t02-n-s a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "s" .
 
     e:t02-n-t a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "t" .
 
     e:t02-n-u a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "u" .
 
     e:t02-n-v a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "v" .
 
     e:t02-n-w a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "w" .
 
     e:t02-n-x a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "x" .
 
     e:t02-r003-c002 a st:SourceCell ;
@@ -2721,99 +2732,99 @@
         st:value "x" .
 
     e:t03-n-a a st:SourceAnnotation ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:marker "a" .
 
     e:t03-n-b a st:SourceAnnotation ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:marker "b" .
 
     e:t03-n-c a st:SourceAnnotation ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:marker "c" .
 
     e:t03-n-d a st:SourceAnnotation ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:marker "d" .
 
     e:t03-n-e a st:SourceAnnotation ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:marker "e" .
 
     e:t03-n-f a st:SourceAnnotation ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:marker "f" .
 
     e:t03-n-g a st:SourceAnnotation ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:marker "g" .
 
     e:t03-n-h a st:SourceAnnotation ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:marker "h" .
 
     e:t03-n-i a st:SourceAnnotation ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:marker "i" .
 
     e:t03-n-j a st:SourceAnnotation ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:marker "j" .
 
     e:t03-n-k a st:SourceAnnotation ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:marker "k" .
 
     e:t03-n-l a st:SourceAnnotation ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:marker "l" .
 
     e:t03-n-m a st:SourceAnnotation ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:marker "m" .
 
     e:t03-n-n a st:SourceAnnotation ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:marker "n" .
 
     e:t03-n-n1 a st:SourceAnnotation ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:marker "n1" .
 
     e:t03-n-n2 a st:SourceAnnotation ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:marker "n2" .
 
     e:t03-n-o a st:SourceAnnotation ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:marker "o" .
 
     e:t03-n-p a st:SourceAnnotation ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:marker "p" .
 
     e:t03-n-pr1 a st:SourceAnnotation ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:marker "pr1" .
 
     e:t03-n-q a st:SourceAnnotation ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:marker "q" .
 
     e:t03-n-r a st:SourceAnnotation ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:marker "r" .
 
     e:t03-n-s a st:SourceAnnotation ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:marker "s" .
 
     e:t03-n-t a st:SourceAnnotation ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:marker "t" .
 
     e:t03-n-u a st:SourceAnnotation ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:marker "u" .
 
     e:t03-r003-c002 a st:SourceCell ;
@@ -3012,95 +3023,95 @@
         st:value "x" .
 
     e:t04-n-a a st:SourceAnnotation ;
-        st:inTable e:t04 ;
+        dct:isPartOf e:t04 ;
         st:marker "a" .
 
     e:t04-n-b a st:SourceAnnotation ;
-        st:inTable e:t04 ;
+        dct:isPartOf e:t04 ;
         st:marker "b" .
 
     e:t04-n-c a st:SourceAnnotation ;
-        st:inTable e:t04 ;
+        dct:isPartOf e:t04 ;
         st:marker "c" .
 
     e:t04-n-d a st:SourceAnnotation ;
-        st:inTable e:t04 ;
+        dct:isPartOf e:t04 ;
         st:marker "d" .
 
     e:t04-n-e a st:SourceAnnotation ;
-        st:inTable e:t04 ;
+        dct:isPartOf e:t04 ;
         st:marker "e" .
 
     e:t04-n-f a st:SourceAnnotation ;
-        st:inTable e:t04 ;
+        dct:isPartOf e:t04 ;
         st:marker "f" .
 
     e:t04-n-g a st:SourceAnnotation ;
-        st:inTable e:t04 ;
+        dct:isPartOf e:t04 ;
         st:marker "g" .
 
     e:t04-n-h a st:SourceAnnotation ;
-        st:inTable e:t04 ;
+        dct:isPartOf e:t04 ;
         st:marker "h" .
 
     e:t04-n-i a st:SourceAnnotation ;
-        st:inTable e:t04 ;
+        dct:isPartOf e:t04 ;
         st:marker "i" .
 
     e:t04-n-j a st:SourceAnnotation ;
-        st:inTable e:t04 ;
+        dct:isPartOf e:t04 ;
         st:marker "j" .
 
     e:t04-n-k a st:SourceAnnotation ;
-        st:inTable e:t04 ;
+        dct:isPartOf e:t04 ;
         st:marker "k" .
 
     e:t04-n-l a st:SourceAnnotation ;
-        st:inTable e:t04 ;
+        dct:isPartOf e:t04 ;
         st:marker "l" .
 
     e:t04-n-m a st:SourceAnnotation ;
-        st:inTable e:t04 ;
+        dct:isPartOf e:t04 ;
         st:marker "m" .
 
     e:t04-n-n a st:SourceAnnotation ;
-        st:inTable e:t04 ;
+        dct:isPartOf e:t04 ;
         st:marker "n" .
 
     e:t04-n-n1 a st:SourceAnnotation ;
-        st:inTable e:t04 ;
+        dct:isPartOf e:t04 ;
         st:marker "n1" .
 
     e:t04-n-o a st:SourceAnnotation ;
-        st:inTable e:t04 ;
+        dct:isPartOf e:t04 ;
         st:marker "o" .
 
     e:t04-n-p a st:SourceAnnotation ;
-        st:inTable e:t04 ;
+        dct:isPartOf e:t04 ;
         st:marker "p" .
 
     e:t04-n-pr1 a st:SourceAnnotation ;
-        st:inTable e:t04 ;
+        dct:isPartOf e:t04 ;
         st:marker "pr1" .
 
     e:t04-n-q a st:SourceAnnotation ;
-        st:inTable e:t04 ;
+        dct:isPartOf e:t04 ;
         st:marker "q" .
 
     e:t04-n-r a st:SourceAnnotation ;
-        st:inTable e:t04 ;
+        dct:isPartOf e:t04 ;
         st:marker "r" .
 
     e:t04-n-s a st:SourceAnnotation ;
-        st:inTable e:t04 ;
+        dct:isPartOf e:t04 ;
         st:marker "s" .
 
     e:t04-n-t a st:SourceAnnotation ;
-        st:inTable e:t04 ;
+        dct:isPartOf e:t04 ;
         st:marker "t" .
 
     e:t04-n-u a st:SourceAnnotation ;
-        st:inTable e:t04 ;
+        dct:isPartOf e:t04 ;
         st:marker "u" .
 
     e:t04-r003-c002 a st:SourceCell ;
@@ -3304,103 +3315,103 @@
         st:value "x" .
 
     e:t05-n-a a st:SourceAnnotation ;
-        st:inTable e:t05 ;
+        dct:isPartOf e:t05 ;
         st:marker "a" .
 
     e:t05-n-b a st:SourceAnnotation ;
-        st:inTable e:t05 ;
+        dct:isPartOf e:t05 ;
         st:marker "b" .
 
     e:t05-n-c a st:SourceAnnotation ;
-        st:inTable e:t05 ;
+        dct:isPartOf e:t05 ;
         st:marker "c" .
 
     e:t05-n-d a st:SourceAnnotation ;
-        st:inTable e:t05 ;
+        dct:isPartOf e:t05 ;
         st:marker "d" .
 
     e:t05-n-e a st:SourceAnnotation ;
-        st:inTable e:t05 ;
+        dct:isPartOf e:t05 ;
         st:marker "e" .
 
     e:t05-n-f a st:SourceAnnotation ;
-        st:inTable e:t05 ;
+        dct:isPartOf e:t05 ;
         st:marker "f" .
 
     e:t05-n-g a st:SourceAnnotation ;
-        st:inTable e:t05 ;
+        dct:isPartOf e:t05 ;
         st:marker "g" .
 
     e:t05-n-h a st:SourceAnnotation ;
-        st:inTable e:t05 ;
+        dct:isPartOf e:t05 ;
         st:marker "h" .
 
     e:t05-n-i a st:SourceAnnotation ;
-        st:inTable e:t05 ;
+        dct:isPartOf e:t05 ;
         st:marker "i" .
 
     e:t05-n-j a st:SourceAnnotation ;
-        st:inTable e:t05 ;
+        dct:isPartOf e:t05 ;
         st:marker "j" .
 
     e:t05-n-k a st:SourceAnnotation ;
-        st:inTable e:t05 ;
+        dct:isPartOf e:t05 ;
         st:marker "k" .
 
     e:t05-n-l a st:SourceAnnotation ;
-        st:inTable e:t05 ;
+        dct:isPartOf e:t05 ;
         st:marker "l" .
 
     e:t05-n-m a st:SourceAnnotation ;
-        st:inTable e:t05 ;
+        dct:isPartOf e:t05 ;
         st:marker "m" .
 
     e:t05-n-n a st:SourceAnnotation ;
-        st:inTable e:t05 ;
+        dct:isPartOf e:t05 ;
         st:marker "n" .
 
     e:t05-n-n1 a st:SourceAnnotation ;
-        st:inTable e:t05 ;
+        dct:isPartOf e:t05 ;
         st:marker "n1" .
 
     e:t05-n-n2 a st:SourceAnnotation ;
-        st:inTable e:t05 ;
+        dct:isPartOf e:t05 ;
         st:marker "n2" .
 
     e:t05-n-o a st:SourceAnnotation ;
-        st:inTable e:t05 ;
+        dct:isPartOf e:t05 ;
         st:marker "o" .
 
     e:t05-n-p a st:SourceAnnotation ;
-        st:inTable e:t05 ;
+        dct:isPartOf e:t05 ;
         st:marker "p" .
 
     e:t05-n-q a st:SourceAnnotation ;
-        st:inTable e:t05 ;
+        dct:isPartOf e:t05 ;
         st:marker "q" .
 
     e:t05-n-r a st:SourceAnnotation ;
-        st:inTable e:t05 ;
+        dct:isPartOf e:t05 ;
         st:marker "r" .
 
     e:t05-n-s a st:SourceAnnotation ;
-        st:inTable e:t05 ;
+        dct:isPartOf e:t05 ;
         st:marker "s" .
 
     e:t05-n-t a st:SourceAnnotation ;
-        st:inTable e:t05 ;
+        dct:isPartOf e:t05 ;
         st:marker "t" .
 
     e:t05-n-u a st:SourceAnnotation ;
-        st:inTable e:t05 ;
+        dct:isPartOf e:t05 ;
         st:marker "u" .
 
     e:t05-n-v a st:SourceAnnotation ;
-        st:inTable e:t05 ;
+        dct:isPartOf e:t05 ;
         st:marker "v" .
 
     e:t05-n-w a st:SourceAnnotation ;
-        st:inTable e:t05 ;
+        dct:isPartOf e:t05 ;
         st:marker "w" .
 
     e:t05-r003-c002 a st:SourceCell ;
@@ -4113,22 +4124,25 @@
         st:target "17" .
 
     <https://kerfors.github.io/soa-tables/id/study/NCT02291289> a st:Study ;
-        st:studyKey "NCT02291289" .
+        dct:identifier "NCT02291289" .
 
-    page:172 a st:Page ;
-        st:inFile <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6> ;
+    page:172 a fabio:Page,
+            st:Page ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6> ;
         st:pageNumber 172 .
 
-    page:182 a st:Page ;
-        st:inFile <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6> ;
+    page:182 a fabio:Page,
+            st:Page ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6> ;
         st:pageNumber 182 .
 
-    page:192 a st:Page ;
-        st:inFile <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6> ;
+    page:192 a fabio:Page,
+            st:Page ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6> ;
         st:pageNumber 192 .
 
     e:t01-r006 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Demographics and medical history" ;
@@ -4136,7 +4150,7 @@
         st:rowPosition 6 .
 
     e:t01-r016 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Archival primary tumour tissue for biomarker assessment" ;
@@ -4144,7 +4158,7 @@
         st:rowPosition 16 .
 
     e:t01-r018 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Whole blood sample" ;
@@ -4152,7 +4166,7 @@
         st:rowPosition 18 .
 
     e:t01-r023 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Subsequent anti-cancer therapies" ;
@@ -4160,7 +4174,7 @@
         st:rowPosition 23 .
 
     e:t02-r003 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Assignment of cohort" ;
@@ -4168,7 +4182,7 @@
         st:rowPosition 3 .
 
     e:t02-r005 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Confirmation of cohort-specific eligibility" ;
@@ -4176,7 +4190,7 @@
         st:rowPosition 5 .
 
     e:t02-r006 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Randomisation" ;
@@ -4184,7 +4198,7 @@
         st:rowPosition 6 .
 
     e:t02-r017 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "INR, aPTT (select patients)" ;
@@ -4192,7 +4206,7 @@
         st:rowPosition 17 .
 
     e:t02-r019 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Pregnancy test" ;
@@ -4200,7 +4214,7 @@
         st:rowPosition 19 .
 
     e:t02-r025 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Study medication administration" ;
@@ -4208,7 +4222,7 @@
         st:rowPosition 25 .
 
     e:t02-r026 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Subsequent anti-cancer therapies" ;
@@ -4216,7 +4230,7 @@
         st:rowPosition 26 .
 
     e:t03-r003 a st:SourceActivityRow ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Assignment of cohort" ;
@@ -4224,7 +4238,7 @@
         st:rowPosition 3 .
 
     e:t03-r004 a st:SourceActivityRow ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Cohort-specific informed consent" ;
@@ -4232,7 +4246,7 @@
         st:rowPosition 4 .
 
     e:t03-r005 a st:SourceActivityRow ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Confirmation of cohort-specific eligibility" ;
@@ -4240,7 +4254,7 @@
         st:rowPosition 5 .
 
     e:t03-r006 a st:SourceActivityRow ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Randomisation" ;
@@ -4248,7 +4262,7 @@
         st:rowPosition 6 .
 
     e:t03-r012 a st:SourceActivityRow ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "INR, aPTT (select patients)" ;
@@ -4256,7 +4270,7 @@
         st:rowPosition 12 .
 
     e:t03-r014 a st:SourceActivityRow ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Pregnancy test" ;
@@ -4264,7 +4278,7 @@
         st:rowPosition 14 .
 
     e:t03-r017 a st:SourceActivityRow ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Tuberculosis test" ;
@@ -4272,7 +4286,7 @@
         st:rowPosition 17 .
 
     e:t03-r018 a st:SourceActivityRow ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "HIV, HBV, HCV serology" ;
@@ -4280,7 +4294,7 @@
         st:rowPosition 18 .
 
     e:t03-r024 a st:SourceActivityRow ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Study medication administration" ;
@@ -4288,7 +4302,7 @@
         st:rowPosition 24 .
 
     e:t03-r025 a st:SourceActivityRow ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Subsequent anti-cancer therapies" ;
@@ -4296,7 +4310,7 @@
         st:rowPosition 25 .
 
     e:t04-r003 a st:SourceActivityRow ;
-        st:inTable e:t04 ;
+        dct:isPartOf e:t04 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Assignment of cohort" ;
@@ -4304,7 +4318,7 @@
         st:rowPosition 3 .
 
     e:t04-r004 a st:SourceActivityRow ;
-        st:inTable e:t04 ;
+        dct:isPartOf e:t04 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Cohort-specific informed consent" ;
@@ -4312,7 +4326,7 @@
         st:rowPosition 4 .
 
     e:t04-r005 a st:SourceActivityRow ;
-        st:inTable e:t04 ;
+        dct:isPartOf e:t04 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Confirmation of cohort-specific eligibility" ;
@@ -4320,7 +4334,7 @@
         st:rowPosition 5 .
 
     e:t04-r006 a st:SourceActivityRow ;
-        st:inTable e:t04 ;
+        dct:isPartOf e:t04 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Randomisation" ;
@@ -4328,7 +4342,7 @@
         st:rowPosition 6 .
 
     e:t04-r012 a st:SourceActivityRow ;
-        st:inTable e:t04 ;
+        dct:isPartOf e:t04 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "INR, aPTT (select patients)" ;
@@ -4336,7 +4350,7 @@
         st:rowPosition 12 .
 
     e:t04-r015 a st:SourceActivityRow ;
-        st:inTable e:t04 ;
+        dct:isPartOf e:t04 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "HIV, HBV, HCV serology" ;
@@ -4344,7 +4358,7 @@
         st:rowPosition 15 .
 
     e:t04-r022 a st:SourceActivityRow ;
-        st:inTable e:t04 ;
+        dct:isPartOf e:t04 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Study medication administration" ;
@@ -4352,7 +4366,7 @@
         st:rowPosition 22 .
 
     e:t04-r023 a st:SourceActivityRow ;
-        st:inTable e:t04 ;
+        dct:isPartOf e:t04 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Subsequent anti-cancer therapies" ;
@@ -4360,7 +4374,7 @@
         st:rowPosition 23 .
 
     e:t05-r003 a st:SourceActivityRow ;
-        st:inTable e:t05 ;
+        dct:isPartOf e:t05 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Assignment of cohort" ;
@@ -4368,7 +4382,7 @@
         st:rowPosition 3 .
 
     e:t05-r004 a st:SourceActivityRow ;
-        st:inTable e:t05 ;
+        dct:isPartOf e:t05 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Cohort-specific informed consent" ;
@@ -4376,7 +4390,7 @@
         st:rowPosition 4 .
 
     e:t05-r005 a st:SourceActivityRow ;
-        st:inTable e:t05 ;
+        dct:isPartOf e:t05 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Confirmation of cohort-specific eligibility" ;
@@ -4384,7 +4398,7 @@
         st:rowPosition 5 .
 
     e:t05-r006 a st:SourceActivityRow ;
-        st:inTable e:t05 ;
+        dct:isPartOf e:t05 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Randomisation" ;
@@ -4392,7 +4406,7 @@
         st:rowPosition 6 .
 
     e:t05-r012 a st:SourceActivityRow ;
-        st:inTable e:t05 ;
+        dct:isPartOf e:t05 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "INR, aPTT (select patients)" ;
@@ -4400,7 +4414,7 @@
         st:rowPosition 12 .
 
     e:t05-r014 a st:SourceActivityRow ;
-        st:inTable e:t05 ;
+        dct:isPartOf e:t05 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Pregnancy test" ;
@@ -4408,7 +4422,7 @@
         st:rowPosition 14 .
 
     e:t05-r017 a st:SourceActivityRow ;
-        st:inTable e:t05 ;
+        dct:isPartOf e:t05 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Tuberculosis test" ;
@@ -4416,7 +4430,7 @@
         st:rowPosition 17 .
 
     e:t05-r018 a st:SourceActivityRow ;
-        st:inTable e:t05 ;
+        dct:isPartOf e:t05 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "HIV, HBV, HCV serology" ;
@@ -4424,7 +4438,7 @@
         st:rowPosition 18 .
 
     e:t05-r026 a st:SourceActivityRow ;
-        st:inTable e:t05 ;
+        dct:isPartOf e:t05 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Study medication administration" ;
@@ -4432,7 +4446,7 @@
         st:rowPosition 26 .
 
     e:t05-r027 a st:SourceActivityRow ;
-        st:inTable e:t05 ;
+        dct:isPartOf e:t05 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Subsequent anti-cancer therapies" ;
@@ -4440,51 +4454,51 @@
         st:rowPosition 27 .
 
     e:u-t01-r004 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r004 ;
         st:displayOrder 1 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r004 ;
         st:name "Informed consent" ;
         st:parentName "" ;
         st:qualifiedKey "::Informed consent" .
 
     e:u-t01-r006 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r006 ;
         st:displayOrder 3 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r006 ;
         st:name "Demographics and medical history" ;
         st:parentName "" ;
         st:qualifiedKey "::Demographics and medical history" .
 
     e:u-t01-r016 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r016 ;
         st:displayOrder 13 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r016 ;
         st:name "Archival primary tumour tissue for biomarker assessment" ;
         st:parentName "" ;
         st:qualifiedKey "::Archival primary tumour tissue for biomarker assessment" .
 
     e:u-t01-r018 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r018 ;
         st:displayOrder 15 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r018 ;
         st:name "Whole blood sample" ;
         st:parentName "" ;
         st:qualifiedKey "::Whole blood sample" .
 
     e:t01-r012 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "INR, aPTT (select patients)" ;
@@ -4492,7 +4506,7 @@
         st:rowPosition 12 .
 
     e:t01-r014 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Pregnancy test" ;
@@ -4500,7 +4514,7 @@
         st:rowPosition 14 .
 
     e:t01-r017 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Metastatic tumour tissue for exploratory biomarker assessment" ;
@@ -4508,7 +4522,7 @@
         st:rowPosition 17 .
 
     e:t01-r020 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Stool sample" ;
@@ -4516,7 +4530,7 @@
         st:rowPosition 20 .
 
     e:t01-r022 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Study medication administration" ;
@@ -4524,7 +4538,7 @@
         st:rowPosition 22 .
 
     e:t01-r024 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Patient survival" ;
@@ -4532,7 +4546,7 @@
         st:rowPosition 24 .
 
     e:t02-r007 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Vital signs and weight" ;
@@ -4540,7 +4554,7 @@
         st:rowPosition 7 .
 
     e:t02-r008 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Physical examination" ;
@@ -4548,7 +4562,7 @@
         st:rowPosition 8 .
 
     e:t02-r012 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Anal and pelvic exam" ;
@@ -4556,7 +4570,7 @@
         st:rowPosition 12 .
 
     e:t02-r013 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "ECOG performance status" ;
@@ -4564,7 +4578,7 @@
         st:rowPosition 13 .
 
     e:t02-r015 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Concomitant medications" ;
@@ -4572,7 +4586,7 @@
         st:rowPosition 15 .
 
     e:t02-r016 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Haematology and blood chemistry" ;
@@ -4580,7 +4594,7 @@
         st:rowPosition 16 .
 
     e:t02-r018 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Urinalysis (dipstick)" ;
@@ -4588,7 +4602,7 @@
         st:rowPosition 18 .
 
     e:t02-r020 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Tumour assessments" ;
@@ -4596,7 +4610,7 @@
         st:rowPosition 20 .
 
     e:t02-r021 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Metastatic tumour tissue for exploratory biomarker assessment" ;
@@ -4604,7 +4618,7 @@
         st:rowPosition 21 .
 
     e:t02-r022 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Plasma samples" ;
@@ -4612,7 +4626,7 @@
         st:rowPosition 22 .
 
     e:t02-r023 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Stool sample" ;
@@ -4620,7 +4634,7 @@
         st:rowPosition 23 .
 
     e:t02-r027 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Patient survival" ;
@@ -4628,7 +4642,7 @@
         st:rowPosition 27 .
 
     e:t03-r007 a st:SourceActivityRow ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Vital signs and weight" ;
@@ -4636,7 +4650,7 @@
         st:rowPosition 7 .
 
     e:t03-r008 a st:SourceActivityRow ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Physical examination" ;
@@ -4644,7 +4658,7 @@
         st:rowPosition 8 .
 
     e:t03-r009 a st:SourceActivityRow ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "ECOG performance status" ;
@@ -4652,7 +4666,7 @@
         st:rowPosition 9 .
 
     e:t03-r010 a st:SourceActivityRow ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Concomitant medications" ;
@@ -4660,7 +4674,7 @@
         st:rowPosition 10 .
 
     e:t03-r011 a st:SourceActivityRow ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Haematology and blood chemistry" ;
@@ -4668,7 +4682,7 @@
         st:rowPosition 11 .
 
     e:t03-r013 a st:SourceActivityRow ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Urinalysis (dipstick)" ;
@@ -4676,7 +4690,7 @@
         st:rowPosition 13 .
 
     e:t03-r015 a st:SourceActivityRow ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "TSH, free or total T3, free or total T4" ;
@@ -4684,7 +4698,7 @@
         st:rowPosition 15 .
 
     e:t03-r016 a st:SourceActivityRow ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Pulse oximetry" ;
@@ -4692,7 +4706,7 @@
         st:rowPosition 16 .
 
     e:t03-r019 a st:SourceActivityRow ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Tumour assessments" ;
@@ -4700,7 +4714,7 @@
         st:rowPosition 19 .
 
     e:t03-r020 a st:SourceActivityRow ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Metastatic tumour tissue for exploratory biomarker assessment" ;
@@ -4708,7 +4722,7 @@
         st:rowPosition 20 .
 
     e:t03-r021 a st:SourceActivityRow ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Plasma samples" ;
@@ -4716,7 +4730,7 @@
         st:rowPosition 21 .
 
     e:t03-r022 a st:SourceActivityRow ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Stool sample" ;
@@ -4724,7 +4738,7 @@
         st:rowPosition 22 .
 
     e:t03-r026 a st:SourceActivityRow ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Patient survival" ;
@@ -4732,7 +4746,7 @@
         st:rowPosition 26 .
 
     e:t04-r007 a st:SourceActivityRow ;
-        st:inTable e:t04 ;
+        dct:isPartOf e:t04 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Vital signs and weight" ;
@@ -4740,7 +4754,7 @@
         st:rowPosition 7 .
 
     e:t04-r008 a st:SourceActivityRow ;
-        st:inTable e:t04 ;
+        dct:isPartOf e:t04 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Physical examination" ;
@@ -4748,7 +4762,7 @@
         st:rowPosition 8 .
 
     e:t04-r009 a st:SourceActivityRow ;
-        st:inTable e:t04 ;
+        dct:isPartOf e:t04 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "ECOG performance status" ;
@@ -4756,7 +4770,7 @@
         st:rowPosition 9 .
 
     e:t04-r010 a st:SourceActivityRow ;
-        st:inTable e:t04 ;
+        dct:isPartOf e:t04 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Concomitant medications" ;
@@ -4764,7 +4778,7 @@
         st:rowPosition 10 .
 
     e:t04-r011 a st:SourceActivityRow ;
-        st:inTable e:t04 ;
+        dct:isPartOf e:t04 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Haematology and blood chemistry" ;
@@ -4772,7 +4786,7 @@
         st:rowPosition 11 .
 
     e:t04-r013 a st:SourceActivityRow ;
-        st:inTable e:t04 ;
+        dct:isPartOf e:t04 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Urinalysis (dipstick)" ;
@@ -4780,7 +4794,7 @@
         st:rowPosition 13 .
 
     e:t04-r017 a st:SourceActivityRow ;
-        st:inTable e:t04 ;
+        dct:isPartOf e:t04 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Tumour assessments" ;
@@ -4788,7 +4802,7 @@
         st:rowPosition 17 .
 
     e:t04-r018 a st:SourceActivityRow ;
-        st:inTable e:t04 ;
+        dct:isPartOf e:t04 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Metastatic tumour tissue for exploratory biomarker assessment" ;
@@ -4796,7 +4810,7 @@
         st:rowPosition 18 .
 
     e:t04-r019 a st:SourceActivityRow ;
-        st:inTable e:t04 ;
+        dct:isPartOf e:t04 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Plasma samples" ;
@@ -4804,7 +4818,7 @@
         st:rowPosition 19 .
 
     e:t04-r020 a st:SourceActivityRow ;
-        st:inTable e:t04 ;
+        dct:isPartOf e:t04 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Stool sample" ;
@@ -4812,7 +4826,7 @@
         st:rowPosition 20 .
 
     e:t04-r024 a st:SourceActivityRow ;
-        st:inTable e:t04 ;
+        dct:isPartOf e:t04 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Patient survival" ;
@@ -4820,7 +4834,7 @@
         st:rowPosition 24 .
 
     e:t05-r007 a st:SourceActivityRow ;
-        st:inTable e:t05 ;
+        dct:isPartOf e:t05 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Vital signs and weight" ;
@@ -4828,7 +4842,7 @@
         st:rowPosition 7 .
 
     e:t05-r008 a st:SourceActivityRow ;
-        st:inTable e:t05 ;
+        dct:isPartOf e:t05 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Physical examination" ;
@@ -4836,7 +4850,7 @@
         st:rowPosition 8 .
 
     e:t05-r009 a st:SourceActivityRow ;
-        st:inTable e:t05 ;
+        dct:isPartOf e:t05 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "ECOG performance status" ;
@@ -4844,7 +4858,7 @@
         st:rowPosition 9 .
 
     e:t05-r010 a st:SourceActivityRow ;
-        st:inTable e:t05 ;
+        dct:isPartOf e:t05 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Concomitant medications" ;
@@ -4852,7 +4866,7 @@
         st:rowPosition 10 .
 
     e:t05-r011 a st:SourceActivityRow ;
-        st:inTable e:t05 ;
+        dct:isPartOf e:t05 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Haematology and blood chemistry" ;
@@ -4860,7 +4874,7 @@
         st:rowPosition 11 .
 
     e:t05-r013 a st:SourceActivityRow ;
-        st:inTable e:t05 ;
+        dct:isPartOf e:t05 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Urinalysis (dipstick)" ;
@@ -4868,7 +4882,7 @@
         st:rowPosition 13 .
 
     e:t05-r015 a st:SourceActivityRow ;
-        st:inTable e:t05 ;
+        dct:isPartOf e:t05 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "TSH, free or total T3, free or total T4" ;
@@ -4876,7 +4890,7 @@
         st:rowPosition 15 .
 
     e:t05-r016 a st:SourceActivityRow ;
-        st:inTable e:t05 ;
+        dct:isPartOf e:t05 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Pulse oximetry" ;
@@ -4884,7 +4898,7 @@
         st:rowPosition 16 .
 
     e:t05-r021 a st:SourceActivityRow ;
-        st:inTable e:t05 ;
+        dct:isPartOf e:t05 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Tumour assessments" ;
@@ -4892,7 +4906,7 @@
         st:rowPosition 21 .
 
     e:t05-r022 a st:SourceActivityRow ;
-        st:inTable e:t05 ;
+        dct:isPartOf e:t05 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Metastatic tumour tissue for exploratory biomarker assessment" ;
@@ -4900,7 +4914,7 @@
         st:rowPosition 22 .
 
     e:t05-r023 a st:SourceActivityRow ;
-        st:inTable e:t05 ;
+        dct:isPartOf e:t05 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Plasma samples" ;
@@ -4908,7 +4922,7 @@
         st:rowPosition 23 .
 
     e:t05-r024 a st:SourceActivityRow ;
-        st:inTable e:t05 ;
+        dct:isPartOf e:t05 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Stool sample" ;
@@ -4916,7 +4930,7 @@
         st:rowPosition 24 .
 
     e:t05-r028 a st:SourceActivityRow ;
-        st:inTable e:t05 ;
+        dct:isPartOf e:t05 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Patient survival" ;
@@ -4924,7 +4938,7 @@
         st:rowPosition 28 .
 
     e:t01-r004 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Informed consent" ;
@@ -4932,7 +4946,7 @@
         st:rowPosition 4 .
 
     e:t01-r005 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Confirmation of general eligibility" ;
@@ -4940,7 +4954,7 @@
         st:rowPosition 5 .
 
     e:t01-r011 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Haematology and blood chemistry" ;
@@ -4948,7 +4962,7 @@
         st:rowPosition 11 .
 
     e:t01-r013 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Urinalysis (dipstick)" ;
@@ -4956,7 +4970,7 @@
         st:rowPosition 13 .
 
     e:t01-r015 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Tumour assessments" ;
@@ -4964,7 +4978,7 @@
         st:rowPosition 15 .
 
     e:t01-r019 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Plasma samples" ;
@@ -4972,7 +4986,7 @@
         st:rowPosition 19 .
 
     e:t02-r004 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Cohort-specific informed consent" ;
@@ -4980,7 +4994,7 @@
         st:rowPosition 4 .
 
     e:t02-r009 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Head and neck assessment for SCC" ;
@@ -4988,7 +5002,7 @@
         st:rowPosition 9 .
 
     e:t02-r010 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Chest CT assessment for SCC" ;
@@ -4996,7 +5010,7 @@
         st:rowPosition 10 .
 
     e:t02-r011 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Dermatology evaluation" ;
@@ -5004,7 +5018,7 @@
         st:rowPosition 11 .
 
     e:t02-r014 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "12-lead ECG" ;
@@ -5012,7 +5026,7 @@
         st:rowPosition 14 .
 
     e:t02-r024 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Adverse events (including SAEs)" ;
@@ -5020,7 +5034,7 @@
         st:rowPosition 24 .
 
     e:t03-r023 a st:SourceActivityRow ;
-        st:inTable e:t03 ;
+        dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Adverse events (including SAEs)" ;
@@ -5028,7 +5042,7 @@
         st:rowPosition 23 .
 
     e:t04-r016 a st:SourceActivityRow ;
-        st:inTable e:t04 ;
+        dct:isPartOf e:t04 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "LVEF" ;
@@ -5036,7 +5050,7 @@
         st:rowPosition 16 .
 
     e:t04-r021 a st:SourceActivityRow ;
-        st:inTable e:t04 ;
+        dct:isPartOf e:t04 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Adverse events (including SAEs)" ;
@@ -5044,7 +5058,7 @@
         st:rowPosition 21 .
 
     e:t05-r019 a st:SourceActivityRow ;
-        st:inTable e:t05 ;
+        dct:isPartOf e:t05 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "LVEF" ;
@@ -5052,7 +5066,7 @@
         st:rowPosition 19 .
 
     e:t05-r020 a st:SourceActivityRow ;
-        st:inTable e:t05 ;
+        dct:isPartOf e:t05 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Ophthalmology exam" ;
@@ -5060,7 +5074,7 @@
         st:rowPosition 20 .
 
     e:t05-r025 a st:SourceActivityRow ;
-        st:inTable e:t05 ;
+        dct:isPartOf e:t05 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Adverse events (including SAEs)" ;
@@ -5068,77 +5082,77 @@
         st:rowPosition 25 .
 
     e:u-t01-r005 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r005 ;
         st:displayOrder 2 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r005 ;
         st:name "Confirmation of general eligibility" ;
         st:parentName "" ;
         st:qualifiedKey "::Confirmation of general eligibility" .
 
     e:u-t02-r004 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t02-r004,
+            e:t03-r004,
+            e:t04-r004,
+            e:t05-r004 ;
         st:displayOrder 23 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
-        st:member e:t02-r004,
-            e:t03-r004,
-            e:t04-r004,
-            e:t05-r004 ;
         st:name "Cohort-specific informed consent" ;
         st:parentName "" ;
         st:qualifiedKey "::Cohort-specific informed consent" .
 
     e:u-t02-r012 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t02-r012 ;
         st:displayOrder 29 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t02-r012 ;
         st:name "Anal and pelvic exam" ;
         st:parentName "" ;
         st:qualifiedKey "::Anal and pelvic exam" .
 
     e:u-t02-r014 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t02-r014 ;
         st:displayOrder 30 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t02-r014 ;
         st:name "12-lead ECG" ;
         st:parentName "" ;
         st:qualifiedKey "::12-lead ECG" .
 
     e:u-t03-r017 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t03-r017,
+            e:t05-r017 ;
         st:displayOrder 33 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
-        st:member e:t03-r017,
-            e:t05-r017 ;
         st:name "Tuberculosis test" ;
         st:parentName "" ;
         st:qualifiedKey "::Tuberculosis test" .
 
     e:u-t05-r020 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t05-r020 ;
         st:displayOrder 36 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t05-r020 ;
         st:name "Ophthalmology exam" ;
         st:parentName "" ;
         st:qualifiedKey "::Ophthalmology exam" .
 
     e:t01-r008 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Physical examination" ;
@@ -5146,7 +5160,7 @@
         st:rowPosition 8 .
 
     e:t01-r009 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "ECOG performance status" ;
@@ -5154,55 +5168,55 @@
         st:rowPosition 9 .
 
     e:t02-r001 a st:SourcePropertyRow ;
+        dct:isPartOf e:t02 ;
         st:hierarchyPosition 1 ;
-        st:inTable e:t02 ;
         st:level 1 ;
         st:propertyName "Study phase" ;
         st:propertyType "epoch" ;
         st:rowPosition 1 .
 
     e:t02-r002 a st:SourcePropertyRow ;
+        dct:isPartOf e:t02 ;
         st:hierarchyPosition 2 ;
-        st:inTable e:t02 ;
         st:level 2 ;
         st:propertyName "Visit timing" ;
         st:propertyType "other" ;
         st:rowPosition 2 .
 
     e:t03-r001 a st:SourcePropertyRow ;
+        dct:isPartOf e:t03 ;
         st:hierarchyPosition 1 ;
-        st:inTable e:t03 ;
         st:level 1 ;
         st:propertyName "Study phase" ;
         st:propertyType "epoch" ;
         st:rowPosition 1 .
 
     e:t03-r002 a st:SourcePropertyRow ;
+        dct:isPartOf e:t03 ;
         st:hierarchyPosition 2 ;
-        st:inTable e:t03 ;
         st:level 2 ;
         st:propertyName "Visit timing" ;
         st:propertyType "other" ;
         st:rowPosition 2 .
 
     e:t04-r001 a st:SourcePropertyRow ;
+        dct:isPartOf e:t04 ;
         st:hierarchyPosition 1 ;
-        st:inTable e:t04 ;
         st:level 1 ;
         st:propertyName "Study phase" ;
         st:propertyType "epoch" ;
         st:rowPosition 1 .
 
     e:t04-r002 a st:SourcePropertyRow ;
+        dct:isPartOf e:t04 ;
         st:hierarchyPosition 2 ;
-        st:inTable e:t04 ;
         st:level 2 ;
         st:propertyName "Visit timing" ;
         st:propertyType "other" ;
         st:rowPosition 2 .
 
     e:t04-r014 a st:SourceActivityRow ;
-        st:inTable e:t04 ;
+        dct:isPartOf e:t04 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Pregnancy test" ;
@@ -5210,112 +5224,112 @@
         st:rowPosition 14 .
 
     e:t05-r001 a st:SourcePropertyRow ;
+        dct:isPartOf e:t05 ;
         st:hierarchyPosition 1 ;
-        st:inTable e:t05 ;
         st:level 1 ;
         st:propertyName "Study phase" ;
         st:propertyType "epoch" ;
         st:rowPosition 1 .
 
     e:t05-r002 a st:SourcePropertyRow ;
+        dct:isPartOf e:t05 ;
         st:hierarchyPosition 2 ;
-        st:inTable e:t05 ;
         st:level 2 ;
         st:propertyName "Visit timing" ;
         st:propertyType "other" ;
         st:rowPosition 2 .
 
     e:u-t02-r005 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t02-r005,
+            e:t03-r005,
+            e:t04-r005,
+            e:t05-r005 ;
         st:displayOrder 24 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
-        st:member e:t02-r005,
-            e:t03-r005,
-            e:t04-r005,
-            e:t05-r005 ;
         st:name "Confirmation of cohort-specific eligibility" ;
         st:parentName "" ;
         st:qualifiedKey "::Confirmation of cohort-specific eligibility" .
 
     e:u-t02-r006 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t02-r006,
+            e:t03-r006,
+            e:t04-r006,
+            e:t05-r006 ;
         st:displayOrder 25 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
-        st:member e:t02-r006,
-            e:t03-r006,
-            e:t04-r006,
-            e:t05-r006 ;
         st:name "Randomisation" ;
         st:parentName "" ;
         st:qualifiedKey "::Randomisation" .
 
     e:u-t02-r009 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t02-r009 ;
         st:displayOrder 26 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t02-r009 ;
         st:name "Head and neck assessment for SCC" ;
         st:parentName "" ;
         st:qualifiedKey "::Head and neck assessment for SCC" .
 
     e:u-t02-r010 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t02-r010 ;
         st:displayOrder 27 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t02-r010 ;
         st:name "Chest CT assessment for SCC" ;
         st:parentName "" ;
         st:qualifiedKey "::Chest CT assessment for SCC" .
 
     e:u-t02-r011 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t02-r011 ;
         st:displayOrder 28 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t02-r011 ;
         st:name "Dermatology evaluation" ;
         st:parentName "" ;
         st:qualifiedKey "::Dermatology evaluation" .
 
     e:u-t03-r015 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t03-r015,
+            e:t05-r015 ;
         st:displayOrder 31 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
-        st:member e:t03-r015,
-            e:t05-r015 ;
         st:name "TSH, free or total T3, free or total T4" ;
         st:parentName "" ;
         st:qualifiedKey "::TSH, free or total T3, free or total T4" .
 
     e:u-t03-r016 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t03-r016,
+            e:t05-r016 ;
         st:displayOrder 32 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
-        st:member e:t03-r016,
-            e:t05-r016 ;
         st:name "Pulse oximetry" ;
         st:parentName "" ;
         st:qualifiedKey "::Pulse oximetry" .
 
     e:t01-c007 a st:SourceColumn ;
-        st:columnPosition 7 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 7 .
 
     e:t01-r007 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Vital signs and weight" ;
@@ -5323,7 +5337,7 @@
         st:rowPosition 7 .
 
     e:t01-r010 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Concomitant medications" ;
@@ -5331,77 +5345,78 @@
         st:rowPosition 10 .
 
     e:t03-c005 a st:SourceColumn ;
-        st:columnPosition 5 ;
-        st:inTable e:t03 .
+        dct:isPartOf e:t03 ;
+        st:columnPosition 5 .
 
     e:t05-c005 a st:SourceColumn ;
-        st:columnPosition 5 ;
-        st:inTable e:t05 .
+        dct:isPartOf e:t05 ;
+        st:columnPosition 5 .
 
     e:u-t02-r003 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t02-r003,
+            e:t03-r003,
+            e:t04-r003,
+            e:t05-r003 ;
         st:displayOrder 22 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
-        st:member e:t02-r003,
-            e:t03-r003,
-            e:t04-r003,
-            e:t05-r003 ;
         st:name "Assignment of cohort" ;
         st:parentName "" ;
         st:qualifiedKey "::Assignment of cohort" .
 
     e:u-t03-r018 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t03-r018,
+            e:t04-r015,
+            e:t05-r018 ;
         st:displayOrder 34 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
-        st:member e:t03-r018,
-            e:t04-r015,
-            e:t05-r018 ;
         st:name "HIV, HBV, HCV serology" ;
         st:parentName "" ;
         st:qualifiedKey "::HIV, HBV, HCV serology" .
 
     e:u-t05-c005 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t05-c005 ;
         st:compositeLabel "Post-Treatment Follow-Up Phase / Every 3 months" ;
-        st:member e:t05-c005 ;
         st:populationTrack "Cohort 4" ;
         st:propertyValue e:u-t05-c005-r001,
             e:u-t05-c005-r002 ;
         st:segment "track" .
 
-    page:171 a st:Page ;
-        st:inFile <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6> ;
+    page:171 a fabio:Page,
+            st:Page ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6> ;
         st:pageNumber 171 .
 
     e:t01-r001 a st:SourcePropertyRow ;
+        dct:isPartOf e:t01 ;
         st:hierarchyPosition 1 ;
-        st:inTable e:t01 ;
         st:propertyName "Population condition" ;
         st:propertyType "condition" ;
         st:rowPosition 1 .
 
     e:t01-r002 a st:SourcePropertyRow ;
+        dct:isPartOf e:t01 ;
         st:hierarchyPosition 2 ;
-        st:inTable e:t01 ;
         st:level 1 ;
         st:propertyName "Study phase" ;
         st:propertyType "epoch" ;
         st:rowPosition 2 .
 
     e:t01-r003 a st:SourcePropertyRow ;
+        dct:isPartOf e:t01 ;
         st:hierarchyPosition 3 ;
-        st:inTable e:t01 ;
         st:level 2 ;
         st:propertyName "Visit timing" ;
         st:propertyType "other" ;
         st:rowPosition 3 .
 
     e:t01-r021 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Adverse events (including SAEs)" ;
@@ -5409,582 +5424,598 @@
         st:rowPosition 21 .
 
     e:t04-c005 a st:SourceColumn ;
-        st:columnPosition 5 ;
-        st:inTable e:t04 .
+        dct:isPartOf e:t04 ;
+        st:columnPosition 5 .
 
     e:u-t01-c007 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c007 ;
         st:compositeLabel "Patients who have PD during or at end of Induction Treatment Phase or who refuse Maintenance Treatment or who are not eligible for any study cohort / Post-Treatment Follow-Up Phase / Every 3 months until May 31, 2019" ;
-        st:member e:t01-c007 ;
         st:propertyValue e:u-t01-c007-r001,
             e:u-t01-c007-r002,
             e:u-t01-c007-r003 ;
         st:segment "main" .
 
     e:u-t02-c002 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t02-c002 ;
         st:compositeLabel "Prior to randomization / Within 3 weeks of completing Induction Treatment Phase" ;
-        st:member e:t02-c002 ;
         st:populationTrack "Cohort 1" ;
         st:propertyValue e:u-t02-c002-r001,
             e:u-t02-c002-r002 ;
         st:segment "track" .
 
     e:u-t03-c005 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t03-c005 ;
         st:compositeLabel "Post-Treatment Follow-Up Phase / Every 3 months until May 31, 2019" ;
-        st:member e:t03-c005 ;
         st:populationTrack "Cohort 2" ;
         st:propertyValue e:u-t03-c005-r001,
             e:u-t03-c005-r002 ;
         st:segment "track" .
 
-    page:181 a st:Page ;
-        st:inFile <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6> ;
+    page:181 a fabio:Page,
+            st:Page ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6> ;
         st:pageNumber 181 .
 
-    page:191 a st:Page ;
-        st:inFile <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6> ;
+    page:191 a fabio:Page,
+            st:Page ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6> ;
         st:pageNumber 191 .
 
     e:t02-c002 a st:SourceColumn ;
-        st:columnPosition 2 ;
-        st:inTable e:t02 .
+        dct:isPartOf e:t02 ;
+        st:columnPosition 2 .
 
     e:u-t01-r012 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r012,
+            e:t02-r017,
+            e:t03-r012,
+            e:t04-r012,
+            e:t05-r012 ;
         st:displayOrder 9 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
-        st:member e:t01-r012,
-            e:t02-r017,
-            e:t03-r012,
-            e:t04-r012,
-            e:t05-r012 ;
         st:name "INR, aPTT (select patients)" ;
         st:parentName "" ;
         st:qualifiedKey "::INR, aPTT (select patients)" .
 
     e:u-t03-c002 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t03-c002 ;
         st:compositeLabel "Prior to randomization / Within 3 weeks of completing Induction Treatment Phase" ;
-        st:member e:t03-c002 ;
         st:populationTrack "Cohort 2" ;
         st:propertyValue e:u-t03-c002-r001,
             e:u-t03-c002-r002 ;
         st:segment "track" .
 
     e:u-t04-c005 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t04-c005 ;
         st:compositeLabel "Post-Treatment Follow-Up Phase / Every 3 months until May 31, 2019" ;
-        st:member e:t04-c005 ;
         st:populationTrack "Cohort 3" ;
         st:propertyValue e:u-t04-c005-r001,
             e:u-t04-c005-r002 ;
         st:segment "track" .
 
     e:u-t04-r016 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t04-r016,
+            e:t05-r019 ;
         st:displayOrder 35 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
-        st:member e:t04-r016,
-            e:t05-r019 ;
         st:name "LVEF" ;
         st:parentName "" ;
         st:qualifiedKey "::LVEF" .
 
-    page:186 a st:Page ;
-        st:inFile <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6> ;
+    page:186 a fabio:Page,
+            st:Page ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6> ;
         st:pageNumber 186 .
 
     e:t01-c004 a st:SourceColumn ;
-        st:columnPosition 4 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 4 .
 
     e:t02-c005 a st:SourceColumn ;
-        st:columnPosition 5 ;
-        st:inTable e:t02 .
+        dct:isPartOf e:t02 ;
+        st:columnPosition 5 .
 
     e:t03-c002 a st:SourceColumn ;
-        st:columnPosition 2 ;
-        st:inTable e:t03 .
+        dct:isPartOf e:t03 ;
+        st:columnPosition 2 .
 
     e:u-t01-c003 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c003 ;
         st:compositeLabel "Screening / Baseline / Screening / Baseline / ≤ 7 days" ;
-        st:member e:t01-c003 ;
         st:propertyValue e:u-t01-c003-r001,
             e:u-t01-c003-r002,
             e:u-t01-c003-r003 ;
         st:segment "main" .
 
     e:u-t01-c004 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c004 ;
         st:compositeLabel "Induction Treatment Phase / Induction Treatment Phase / Day 1 Cycle 1" ;
-        st:member e:t01-c004 ;
         st:propertyValue e:u-t01-c004-r001,
             e:u-t01-c004-r002,
             e:u-t01-c004-r003 ;
         st:segment "main" .
 
     e:u-t02-c005 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t02-c005 ;
         st:compositeLabel "Post-Treatment Follow-Up Phase / Every 3 months" ;
-        st:member e:t02-c005 ;
         st:populationTrack "Cohort 1" ;
         st:propertyValue e:u-t02-c005-r001,
             e:u-t02-c005-r002 ;
         st:segment "track" .
 
     e:u-t04-c002 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t04-c002 ;
         st:compositeLabel "Prior to randomization / Within 3 weeks of completing Induction Treatment Phase" ;
-        st:member e:t04-c002 ;
         st:populationTrack "Cohort 3" ;
         st:propertyValue e:u-t04-c002-r001,
             e:u-t04-c002-r002 ;
         st:segment "track" .
 
-    page:176 a st:Page ;
-        st:inFile <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6> ;
+    page:176 a fabio:Page,
+            st:Page ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6> ;
         st:pageNumber 176 .
 
     e:t01-c003 a st:SourceColumn ;
-        st:columnPosition 3 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 3 .
 
     e:t01-c006 a st:SourceColumn ;
-        st:columnPosition 6 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 6 .
 
     e:t04-c002 a st:SourceColumn ;
-        st:columnPosition 2 ;
-        st:inTable e:t04 .
+        dct:isPartOf e:t04 ;
+        st:columnPosition 2 .
 
     e:u-t01-c006 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c006 ;
         st:compositeLabel "Patients who have PD during or at end of Induction Treatment Phase or who refuse Maintenance Treatment or who are not eligible for any study cohort / Study Treatment Discontinuation Visit / (≤ 30 days after last dose of study treatment)" ;
-        st:member e:t01-c006 ;
         st:propertyValue e:u-t01-c006-r001,
             e:u-t01-c006-r002,
             e:u-t01-c006-r003 ;
         st:segment "main" .
 
     e:u-t01-r023 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r023,
+            e:t02-r026,
+            e:t03-r025,
+            e:t04-r023,
+            e:t05-r027 ;
         st:displayOrder 20 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
-        st:member e:t01-r023,
-            e:t02-r026,
-            e:t03-r025,
-            e:t04-r023,
-            e:t05-r027 ;
         st:name "Subsequent anti-cancer therapies" ;
         st:parentName "" ;
         st:qualifiedKey "::Subsequent anti-cancer therapies" .
 
     e:u-t05-c002 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t05-c002 ;
         st:compositeLabel "Prior to randomization / Within 3 weeks of completing Induction Treatment Phase" ;
-        st:member e:t05-c002 ;
         st:populationTrack "Cohort 4" ;
         st:propertyValue e:u-t05-c002-r001,
             e:u-t05-c002-r002 ;
         st:segment "track" .
 
     e:t05-c002 a st:SourceColumn ;
-        st:columnPosition 2 ;
-        st:inTable e:t05 .
+        dct:isPartOf e:t05 ;
+        st:columnPosition 2 .
 
     e:u-t01-c002 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c002 ;
         st:compositeLabel "Screening / Baseline / Screening / Baseline / ≤ 28 days" ;
-        st:member e:t01-c002 ;
         st:propertyValue e:u-t01-c002-r001,
             e:u-t01-c002-r002,
             e:u-t01-c002-r003 ;
         st:segment "main" .
 
     e:u-t01-r020 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r020,
+            e:t02-r023,
+            e:t03-r022,
+            e:t04-r020,
+            e:t05-r024 ;
         st:displayOrder 17 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
-        st:member e:t01-r020,
-            e:t02-r023,
-            e:t03-r022,
-            e:t04-r020,
-            e:t05-r024 ;
         st:name "Stool sample" ;
         st:parentName "" ;
         st:qualifiedKey "::Stool sample" .
 
     e:u-t01-r022 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r022,
+            e:t02-r025,
+            e:t03-r024,
+            e:t04-r022,
+            e:t05-r026 ;
         st:displayOrder 19 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
-        st:member e:t01-r022,
-            e:t02-r025,
-            e:t03-r024,
-            e:t04-r022,
-            e:t05-r026 ;
         st:name "Study medication administration" ;
         st:parentName "" ;
         st:qualifiedKey "::Study medication administration" .
 
     e:t01-c002 a st:SourceColumn ;
-        st:columnPosition 2 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 2 .
 
     e:t03-c004 a st:SourceColumn ;
-        st:columnPosition 4 ;
-        st:inTable e:t03 .
+        dct:isPartOf e:t03 ;
+        st:columnPosition 4 .
 
     e:t04-c004 a st:SourceColumn ;
-        st:columnPosition 4 ;
-        st:inTable e:t04 .
+        dct:isPartOf e:t04 ;
+        st:columnPosition 4 .
 
     e:u-t01-r014 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r014,
+            e:t02-r019,
+            e:t03-r014,
+            e:t04-r014,
+            e:t05-r014 ;
         st:displayOrder 11 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
-        st:member e:t01-r014,
-            e:t02-r019,
-            e:t03-r014,
-            e:t04-r014,
-            e:t05-r014 ;
         st:name "Pregnancy test" ;
         st:parentName "" ;
         st:qualifiedKey "::Pregnancy test" .
 
     e:u-t03-c004 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t03-c004 ;
         st:compositeLabel "Study Treatment Discontinuation Visit / (≤ 30 days after last dose of study treatment)" ;
-        st:member e:t03-c004 ;
         st:populationTrack "Cohort 2" ;
         st:propertyValue e:u-t03-c004-r001,
             e:u-t03-c004-r002 ;
         st:segment "track" .
 
     e:u-t04-c004 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t04-c004 ;
         st:compositeLabel "Study Treatment Discontinuation Visit / (≤ 30 days after last dose of study treatment)" ;
-        st:member e:t04-c004 ;
         st:populationTrack "Cohort 3" ;
         st:propertyValue e:u-t04-c004-r001,
             e:u-t04-c004-r002 ;
         st:segment "track" .
 
-    page:170 a st:Page ;
-        st:inFile <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6> ;
+    page:170 a fabio:Page,
+            st:Page ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6> ;
         st:pageNumber 170 .
 
-    page:185 a st:Page ;
-        st:inFile <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6> ;
+    page:185 a fabio:Page,
+            st:Page ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6> ;
         st:pageNumber 185 .
 
     e:t05-c004 a st:SourceColumn ;
-        st:columnPosition 4 ;
-        st:inTable e:t05 .
+        dct:isPartOf e:t05 ;
+        st:columnPosition 4 .
 
     e:u-t01-r008 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r008,
+            e:t02-r008,
+            e:t03-r008,
+            e:t04-r008,
+            e:t05-r008 ;
         st:displayOrder 5 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
-        st:member e:t01-r008,
-            e:t02-r008,
-            e:t03-r008,
-            e:t04-r008,
-            e:t05-r008 ;
         st:name "Physical examination" ;
         st:parentName "" ;
         st:qualifiedKey "::Physical examination" .
 
     e:u-t01-r009 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r009,
+            e:t02-r013,
+            e:t03-r009,
+            e:t04-r009,
+            e:t05-r009 ;
         st:displayOrder 6 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
-        st:member e:t01-r009,
-            e:t02-r013,
-            e:t03-r009,
-            e:t04-r009,
-            e:t05-r009 ;
         st:name "ECOG performance status" ;
         st:parentName "" ;
         st:qualifiedKey "::ECOG performance status" .
 
     e:u-t01-r017 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r017,
+            e:t02-r021,
+            e:t03-r020,
+            e:t04-r018,
+            e:t05-r022 ;
         st:displayOrder 14 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
-        st:member e:t01-r017,
-            e:t02-r021,
-            e:t03-r020,
-            e:t04-r018,
-            e:t05-r022 ;
         st:name "Metastatic tumour tissue for exploratory biomarker assessment" ;
         st:parentName "" ;
         st:qualifiedKey "::Metastatic tumour tissue for exploratory biomarker assessment" .
 
     e:u-t01-r019 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r019,
+            e:t02-r022,
+            e:t03-r021,
+            e:t04-r019,
+            e:t05-r023 ;
         st:displayOrder 16 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
-        st:member e:t01-r019,
-            e:t02-r022,
-            e:t03-r021,
-            e:t04-r019,
-            e:t05-r023 ;
         st:name "Plasma samples" ;
         st:parentName "" ;
         st:qualifiedKey "::Plasma samples" .
 
     e:u-t05-c004 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t05-c004 ;
         st:compositeLabel "Study Treatment Discontinuation Visit / (≤ 30 days after last dose of study treatment)" ;
-        st:member e:t05-c004 ;
         st:populationTrack "Cohort 4" ;
         st:propertyValue e:u-t05-c004-r001,
             e:u-t05-c004-r002 ;
         st:segment "track" .
 
-    page:175 a st:Page ;
-        st:inFile <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6> ;
+    page:175 a fabio:Page,
+            st:Page ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6> ;
         st:pageNumber 175 .
 
-    page:180 a st:Page ;
-        st:inFile <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6> ;
+    page:180 a fabio:Page,
+            st:Page ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6> ;
         st:pageNumber 180 .
 
     e:t01-c005 a st:SourceColumn ;
-        st:columnPosition 5 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 5 .
 
     e:t02-c004 a st:SourceColumn ;
-        st:columnPosition 4 ;
-        st:inTable e:t02 .
+        dct:isPartOf e:t02 ;
+        st:columnPosition 4 .
 
     e:t04-c003 a st:SourceColumn ;
-        st:columnPosition 3 ;
-        st:inTable e:t04 .
+        dct:isPartOf e:t04 ;
+        st:columnPosition 3 .
 
     e:u-t01-c005 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c005 ;
         st:compositeLabel "Induction Treatment Phase / Induction Treatment Phase / Every 2 cycles (every 4 weeks)" ;
-        st:member e:t01-c005 ;
         st:propertyValue e:u-t01-c005-r001,
             e:u-t01-c005-r002,
             e:u-t01-c005-r003 ;
         st:segment "main" .
 
     e:u-t01-r010 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r010,
+            e:t02-r015,
+            e:t03-r010,
+            e:t04-r010,
+            e:t05-r010 ;
         st:displayOrder 7 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
-        st:member e:t01-r010,
-            e:t02-r015,
-            e:t03-r010,
-            e:t04-r010,
-            e:t05-r010 ;
         st:name "Concomitant medications" ;
         st:parentName "" ;
         st:qualifiedKey "::Concomitant medications" .
 
     e:u-t01-r011 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r011,
+            e:t02-r016,
+            e:t03-r011,
+            e:t04-r011,
+            e:t05-r011 ;
         st:displayOrder 8 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
-        st:member e:t01-r011,
-            e:t02-r016,
-            e:t03-r011,
-            e:t04-r011,
-            e:t05-r011 ;
         st:name "Haematology and blood chemistry" ;
         st:parentName "" ;
         st:qualifiedKey "::Haematology and blood chemistry" .
 
     e:u-t01-r024 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r024,
+            e:t02-r027,
+            e:t03-r026,
+            e:t04-r024,
+            e:t05-r028 ;
         st:displayOrder 21 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
-        st:member e:t01-r024,
-            e:t02-r027,
-            e:t03-r026,
-            e:t04-r024,
-            e:t05-r028 ;
         st:name "Patient survival" ;
         st:parentName "" ;
         st:qualifiedKey "::Patient survival" .
 
     e:u-t02-c004 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t02-c004 ;
         st:compositeLabel "Study Treatment Discontinuation Visit / (≤ 30 days after last dose of study treatment)" ;
-        st:member e:t02-c004 ;
         st:populationTrack "Cohort 1" ;
         st:propertyValue e:u-t02-c004-r001,
             e:u-t02-c004-r002 ;
         st:segment "track" .
 
     e:u-t04-c003 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t04-c003 ;
         st:compositeLabel "Maintenance Treatment Phase / Control arm: every 2 two-week cycles Experimental arm: every 3-week cycle" ;
-        st:member e:t04-c003 ;
         st:populationTrack "Cohort 3" ;
         st:propertyValue e:u-t04-c003-r001,
             e:u-t04-c003-r002 ;
         st:segment "track" .
 
     e:t03-c003 a st:SourceColumn ;
-        st:columnPosition 3 ;
-        st:inTable e:t03 .
+        dct:isPartOf e:t03 ;
+        st:columnPosition 3 .
 
     e:u-t01-r013 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r013,
+            e:t02-r018,
+            e:t03-r013,
+            e:t04-r013,
+            e:t05-r013 ;
         st:displayOrder 10 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
-        st:member e:t01-r013,
-            e:t02-r018,
-            e:t03-r013,
-            e:t04-r013,
-            e:t05-r013 ;
         st:name "Urinalysis (dipstick)" ;
         st:parentName "" ;
         st:qualifiedKey "::Urinalysis (dipstick)" .
 
     e:u-t01-r015 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r015,
+            e:t02-r020,
+            e:t03-r019,
+            e:t04-r017,
+            e:t05-r021 ;
         st:displayOrder 12 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
-        st:member e:t01-r015,
-            e:t02-r020,
-            e:t03-r019,
-            e:t04-r017,
-            e:t05-r021 ;
         st:name "Tumour assessments" ;
         st:parentName "" ;
         st:qualifiedKey "::Tumour assessments" .
 
     e:u-t03-c003 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t03-c003 ;
         st:compositeLabel "Maintenance Treatment Phase / Every 2 cycles (approximately every 4 weeks)" ;
-        st:member e:t03-c003 ;
         st:populationTrack "Cohort 2" ;
         st:propertyValue e:u-t03-c003-r001,
             e:u-t03-c003-r002 ;
         st:segment "track" .
 
-    page:190 a st:Page ;
-        st:inFile <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6> ;
+    page:190 a fabio:Page,
+            st:Page ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6> ;
         st:pageNumber 190 .
 
     e:t05-c003 a st:SourceColumn ;
-        st:columnPosition 3 ;
-        st:inTable e:t05 .
+        dct:isPartOf e:t05 ;
+        st:columnPosition 3 .
 
     e:u-t01-r007 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r007,
+            e:t02-r007,
+            e:t03-r007,
+            e:t04-r007,
+            e:t05-r007 ;
         st:displayOrder 4 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
-        st:member e:t01-r007,
-            e:t02-r007,
-            e:t03-r007,
-            e:t04-r007,
-            e:t05-r007 ;
         st:name "Vital signs and weight" ;
         st:parentName "" ;
         st:qualifiedKey "::Vital signs and weight" .
 
     e:u-t05-c003 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t05-c003 ;
         st:compositeLabel "Maintenance Treatment Phase / Every 2 cycles (approximately every 4 weeks)" ;
-        st:member e:t05-c003 ;
         st:populationTrack "Cohort 4" ;
         st:propertyValue e:u-t05-c003-r001,
             e:u-t05-c003-r002 ;
         st:segment "track" .
 
     e:t02-c003 a st:SourceColumn ;
-        st:columnPosition 3 ;
-        st:inTable e:t02 .
+        dct:isPartOf e:t02 ;
+        st:columnPosition 3 .
 
     e:u-t02-c003 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t02-c003 ;
         st:compositeLabel "Maintenance Treatment Phase / Every 2 cycles (approximately every 4 weeks)" ;
-        st:member e:t02-c003 ;
         st:populationTrack "Cohort 1" ;
         st:propertyValue e:u-t02-c003-r001,
             e:u-t02-c003-r002 ;
         st:segment "track" .
 
-    <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6> a st:File ;
+    <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6> a fabio:DigitalManifestation,
+            prov:Entity,
+            st:File ;
         st:sha256 "f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6" .
 
     e:u-t01-r021 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r021,
+            e:t02-r024,
+            e:t03-r023,
+            e:t04-r021,
+            e:t05-r025 ;
         st:displayOrder 18 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
-        st:member e:t01-r021,
-            e:t02-r024,
-            e:t03-r023,
-            e:t04-r021,
-            e:t05-r025 ;
         st:name "Adverse events (including SAEs)" ;
         st:parentName "" ;
         st:qualifiedKey "::Adverse events (including SAEs)" .
 
-    e:t04 a st:SourceTable ;
+    e:t04 a doco:Table,
+            st:SourceTable ;
+        dct:title "Appendix 4 Schedule of Assessments during Maintenance Phase (Cohort 3)" ;
         st:firstPage page:185 ;
         st:lastPage page:189 ;
         st:purpose "Maintenance Treatment Phase schedule for patients assigned to Cohort 3" ;
         st:tableNumber 4 ;
         st:tableType "track" ;
-        st:title "Appendix 4 Schedule of Assessments during Maintenance Phase (Cohort 3)" ;
         st:trackLabel "Cohort 3" .
 
-    e:t01 a st:SourceTable ;
+    e:t01 a doco:Table,
+            st:SourceTable ;
+        dct:title "Appendix 1 Schedule of Assessments for All Patients (Screening / Baseline and Induction Treatment Phase)" ;
         st:firstPage page:170 ;
         st:lastPage page:174 ;
         st:purpose "Screening/Baseline and Induction Treatment Phase schedule for all patients, with Study Treatment Discontinuation Visit and Post-Treatment Follow-up for patients not entering maintenance" ;
         st:tableNumber 1 ;
-        st:tableType "main_soa" ;
-        st:title "Appendix 1 Schedule of Assessments for All Patients (Screening / Baseline and Induction Treatment Phase)" .
+        st:tableType "main_soa" .
 
-    e:t03 a st:SourceTable ;
+    e:t03 a doco:Table,
+            st:SourceTable ;
+        dct:title "Appendix 3 Schedule of Assessments during Maintenance Phase (Cohort 2)" ;
         st:firstPage page:180 ;
         st:lastPage page:184 ;
         st:purpose "Maintenance Treatment Phase schedule for patients assigned to Cohort 2" ;
         st:tableNumber 3 ;
         st:tableType "track" ;
-        st:title "Appendix 3 Schedule of Assessments during Maintenance Phase (Cohort 2)" ;
         st:trackLabel "Cohort 2" .
 
-    e:t02 a st:SourceTable ;
+    e:t02 a doco:Table,
+            st:SourceTable ;
+        dct:title "Appendix 2 Schedule of Assessments during Maintenance Phase (Cohort 1)" ;
         st:firstPage page:175 ;
         st:lastPage page:179 ;
         st:purpose "Maintenance Treatment Phase schedule for patients assigned to Cohort 1" ;
         st:tableNumber 2 ;
         st:tableType "track" ;
-        st:title "Appendix 2 Schedule of Assessments during Maintenance Phase (Cohort 1)" ;
         st:trackLabel "Cohort 1" .
 
-    e:t05 a st:SourceTable ;
+    e:t05 a doco:Table,
+            st:SourceTable ;
+        dct:title "Appendix 5 Schedule of Assessments during Maintenance Phase (Cohort 4)" ;
         st:firstPage page:190 ;
         st:lastPage page:194 ;
         st:purpose "Maintenance Treatment Phase schedule for patients assigned to Cohort 4" ;
         st:tableNumber 5 ;
         st:tableType "track" ;
-        st:title "Appendix 5 Schedule of Assessments during Maintenance Phase (Cohort 4)" ;
         st:trackLabel "Cohort 4" .
 }
 

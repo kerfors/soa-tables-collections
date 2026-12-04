@@ -1,17 +1,21 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix doco: <http://purl.org/spar/doco/> .
 @prefix e: <https://kerfors.github.io/soa-tables/id/sha256/b4f3e77ced06878713931201f6d37ae8582db6c240c8415a0f00e1fddb29d88e/soa-tables-v1/> .
+@prefix fabio: <http://purl.org/spar/fabio/> .
 @prefix page: <https://kerfors.github.io/soa-tables/id/sha256/b4f3e77ced06878713931201f6d37ae8582db6c240c8415a0f00e1fddb29d88e/page/> .
 @prefix prov: <http://www.w3.org/ns/prov#> .
 @prefix st: <https://kerfors.github.io/soa-tables/id/terms/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://kerfors.github.io/soa-tables/id/sha256/b4f3e77ced06878713931201f6d37ae8582db6c240c8415a0f00e1fddb29d88e/soa-tables-v1> {
-    <https://kerfors.github.io/soa-tables/id/sha256/b4f3e77ced06878713931201f6d37ae8582db6c240c8415a0f00e1fddb29d88e/soa-tables-v1> a st:Transcription ;
+    <https://kerfors.github.io/soa-tables/id/sha256/b4f3e77ced06878713931201f6d37ae8582db6c240c8415a0f00e1fddb29d88e/soa-tables-v1> a prov:Entity,
+            st:Transcription ;
+        prov:generatedAtTime "2026-12-03T19:23:28.993670+00:00"^^xsd:dateTime ;
+        prov:hadPrimarySource <https://kerfors.github.io/soa-tables/id/sha256/b4f3e77ced06878713931201f6d37ae8582db6c240c8415a0f00e1fddb29d88e> ;
         st:aboutStudy <https://kerfors.github.io/soa-tables/id/study/NCT05714345> ;
-        st:codeCommit "f298168b79311b1cf59815f5de0a16e515f47b0f" ;
-        st:collectionsCommit "9305832f1c4a55a68185def131d5e9961a089c49" ;
-        st:consolidatedAt "2026-12-03T19:23:28.993670+00:00"^^xsd:dateTime ;
+        st:codeCommit "1690e19572e0d28b2abe652ce56cf76b37ba621e" ;
+        st:collectionsCommit "c056a884f9fcc032d8dbe23fff87d9fc125d88ce" ;
         st:consolidator "soa_tables.consolidate v1.2" ;
-        st:ofFile <https://kerfors.github.io/soa-tables/id/sha256/b4f3e77ced06878713931201f6d37ae8582db6c240c8415a0f00e1fddb29d88e> ;
         st:schemaVersion "1.9" .
 
     e:m-t01-r004-t01-c003 a st:ConsolidatedCell ;
@@ -3281,72 +3285,72 @@
         st:score 1.0 .
 
     e:u-t01-n-1 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-1 ;
         st:annotationType "placeholder" ;
-        st:occurrence e:t01-n-1 ;
         st:placeholderReason "redacted" ;
         st:refersToProperty e:u-t01-r002 ;
         st:text "" .
 
     e:u-t01-n-10 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-10 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-10 ;
         st:refersToActivity e:u-t01-r017 ;
         st:text "Donor-specific anti-human leukocyte antigen (HLA) antibodies (DSA): Screening: Samples will be collected and sent to a central laboratory for processing and analysis after the subject signs the pre-screening or screening informed consent form. Donor-specific anti-HLA antibodies must be repeated prior to [redacted in source] if subject receives blood transfusion (ie, red blood cells, platelets, plasma) after an initial negative result to confirm eligibility." .
 
     e:u-t01-n-11 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-11 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-11 ;
         st:refersToActivity e:u-t01-r018 ;
         st:text "CBC Hematology: complete blood count (CBC) with differential (should include % and absolute number of neutrophils, lymphocytes, monocytes, eosinophils, basophils, and reticulocyte count), hemoglobin, hematocrit, platelet counts. On [redacted in source], hematology will be performed [redacted in source]. On [redacted in source], samples will be collected [redacted in source] infusion." .
 
     e:u-t01-n-12 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-12 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-12 ;
         st:refersToActivity e:u-t01-r019 ;
         st:text "Blood Chemistry (fasting not required): should include: alanine aminotransferase (ALT), albumin, alkaline phosphatase, aspartate aminotransferase (AST), bicarbonate, total bilirubin, blood urea nitrogen (BUN), chloride, serum calcium, creatinine, creatinine clearance, glucose, lactate dehydrogenase, magnesium, sodium, phosphorus or phosphate, total protein, potassium, uric acid, serum ferritin, C-reactive protein (CRP). On [redacted in source], chemistry will be performed prior to start of lymphodepletion treatment. On [redacted in source] samples will be collected prior to ALLO-501A infusion." .
 
     e:u-t01-n-13 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-13 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-13 ;
         st:refersToActivity e:u-t01-r020 ;
         st:text "Coagulation: fibrinogen and D-dimer, partial thromboplastin time (PTT) and International Normalized Ratio (INR) or prothrombin time." .
 
     e:u-t01-n-14 a st:UnifiedAnnotation ;
-        st:annotationType "footnote" ;
-        st:occurrence e:t01-n-14,
+        prov:wasDerivedFrom e:t01-n-14,
             e:t02-n-8 ;
+        st:annotationType "footnote" ;
         st:refersToActivity e:u-t01-r021 ;
         st:text "Reflex auto-antibodies will be evaluated in case of suspected ALLO-647 treatment emergent autoimmunity AE. Depending on the type of AE, the tests should include (but not limited to) serum antiphospholipid antibodies (APA), platelet-bound APA, anti-Factor VIII antibodies, anti-Thyroid Peroxidase (anti-TPO), anti-Thyroglobulin (anti-TG) and anti-thyroid stimulating hormone (anti-TSH receptor), Coombs test, antinuclear antibodies (ANA), perinuclear anti-neutrophil cytoplasmic antibodies (P-ANCA), anti-neutrophil cytoplasmic antibodies (cANCA), and/or anti-Sjogren’s syndrome type B (anti-SSB)." .
 
     e:u-t01-n-15 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-15 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-15 ;
         st:refersToActivity e:u-t01-r023 ;
         st:text "Urinalysis: Urine dipstick for protein, glucose, and blood: If positive collect 24 hr and/or microscopic cell count (Reflex Testing)." .
 
     e:u-t01-n-16 a st:UnifiedAnnotation ;
-        st:annotationType "footnote" ;
-        st:occurrence e:t01-n-16,
+        prov:wasDerivedFrom e:t01-n-16,
             e:t02-n-7 ;
+        st:annotationType "footnote" ;
         st:refersToActivity e:u-t01-r027 ;
         st:text "Pregnancy test and contraception check: Serum or urine pregnancy test for females of childbearing potential. Follicle stimulating hormone test may be performed for post-menopausal women. Contraception use will be checked to confirm that contraception is used consistently and correctly." .
 
     e:u-t01-n-17 a st:UnifiedAnnotation ;
-        st:annotationType "footnote" ;
-        st:occurrence e:t01-n-17,
+        prov:wasDerivedFrom e:t01-n-17,
             e:t02-n-14 ;
+        st:annotationType "footnote" ;
         st:refersToActivity e:u-t01-r028 ;
         st:text "Replication competent lentivirus (RCL): Whole blood samples will be collected to monitor for the presence of RCL-specific DNA sequences by a validated PCR-based assay. Samples may be analyzed for RCL only [redacted in source]; if negative, then remaining samples [redacted in source] may be collected and archived. Assess for RCL upon diagnosis of a new (secondary) malignancy." .
 
     e:u-t01-n-18 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-18 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-18 ;
         st:refersToActivity e:u-t01-r032 ;
         st:text "Quantitative serum immunoglobulins (local analysis): Humoral immunity will be monitored by the measurement of serum IgG, IgA, and IgM levels. On [redacted in source], samples will be collected prior to investigational product administration." .
 
     e:u-t01-n-19 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-19 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-19 ;
         st:refersToActivity e:u-t01-r033,
             e:u-t01-r034,
             e:u-t01-r035,
@@ -3354,452 +3358,453 @@
         st:text "Lymphodepletion: • Fludarabine (FC and FCA arms): 30 mg/m²/day fludarabine will be administered IV over approximately 15 to 30 minutes for 3 days, from Day -5 to Day -3. The fludarabine dose should be adjusted based on renal function; for subjects with creatinine clearance <80 mL/min, the fludarabine dose should be 20 mg/m² on each of the 3 dosing days or as per institutional guidelines. • Cyclophosphamide (FC and FCA arms): 300 mg/m²/day cyclophosphamide will be administered by IV over approximately 1 hr for 3 days, from Day -5 to Day -3. • ALLO-647 (FCA arm only): Administer 30 mg/d IV over approximately 4 hrs each day. For FCA-90, 30 mg/day x 3 days, from Day -5 to Day -3." .
 
     e:u-t01-n-2 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-2 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-2 ;
         st:refersToColumn e:u-t01-c003,
             e:u-t01-c004 ;
         st:text "Screening and Post Enrollment (Randomization): Screening procedures are to be obtained within [redacted in source]. Specific procedures to be completed [redacted in source] are listed under [redacted in source] Visit." .
 
     e:u-t01-n-20 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-20 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-20 ;
         st:refersToActivity e:u-t01-r041 ;
         st:text "Lymphoma assessments by positron emission tomography (PET)/computerized tomography (CT): tumor assessments will include all known or suspected disease sites. Disease-specific imaging as clinically appropriate will be performed as described in the study imaging manual. All scans will also be sent to a central radiology vendor, as specified in the study imaging manual. If a PET/CT was performed within [redacted in source] prior to Screening, then the results may be used for Screening disease assessment and a Screening PET/CT does not need to be done, providing there was no intervening therapy between the time of the PET/CT and Screening. Radiographic disease assessment will not be required after documented disease progression per Lugano criteria or initiation of subsequent anti-cancer therapy." .
 
     e:u-t01-n-21 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-21 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-21 ;
         st:refersToActivity e:u-t01-r042 ;
         st:text "Brain MRI: Subjects with a history of CNS disease: screening brain MRI must be stable as compared to previous brain MRI scan." .
 
     e:u-t01-n-22 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-22 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-22 ;
         st:refersToActivity e:u-t01-r043 ;
         st:text "Bone Marrow Biopsy and Aspirate: Bone marrow biopsy and aspirate will be completed [redacted in source], and at the time complete response (CR) is suspected only if bone marrow infiltration is positive or unknown at screening. Samples (screening; others as indicated) will be banked, and may be analyzed for insertion site analysis, molecular analysis, and other similar analyses. Proceduralist should aim to achieve a 2cm core to best assess cellularity." .
 
     e:u-t01-n-23 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-23 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-23 ;
         st:refersToActivity e:u-t01-r044 ;
         st:text "Lymphoma biopsy: An archival formalin-fixed paraffin-embedded (FFPE) cancer tissue block from initial diagnosis, or previously obtained cancer tissue biopsy obtained prior to screening, may be submitted in place of a fresh sample, if obtained within [redacted in source] and if the subject received no intervening systemic anti-cancer treatment during this period. Cancer tissue from cytological sampling (eg, fine needle aspirates, including FFPE cell pelletthe material) is not adequate and should not be submitted. The FFPE tissue blocks must be of sufficient size to obtain approximately 22-26 unstained slides which should be submitted to the central laboratory. For subjects who undergo a fresh biopsy [redacted in source], or an on-treatment biopsy, a total of 3 core biopsies are to be obtained when possible for translational analyses." .
 
     e:u-t01-n-24 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-24 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-24 ;
         st:refersToActivity e:u-t01-r045 ;
         st:text "MRD assessment: A plasma sample will be collected for MRD analysis using ClonoSeq or equivalent testing." .
 
     e:u-t01-n-25 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-25 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-25 ;
         st:refersToActivity e:u-t01-r052,
             e:u-t01-r053 ;
         st:text "EQ-5D-5L (PRO) and QLQ-C30 (PRO): Completion of these instruments is not required after documented disease progression per Lugano criteria or initiation of subsequent anti-cancer therapy." .
 
     e:u-t01-n-26 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-26 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-26 ;
         st:refersToActivity e:u-t01-r055 ;
         st:text "ALLO-501A in blood (flow cytometry): A blood sample will be collected to quantify ALLO-501A by a validated flow cytometry-based cellular-kinetics assay on [redacted in source], and at the indicated time points by central laboratory. Phenotypic subsets of CAR + T cells such as memory, activated and exhausted populations may also be characterized." .
 
     e:u-t01-n-27 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-27 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-27 ;
         st:refersToActivity e:u-t01-r056 ;
         st:text "ALLO-501A in blood (transgene levels): A blood sample will be collected into a tube optimized for DNA isolation on [redacted in source], at the end of infusion on [redacted in source] (ie, within 30 min after infusion), and at the indicated time points to quantify ALLO-501A transgene levels by a validated qPCR-based transgene assay, performed by central laboratory." .
 
     e:u-t01-n-28 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-28 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-28 ;
         st:refersToActivity e:u-t01-r057,
             e:u-t01-r058,
             e:u-t01-r059 ;
         st:text "ALLO-501A detection in lymph node, BM, and CSF: A sample of the indicated tissues will be evaluated to investigate the quantity of ALLO-501A in tissue compartments that may harbor tumor cells as clinically indicated. ALLO-501A may be measured by flow cytometry and/or qPCR-based assays by central laboratory. If subject experiences prolonged (>42 days) cytopenia a bone marrow aspirate will be collected for TCR clonality assessment, central CAR flow cytometry analysis, VCN and potential RNASeq. CSF will be collected, as clinically indicated, at any time if Grade 3 and above ALLO-501A related neurological AEs and/or suspected encephalitis are observed. In addition to the ALLO-501A detection, infectious workup (including HHV) may also be performed with the CSF sample collected." .
 
     e:u-t01-n-29 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-29 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-29 ;
         st:refersToActivity e:u-t01-r060 ;
         st:text "ALLO-647 pharmacokinetics (PK) assessment (FCA arm only): Blood samples will be collected at each time point for PK analysis of ALLO-647. ALLO-647 serum concentration will be measured by immunoassay during and following ALLO-647 infusions at the following time-points: FCA-90: on [redacted in source] pre-dose, and end of infusion (within 15 minutes), [redacted in source] pre-dose, and end of infusion (within 15 minutes), [redacted in source] pre-dose, and end of infusion (within 15 minutes). [redacted in source] collect sample pre-ALLO-501A infusion, and at subsequent days as shown in the schedule. Testing will be performed at a central laboratory." .
 
     e:u-t01-n-3 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-3 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-3 ;
         st:refersToActivity e:u-t01-r004 ;
         st:text "Informed Consent: Pre-screening or Screening Consent for this study must be obtained prior to undergoing any study specific procedures." .
 
     e:u-t01-n-30 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-30 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-30 ;
         st:refersToActivity e:u-t01-r061 ;
         st:text "Fludarabine and cyclophosphamide pharmacokinetics (PK) assessment (FC and FCA arms): Blood samples will be collected at each time point for PK analysis of fludarabine and cyclophosphamide. Fludarabine and cyclophosphamide concentration will be measured by immunoassay during and following fludarabine and cyclophosphamide infusions at the following time-points: on [redacted in source] pre-dose, end of fludarabine infusion (within 15 minutes), end of cyclophosphamide infusion (within 15 minutes), [redacted in source] pre-dose, end of fludarabine infusion (within 15 minutes), end of cyclophosphamide infusion (within 15 minutes), [redacted in source] pre-dose, and end of fludarabine infusion (within 15 minutes), end of cyclophosphamide infusion (within 15 minutes). [redacted in source] collect sample pre-ALLO-501A infusion, and at subsequent days as shown in the schedule. Testing will be performed at a central laboratory." .
 
     e:u-t01-n-31 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-31 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-31 ;
         st:refersToActivity e:u-t01-r062 ;
         st:text "Cytokines and Soluble Proteins: Analysis will be completed at a central lab. Serum cytokines assessed for cytokine release syndrome (CRS) safety management will be managed locally. On [redacted in source], the cytokine assessment (blood) will be performed prior to start of lymphodepletion treatment. On [redacted in source], samples will be collected prior to ALLO-501A infusion." .
 
     e:u-t01-n-32 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-32 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-32 ;
         st:refersToActivity e:u-t01-r064 ;
         st:text "Anti-ALLO-501A Antibodies (anti-scFv and anti-TALEN antibodies): A blood sample will be collected into a tube optimized for serum isolation to monitor for the development of ALLO-501A and TALEN-specific antibodies. Testing will be performed at a central laboratory." .
 
     e:u-t01-n-33 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-33 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-33 ;
         st:refersToActivity e:u-t01-r065 ;
         st:text "Anti-ALLO-647 Anti-Drug-Antibodies (FCA arm only): circulating levels of human anti-ALLO-647 antibodies will be assessed in serum by immunoassays up to [redacted in source] or up to 2 consecutive negative tests post-dosing completion whichever is the latest. Neutralizing antibody testing will be performed only in case of positive anti-drug antibody (ADA). Testing will be performed at a central laboratory." .
 
     e:u-t01-n-34 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-34 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-34 ;
         st:refersToActivity e:u-t01-r066 ;
         st:text "Donor-specific anti-human leukocyte antigen (HLA) antibodies (DSA): (On study): Binding of C1q to HLA Class I and II DSA will be tested in case of positive DSA results following [redacted in source]." .
 
     e:u-t01-n-35 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-35 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-35 ;
         st:refersToActivity e:u-t01-r068 ;
         st:text "TBNK Assay: A blood sample will be collected for the enumeration of T, B, and natural killer (NK) cells by a flow cytometry-based assay to monitor the depth and duration of lymphodepletion. Samples will be collected before administration of ALLO-647 ([redacted in source]) or ALLO-501A ([redacted in source]). Testing will be performed at a central laboratory." .
 
     e:u-t01-n-36 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-36 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-36 ;
         st:refersToActivity e:u-t01-r069 ;
         st:text "Gene expression (RNA) profile: Gene expression in whole blood associated with CART cell phenotype, activation state, and anti-tumor activity will be measured by RNA sequencing in blood, and bone marrow if bone marrow is collected to monitor response. Testing will be performed at a central laboratory." .
 
     e:u-t01-n-37 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-37 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-37 ;
         st:refersToActivity e:u-t01-r070 ;
         st:text "TCR sequencing: Whole blood samples will be collected into a tube optimized for isolation of DNA at the indicated time point to assess the clonality of ALLO-501A, the subject T cell repertoire by TCR sequencing analysis by a central laboratory. Testing will be performed at a central laboratory." .
 
     e:u-t01-n-38 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-38 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-38 ;
         st:refersToActivity e:u-t01-r075 ;
         st:text "Genomic safety biospecimen: Unless prohibited by local regulations or ethics committee decision, a blood sample will be collected during [redacted in source], and [redacted in source], for assays related to treatment response in the disease under study, e.g. insertion site analysis, malignancy panels, microbial cell–free DNA (mcfDNA) for pathogens that cause infections, etc." .
 
     e:u-t01-n-39 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-39 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-39 ;
         st:refersToActivity e:u-t01-r076 ;
         st:text "Banked serum and plasma samples: Serum and plasma samples will be collected at the indicated timepoints and banked for future studies including endemic infectious diseases (e.g. HHV-6/7)." .
 
     e:u-t01-n-4 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-4 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-4 ;
         st:refersToActivity e:u-t01-r006 ;
         st:text "Medical History: Includes history of disease process other than the cancer under study (active or resolved) and concurrent illness. Includes any current medical treatments for any condition. Demographic data collection will take place as part of the Screening Visit and will include the collection of sex, age, race and ethnicity." .
 
     e:u-t01-n-40 a st:UnifiedAnnotation ;
-        st:annotationType "footnote" ;
-        st:occurrence e:t01-n-40,
+        prov:wasDerivedFrom e:t01-n-40,
             e:t02-n-16 ;
+        st:annotationType "footnote" ;
         st:refersToActivity e:u-t01-r077 ;
         st:text "PBMCs: Peripheral blood mononuclear cells (PBMCs) will be collected at the indicated timepoints and cryopreserved for future cytogenetics, cellular, molecular or proteomic studies." .
 
     e:u-t01-n-41 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-41 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-41 ;
         st:refersToActivity e:u-t01-r078 ;
         st:text "Focal CNA or risk score: A plasma sample will be collected for focal copy number alteration (CNA) or risk score (Cherng et al, 2022)." .
 
     e:u-t01-n-5 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-5 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-5 ;
         st:refersToActivity e:u-t01-r007 ;
         st:text "Viral/bacterial/protozoal assessment by IgG and IgM serology tests, and reflex PCR in case of IgM seropositive result whenever clinically appropriate, except for CMV for which IgG serology test and DNA PCR (instead of IgM serology test) should be performed: Cytomegalovirus (CMV), Epstein Barr virus (EBV), human immunodeficiency virus (HIV)-1, HIV-2, hepatitis B (HBV, HbsAG, antiHBc, antiHbs), hepatitis C (HCV). IGRA for Latent TB. For subjects living in or travelling to endemic areas screening should be considered for West Nile Virus, Strongyloides, Cocciomycosis, and, Histoplamosis. Serum Aspergillus galactomannan antigen should be sent in high-risk patients." .
 
     e:u-t01-n-6 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-6 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-6 ;
         st:refersToActivity e:u-t01-r010 ;
         st:text "Physical examination (PE): Physical examination (with neurologic exam) will include weight and height. Height will only be required [redacted in source]." .
 
     e:u-t01-n-7 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-7 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-7 ;
         st:refersToActivity e:u-t01-r011 ;
         st:text "Vital Signs: Includes temperature (oral, tympanic, temporal or axillary), blood pressure (BP), pulse rate and oxygen saturation level. Oxygen saturation will be evaluated by pulse oximetry. On [redacted in source], to be performed [redacted in source]." .
 
     e:u-t01-n-8 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-8 ;
         st:annotationType "footnote" ;
         st:documentReference e:u-t01-n-8-d01 ;
-        st:occurrence e:t01-n-8 ;
         st:refersToActivity e:u-t01-r013 ;
         st:text "ICE Assessment/ ICANS. Conduct immune effector cell-associated encephalopathy (ICE) score at screening. Conduct ICE score and immune effector cell-associated neurotoxicity syndrome (ICANS) grading as clinically indicated, starting on [redacted in source] ICE and ICANS grading scales are provided in Appendix 8." .
 
     e:u-t01-n-9 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t01-n-9 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t01-n-9 ;
         st:refersToActivity e:u-t01-r014 ;
         st:text "12 Lead electrocardiogram (ECG): At each time point, 12 lead ECG will be performed to determine cardiac safety and QTcF interval. On [redacted in source], ECG will be performed prior to investigational product administration. If the QTcF is prolonged (>500 msec), the ECG should be re-evaluated by a qualified person at the institution for confirmation." .
 
     e:u-t01-r001 a st:UnifiedProperty ;
-        st:level 1 ;
-        st:member e:t01-r001,
+        prov:wasDerivedFrom e:t01-r001,
             e:t02-r001 ;
+        st:level 1 ;
         st:propertyName "Epoch" ;
         st:propertyType "epoch" .
 
     e:u-t02-n-1 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t02-n-1 ;
         st:annotationType "placeholder" ;
-        st:occurrence e:t02-n-1 ;
         st:placeholderReason "redacted" ;
         st:refersToProperty e:u-t01-r003 ;
         st:text "" .
 
     e:u-t02-n-10 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t02-n-10 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t02-n-10 ;
         st:refersToActivity e:u-t01-r041 ;
         st:text "PET/CT Lymphoma assessments by positron emission tomography (PET)/computerized tomography (CT): tumor assessments will include all known or suspected disease sites. Disease-specific imaging as clinically appropriate will be performed as described in the study imaging manual. Radiographic disease assessment will not be required after documented disease progression per Lugano criteria or initiation of subsequent anti-cancer therapy." .
 
     e:u-t02-n-11 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t02-n-11 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t02-n-11 ;
         st:refersToActivity e:u-t01-r043 ;
         st:text "Bone Marrow Biopsy and Aspirate: Bone marrow biopsy and aspirate will be completed at the time complete response (CR) is suspected only if bone marrow infiltration is positive or unknown at screening, and as clinically indicated. Samples (screening; others as indicated) will be banked, and may be analyzed for insertion site analysis, molecular analysis, and other similar analyses. Proceduralist should aim to achieve a 2cm core to best assess cellularity. Not required after documented disease progression per Lugano criteria or initiation of subsequent anti-cancer therapy." .
 
     e:u-t02-n-12 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t02-n-12 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t02-n-12 ;
         st:refersToActivity e:u-t02-r018 ;
         st:text "Lymph node biopsy: To be performed as clinically indicated. Not required after documented disease progression per Lugano criteria or initiation of subsequent anti-cancer therapy." .
 
     e:u-t02-n-13 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t02-n-13 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t02-n-13 ;
         st:refersToActivity e:u-t02-r022 ;
         st:text "Follow-up for survival: All randomized subjects will be followed in the follow-up period for survival and disease status. As part of the study sites may be asked to conduct searches of public records, such as those establishing survival status, if available, to obtain survival data if the subject survival status is not already known. Sites may be also asked to also retrieve autopsy reports to confirm status of disease at the time of death and as per FDA Guidance: Testing of Retroviral Vector-Based Human Gene Therapy Products for Replication Competent Retrovirus During Product Manufacture and Patient Follow-up (July 2018)" .
 
     e:u-t02-n-15 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t02-n-15 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t02-n-15 ;
         st:refersToActivity e:u-t01-r075 ;
         st:text "Genomic safety biospecimen: Unless prohibited by local regulations or ethics committee decision, a blood sample will be collected during [redacted in source] and every [redacted in source], for assays related to treatment response in the disease under study, eg, insertion site analysis, malignancy panels, etc." .
 
     e:u-t02-n-2 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t02-n-2 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t02-n-2 ;
         st:refersToActivity e:u-t01-r010 ;
         st:text "Physical examination (PE): Physical examination will include weight. Not required after documented disease progression per Lugano criteria or initiation of subsequent anti-cancer therapy." .
 
     e:u-t02-n-3 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t02-n-3 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t02-n-3 ;
         st:refersToActivity e:u-t01-r018 ;
         st:text "CBC Hematology: complete blood count (CBC) with differential (should include % and absolute number of neutrophils, lymphocytes, monocytes, eosinophils, basophils, and reticulocyte count), hemoglobin, hematocrit, platelet counts. Not required after documented disease progression per Lugano criteria or initiation of subsequent anti-cancer therapy." .
 
     e:u-t02-n-4 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t02-n-4 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t02-n-4 ;
         st:refersToActivity e:u-t01-r019 ;
         st:text "Blood Chemistry (fasting not required): should include: alanine aminotransferase (ALT), albumin, alkaline phosphatase, aspartate aminotransferase (AST), bicarbonate, total bilirubin, blood urea nitrogen (BUN), chloride, serum calcium, creatinine, creatinine clearance, glucose, lactate dehydrogenase, magnesium, sodium, phosphorus or phosphate, total protein, potassium, uric acid, serum ferritin, C- reactive protein (CRP). Not required after documented disease progression per Lugano criteria or initiation of subsequent anti-cancer therapy." .
 
     e:u-t02-n-5 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t02-n-5 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t02-n-5 ;
         st:refersToActivity e:u-t02-r008 ;
         st:text "TSH (FCA arm only)" .
 
     e:u-t02-n-6 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t02-n-6 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t02-n-6 ;
         st:refersToActivity e:u-t02-r009 ;
         st:text "Urinalysis (FCA arm only): Urine dipstick for protein, glucose, and blood: If positive collect 24 hr and/or microscopic cell count (Reflex Testing)" .
 
     e:u-t02-n-9 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t02-n-9 ;
         st:annotationType "footnote" ;
-        st:occurrence e:t02-n-9 ;
         st:refersToActivity e:u-t01-r052,
             e:u-t01-r053 ;
         st:text "EQ-5D-5L (PRO) and QLQ-C30 (PRO): Not required after documented disease progression per Lugano criteria or initiation of subsequent anti-cancer therapy." .
 
     e:u-t02-n-pr1 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t02-n-pr1 ;
         st:annotationType "source_note" ;
         st:documentReference e:u-t02-n-pr1-d01 ;
-        st:occurrence e:t02-n-pr1 ;
         st:refersToActivity e:u-t01-r047 ;
         st:text "See Section 8" .
 
     e:u-t02-n-pr2 a st:UnifiedAnnotation ;
+        prov:wasDerivedFrom e:t02-n-pr2 ;
         st:annotationType "source_note" ;
         st:documentReference e:u-t02-n-pr2-d01 ;
-        st:occurrence e:t02-n-pr2 ;
         st:refersToActivity e:u-t01-r048 ;
         st:text "See Section 5.11" .
 
-    page:130 a st:Page ;
-        st:inFile <https://kerfors.github.io/soa-tables/id/sha256/b4f3e77ced06878713931201f6d37ae8582db6c240c8415a0f00e1fddb29d88e> ;
+    page:130 a fabio:Page,
+            st:Page ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/b4f3e77ced06878713931201f6d37ae8582db6c240c8415a0f00e1fddb29d88e> ;
         st:pageNumber 130 .
 
     e:t01-n-1 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "1" .
 
     e:t01-n-10 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "10" .
 
     e:t01-n-11 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "11" .
 
     e:t01-n-12 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "12" .
 
     e:t01-n-13 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "13" .
 
     e:t01-n-14 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "14" .
 
     e:t01-n-15 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "15" .
 
     e:t01-n-16 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "16" .
 
     e:t01-n-17 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "17" .
 
     e:t01-n-18 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "18" .
 
     e:t01-n-19 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "19" .
 
     e:t01-n-2 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "2" .
 
     e:t01-n-20 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "20" .
 
     e:t01-n-21 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "21" .
 
     e:t01-n-22 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "22" .
 
     e:t01-n-23 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "23" .
 
     e:t01-n-24 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "24" .
 
     e:t01-n-25 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "25" .
 
     e:t01-n-26 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "26" .
 
     e:t01-n-27 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "27" .
 
     e:t01-n-28 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "28" .
 
     e:t01-n-29 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "29" .
 
     e:t01-n-3 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "3" .
 
     e:t01-n-30 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "30" .
 
     e:t01-n-31 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "31" .
 
     e:t01-n-32 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "32" .
 
     e:t01-n-33 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "33" .
 
     e:t01-n-34 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "34" .
 
     e:t01-n-35 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "35" .
 
     e:t01-n-36 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "36" .
 
     e:t01-n-37 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "37" .
 
     e:t01-n-38 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "38" .
 
     e:t01-n-39 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "39" .
 
     e:t01-n-4 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "4" .
 
     e:t01-n-40 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "40" .
 
     e:t01-n-41 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "41" .
 
     e:t01-n-5 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "5" .
 
     e:t01-n-6 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "6" .
 
     e:t01-n-7 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "7" .
 
     e:t01-n-8 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "8" .
 
     e:t01-n-9 a st:SourceAnnotation ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:marker "9" .
 
     e:t01-r004-c003 a st:SourceCell ;
@@ -3828,7 +3833,7 @@
         st:value "X" .
 
     e:t01-r009 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Clinical Evaluation" ;
@@ -4226,7 +4231,7 @@
         st:value "As clinically indicated" .
 
     e:t01-r016 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Local Laboratory" ;
@@ -4804,7 +4809,7 @@
         st:value "X" .
 
     e:t01-r033 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Lymphodepletion" ;
@@ -4857,7 +4862,7 @@
         st:value "X" .
 
     e:t01-r037 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Treatment" ;
@@ -5210,7 +5215,7 @@
         st:value "X" .
 
     e:t01-r046 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Other Clinical assessments" ;
@@ -5468,7 +5473,7 @@
         st:value "X" .
 
     e:t01-r054 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Cellular kinetics/PK assessments – central laboratory testing" ;
@@ -5911,7 +5916,7 @@
         st:value "X" .
 
     e:t01-r063 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Immunogenicity assessments" ;
@@ -5999,7 +6004,7 @@
         st:value "X" .
 
     e:t01-r067 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Pharmacodynamic assessments" ;
@@ -6157,7 +6162,7 @@
         st:value "X" .
 
     e:t01-r074 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Other assessments" ;
@@ -6305,75 +6310,75 @@
         st:value "X" .
 
     e:t02-n-1 a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "1" .
 
     e:t02-n-10 a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "10" .
 
     e:t02-n-11 a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "11" .
 
     e:t02-n-12 a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "12" .
 
     e:t02-n-13 a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "13" .
 
     e:t02-n-14 a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "14" .
 
     e:t02-n-15 a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "15" .
 
     e:t02-n-16 a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "16" .
 
     e:t02-n-2 a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "2" .
 
     e:t02-n-3 a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "3" .
 
     e:t02-n-4 a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "4" .
 
     e:t02-n-5 a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "5" .
 
     e:t02-n-6 a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "6" .
 
     e:t02-n-7 a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "7" .
 
     e:t02-n-8 a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "8" .
 
     e:t02-n-9 a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "9" .
 
     e:t02-n-pr1 a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "pr1" .
 
     e:t02-n-pr2 a st:SourceAnnotation ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:marker "pr2" .
 
     e:t02-r004-c002 a st:SourceCell ;
@@ -6577,7 +6582,7 @@
         st:value "As clinically indicated" .
 
     e:t02-r019 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Other assessments" ;
@@ -6645,8 +6650,8 @@
         st:value "X" .
 
     e:u-t01-c002 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c002 ;
         st:compositeLabel "Pre-Screening" ;
-        st:member e:t01-c002 ;
         st:propertyValue e:u-t01-c002-r001,
             e:u-t01-c002-r002,
             e:u-t01-c002-r003 ;
@@ -7118,47 +7123,47 @@
         st:target "8" .
 
     e:u-t01-r002 a st:UnifiedProperty ;
-        st:level 2 ;
-        st:member e:t01-r002,
+        prov:wasDerivedFrom e:t01-r002,
             e:t02-r002 ;
+        st:level 2 ;
         st:propertyName "Visit Identifier" ;
         st:propertyType "visit" .
 
     e:u-t01-r003 a st:UnifiedProperty ;
-        st:member e:t01-r003,
+        prov:wasDerivedFrom e:t01-r003,
             e:t02-r003 ;
         st:propertyName "Visit Window" ;
         st:propertyType "window" .
 
     e:u-t01-r005 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r005 ;
         st:displayOrder 2 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r005 ;
         st:name "Tumor history" ;
         st:parentName "" ;
         st:qualifiedKey "::Tumor history" .
 
     e:u-t01-r008 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r008 ;
         st:displayOrder 5 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r008 ;
         st:name "Eligibility criteria" ;
         st:parentName "" ;
         st:qualifiedKey "::Eligibility criteria" .
 
     e:u-t01-r038 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r038 ;
         st:displayOrder 32 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r038 ;
         st:name "ALLO-501A" ;
         st:parent e:u-t01-r037 ;
         st:parentName "Treatment" ;
@@ -7244,42 +7249,47 @@
         st:target "5.11" .
 
     <https://kerfors.github.io/soa-tables/id/study/NCT05714345> a st:Study ;
-        st:studyKey "NCT05714345" .
+        dct:identifier "NCT05714345" .
 
-    e:decision-ccorr-001 a st:Decision ;
-        st:decidedAt "2026-11-01T15:35:00Z"^^xsd:dateTime ;
+    e:decision-ccorr-001 a prov:Activity,
+            st:Decision ;
+        prov:endedAtTime "2026-11-01T15:35:00Z"^^xsd:dateTime ;
         st:decidedByPerson "Kerstin Forsberg" ;
         st:decisionSource e:t02-r009 ;
         st:decisionTarget e:t01-r023 ;
         st:op "split" ;
         st:reason "Not the same row: '(FCA arm only)' names a different population." .
 
-    e:decision-ccorr-002 a st:Decision ;
-        st:decidedAt "2026-11-01T15:35:00Z"^^xsd:dateTime ;
+    e:decision-ccorr-002 a prov:Activity,
+            st:Decision ;
+        prov:endedAtTime "2026-11-01T15:35:00Z"^^xsd:dateTime ;
         st:decidedByPerson "Kerstin Forsberg" ;
         st:decisionSource e:t02-r014 ;
         st:decisionTarget e:t01-r040 ;
         st:op "keep" ;
         st:reason "Same row: the names differ only in spelling, case, spacing, hyphen, number or wording (rule of 2026-10-04)." .
 
-    e:decision-ccorr-003 a st:Decision ;
-        st:decidedAt "2026-11-01T15:35:00Z"^^xsd:dateTime ;
+    e:decision-ccorr-003 a prov:Activity,
+            st:Decision ;
+        prov:endedAtTime "2026-11-01T15:35:00Z"^^xsd:dateTime ;
         st:decidedByPerson "Kerstin Forsberg" ;
         st:decisionSource e:t02-r020 ;
         st:decisionTarget e:t01-r047 ;
         st:op "keep" ;
         st:reason "Same row: the names differ only in spelling, case, spacing, hyphen, number or wording (rule of 2026-10-04)." .
 
-    e:decision-ccorr-004 a st:Decision ;
-        st:decidedAt "2026-11-01T15:35:00Z"^^xsd:dateTime ;
+    e:decision-ccorr-004 a prov:Activity,
+            st:Decision ;
+        prov:endedAtTime "2026-11-01T15:35:00Z"^^xsd:dateTime ;
         st:decidedByPerson "Kerstin Forsberg" ;
         st:decisionSource e:t02-r021 ;
         st:decisionTarget e:t01-r048 ;
         st:op "keep" ;
         st:reason "Same row: the names differ only in spelling, case, spacing, hyphen, number or wording (rule of 2026-10-04)." .
 
-    e:decision-ccorr-005 a st:Decision ;
-        st:decidedAt "2026-11-01T15:35:00Z"^^xsd:dateTime ;
+    e:decision-ccorr-005 a prov:Activity,
+            st:Decision ;
+        prov:endedAtTime "2026-11-01T15:35:00Z"^^xsd:dateTime ;
         st:decidedByPerson "Kerstin Forsberg" ;
         st:decisionSource e:t02-r008 ;
         st:decisionTarget e:t01-r029 ;
@@ -7287,11 +7297,11 @@
         st:reason "Not the same row: '(FCA arm only)' names a different population." .
 
     e:t01-c002 a st:SourceColumn ;
-        st:columnPosition 2 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 2 .
 
     e:t01-r004 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Informed consent" ;
@@ -7299,7 +7309,7 @@
         st:rowPosition 4 .
 
     e:t01-r005 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Tumor history" ;
@@ -7307,7 +7317,7 @@
         st:rowPosition 5 .
 
     e:t01-r006 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Medical history" ;
@@ -7315,7 +7325,7 @@
         st:rowPosition 6 .
 
     e:t01-r007 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Viral/bacterial/protozoal assessment" ;
@@ -7323,7 +7333,7 @@
         st:rowPosition 7 .
 
     e:t01-r008 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Eligibility criteria" ;
@@ -7331,7 +7341,7 @@
         st:rowPosition 8 .
 
     e:t01-r038 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "ALLO-501A" ;
@@ -7339,7 +7349,7 @@
         st:rowPosition 38 .
 
     e:t01-r078 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Focal CNA or Risk Score" ;
@@ -7347,7 +7357,7 @@
         st:rowPosition 78 .
 
     e:t02-r010 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Pregnancy test and contraception check" ;
@@ -7355,75 +7365,75 @@
         st:rowPosition 10 .
 
     e:u-t01-r004 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r004 ;
         st:displayOrder 1 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r004 ;
         st:name "Informed consent" ;
         st:parentName "" ;
         st:qualifiedKey "::Informed consent" .
 
     e:u-t01-r006 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r006 ;
         st:displayOrder 3 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r006 ;
         st:name "Medical history" ;
         st:parentName "" ;
         st:qualifiedKey "::Medical history" .
 
     e:u-t01-r007 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r007 ;
         st:displayOrder 4 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r007 ;
         st:name "Viral/bacterial/protozoal assessment" ;
         st:parentName "" ;
         st:qualifiedKey "::Viral/bacterial/protozoal assessment" .
 
     e:u-t01-r022 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r022 ;
         st:displayOrder 19 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r022 ;
         st:name "Blood culture (aerobic and anaerobic)" ;
         st:parent e:u-t01-r016 ;
         st:parentName "Local Laboratory" ;
         st:qualifiedKey "Local Laboratory::Blood culture (aerobic and anaerobic)" .
 
     e:u-t01-r037 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r037 ;
         st:displayOrder 31 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader true ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r037 ;
         st:name "Treatment" ;
         st:parentName "" ;
         st:qualifiedKey "::Treatment" .
 
     e:u-t01-r078 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r078 ;
         st:displayOrder 66 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r078 ;
         st:name "Focal CNA or Risk Score" ;
         st:parent e:u-t01-r074 ;
         st:parentName "Other assessments" ;
         st:qualifiedKey "Other assessments::Focal CNA or Risk Score" .
 
     e:t01-r017 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "ALLO-501A Donor-specific anti-HLA antibodies: screening (central lab)" ;
@@ -7431,7 +7441,7 @@
         st:rowPosition 17 .
 
     e:t01-r022 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Blood culture (aerobic and anaerobic)" ;
@@ -7439,7 +7449,7 @@
         st:rowPosition 22 .
 
     e:t01-r040 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Tumor Assessments" ;
@@ -7447,7 +7457,7 @@
         st:rowPosition 40 .
 
     e:t01-r075 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Genomic safety biospecimen" ;
@@ -7455,7 +7465,7 @@
         st:rowPosition 75 .
 
     e:t02-r014 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchDecision e:decision-ccorr-002 ;
         st:matchStatus "fuzzy_auto" ;
@@ -7464,7 +7474,7 @@
         st:rowPosition 14 .
 
     e:t02-r020 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 0.9333333333333333 ;
         st:matchDecision e:decision-ccorr-003 ;
         st:matchStatus "fuzzy_cross_parent" ;
@@ -7473,7 +7483,7 @@
         st:rowPosition 20 .
 
     e:t02-r021 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchDecision e:decision-ccorr-004 ;
         st:matchStatus "fuzzy_cross_parent" ;
@@ -7482,53 +7492,53 @@
         st:rowPosition 21 .
 
     e:u-t01-r017 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r017 ;
         st:displayOrder 14 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r017 ;
         st:name "ALLO-501A Donor-specific anti-HLA antibodies: screening (central lab)" ;
         st:parent e:u-t01-r016 ;
         st:parentName "Local Laboratory" ;
         st:qualifiedKey "Local Laboratory::ALLO-501A Donor-specific anti-HLA antibodies: screening (central lab)" .
 
     e:u-t01-r029 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r029 ;
         st:displayOrder 23 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r029 ;
         st:name "TSH" ;
         st:parent e:u-t01-r016 ;
         st:parentName "Local Laboratory" ;
         st:qualifiedKey "Local Laboratory::TSH" .
 
     e:u-t01-r063 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r063 ;
         st:displayOrder 54 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader true ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r063 ;
         st:name "Immunogenicity assessments" ;
         st:parentName "" ;
         st:qualifiedKey "::Immunogenicity assessments" .
 
     e:u-t01-r067 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r067 ;
         st:displayOrder 58 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader true ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r067 ;
         st:name "Pharmacodynamic assessments" ;
         st:parentName "" ;
         st:qualifiedKey "::Pharmacodynamic assessments" .
 
     e:t01-r027 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Pregnancy test and contraception check" ;
@@ -7536,7 +7546,7 @@
         st:rowPosition 27 .
 
     e:t01-r034 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Fludarabine (FC and FCA)" ;
@@ -7544,7 +7554,7 @@
         st:rowPosition 34 .
 
     e:t01-r035 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Cyclophosphamide (FC and FCA)" ;
@@ -7552,7 +7562,7 @@
         st:rowPosition 35 .
 
     e:t01-r036 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "ALLO-647: FCA-90 (FCA only)" ;
@@ -7560,30 +7570,30 @@
         st:rowPosition 36 .
 
     e:t02-r001 a st:SourcePropertyRow ;
+        dct:isPartOf e:t02 ;
         st:hierarchyPosition 1 ;
-        st:inTable e:t02 ;
         st:level 1 ;
         st:propertyName "Epoch" ;
         st:propertyType "epoch" ;
         st:rowPosition 1 .
 
     e:t02-r002 a st:SourcePropertyRow ;
+        dct:isPartOf e:t02 ;
         st:hierarchyPosition 2 ;
-        st:inTable e:t02 ;
         st:level 2 ;
         st:propertyName "Visit Identifier" ;
         st:propertyType "visit" ;
         st:rowPosition 2 .
 
     e:t02-r003 a st:SourcePropertyRow ;
+        dct:isPartOf e:t02 ;
         st:hierarchyPosition 3 ;
-        st:inTable e:t02 ;
         st:propertyName "Visit Window" ;
         st:propertyType "window" ;
         st:rowPosition 3 .
 
     e:t02-r004 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Physical examination" ;
@@ -7591,7 +7601,7 @@
         st:rowPosition 4 .
 
     e:t02-r005 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "ECOG performance status" ;
@@ -7599,7 +7609,7 @@
         st:rowPosition 5 .
 
     e:t02-r006 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "CBC w/differential" ;
@@ -7607,7 +7617,7 @@
         st:rowPosition 6 .
 
     e:t02-r007 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Blood Chemistry" ;
@@ -7615,7 +7625,7 @@
         st:rowPosition 7 .
 
     e:t02-r011 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Reflex autoantibodies" ;
@@ -7623,7 +7633,7 @@
         st:rowPosition 11 .
 
     e:t02-r012 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "EQ-5D (PRO)" ;
@@ -7631,7 +7641,7 @@
         st:rowPosition 12 .
 
     e:t02-r013 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "QLQ-C30 (PRO)" ;
@@ -7639,7 +7649,7 @@
         st:rowPosition 13 .
 
     e:t02-r015 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "PET/CT" ;
@@ -7647,7 +7657,7 @@
         st:rowPosition 15 .
 
     e:t02-r016 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Brain MRI" ;
@@ -7655,7 +7665,7 @@
         st:rowPosition 16 .
 
     e:t02-r017 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Bone marrow aspirate and biopsy" ;
@@ -7663,7 +7673,7 @@
         st:rowPosition 17 .
 
     e:t02-r018 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Lymph node biopsy" ;
@@ -7671,7 +7681,7 @@
         st:rowPosition 18 .
 
     e:t02-r022 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Follow-up for survival and subsequent anticancer treatment (telephone contact if visits are discontinued)" ;
@@ -7679,7 +7689,7 @@
         st:rowPosition 22 .
 
     e:t02-r023 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "RCL" ;
@@ -7687,7 +7697,7 @@
         st:rowPosition 23 .
 
     e:t02-r024 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "Genomic safety biospecimen" ;
@@ -7695,7 +7705,7 @@
         st:rowPosition 24 .
 
     e:t02-r025 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
         st:name "PBMCs" ;
@@ -7703,110 +7713,110 @@
         st:rowPosition 25 .
 
     e:u-t01-r033 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r033 ;
         st:displayOrder 27 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader true ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r033 ;
         st:name "Lymphodepletion" ;
         st:parentName "" ;
         st:qualifiedKey "::Lymphodepletion" .
 
     e:u-t01-r034 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r034 ;
         st:displayOrder 28 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r034 ;
         st:name "Fludarabine (FC and FCA)" ;
         st:parent e:u-t01-r033 ;
         st:parentName "Lymphodepletion" ;
         st:qualifiedKey "Lymphodepletion::Fludarabine (FC and FCA)" .
 
     e:u-t01-r035 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r035 ;
         st:displayOrder 29 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r035 ;
         st:name "Cyclophosphamide (FC and FCA)" ;
         st:parent e:u-t01-r033 ;
         st:parentName "Lymphodepletion" ;
         st:qualifiedKey "Lymphodepletion::Cyclophosphamide (FC and FCA)" .
 
     e:u-t01-r036 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r036 ;
         st:displayOrder 30 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r036 ;
         st:name "ALLO-647: FCA-90 (FCA only)" ;
         st:parent e:u-t01-r033 ;
         st:parentName "Lymphodepletion" ;
         st:qualifiedKey "Lymphodepletion::ALLO-647: FCA-90 (FCA only)" .
 
     e:u-t01-r046 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r046 ;
         st:displayOrder 40 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader true ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r046 ;
         st:name "Other Clinical assessments" ;
         st:parentName "" ;
         st:qualifiedKey "::Other Clinical assessments" .
 
     e:u-t02-r008 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t02-r008 ;
         st:displayOrder 68 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t02-r008 ;
         st:name "TSH (FCA arm only)" ;
         st:parentName "" ;
         st:qualifiedKey "::TSH (FCA arm only)" .
 
     e:u-t02-r009 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t02-r009 ;
         st:displayOrder 69 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t02-r009 ;
         st:name "Urinalysis (FCA arm only)" ;
         st:parentName "" ;
         st:qualifiedKey "::Urinalysis (FCA arm only)" .
 
     e:u-t02-r018 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t02-r018 ;
         st:displayOrder 70 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t02-r018 ;
         st:name "Lymph node biopsy" ;
         st:parentName "Tumor assessments" ;
         st:qualifiedKey "Tumor assessments::Lymph node biopsy" .
 
     e:u-t02-r022 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t02-r022 ;
         st:displayOrder 67 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t02-r022 ;
         st:name "Follow-up for survival and subsequent anticancer treatment (telephone contact if visits are discontinued)" ;
         st:parent e:u-t01-r074 ;
         st:parentName "Other assessments" ;
         st:qualifiedKey "Other assessments::Follow-up for survival and subsequent anticancer treatment (telephone contact if visits are discontinued)" .
 
     e:t01-r014 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "12 lead ECG" ;
@@ -7814,7 +7824,7 @@
         st:rowPosition 14 .
 
     e:t01-r028 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "RCL" ;
@@ -7822,7 +7832,7 @@
         st:rowPosition 28 .
 
     e:t01-r066 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "ALLO-501A donor-specific anti-HLA antibodies(serum)" ;
@@ -7830,72 +7840,73 @@
         st:rowPosition 66 .
 
     e:u-t01-r014 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r014 ;
         st:displayOrder 11 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r014 ;
         st:name "12 lead ECG" ;
         st:parent e:u-t01-r009 ;
         st:parentName "Clinical Evaluation" ;
         st:qualifiedKey "Clinical Evaluation::12 lead ECG" .
 
     e:u-t01-r027 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r027,
+            e:t02-r010 ;
         st:displayOrder 21 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
-        st:member e:t01-r027,
-            e:t02-r010 ;
         st:name "Pregnancy test and contraception check" ;
         st:parent e:u-t01-r016 ;
         st:parentName "Local Laboratory" ;
         st:qualifiedKey "Local Laboratory::Pregnancy test and contraception check" .
 
     e:u-t01-r040 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r040,
+            e:t02-r014 ;
         st:displayOrder 34 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader true ;
         st:matchConfidence 1.0 ;
         st:matchStatus "fuzzy_auto" ;
-        st:member e:t01-r040,
-            e:t02-r014 ;
         st:name "Tumor Assessments" ;
         st:parentName "" ;
         st:qualifiedKey "::Tumor Assessments" .
 
     e:u-t01-r066 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r066 ;
         st:displayOrder 57 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r066 ;
         st:name "ALLO-501A donor-specific anti-HLA antibodies(serum)" ;
         st:parent e:u-t01-r063 ;
         st:parentName "Immunogenicity assessments" ;
         st:qualifiedKey "Immunogenicity assessments::ALLO-501A donor-specific anti-HLA antibodies(serum)" .
 
     e:u-t01-r074 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r074,
+            e:t02-r019 ;
         st:displayOrder 62 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader true ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
-        st:member e:t01-r074,
-            e:t02-r019 ;
         st:name "Other assessments" ;
         st:parentName "" ;
         st:qualifiedKey "::Other assessments" .
 
-    page:124 a st:Page ;
-        st:inFile <https://kerfors.github.io/soa-tables/id/sha256/b4f3e77ced06878713931201f6d37ae8582db6c240c8415a0f00e1fddb29d88e> ;
+    page:124 a fabio:Page,
+            st:Page ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/b4f3e77ced06878713931201f6d37ae8582db6c240c8415a0f00e1fddb29d88e> ;
         st:pageNumber 124 .
 
     e:t01-r029 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "TSH" ;
@@ -7903,7 +7914,7 @@
         st:rowPosition 29 .
 
     e:t01-r061 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Fludarabine and Cyclophosphamide serum concentration" ;
@@ -7911,7 +7922,7 @@
         st:rowPosition 61 .
 
     e:t02-r008 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchDecision e:decision-ccorr-005 ;
         st:matchStatus "new" ;
@@ -7920,7 +7931,7 @@
         st:rowPosition 8 .
 
     e:t02-r009 a st:SourceActivityRow ;
-        st:inTable e:t02 ;
+        dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
         st:matchDecision e:decision-ccorr-001 ;
         st:matchStatus "new" ;
@@ -7929,33 +7940,35 @@
         st:rowPosition 9 .
 
     e:u-t01-r009 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r009 ;
         st:displayOrder 6 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader true ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r009 ;
         st:name "Clinical Evaluation" ;
         st:parentName "" ;
         st:qualifiedKey "::Clinical Evaluation" .
 
     e:u-t01-r061 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r061 ;
         st:displayOrder 52 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r061 ;
         st:name "Fludarabine and Cyclophosphamide serum concentration" ;
         st:parent e:u-t01-r054 ;
         st:parentName "Cellular kinetics/PK assessments – central laboratory testing" ;
         st:qualifiedKey "Cellular kinetics/PK assessments – central laboratory testing::Fludarabine and Cyclophosphamide serum concentration" .
 
-    <https://kerfors.github.io/soa-tables/id/sha256/b4f3e77ced06878713931201f6d37ae8582db6c240c8415a0f00e1fddb29d88e> a st:File ;
+    <https://kerfors.github.io/soa-tables/id/sha256/b4f3e77ced06878713931201f6d37ae8582db6c240c8415a0f00e1fddb29d88e> a fabio:DigitalManifestation,
+            prov:Entity,
+            st:File ;
         st:sha256 "b4f3e77ced06878713931201f6d37ae8582db6c240c8415a0f00e1fddb29d88e" .
 
     e:t01-r041 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "PET/CT" ;
@@ -7963,7 +7976,7 @@
         st:rowPosition 41 .
 
     e:t01-r045 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "MRD assessment" ;
@@ -7971,7 +7984,7 @@
         st:rowPosition 45 .
 
     e:t01-r052 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "EQ-5D (PRO)" ;
@@ -7979,7 +7992,7 @@
         st:rowPosition 52 .
 
     e:t01-r053 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "QLQ-C30 (PRO)" ;
@@ -7987,7 +8000,7 @@
         st:rowPosition 53 .
 
     e:t01-r060 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "ALLO-647 serum concentration" ;
@@ -7995,7 +8008,7 @@
         st:rowPosition 60 .
 
     e:t01-r064 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Anti-ALLO-501A ADA" ;
@@ -8003,7 +8016,7 @@
         st:rowPosition 64 .
 
     e:t01-r065 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Anti-ALLO-647 ADA" ;
@@ -8011,7 +8024,7 @@
         st:rowPosition 65 .
 
     e:t01-r069 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Gene expression profile (blood RNA)" ;
@@ -8019,7 +8032,7 @@
         st:rowPosition 69 .
 
     e:t01-r070 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "TCR sequencing (blood DNA)" ;
@@ -8027,104 +8040,104 @@
         st:rowPosition 70 .
 
     e:u-t01-r030 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r030 ;
         st:displayOrder 24 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r030 ;
         st:name "CMV Antigen by PCR" ;
         st:parent e:u-t01-r016 ;
         st:parentName "Local Laboratory" ;
         st:qualifiedKey "Local Laboratory::CMV Antigen by PCR" .
 
     e:u-t01-r045 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r045 ;
         st:displayOrder 39 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r045 ;
         st:name "MRD assessment" ;
         st:parent e:u-t01-r040 ;
         st:parentName "Tumor Assessments" ;
         st:qualifiedKey "Tumor Assessments::MRD assessment" .
 
     e:u-t01-r060 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r060 ;
         st:displayOrder 51 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r060 ;
         st:name "ALLO-647 serum concentration" ;
         st:parent e:u-t01-r054 ;
         st:parentName "Cellular kinetics/PK assessments – central laboratory testing" ;
         st:qualifiedKey "Cellular kinetics/PK assessments – central laboratory testing::ALLO-647 serum concentration" .
 
     e:u-t01-r064 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r064 ;
         st:displayOrder 55 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r064 ;
         st:name "Anti-ALLO-501A ADA" ;
         st:parent e:u-t01-r063 ;
         st:parentName "Immunogenicity assessments" ;
         st:qualifiedKey "Immunogenicity assessments::Anti-ALLO-501A ADA" .
 
     e:u-t01-r065 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r065 ;
         st:displayOrder 56 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r065 ;
         st:name "Anti-ALLO-647 ADA" ;
         st:parent e:u-t01-r063 ;
         st:parentName "Immunogenicity assessments" ;
         st:qualifiedKey "Immunogenicity assessments::Anti-ALLO-647 ADA" .
 
     e:u-t01-r069 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r069 ;
         st:displayOrder 60 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r069 ;
         st:name "Gene expression profile (blood RNA)" ;
         st:parent e:u-t01-r067 ;
         st:parentName "Pharmacodynamic assessments" ;
         st:qualifiedKey "Pharmacodynamic assessments::Gene expression profile (blood RNA)" .
 
     e:u-t01-r070 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r070 ;
         st:displayOrder 61 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r070 ;
         st:name "TCR sequencing (blood DNA)" ;
         st:parent e:u-t01-r067 ;
         st:parentName "Pharmacodynamic assessments" ;
         st:qualifiedKey "Pharmacodynamic assessments::TCR sequencing (blood DNA)" .
 
     e:u-t01-r075 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r075,
+            e:t02-r024 ;
         st:displayOrder 63 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
-        st:member e:t01-r075,
-            e:t02-r024 ;
         st:name "Genomic safety biospecimen" ;
         st:parent e:u-t01-r074 ;
         st:parentName "Other assessments" ;
         st:qualifiedKey "Other assessments::Genomic safety biospecimen" .
 
     e:t01-r030 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "CMV Antigen by PCR" ;
@@ -8132,7 +8145,7 @@
         st:rowPosition 30 .
 
     e:t01-r077 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "PBMCs" ;
@@ -8140,43 +8153,43 @@
         st:rowPosition 77 .
 
     e:u-t01-r023 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r023 ;
         st:displayOrder 20 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r023 ;
         st:name "Urinalysis" ;
         st:parent e:u-t01-r016 ;
         st:parentName "Local Laboratory" ;
         st:qualifiedKey "Local Laboratory::Urinalysis" .
 
     e:u-t01-r028 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r028,
+            e:t02-r023 ;
         st:displayOrder 22 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
-        st:member e:t01-r028,
-            e:t02-r023 ;
         st:name "RCL" ;
         st:parent e:u-t01-r016 ;
         st:parentName "Local Laboratory" ;
         st:qualifiedKey "Local Laboratory::RCL" .
 
     e:u-t01-r054 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r054 ;
         st:displayOrder 45 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader true ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r054 ;
         st:name "Cellular kinetics/PK assessments – central laboratory testing" ;
         st:parentName "" ;
         st:qualifiedKey "::Cellular kinetics/PK assessments – central laboratory testing" .
 
     e:t01-r012 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "ECOG performance status" ;
@@ -8184,7 +8197,7 @@
         st:rowPosition 12 .
 
     e:t01-r023 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Urinalysis" ;
@@ -8192,7 +8205,7 @@
         st:rowPosition 23 .
 
     e:t01-r032 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Quantitative serum immunoglobulins (local)" ;
@@ -8200,19 +8213,19 @@
         st:rowPosition 32 .
 
     e:u-t01-r032 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r032 ;
         st:displayOrder 26 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r032 ;
         st:name "Quantitative serum immunoglobulins (local)" ;
         st:parent e:u-t01-r016 ;
         st:parentName "Local Laboratory" ;
         st:qualifiedKey "Local Laboratory::Quantitative serum immunoglobulins (local)" .
 
     e:t01-r019 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Blood Chemistry" ;
@@ -8220,7 +8233,7 @@
         st:rowPosition 19 .
 
     e:t01-r055 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "ALLO-501A in blood (flow cytometry)" ;
@@ -8228,88 +8241,88 @@
         st:rowPosition 55 .
 
     e:u-t01-r012 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r012,
+            e:t02-r005 ;
         st:displayOrder 9 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
-        st:member e:t01-r012,
-            e:t02-r005 ;
         st:name "ECOG performance status" ;
         st:parent e:u-t01-r009 ;
         st:parentName "Clinical Evaluation" ;
         st:qualifiedKey "Clinical Evaluation::ECOG performance status" .
 
     e:u-t01-r041 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r041,
+            e:t02-r015 ;
         st:displayOrder 35 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
-        st:member e:t01-r041,
-            e:t02-r015 ;
         st:name "PET/CT" ;
         st:parent e:u-t01-r040 ;
         st:parentName "Tumor Assessments" ;
         st:qualifiedKey "Tumor Assessments::PET/CT" .
 
     e:u-t01-r052 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r052,
+            e:t02-r012 ;
         st:displayOrder 43 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
-        st:member e:t01-r052,
-            e:t02-r012 ;
         st:name "EQ-5D (PRO)" ;
         st:parent e:u-t01-r046 ;
         st:parentName "Other Clinical assessments" ;
         st:qualifiedKey "Other Clinical assessments::EQ-5D (PRO)" .
 
     e:u-t01-r053 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r053,
+            e:t02-r013 ;
         st:displayOrder 44 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
-        st:member e:t01-r053,
-            e:t02-r013 ;
         st:name "QLQ-C30 (PRO)" ;
         st:parent e:u-t01-r046 ;
         st:parentName "Other Clinical assessments" ;
         st:qualifiedKey "Other Clinical assessments::QLQ-C30 (PRO)" .
 
     e:u-t01-r055 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r055 ;
         st:displayOrder 46 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r055 ;
         st:name "ALLO-501A in blood (flow cytometry)" ;
         st:parent e:u-t01-r054 ;
         st:parentName "Cellular kinetics/PK assessments – central laboratory testing" ;
         st:qualifiedKey "Cellular kinetics/PK assessments – central laboratory testing::ALLO-501A in blood (flow cytometry)" .
 
     e:u-t01-r077 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r077,
+            e:t02-r025 ;
         st:displayOrder 65 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
-        st:member e:t01-r077,
-            e:t02-r025 ;
         st:name "PBMCs" ;
         st:parent e:u-t01-r074 ;
         st:parentName "Other assessments" ;
         st:qualifiedKey "Other assessments::PBMCs" .
 
     e:t01-c004 a st:SourceColumn ;
-        st:columnPosition 4 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 4 .
 
     e:t01-r044 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Lymphoma biopsy" ;
@@ -8317,7 +8330,7 @@
         st:rowPosition 44 .
 
     e:t01-r058 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "ALLO-501A in lymph node biopsy" ;
@@ -8325,7 +8338,7 @@
         st:rowPosition 58 .
 
     e:t01-r062 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Cytokines and soluble proteins (serum)" ;
@@ -8333,74 +8346,74 @@
         st:rowPosition 62 .
 
     e:u-t01-c004 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c004 ;
         st:compositeLabel "Screening and Post Randomization / [redacted in source]" ;
-        st:member e:t01-c004 ;
         st:propertyValue e:u-t01-c004-r001,
             e:u-t01-c004-r002,
             e:u-t01-c004-r003 ;
         st:segment "main" .
 
     e:u-t01-r016 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r016 ;
         st:displayOrder 13 ;
         st:hierarchyLevel 0 ;
         st:isSectionHeader true ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r016 ;
         st:name "Local Laboratory" ;
         st:parentName "" ;
         st:qualifiedKey "::Local Laboratory" .
 
     e:u-t01-r044 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r044 ;
         st:displayOrder 38 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r044 ;
         st:name "Lymphoma biopsy" ;
         st:parent e:u-t01-r040 ;
         st:parentName "Tumor Assessments" ;
         st:qualifiedKey "Tumor Assessments::Lymphoma biopsy" .
 
     e:u-t01-r058 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r058 ;
         st:displayOrder 49 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r058 ;
         st:name "ALLO-501A in lymph node biopsy" ;
         st:parent e:u-t01-r054 ;
         st:parentName "Cellular kinetics/PK assessments – central laboratory testing" ;
         st:qualifiedKey "Cellular kinetics/PK assessments – central laboratory testing::ALLO-501A in lymph node biopsy" .
 
     e:u-t01-r062 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r062 ;
         st:displayOrder 53 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r062 ;
         st:name "Cytokines and soluble proteins (serum)" ;
         st:parent e:u-t01-r054 ;
         st:parentName "Cellular kinetics/PK assessments – central laboratory testing" ;
         st:qualifiedKey "Cellular kinetics/PK assessments – central laboratory testing::Cytokines and soluble proteins (serum)" .
 
     e:u-t01-r039 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r039 ;
         st:displayOrder 33 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r039 ;
         st:name "Anti-infection prophylaxis" ;
         st:parent e:u-t01-r037 ;
         st:parentName "Treatment" ;
         st:qualifiedKey "Treatment::Anti-infection prophylaxis" .
 
     e:t01-r039 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Anti-infection prophylaxis" ;
@@ -8408,7 +8421,7 @@
         st:rowPosition 39 .
 
     e:t01-r056 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "ALLO-501A in blood (transgene)" ;
@@ -8416,7 +8429,7 @@
         st:rowPosition 56 .
 
     e:t01-r057 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "ALLO-501A in BM aspirate" ;
@@ -8424,7 +8437,7 @@
         st:rowPosition 57 .
 
     e:t01-r059 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "ALLO-501A and viral in CSF" ;
@@ -8432,56 +8445,56 @@
         st:rowPosition 59 .
 
     e:u-t01-r019 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r019,
+            e:t02-r007 ;
         st:displayOrder 16 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
-        st:member e:t01-r019,
-            e:t02-r007 ;
         st:name "Blood Chemistry" ;
         st:parent e:u-t01-r016 ;
         st:parentName "Local Laboratory" ;
         st:qualifiedKey "Local Laboratory::Blood Chemistry" .
 
     e:u-t01-r056 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r056 ;
         st:displayOrder 47 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r056 ;
         st:name "ALLO-501A in blood (transgene)" ;
         st:parent e:u-t01-r054 ;
         st:parentName "Cellular kinetics/PK assessments – central laboratory testing" ;
         st:qualifiedKey "Cellular kinetics/PK assessments – central laboratory testing::ALLO-501A in blood (transgene)" .
 
     e:u-t01-r057 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r057 ;
         st:displayOrder 48 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r057 ;
         st:name "ALLO-501A in BM aspirate" ;
         st:parent e:u-t01-r054 ;
         st:parentName "Cellular kinetics/PK assessments – central laboratory testing" ;
         st:qualifiedKey "Cellular kinetics/PK assessments – central laboratory testing::ALLO-501A in BM aspirate" .
 
     e:u-t01-r059 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r059 ;
         st:displayOrder 50 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r059 ;
         st:name "ALLO-501A and viral in CSF" ;
         st:parent e:u-t01-r054 ;
         st:parentName "Cellular kinetics/PK assessments – central laboratory testing" ;
         st:qualifiedKey "Cellular kinetics/PK assessments – central laboratory testing::ALLO-501A and viral in CSF" .
 
     e:t01-r010 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Physical examination" ;
@@ -8489,7 +8502,7 @@
         st:rowPosition 10 .
 
     e:t01-r013 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "ICE assessment/ ICANS" ;
@@ -8497,7 +8510,7 @@
         st:rowPosition 13 .
 
     e:t01-r020 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Coagulation" ;
@@ -8505,7 +8518,7 @@
         st:rowPosition 20 .
 
     e:t01-r042 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Brain MRI" ;
@@ -8513,7 +8526,7 @@
         st:rowPosition 42 .
 
     e:t01-r043 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Bone marrow aspirate and biopsy" ;
@@ -8521,71 +8534,71 @@
         st:rowPosition 43 .
 
     e:u-t01-c006 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c006 ;
         st:compositeLabel "Lymphodepletion / [redacted in source]" ;
-        st:member e:t01-c006 ;
         st:propertyValue e:u-t01-c006-r001,
             e:u-t01-c006-r002,
             e:u-t01-c006-r003 ;
         st:segment "main" .
 
     e:u-t01-r013 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r013 ;
         st:displayOrder 10 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r013 ;
         st:name "ICE assessment/ ICANS" ;
         st:parent e:u-t01-r009 ;
         st:parentName "Clinical Evaluation" ;
         st:qualifiedKey "Clinical Evaluation::ICE assessment/ ICANS" .
 
     e:u-t01-r020 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r020 ;
         st:displayOrder 17 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r020 ;
         st:name "Coagulation" ;
         st:parent e:u-t01-r016 ;
         st:parentName "Local Laboratory" ;
         st:qualifiedKey "Local Laboratory::Coagulation" .
 
     e:t01-c006 a st:SourceColumn ;
-        st:columnPosition 6 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 6 .
 
     e:u-t01-r031 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r031 ;
         st:displayOrder 25 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r031 ;
         st:name "EBV and adenovirus monitoring" ;
         st:parent e:u-t01-r016 ;
         st:parentName "Local Laboratory" ;
         st:qualifiedKey "Local Laboratory::EBV and adenovirus monitoring" .
 
     e:u-t02-c003 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t02-c003 ;
         st:compositeLabel "Follow-up / [redacted in source] / [redacted in source]" ;
-        st:member e:t02-c003 ;
         st:propertyValue e:u-t02-c003-r001,
             e:u-t02-c003-r002,
             e:u-t02-c003-r003 ;
         st:segment "main" .
 
     e:u-t02-c004 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t02-c004 ;
         st:compositeLabel "EOS / [redacted in source] / [redacted in source]" ;
-        st:member e:t02-c004 ;
         st:propertyValue e:u-t02-c004-r001,
             e:u-t02-c004-r002,
             e:u-t02-c004-r003 ;
         st:segment "main" .
 
     e:t01-r021 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Reflex autoantibodies" ;
@@ -8593,7 +8606,7 @@
         st:rowPosition 21 .
 
     e:t01-r031 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "EBV and adenovirus monitoring" ;
@@ -8601,51 +8614,52 @@
         st:rowPosition 31 .
 
     e:t02-c003 a st:SourceColumn ;
-        st:columnPosition 3 ;
-        st:inTable e:t02 .
+        dct:isPartOf e:t02 ;
+        st:columnPosition 3 .
 
     e:t02-c004 a st:SourceColumn ;
-        st:columnPosition 4 ;
-        st:inTable e:t02 .
+        dct:isPartOf e:t02 ;
+        st:columnPosition 4 .
 
     e:u-t01-c007 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c007 ;
         st:compositeLabel "Lymphodepletion / [redacted in source]" ;
-        st:member e:t01-c007 ;
         st:propertyValue e:u-t01-c007-r001,
             e:u-t01-c007-r002,
             e:u-t01-c007-r003 ;
         st:segment "main" .
 
     e:u-t01-r015 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r015 ;
         st:displayOrder 12 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r015 ;
         st:name "ECHO or MUGA" ;
         st:parent e:u-t01-r009 ;
         st:parentName "Clinical Evaluation" ;
         st:qualifiedKey "Clinical Evaluation::ECHO or MUGA" .
 
     e:u-t02-c002 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t02-c002 ;
         st:compositeLabel "Follow-up / [redacted in source] / [redacted in source]" ;
-        st:member e:t02-c002 ;
         st:propertyValue e:u-t02-c002-r001,
             e:u-t02-c002-r002,
             e:u-t02-c002-r003 ;
         st:segment "main" .
 
-    page:123 a st:Page ;
-        st:inFile <https://kerfors.github.io/soa-tables/id/sha256/b4f3e77ced06878713931201f6d37ae8582db6c240c8415a0f00e1fddb29d88e> ;
+    page:123 a fabio:Page,
+            st:Page ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/b4f3e77ced06878713931201f6d37ae8582db6c240c8415a0f00e1fddb29d88e> ;
         st:pageNumber 123 .
 
     e:t01-c007 a st:SourceColumn ;
-        st:columnPosition 7 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 7 .
 
     e:t01-r011 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Vital signs (BP/pulse rate/Temp/O₂ Sat)" ;
@@ -8653,7 +8667,7 @@
         st:rowPosition 11 .
 
     e:t01-r015 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "ECHO or MUGA" ;
@@ -8661,7 +8675,7 @@
         st:rowPosition 15 .
 
     e:t01-r018 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "CBC w/differential" ;
@@ -8669,7 +8683,7 @@
         st:rowPosition 18 .
 
     e:t01-r068 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "TBNK (blood)" ;
@@ -8677,7 +8691,7 @@
         st:rowPosition 68 .
 
     e:t01-r076 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Banked serum and plasma" ;
@@ -8685,192 +8699,194 @@
         st:rowPosition 76 .
 
     e:t02-c002 a st:SourceColumn ;
-        st:columnPosition 2 ;
-        st:inTable e:t02 .
+        dct:isPartOf e:t02 ;
+        st:columnPosition 2 .
 
     e:u-t01-c009 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c009 ;
         st:compositeLabel "Treatment and Follow-up / [redacted in source]" ;
-        st:member e:t01-c009 ;
         st:propertyValue e:u-t01-c009-r001,
             e:u-t01-c009-r002,
             e:u-t01-c009-r003 ;
         st:segment "main" .
 
     e:u-t01-r011 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r011 ;
         st:displayOrder 8 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r011 ;
         st:name "Vital signs (BP/pulse rate/Temp/O₂ Sat)" ;
         st:parent e:u-t01-r009 ;
         st:parentName "Clinical Evaluation" ;
         st:qualifiedKey "Clinical Evaluation::Vital signs (BP/pulse rate/Temp/O₂ Sat)" .
 
     e:u-t01-r042 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r042,
+            e:t02-r016 ;
         st:displayOrder 36 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
-        st:member e:t01-r042,
-            e:t02-r016 ;
         st:name "Brain MRI" ;
         st:parent e:u-t01-r040 ;
         st:parentName "Tumor Assessments" ;
         st:qualifiedKey "Tumor Assessments::Brain MRI" .
 
     e:u-t01-r068 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r068 ;
         st:displayOrder 59 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r068 ;
         st:name "TBNK (blood)" ;
         st:parent e:u-t01-r067 ;
         st:parentName "Pharmacodynamic assessments" ;
         st:qualifiedKey "Pharmacodynamic assessments::TBNK (blood)" .
 
     e:u-t01-r076 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r076 ;
         st:displayOrder 64 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
-        st:member e:t01-r076 ;
         st:name "Banked serum and plasma" ;
         st:parent e:u-t01-r074 ;
         st:parentName "Other assessments" ;
         st:qualifiedKey "Other assessments::Banked serum and plasma" .
 
     e:t01-c009 a st:SourceColumn ;
-        st:columnPosition 9 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 9 .
 
     e:u-t01-c005 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c005 ;
         st:compositeLabel "Lymphodepletion / [redacted in source] / [redacted in source] )" ;
-        st:member e:t01-c005 ;
         st:propertyValue e:u-t01-c005-r001,
             e:u-t01-c005-r002,
             e:u-t01-c005-r003 ;
         st:segment "main" .
 
     e:u-t01-c010 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c010 ;
         st:compositeLabel "Treatment and Follow-up / [redacted in source] / [redacted in source]" ;
-        st:member e:t01-c010 ;
         st:propertyValue e:u-t01-c010-r001,
             e:u-t01-c010-r002,
             e:u-t01-c010-r003 ;
         st:segment "main" .
 
     e:u-t01-r010 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r010,
+            e:t02-r004 ;
         st:displayOrder 7 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
-        st:member e:t01-r010,
-            e:t02-r004 ;
         st:name "Physical examination" ;
         st:parent e:u-t01-r009 ;
         st:parentName "Clinical Evaluation" ;
         st:qualifiedKey "Clinical Evaluation::Physical examination" .
 
     e:u-t01-r043 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r043,
+            e:t02-r017 ;
         st:displayOrder 37 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
-        st:member e:t01-r043,
-            e:t02-r017 ;
         st:name "Bone marrow aspirate and biopsy" ;
         st:parent e:u-t01-r040 ;
         st:parentName "Tumor Assessments" ;
         st:qualifiedKey "Tumor Assessments::Bone marrow aspirate and biopsy" .
 
     e:u-t01-r047 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r047,
+            e:t02-r020 ;
         st:displayOrder 41 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 0.9333333333333333 ;
         st:matchStatus "fuzzy_cross_parent" ;
-        st:member e:t01-r047,
-            e:t02-r020 ;
         st:name "Serious and non-serious adverse events" ;
         st:parent e:u-t01-r046 ;
         st:parentName "Other Clinical assessments / Other assessments" ;
         st:qualifiedKey "Other Clinical assessments::Serious and non-serious adverse events" .
 
     e:u-t01-r048 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r048,
+            e:t02-r021 ;
         st:displayOrder 42 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "fuzzy_cross_parent" ;
-        st:member e:t01-r048,
-            e:t02-r021 ;
         st:name "Concomitant treatments" ;
         st:parent e:u-t01-r046 ;
         st:parentName "Other Clinical assessments / Other assessments" ;
         st:qualifiedKey "Other Clinical assessments::Concomitant treatments" .
 
-    page:121 a st:Page ;
-        st:inFile <https://kerfors.github.io/soa-tables/id/sha256/b4f3e77ced06878713931201f6d37ae8582db6c240c8415a0f00e1fddb29d88e> ;
+    page:121 a fabio:Page,
+            st:Page ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/b4f3e77ced06878713931201f6d37ae8582db6c240c8415a0f00e1fddb29d88e> ;
         st:pageNumber 121 .
 
     e:t01-c005 a st:SourceColumn ;
-        st:columnPosition 5 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 5 .
 
     e:t01-c010 a st:SourceColumn ;
-        st:columnPosition 10 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 10 .
 
     e:t01-r001 a st:SourcePropertyRow ;
+        dct:isPartOf e:t01 ;
         st:hierarchyPosition 1 ;
-        st:inTable e:t01 ;
         st:level 1 ;
         st:propertyName "Epoch" ;
         st:propertyType "epoch" ;
         st:rowPosition 1 .
 
     e:t01-r002 a st:SourcePropertyRow ;
+        dct:isPartOf e:t01 ;
         st:hierarchyPosition 2 ;
-        st:inTable e:t01 ;
         st:level 2 ;
         st:propertyName "Visit Identifier" ;
         st:propertyType "visit" ;
         st:rowPosition 2 .
 
     e:t01-r003 a st:SourcePropertyRow ;
+        dct:isPartOf e:t01 ;
         st:hierarchyPosition 3 ;
-        st:inTable e:t01 ;
         st:propertyName "Visit Window" ;
         st:propertyType "window" ;
         st:rowPosition 3 .
 
     e:u-t01-r021 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r021,
+            e:t02-r011 ;
         st:displayOrder 18 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
-        st:member e:t01-r021,
-            e:t02-r011 ;
         st:name "Reflex autoantibodies" ;
         st:parent e:u-t01-r016 ;
         st:parentName "Local Laboratory" ;
         st:qualifiedKey "Local Laboratory::Reflex autoantibodies" .
 
-    page:122 a st:Page ;
-        st:inFile <https://kerfors.github.io/soa-tables/id/sha256/b4f3e77ced06878713931201f6d37ae8582db6c240c8415a0f00e1fddb29d88e> ;
+    page:122 a fabio:Page,
+            st:Page ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/b4f3e77ced06878713931201f6d37ae8582db6c240c8415a0f00e1fddb29d88e> ;
         st:pageNumber 122 .
 
     e:t01-r047 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Serious and non-serious adverse events" ;
@@ -8878,200 +8894,203 @@
         st:rowPosition 47 .
 
     e:t01-r048 a st:SourceActivityRow ;
-        st:inTable e:t01 ;
+        dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
         st:matchStatus "new" ;
         st:name "Concomitant treatments" ;
         st:onPage page:122 ;
         st:rowPosition 48 .
 
-    page:129 a st:Page ;
-        st:inFile <https://kerfors.github.io/soa-tables/id/sha256/b4f3e77ced06878713931201f6d37ae8582db6c240c8415a0f00e1fddb29d88e> ;
+    page:129 a fabio:Page,
+            st:Page ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/b4f3e77ced06878713931201f6d37ae8582db6c240c8415a0f00e1fddb29d88e> ;
         st:pageNumber 129 .
 
     e:u-t01-c012 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c012 ;
         st:compositeLabel "Treatment and Follow-up / [redacted in source] / [redacted in source]" ;
-        st:member e:t01-c012 ;
         st:propertyValue e:u-t01-c012-r001,
             e:u-t01-c012-r002,
             e:u-t01-c012-r003 ;
         st:segment "main" .
 
     e:u-t01-c014 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c014 ;
         st:compositeLabel "Treatment and Follow-up / [redacted in source] / [redacted in source]" ;
-        st:member e:t01-c014 ;
         st:propertyValue e:u-t01-c014-r001,
             e:u-t01-c014-r002,
             e:u-t01-c014-r003 ;
         st:segment "main" .
 
     e:u-t01-r018 a st:UnifiedActivity ;
+        prov:wasDerivedFrom e:t01-r018,
+            e:t02-r006 ;
         st:displayOrder 15 ;
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
         st:matchStatus "exact" ;
-        st:member e:t01-r018,
-            e:t02-r006 ;
         st:name "CBC w/differential" ;
         st:parent e:u-t01-r016 ;
         st:parentName "Local Laboratory" ;
         st:qualifiedKey "Local Laboratory::CBC w/differential" .
 
     e:t01-c012 a st:SourceColumn ;
-        st:columnPosition 12 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 12 .
 
     e:t01-c014 a st:SourceColumn ;
-        st:columnPosition 14 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 14 .
 
     e:u-t01-c016 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c016 ;
         st:compositeLabel "Treatment and Follow-up / [redacted in source] / [redacted in source]" ;
-        st:member e:t01-c016 ;
         st:propertyValue e:u-t01-c016-r001,
             e:u-t01-c016-r002,
             e:u-t01-c016-r003 ;
         st:segment "main" .
 
     e:t01-c016 a st:SourceColumn ;
-        st:columnPosition 16 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 16 .
 
     e:u-t01-c011 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c011 ;
         st:compositeLabel "Treatment and Follow-up / [redacted in source] / [redacted in source]" ;
-        st:member e:t01-c011 ;
         st:propertyValue e:u-t01-c011-r001,
             e:u-t01-c011-r002,
             e:u-t01-c011-r003 ;
         st:segment "main" .
 
     e:t01-c011 a st:SourceColumn ;
-        st:columnPosition 11 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 11 .
 
     e:u-t01-c008 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c008 ;
         st:compositeLabel "Treatment and Follow-up / [redacted in source]" ;
-        st:member e:t01-c008 ;
         st:propertyValue e:u-t01-c008-r001,
             e:u-t01-c008-r002,
             e:u-t01-c008-r003 ;
         st:segment "main" .
 
     e:u-t01-c013 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c013 ;
         st:compositeLabel "Treatment and Follow-up / [redacted in source] / [redacted in source]" ;
-        st:member e:t01-c013 ;
         st:propertyValue e:u-t01-c013-r001,
             e:u-t01-c013-r002,
             e:u-t01-c013-r003 ;
         st:segment "main" .
 
     e:t01-c008 a st:SourceColumn ;
-        st:columnPosition 8 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 8 .
 
     e:t01-c013 a st:SourceColumn ;
-        st:columnPosition 13 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 13 .
 
     e:t01-c003 a st:SourceColumn ;
-        st:columnPosition 3 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 3 .
 
     e:u-t01-c003 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c003 ;
         st:compositeLabel "Screening and Post Randomization / Day -34 [remainder redacted in source]" ;
-        st:member e:t01-c003 ;
         st:propertyValue e:u-t01-c003-r001,
             e:u-t01-c003-r002,
             e:u-t01-c003-r003 ;
         st:segment "main" .
 
     e:u-t01-c019 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c019 ;
         st:compositeLabel "Treatment and Follow-up / [redacted in source] / [redacted in source]" ;
-        st:member e:t01-c019 ;
         st:propertyValue e:u-t01-c019-r001,
             e:u-t01-c019-r002,
             e:u-t01-c019-r003 ;
         st:segment "main" .
 
     e:t01-c019 a st:SourceColumn ;
-        st:columnPosition 19 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 19 .
 
     e:u-t01-c020 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c020 ;
         st:compositeLabel "Treatment and Follow-up / [redacted in source] / [redacted in source]" ;
-        st:member e:t01-c020 ;
         st:propertyValue e:u-t01-c020-r001,
             e:u-t01-c020-r002,
             e:u-t01-c020-r003 ;
         st:segment "main" .
 
     e:t01-c020 a st:SourceColumn ;
-        st:columnPosition 20 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 20 .
 
     e:u-t01-c018 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c018 ;
         st:compositeLabel "Treatment and Follow-up / [redacted in source] / [redacted in source]" ;
-        st:member e:t01-c018 ;
         st:propertyValue e:u-t01-c018-r001,
             e:u-t01-c018-r002,
             e:u-t01-c018-r003 ;
         st:segment "main" .
 
     e:t01-c018 a st:SourceColumn ;
-        st:columnPosition 18 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 18 .
 
     e:u-t01-c017 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c017 ;
         st:compositeLabel "Treatment and Follow-up / [redacted in source] / [redacted in source]" ;
-        st:member e:t01-c017 ;
         st:propertyValue e:u-t01-c017-r001,
             e:u-t01-c017-r002,
             e:u-t01-c017-r003 ;
         st:segment "main" .
 
     e:t01-c017 a st:SourceColumn ;
-        st:columnPosition 17 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 17 .
 
     e:u-t01-c015 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c015 ;
         st:compositeLabel "Treatment and Follow-up / [redacted in source] / [redacted in source]" ;
-        st:member e:t01-c015 ;
         st:propertyValue e:u-t01-c015-r001,
             e:u-t01-c015-r002,
             e:u-t01-c015-r003 ;
         st:segment "main" .
 
     e:u-t01-c021 a st:UnifiedColumn ;
+        prov:wasDerivedFrom e:t01-c021 ;
         st:compositeLabel "Treatment and Follow-up / [redacted in source] 9 / [redacted in source]" ;
-        st:member e:t01-c021 ;
         st:propertyValue e:u-t01-c021-r001,
             e:u-t01-c021-r002,
             e:u-t01-c021-r003 ;
         st:segment "main" .
 
     e:t01-c015 a st:SourceColumn ;
-        st:columnPosition 15 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 15 .
 
     e:t01-c021 a st:SourceColumn ;
-        st:columnPosition 21 ;
-        st:inTable e:t01 .
+        dct:isPartOf e:t01 ;
+        st:columnPosition 21 .
 
-    e:t02 a st:SourceTable ;
+    e:t02 a doco:Table,
+            st:SourceTable ;
+        dct:title "SCHEDULE OF ACTIVITIES: Follow-up and End of Study" ;
         st:firstPage page:129 ;
         st:lastPage page:130 ;
         st:purpose "Post-treatment follow-up and end-of-study schedule" ;
         st:tableNumber 2 ;
-        st:tableType "main_soa" ;
-        st:title "SCHEDULE OF ACTIVITIES: Follow-up and End of Study" .
+        st:tableType "main_soa" .
 
-    e:t01 a st:SourceTable ;
+    e:t01 a doco:Table,
+            st:SourceTable ;
+        dct:title "Schedule of Activities: Screening and Treatment" ;
         st:firstPage page:121 ;
         st:lastPage page:124 ;
         st:purpose "Pre-screening, screening, lymphodepletion and treatment/early follow-up schedule" ;
         st:tableNumber 1 ;
-        st:tableType "main_soa" ;
-        st:title "Schedule of Activities: Screening and Treatment" .
+        st:tableType "main_soa" .
 }
 
