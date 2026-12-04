@@ -13,8 +13,8 @@
         prov:generatedAtTime "2026-12-03T18:44:18.854931+00:00"^^xsd:dateTime ;
         prov:hadPrimarySource <https://kerfors.github.io/soa-tables/id/sha256/a3ead0a3d5aba97ddcc503b9effb4f100c905662818ebfec846e9b2361cfb816> ;
         st:aboutStudy <https://kerfors.github.io/soa-tables/id/study/NCT04304508> ;
-        st:codeCommit "1690e19572e0d28b2abe652ce56cf76b37ba621e" ;
-        st:collectionsCommit "c056a884f9fcc032d8dbe23fff87d9fc125d88ce" ;
+        st:codeCommit "c0486422695d348c5c96b18eff6109180f4481a8" ;
+        st:collectionsCommit "cdfa662289a48e91a722e0fbd33ad6d0f6f784f5" ;
         st:consolidator "soa_tables.consolidate v1.2" ;
         st:schemaVersion "1.9" .
 
@@ -24,7 +24,7 @@
         st:decidedByPerson "Kerstin Forsberg" ;
         st:decisionSource e:t02 ;
         st:decisionTarget e:u-t01-r030 ;
-        st:op "refines" ;
+        st:op st:DecisionOp-refines ;
         st:reason "Footnote l on this row ('Refer to Table 1–1 PK, PD and Biomarker sampling.') points to Table 1–1, which gives the within-visit sampling timepoints for the row; the table details the row, nothing is merged. Not recorded for 'Study drug intake at the site' (also marked l): Table 1–1 gives sampling timepoints, not an intake schedule." .
 
     e:decision-ccorr-002 a prov:Activity,
@@ -33,7 +33,7 @@
         st:decidedByPerson "Kerstin Forsberg" ;
         st:decisionSource e:t02 ;
         st:decisionTarget e:u-t01-r031 ;
-        st:op "refines" ;
+        st:op st:DecisionOp-refines ;
         st:reason "Footnote l on this row ('Refer to Table 1–1 PK, PD and Biomarker sampling.') points to Table 1–1, which gives the within-visit sampling timepoints for the row; the table details the row, nothing is merged. Not recorded for 'Study drug intake at the site' (also marked l): Table 1–1 gives sampling timepoints, not an intake schedule." .
 
     e:decision-ccorr-003 a prov:Activity,
@@ -42,7 +42,7 @@
         st:decidedByPerson "Kerstin Forsberg" ;
         st:decisionSource e:t02 ;
         st:decisionTarget e:u-t01-r033 ;
-        st:op "refines" ;
+        st:op st:DecisionOp-refines ;
         st:reason "Footnote l on this row ('Refer to Table 1–1 PK, PD and Biomarker sampling.') points to Table 1–1, which gives the within-visit sampling timepoints for the row; the table details the row, nothing is merged. Not recorded for 'Study drug intake at the site' (also marked l): Table 1–1 gives sampling timepoints, not an intake schedule." .
 
     e:decision-ccorr-004 a prov:Activity,
@@ -51,7 +51,7 @@
         st:decidedByPerson "Kerstin Forsberg" ;
         st:decisionSource e:t02-c002 ;
         st:decisionTarget e:u-t01-c003 ;
-        st:op "within" ;
+        st:op st:DecisionOp-within ;
         st:reason "T2 header 'Day 1 (Visit 2)' names Visit 2; T1 column 3 is Visit 2 (RND/W0, day 1). The timepoint is taken within that visit; nothing is merged." .
 
     e:decision-ccorr-005 a prov:Activity,
@@ -60,7 +60,7 @@
         st:decidedByPerson "Kerstin Forsberg" ;
         st:decisionSource e:t02-c003 ;
         st:decisionTarget e:u-t01-c005 ;
-        st:op "within" ;
+        st:op st:DecisionOp-within ;
         st:reason "T2 header 'Week 4 (Visit 4)' names Visit 4; T1 column 5 is Visit 4 (W4, day 29±4). The timepoint is taken within that visit; nothing is merged." .
 
     e:decision-ccorr-006 a prov:Activity,
@@ -69,7 +69,7 @@
         st:decidedByPerson "Kerstin Forsberg" ;
         st:decisionSource e:t02-c004 ;
         st:decisionTarget e:u-t01-c005 ;
-        st:op "within" ;
+        st:op st:DecisionOp-within ;
         st:reason "T2 header 'Week 4 (Visit 4)' names Visit 4; T1 column 5 is Visit 4 (W4, day 29±4). The timepoint is taken within that visit; nothing is merged." .
 
     e:decision-ccorr-007 a prov:Activity,
@@ -78,7 +78,7 @@
         st:decidedByPerson "Kerstin Forsberg" ;
         st:decisionSource e:t02-c005 ;
         st:decisionTarget e:u-t01-c005 ;
-        st:op "within" ;
+        st:op st:DecisionOp-within ;
         st:reason "T2 header 'Week 4 (Visit 4)' names Visit 4; T1 column 5 is Visit 4 (W4, day 29±4). The timepoint is taken within that visit; nothing is merged." .
 
     e:decision-ccorr-008 a prov:Activity,
@@ -87,7 +87,7 @@
         st:decidedByPerson "Kerstin Forsberg" ;
         st:decisionSource e:t02-c007 ;
         st:decisionTarget e:u-t01-c009 ;
-        st:op "within" ;
+        st:op st:DecisionOp-within ;
         st:reason "T2 header 'Week 26 (Visit 8) / ET' names two main columns: Visit 8 (T1 column 9, W26, day 183±4) here, early termination in ccorr-009. T2 column 6 ('Week 4 or later (Visit 4 or subsequent visit)') names no single main column and has no entry." .
 
     e:decision-ccorr-009 a prov:Activity,
@@ -96,7 +96,7 @@
         st:decidedByPerson "Kerstin Forsberg" ;
         st:decisionSource e:t02-c007 ;
         st:decisionTarget e:u-t01-c014 ;
-        st:op "within" ;
+        st:op st:DecisionOp-within ;
         st:reason "T2 header 'Week 26 (Visit 8) / ET' names two main columns: early termination (T1 column 14, visit 12a) here, Visit 8 in ccorr-008." .
 
     e:m-t01-r007-t01-c002 a st:ConsolidatedCell ;
@@ -737,19 +737,19 @@
 
     e:u-t01-n-a a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t01-n-a ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToColumn e:u-t01-c002 ;
         st:text "Screening, randomization and intake of first study drug must occur within 48 hours of symptom onset." .
 
     e:u-t01-n-b a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t01-n-b ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToColumn e:u-t01-c014 ;
         st:text "The visit can be performed at a later time point if participant on inpatient rehabilitation facility and this visit cannot be arranged." .
 
     e:u-t01-n-c a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t01-n-c ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToActivity e:u-t01-r016 ;
         st:refersToCell e:m-t01-r016-t01-c002 ;
         st:refersToColumn e:u-t01-c015 ;
@@ -757,7 +757,7 @@
 
     e:u-t01-n-d a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t01-n-d ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToActivity e:u-t01-r010,
             e:u-t01-r013,
             e:u-t01-r015,
@@ -774,7 +774,7 @@
 
     e:u-t01-n-e a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t01-n-e ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToActivity e:u-t01-r013 ;
         st:refersToCell e:m-t01-r013-t01-c004,
             e:m-t01-r013-t01-c006,
@@ -785,7 +785,7 @@
 
     e:u-t01-n-f a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t01-n-f ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:documentReference e:u-t01-n-f-d01,
             e:u-t01-n-f-d02 ;
         st:refersToActivity e:u-t01-r015 ;
@@ -794,34 +794,34 @@
 
     e:u-t01-n-g a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t01-n-g ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToActivity e:u-t01-r016 ;
         st:refersToColumn e:u-t01-c005 ;
         st:text "ECG machine that automatically calculates the heart rate and measures PR, QRS, QT and QTc intervals should be used." .
 
     e:u-t01-n-h a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t01-n-h ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:documentReference e:u-t01-n-h-d01 ;
         st:refersToActivity e:u-t01-r019 ;
         st:text "outcome events including all bleeding, death, MI, recurrent stroke and systemic embolism as well as events indicative of a potential outcome (Section 10.1.5.4) need to be reported on dedicated forms in the eCRF on an ongoing basis, even if the participant is permanently discontinued from study treatment." .
 
     e:u-t01-n-i a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t01-n-i ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToActivity e:u-t01-r020 ;
         st:text "MRI is required before or latest within 72 after randomization." .
 
     e:u-t01-n-j a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t01-n-j ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToActivity e:u-t01-r020 ;
         st:refersToCell e:m-t01-r020-t01-c007 ;
         st:text "For part A only until Part B starts." .
 
     e:u-t01-n-k a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t01-n-k ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToActivity e:u-t01-r024 ;
         st:refersToCell e:m-t01-r024-t01-c002,
             e:m-t01-r024-t01-c003 ;
@@ -829,7 +829,7 @@
 
     e:u-t01-n-l a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t01-n-l ;
-        st:annotationType "source_note" ;
+        st:annotationType st:AnnotationType-source_note ;
         st:documentReference e:u-t01-n-l-d01 ;
         st:refersToActivity e:u-t01-r030,
             e:u-t01-r031,
@@ -839,7 +839,7 @@
 
     e:u-t01-n-m a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t01-n-m ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:documentReference e:u-t01-n-m-d01 ;
         st:refersToActivity e:u-t01-r034,
             e:u-t01-r035,
@@ -849,7 +849,7 @@
 
     e:u-t01-n-n a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t01-n-n ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToActivity e:u-t01-r035 ;
         st:refersToCell e:m-t01-r035-t01-c003,
             e:m-t01-r035-t01-c007,
@@ -862,30 +862,30 @@
             e:t02-r001 ;
         st:level 1 ;
         st:propertyName "Study periods" ;
-        st:propertyType "epoch" .
+        st:propertyType st:PropertyType-epoch .
 
     e:u-t01-r002 a st:UnifiedProperty ;
         prov:wasDerivedFrom e:t01-r002 ;
         st:propertyName "Duration" ;
-        st:propertyType "other" .
+        st:propertyType st:PropertyType-other .
 
     e:u-t01-r003 a st:UnifiedProperty ;
         prov:wasDerivedFrom e:t01-r003,
             e:t02-r002 ;
         st:level 2 ;
         st:propertyName "Visit number" ;
-        st:propertyType "visit" .
+        st:propertyType st:PropertyType-visit .
 
     e:u-t01-r004 a st:UnifiedProperty ;
         prov:wasDerivedFrom e:t01-r004 ;
         st:propertyName "Visit type" ;
-        st:propertyType "modality" .
+        st:propertyType st:PropertyType-modality .
 
     e:u-t01-r005 a st:UnifiedProperty ;
         prov:wasDerivedFrom e:t01-r005 ;
         st:level 3 ;
         st:propertyName "Week [W] Study day and allowed deviations" ;
-        st:propertyType "week" .
+        st:propertyType st:PropertyType-week .
 
     e:u-t01-r014 a st:UnifiedActivity ;
         prov:wasDerivedFrom e:t01-r014 ;
@@ -893,14 +893,14 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader true ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Clinical procedures / assessments" ;
         st:parentName "" ;
         st:qualifiedKey "::Clinical procedures / assessments" .
 
     e:u-t02-n-a a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t02-n-a ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToColumn e:u-t02-c003,
             e:u-t02-c004,
             e:u-t02-c005 ;
@@ -908,26 +908,26 @@
 
     e:u-t02-n-b a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t02-n-b ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToColumn e:u-t02-c005,
             e:u-t02-c006 ;
         st:text "The minimum time between the 2-4 h post-dose and the 4-12 h post-dose samples, if collected the same day, should be at least 1 hour." .
 
     e:u-t02-n-c a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t02-n-c ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToColumn e:u-t02-c006 ;
         st:text "The late sample 4-12 hr post-dose can be taken at week 4 (visit 4) or at a later-on visit (e.g. Visit 6). The exact time of when the study drug was administered must be recorded as well as PK and PD post-dose sample collection time." .
 
     e:u-t02-n-d a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t02-n-d ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToColumn e:u-t02-c007 ;
         st:text "At Visit 8 (week 26) in order to collect pre-dose samples for PK and PD, participants should take their study drug at the site only after blood sampling. The investigator must record the time when the study drug is taken at the site. A phone call to remind the participants is recommended. However, in case Visit 8 is also the EOT visit as well as in case the sample is taken at ET visit, no study drug will be administered." .
 
     e:u-t02-n-e a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t02-n-e ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:documentReference e:u-t02-n-e-d01 ;
         st:refersToActivity e:u-t02-r003,
             e:u-t02-r004 ;
@@ -935,7 +935,7 @@
 
     e:u-t02-n-n1 a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t02-n-n1 ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToActivity e:u-t02-r003,
             e:u-t02-r004,
             e:u-t02-r005,
@@ -1109,7 +1109,7 @@
     e:t01-r006 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Administrative procedures" ;
         st:onPage page:12 ;
         st:rowPosition 6 .
@@ -1222,7 +1222,7 @@
     e:t01-r014 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Clinical procedures / assessments" ;
         st:onPage page:12 ;
         st:rowPosition 14 .
@@ -1475,7 +1475,7 @@
     e:t01-r021 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "IxRS" ;
         st:onPage page:12 ;
         st:rowPosition 21 .
@@ -1518,7 +1518,7 @@
     e:t01-r023 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Laboratory assessments" ;
         st:onPage page:12 ;
         st:rowPosition 23 .
@@ -1621,7 +1621,7 @@
     e:t01-r034 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Study drug administration" ;
         st:onPage page:13 ;
         st:rowPosition 34 .
@@ -1800,14 +1800,14 @@
         st:position 1 ;
         st:propertyName "Study periods" ;
         st:propertyRow e:t01-r001 ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:value "Screening (SCR)" .
 
     e:u-t01-c002-r002 a st:ColumnPropertyValue ;
         st:position 2 ;
         st:propertyName "Duration" ;
         st:propertyRow e:t01-r002 ;
-        st:propertyType "other" ;
+        st:propertyType st:PropertyType-other ;
         st:value "" .
 
     e:u-t01-c002-r003 a st:ColumnPropertyValue ;
@@ -1815,14 +1815,14 @@
         st:position 3 ;
         st:propertyName "Visit number" ;
         st:propertyRow e:t01-r003 ;
-        st:propertyType "visit" ;
+        st:propertyType st:PropertyType-visit ;
         st:value "1" .
 
     e:u-t01-c002-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Visit type" ;
         st:propertyRow e:t01-r004 ;
-        st:propertyType "modality" ;
+        st:propertyType st:PropertyType-modality ;
         st:value "site" .
 
     e:u-t01-c002-r005 a st:ColumnPropertyValue ;
@@ -1830,7 +1830,7 @@
         st:position 5 ;
         st:propertyName "Week [W] Study day and allowed deviations" ;
         st:propertyRow e:t01-r005 ;
-        st:propertyType "week" ;
+        st:propertyType st:PropertyType-week ;
         st:value "SCR -2 → 1" .
 
     e:u-t01-c003-r001 a st:ColumnPropertyValue ;
@@ -1838,14 +1838,14 @@
         st:position 1 ;
         st:propertyName "Study periods" ;
         st:propertyRow e:t01-r001 ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:value "Intervention period" .
 
     e:u-t01-c003-r002 a st:ColumnPropertyValue ;
         st:position 2 ;
         st:propertyName "Duration" ;
         st:propertyRow e:t01-r002 ;
-        st:propertyType "other" ;
+        st:propertyType st:PropertyType-other ;
         st:value "(from RND until End of Treatment visit [EOT], 26 to 52 weeks)" .
 
     e:u-t01-c003-r003 a st:ColumnPropertyValue ;
@@ -1853,14 +1853,14 @@
         st:position 3 ;
         st:propertyName "Visit number" ;
         st:propertyRow e:t01-r003 ;
-        st:propertyType "visit" ;
+        st:propertyType st:PropertyType-visit ;
         st:value "2" .
 
     e:u-t01-c003-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Visit type" ;
         st:propertyRow e:t01-r004 ;
-        st:propertyType "modality" ;
+        st:propertyType st:PropertyType-modality ;
         st:value "site" .
 
     e:u-t01-c003-r005 a st:ColumnPropertyValue ;
@@ -1868,7 +1868,7 @@
         st:position 5 ;
         st:propertyName "Week [W] Study day and allowed deviations" ;
         st:propertyRow e:t01-r005 ;
-        st:propertyType "week" ;
+        st:propertyType st:PropertyType-week ;
         st:value "RND/W0 1" .
 
     e:u-t01-c004-r001 a st:ColumnPropertyValue ;
@@ -1876,14 +1876,14 @@
         st:position 1 ;
         st:propertyName "Study periods" ;
         st:propertyRow e:t01-r001 ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:value "Intervention period" .
 
     e:u-t01-c004-r002 a st:ColumnPropertyValue ;
         st:position 2 ;
         st:propertyName "Duration" ;
         st:propertyRow e:t01-r002 ;
-        st:propertyType "other" ;
+        st:propertyType st:PropertyType-other ;
         st:value "(from RND until End of Treatment visit [EOT], 26 to 52 weeks)" .
 
     e:u-t01-c004-r003 a st:ColumnPropertyValue ;
@@ -1891,14 +1891,14 @@
         st:position 3 ;
         st:propertyName "Visit number" ;
         st:propertyRow e:t01-r003 ;
-        st:propertyType "visit" ;
+        st:propertyType st:PropertyType-visit ;
         st:value "3" .
 
     e:u-t01-c004-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Visit type" ;
         st:propertyRow e:t01-r004 ;
-        st:propertyType "modality" ;
+        st:propertyType st:PropertyType-modality ;
         st:value "☎" .
 
     e:u-t01-c004-r005 a st:ColumnPropertyValue ;
@@ -1906,7 +1906,7 @@
         st:position 5 ;
         st:propertyName "Week [W] Study day and allowed deviations" ;
         st:propertyRow e:t01-r005 ;
-        st:propertyType "week" ;
+        st:propertyType st:PropertyType-week ;
         st:value "W2 15±4" .
 
     e:u-t01-c005-r001 a st:ColumnPropertyValue ;
@@ -1914,14 +1914,14 @@
         st:position 1 ;
         st:propertyName "Study periods" ;
         st:propertyRow e:t01-r001 ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:value "Intervention period" .
 
     e:u-t01-c005-r002 a st:ColumnPropertyValue ;
         st:position 2 ;
         st:propertyName "Duration" ;
         st:propertyRow e:t01-r002 ;
-        st:propertyType "other" ;
+        st:propertyType st:PropertyType-other ;
         st:value "(from RND until End of Treatment visit [EOT], 26 to 52 weeks)" .
 
     e:u-t01-c005-r003 a st:ColumnPropertyValue ;
@@ -1929,14 +1929,14 @@
         st:position 3 ;
         st:propertyName "Visit number" ;
         st:propertyRow e:t01-r003 ;
-        st:propertyType "visit" ;
+        st:propertyType st:PropertyType-visit ;
         st:value "4" .
 
     e:u-t01-c005-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Visit type" ;
         st:propertyRow e:t01-r004 ;
-        st:propertyType "modality" ;
+        st:propertyType st:PropertyType-modality ;
         st:value "site" .
 
     e:u-t01-c005-r005 a st:ColumnPropertyValue ;
@@ -1944,7 +1944,7 @@
         st:position 5 ;
         st:propertyName "Week [W] Study day and allowed deviations" ;
         st:propertyRow e:t01-r005 ;
-        st:propertyType "week" ;
+        st:propertyType st:PropertyType-week ;
         st:value "W4 29±4" .
 
     e:u-t01-c006-r001 a st:ColumnPropertyValue ;
@@ -1952,14 +1952,14 @@
         st:position 1 ;
         st:propertyName "Study periods" ;
         st:propertyRow e:t01-r001 ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:value "Intervention period" .
 
     e:u-t01-c006-r002 a st:ColumnPropertyValue ;
         st:position 2 ;
         st:propertyName "Duration" ;
         st:propertyRow e:t01-r002 ;
-        st:propertyType "other" ;
+        st:propertyType st:PropertyType-other ;
         st:value "(from RND until End of Treatment visit [EOT], 26 to 52 weeks)" .
 
     e:u-t01-c006-r003 a st:ColumnPropertyValue ;
@@ -1967,14 +1967,14 @@
         st:position 3 ;
         st:propertyName "Visit number" ;
         st:propertyRow e:t01-r003 ;
-        st:propertyType "visit" ;
+        st:propertyType st:PropertyType-visit ;
         st:value "5" .
 
     e:u-t01-c006-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Visit type" ;
         st:propertyRow e:t01-r004 ;
-        st:propertyType "modality" ;
+        st:propertyType st:PropertyType-modality ;
         st:value "☎" .
 
     e:u-t01-c006-r005 a st:ColumnPropertyValue ;
@@ -1982,7 +1982,7 @@
         st:position 5 ;
         st:propertyName "Week [W] Study day and allowed deviations" ;
         st:propertyRow e:t01-r005 ;
-        st:propertyType "week" ;
+        st:propertyType st:PropertyType-week ;
         st:value "W8 57±4" .
 
     e:u-t01-c007-r001 a st:ColumnPropertyValue ;
@@ -1990,14 +1990,14 @@
         st:position 1 ;
         st:propertyName "Study periods" ;
         st:propertyRow e:t01-r001 ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:value "Intervention period" .
 
     e:u-t01-c007-r002 a st:ColumnPropertyValue ;
         st:position 2 ;
         st:propertyName "Duration" ;
         st:propertyRow e:t01-r002 ;
-        st:propertyType "other" ;
+        st:propertyType st:PropertyType-other ;
         st:value "(from RND until End of Treatment visit [EOT], 26 to 52 weeks)" .
 
     e:u-t01-c007-r003 a st:ColumnPropertyValue ;
@@ -2005,14 +2005,14 @@
         st:position 3 ;
         st:propertyName "Visit number" ;
         st:propertyRow e:t01-r003 ;
-        st:propertyType "visit" ;
+        st:propertyType st:PropertyType-visit ;
         st:value "6" .
 
     e:u-t01-c007-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Visit type" ;
         st:propertyRow e:t01-r004 ;
-        st:propertyType "modality" ;
+        st:propertyType st:PropertyType-modality ;
         st:value "site" .
 
     e:u-t01-c007-r005 a st:ColumnPropertyValue ;
@@ -2020,7 +2020,7 @@
         st:position 5 ;
         st:propertyName "Week [W] Study day and allowed deviations" ;
         st:propertyRow e:t01-r005 ;
-        st:propertyType "week" ;
+        st:propertyType st:PropertyType-week ;
         st:value "W13 92±4" .
 
     e:u-t01-c008-r001 a st:ColumnPropertyValue ;
@@ -2028,14 +2028,14 @@
         st:position 1 ;
         st:propertyName "Study periods" ;
         st:propertyRow e:t01-r001 ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:value "Intervention period" .
 
     e:u-t01-c008-r002 a st:ColumnPropertyValue ;
         st:position 2 ;
         st:propertyName "Duration" ;
         st:propertyRow e:t01-r002 ;
-        st:propertyType "other" ;
+        st:propertyType st:PropertyType-other ;
         st:value "(from RND until End of Treatment visit [EOT], 26 to 52 weeks)" .
 
     e:u-t01-c008-r003 a st:ColumnPropertyValue ;
@@ -2043,14 +2043,14 @@
         st:position 3 ;
         st:propertyName "Visit number" ;
         st:propertyRow e:t01-r003 ;
-        st:propertyType "visit" ;
+        st:propertyType st:PropertyType-visit ;
         st:value "7" .
 
     e:u-t01-c008-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Visit type" ;
         st:propertyRow e:t01-r004 ;
-        st:propertyType "modality" ;
+        st:propertyType st:PropertyType-modality ;
         st:value "☎" .
 
     e:u-t01-c008-r005 a st:ColumnPropertyValue ;
@@ -2058,7 +2058,7 @@
         st:position 5 ;
         st:propertyName "Week [W] Study day and allowed deviations" ;
         st:propertyRow e:t01-r005 ;
-        st:propertyType "week" ;
+        st:propertyType st:PropertyType-week ;
         st:value "W20 141±4" .
 
     e:u-t01-c009-r001 a st:ColumnPropertyValue ;
@@ -2066,14 +2066,14 @@
         st:position 1 ;
         st:propertyName "Study periods" ;
         st:propertyRow e:t01-r001 ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:value "Intervention period" .
 
     e:u-t01-c009-r002 a st:ColumnPropertyValue ;
         st:position 2 ;
         st:propertyName "Duration" ;
         st:propertyRow e:t01-r002 ;
-        st:propertyType "other" ;
+        st:propertyType st:PropertyType-other ;
         st:value "(from RND until End of Treatment visit [EOT], 26 to 52 weeks)" .
 
     e:u-t01-c009-r003 a st:ColumnPropertyValue ;
@@ -2081,14 +2081,14 @@
         st:position 3 ;
         st:propertyName "Visit number" ;
         st:propertyRow e:t01-r003 ;
-        st:propertyType "visit" ;
+        st:propertyType st:PropertyType-visit ;
         st:value "8" .
 
     e:u-t01-c009-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Visit type" ;
         st:propertyRow e:t01-r004 ;
-        st:propertyType "modality" ;
+        st:propertyType st:PropertyType-modality ;
         st:value "site" .
 
     e:u-t01-c009-r005 a st:ColumnPropertyValue ;
@@ -2096,7 +2096,7 @@
         st:position 5 ;
         st:propertyName "Week [W] Study day and allowed deviations" ;
         st:propertyRow e:t01-r005 ;
-        st:propertyType "week" ;
+        st:propertyType st:PropertyType-week ;
         st:value "W26 183±4" .
 
     e:u-t01-c010-r001 a st:ColumnPropertyValue ;
@@ -2104,14 +2104,14 @@
         st:position 1 ;
         st:propertyName "Study periods" ;
         st:propertyRow e:t01-r001 ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:value "Intervention period" .
 
     e:u-t01-c010-r002 a st:ColumnPropertyValue ;
         st:position 2 ;
         st:propertyName "Duration" ;
         st:propertyRow e:t01-r002 ;
-        st:propertyType "other" ;
+        st:propertyType st:PropertyType-other ;
         st:value "(from RND until End of Treatment visit [EOT], 26 to 52 weeks)" .
 
     e:u-t01-c010-r003 a st:ColumnPropertyValue ;
@@ -2119,14 +2119,14 @@
         st:position 3 ;
         st:propertyName "Visit number" ;
         st:propertyRow e:t01-r003 ;
-        st:propertyType "visit" ;
+        st:propertyType st:PropertyType-visit ;
         st:value "9" .
 
     e:u-t01-c010-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Visit type" ;
         st:propertyRow e:t01-r004 ;
-        st:propertyType "modality" ;
+        st:propertyType st:PropertyType-modality ;
         st:value "☎" .
 
     e:u-t01-c010-r005 a st:ColumnPropertyValue ;
@@ -2134,7 +2134,7 @@
         st:position 5 ;
         st:propertyName "Week [W] Study day and allowed deviations" ;
         st:propertyRow e:t01-r005 ;
-        st:propertyType "week" ;
+        st:propertyType st:PropertyType-week ;
         st:value "W32 225±4" .
 
     e:u-t01-c011-r001 a st:ColumnPropertyValue ;
@@ -2142,14 +2142,14 @@
         st:position 1 ;
         st:propertyName "Study periods" ;
         st:propertyRow e:t01-r001 ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:value "Intervention period" .
 
     e:u-t01-c011-r002 a st:ColumnPropertyValue ;
         st:position 2 ;
         st:propertyName "Duration" ;
         st:propertyRow e:t01-r002 ;
-        st:propertyType "other" ;
+        st:propertyType st:PropertyType-other ;
         st:value "(from RND until End of Treatment visit [EOT], 26 to 52 weeks)" .
 
     e:u-t01-c011-r003 a st:ColumnPropertyValue ;
@@ -2157,14 +2157,14 @@
         st:position 3 ;
         st:propertyName "Visit number" ;
         st:propertyRow e:t01-r003 ;
-        st:propertyType "visit" ;
+        st:propertyType st:PropertyType-visit ;
         st:value "10" .
 
     e:u-t01-c011-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Visit type" ;
         st:propertyRow e:t01-r004 ;
-        st:propertyType "modality" ;
+        st:propertyType st:PropertyType-modality ;
         st:value "site" .
 
     e:u-t01-c011-r005 a st:ColumnPropertyValue ;
@@ -2172,7 +2172,7 @@
         st:position 5 ;
         st:propertyName "Week [W] Study day and allowed deviations" ;
         st:propertyRow e:t01-r005 ;
-        st:propertyType "week" ;
+        st:propertyType st:PropertyType-week ;
         st:value "W39 274±4" .
 
     e:u-t01-c012-r001 a st:ColumnPropertyValue ;
@@ -2180,14 +2180,14 @@
         st:position 1 ;
         st:propertyName "Study periods" ;
         st:propertyRow e:t01-r001 ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:value "Intervention period" .
 
     e:u-t01-c012-r002 a st:ColumnPropertyValue ;
         st:position 2 ;
         st:propertyName "Duration" ;
         st:propertyRow e:t01-r002 ;
-        st:propertyType "other" ;
+        st:propertyType st:PropertyType-other ;
         st:value "(from RND until End of Treatment visit [EOT], 26 to 52 weeks)" .
 
     e:u-t01-c012-r003 a st:ColumnPropertyValue ;
@@ -2195,14 +2195,14 @@
         st:position 3 ;
         st:propertyName "Visit number" ;
         st:propertyRow e:t01-r003 ;
-        st:propertyType "visit" ;
+        st:propertyType st:PropertyType-visit ;
         st:value "11" .
 
     e:u-t01-c012-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Visit type" ;
         st:propertyRow e:t01-r004 ;
-        st:propertyType "modality" ;
+        st:propertyType st:PropertyType-modality ;
         st:value "☎" .
 
     e:u-t01-c012-r005 a st:ColumnPropertyValue ;
@@ -2210,7 +2210,7 @@
         st:position 5 ;
         st:propertyName "Week [W] Study day and allowed deviations" ;
         st:propertyRow e:t01-r005 ;
-        st:propertyType "week" ;
+        st:propertyType st:PropertyType-week ;
         st:value "W46 323±4" .
 
     e:u-t01-c013-r001 a st:ColumnPropertyValue ;
@@ -2218,14 +2218,14 @@
         st:position 1 ;
         st:propertyName "Study periods" ;
         st:propertyRow e:t01-r001 ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:value "Intervention period" .
 
     e:u-t01-c013-r002 a st:ColumnPropertyValue ;
         st:position 2 ;
         st:propertyName "Duration" ;
         st:propertyRow e:t01-r002 ;
-        st:propertyType "other" ;
+        st:propertyType st:PropertyType-other ;
         st:value "(from RND until End of Treatment visit [EOT], 26 to 52 weeks)" .
 
     e:u-t01-c013-r003 a st:ColumnPropertyValue ;
@@ -2233,14 +2233,14 @@
         st:position 3 ;
         st:propertyName "Visit number" ;
         st:propertyRow e:t01-r003 ;
-        st:propertyType "visit" ;
+        st:propertyType st:PropertyType-visit ;
         st:value "12" .
 
     e:u-t01-c013-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Visit type" ;
         st:propertyRow e:t01-r004 ;
-        st:propertyType "modality" ;
+        st:propertyType st:PropertyType-modality ;
         st:value "site" .
 
     e:u-t01-c013-r005 a st:ColumnPropertyValue ;
@@ -2248,7 +2248,7 @@
         st:position 5 ;
         st:propertyName "Week [W] Study day and allowed deviations" ;
         st:propertyRow e:t01-r005 ;
-        st:propertyType "week" ;
+        st:propertyType st:PropertyType-week ;
         st:value "W52/EOT 365±4" .
 
     e:u-t01-c014-r001 a st:ColumnPropertyValue ;
@@ -2256,14 +2256,14 @@
         st:position 1 ;
         st:propertyName "Study periods" ;
         st:propertyRow e:t01-r001 ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:value "Intervention period" .
 
     e:u-t01-c014-r002 a st:ColumnPropertyValue ;
         st:position 2 ;
         st:propertyName "Duration" ;
         st:propertyRow e:t01-r002 ;
-        st:propertyType "other" ;
+        st:propertyType st:PropertyType-other ;
         st:value "Early termination (ET)" .
 
     e:u-t01-c014-r003 a st:ColumnPropertyValue ;
@@ -2271,14 +2271,14 @@
         st:position 3 ;
         st:propertyName "Visit number" ;
         st:propertyRow e:t01-r003 ;
-        st:propertyType "visit" ;
+        st:propertyType st:PropertyType-visit ;
         st:value "12a" .
 
     e:u-t01-c014-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Visit type" ;
         st:propertyRow e:t01-r004 ;
-        st:propertyType "modality" ;
+        st:propertyType st:PropertyType-modality ;
         st:value "Site" .
 
     e:u-t01-c014-r005 a st:ColumnPropertyValue ;
@@ -2286,7 +2286,7 @@
         st:position 5 ;
         st:propertyName "Week [W] Study day and allowed deviations" ;
         st:propertyRow e:t01-r005 ;
-        st:propertyType "week" ;
+        st:propertyType st:PropertyType-week ;
         st:value "Any time ET+7" .
 
     e:u-t01-c015-r001 a st:ColumnPropertyValue ;
@@ -2294,14 +2294,14 @@
         st:position 1 ;
         st:propertyName "Study periods" ;
         st:propertyRow e:t01-r001 ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:value "Safety Follow-up (SFU)" .
 
     e:u-t01-c015-r002 a st:ColumnPropertyValue ;
         st:position 2 ;
         st:propertyName "Duration" ;
         st:propertyRow e:t01-r002 ;
-        st:propertyType "other" ;
+        st:propertyType st:PropertyType-other ;
         st:value "(14 days after EOT or ET)" .
 
     e:u-t01-c015-r003 a st:ColumnPropertyValue ;
@@ -2309,14 +2309,14 @@
         st:position 3 ;
         st:propertyName "Visit number" ;
         st:propertyRow e:t01-r003 ;
-        st:propertyType "visit" ;
+        st:propertyType st:PropertyType-visit ;
         st:value "13" .
 
     e:u-t01-c015-r004 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Visit type" ;
         st:propertyRow e:t01-r004 ;
-        st:propertyType "modality" ;
+        st:propertyType st:PropertyType-modality ;
         st:value "☎ (site)" .
 
     e:u-t01-c015-r005 a st:ColumnPropertyValue ;
@@ -2324,33 +2324,33 @@
         st:position 5 ;
         st:propertyName "Week [W] Study day and allowed deviations" ;
         st:propertyRow e:t01-r005 ;
-        st:propertyType "week" ;
+        st:propertyType st:PropertyType-week ;
         st:value "EOT or ET +2 weeks 379+7" .
 
     e:u-t01-n-f-d01 a st:DocumentReference ;
         st:position 1 ;
-        st:referenceKind "section" ;
+        st:referenceKind st:ReferenceKind-section ;
         st:target "10.10" .
 
     e:u-t01-n-f-d02 a st:DocumentReference ;
         st:position 2 ;
-        st:referenceKind "section" ;
+        st:referenceKind st:ReferenceKind-section ;
         st:target "10.11" .
 
     e:u-t01-n-h-d01 a st:DocumentReference ;
         st:position 1 ;
-        st:referenceKind "section" ;
+        st:referenceKind st:ReferenceKind-section ;
         st:target "10.1.5.4" .
 
     e:u-t01-n-l-d01 a st:DocumentReference ;
         st:position 1 ;
-        st:referenceKind "table" ;
+        st:referenceKind st:ReferenceKind-table ;
         st:tableNumber 2 ;
         st:target "1–1" .
 
     e:u-t01-n-m-d01 a st:DocumentReference ;
         st:position 1 ;
-        st:referenceKind "section" ;
+        st:referenceKind st:ReferenceKind-section ;
         st:target "6.1" .
 
     e:u-t01-r007 a st:UnifiedActivity ;
@@ -2359,7 +2359,7 @@
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Signed informed consent" ;
         st:parent e:u-t01-r006 ;
         st:parentName "Administrative procedures" ;
@@ -2371,7 +2371,7 @@
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Pharmacogenetic consent" ;
         st:parent e:u-t01-r006 ;
         st:parentName "Administrative procedures" ;
@@ -2383,7 +2383,7 @@
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Dispense study contact card" ;
         st:parent e:u-t01-r006 ;
         st:parentName "Administrative procedures" ;
@@ -2395,7 +2395,7 @@
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Demographics and biometrics" ;
         st:parent e:u-t01-r006 ;
         st:parentName "Administrative procedures" ;
@@ -2407,7 +2407,7 @@
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Medical history" ;
         st:parent e:u-t01-r006 ;
         st:parentName "Administrative procedures" ;
@@ -2419,7 +2419,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader true ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "IxRS" ;
         st:parentName "" ;
         st:qualifiedKey "::IxRS" .
@@ -2430,7 +2430,7 @@
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Pharmacogenetic sample" ;
         st:parent e:u-t01-r023 ;
         st:parentName "Laboratory assessments" ;
@@ -2441,7 +2441,7 @@
         st:position 1 ;
         st:propertyName "Week" ;
         st:propertyRow e:t02-r001 ;
-        st:propertyType "week" ;
+        st:propertyType st:PropertyType-week ;
         st:value "Day 1 (Visit 2)" .
 
     e:u-t02-c002-r002 a st:ColumnPropertyValue ;
@@ -2449,7 +2449,7 @@
         st:position 2 ;
         st:propertyName "Timepoint" ;
         st:propertyRow e:t02-r002 ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:value "Predose Day 1" .
 
     e:u-t02-c003-r001 a st:ColumnPropertyValue ;
@@ -2457,7 +2457,7 @@
         st:position 1 ;
         st:propertyName "Week" ;
         st:propertyRow e:t02-r001 ;
-        st:propertyType "week" ;
+        st:propertyType st:PropertyType-week ;
         st:value "Week 4 (Visit 4)" .
 
     e:u-t02-c003-r002 a st:ColumnPropertyValue ;
@@ -2465,7 +2465,7 @@
         st:position 2 ;
         st:propertyName "Timepoint" ;
         st:propertyRow e:t02-r002 ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:value "Predose" .
 
     e:u-t02-c004-r001 a st:ColumnPropertyValue ;
@@ -2473,7 +2473,7 @@
         st:position 1 ;
         st:propertyName "Week" ;
         st:propertyRow e:t02-r001 ;
-        st:propertyType "week" ;
+        st:propertyType st:PropertyType-week ;
         st:value "Week 4 (Visit 4)" .
 
     e:u-t02-c004-r002 a st:ColumnPropertyValue ;
@@ -2481,7 +2481,7 @@
         st:position 2 ;
         st:propertyName "Timepoint" ;
         st:propertyRow e:t02-r002 ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:value "0.5-1.5h Postdose" .
 
     e:u-t02-c005-r001 a st:ColumnPropertyValue ;
@@ -2489,7 +2489,7 @@
         st:position 1 ;
         st:propertyName "Week" ;
         st:propertyRow e:t02-r001 ;
-        st:propertyType "week" ;
+        st:propertyType st:PropertyType-week ;
         st:value "Week 4 (Visit 4)" .
 
     e:u-t02-c005-r002 a st:ColumnPropertyValue ;
@@ -2497,7 +2497,7 @@
         st:position 2 ;
         st:propertyName "Timepoint" ;
         st:propertyRow e:t02-r002 ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:value "2-4 h Postdose" .
 
     e:u-t02-c006-r001 a st:ColumnPropertyValue ;
@@ -2505,7 +2505,7 @@
         st:position 1 ;
         st:propertyName "Week" ;
         st:propertyRow e:t02-r001 ;
-        st:propertyType "week" ;
+        st:propertyType st:PropertyType-week ;
         st:value "Week 4 or later (Visit 4 or subsequent visit)" .
 
     e:u-t02-c006-r002 a st:ColumnPropertyValue ;
@@ -2513,7 +2513,7 @@
         st:position 2 ;
         st:propertyName "Timepoint" ;
         st:propertyRow e:t02-r002 ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:value "4-12 h postdose" .
 
     e:u-t02-c007-r001 a st:ColumnPropertyValue ;
@@ -2521,7 +2521,7 @@
         st:position 1 ;
         st:propertyName "Week" ;
         st:propertyRow e:t02-r001 ;
-        st:propertyType "week" ;
+        st:propertyType st:PropertyType-week ;
         st:value "Week 26 (Visit 8) / ET" .
 
     e:u-t02-c007-r002 a st:ColumnPropertyValue ;
@@ -2529,12 +2529,12 @@
         st:position 2 ;
         st:propertyName "Timepoint" ;
         st:propertyRow e:t02-r002 ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:value "Predose" .
 
     e:u-t02-n-e-d01 a st:DocumentReference ;
         st:position 1 ;
-        st:referenceKind "section" ;
+        st:referenceKind st:ReferenceKind-section ;
         st:target "7.1.1" .
 
     e:u-t02-r007 a st:UnifiedActivity ;
@@ -2543,7 +2543,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Genetics" ;
         st:parentName "" ;
         st:qualifiedKey "::Genetics" .
@@ -2560,7 +2560,7 @@
     e:t01-r007 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Signed informed consent" ;
         st:onPage page:12 ;
         st:rowPosition 7 .
@@ -2568,7 +2568,7 @@
     e:t01-r008 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Pharmacogenetic consent" ;
         st:onPage page:12 ;
         st:rowPosition 8 .
@@ -2576,7 +2576,7 @@
     e:t01-r009 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Dispense study contact card" ;
         st:onPage page:12 ;
         st:rowPosition 9 .
@@ -2584,7 +2584,7 @@
     e:t01-r011 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Demographics and biometrics" ;
         st:onPage page:12 ;
         st:rowPosition 11 .
@@ -2592,7 +2592,7 @@
     e:t01-r012 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Medical history" ;
         st:onPage page:12 ;
         st:rowPosition 12 .
@@ -2600,7 +2600,7 @@
     e:t01-r032 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Pharmacogenetic sample" ;
         st:onPage page:13 ;
         st:rowPosition 32 .
@@ -2608,7 +2608,7 @@
     e:t02-r007 a st:SourceActivityRow ;
         dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Genetics" ;
         st:onPage page:15 ;
         st:rowPosition 7 .
@@ -2616,7 +2616,7 @@
     e:t01-r010 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Inclusion and exclusion criteria" ;
         st:onPage page:12 ;
         st:rowPosition 10 .
@@ -2628,7 +2628,7 @@
     e:t02-r005 a st:SourceActivityRow ;
         dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Biomarkers Plasma" ;
         st:onPage page:15 ;
         st:rowPosition 5 .
@@ -2636,7 +2636,7 @@
     e:t02-r006 a st:SourceActivityRow ;
         dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Biomarkers Serum" ;
         st:onPage page:15 ;
         st:rowPosition 6 .
@@ -2649,7 +2649,7 @@
             e:u-t01-c004-r003,
             e:u-t01-c004-r004,
             e:u-t01-c004-r005 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:u-t01-c006 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t01-c006 ;
@@ -2659,7 +2659,7 @@
             e:u-t01-c006-r003,
             e:u-t01-c006-r004,
             e:u-t01-c006-r005 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:u-t01-c008 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t01-c008 ;
@@ -2669,7 +2669,7 @@
             e:u-t01-c008-r003,
             e:u-t01-c008-r004,
             e:u-t01-c008-r005 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:u-t01-c010 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t01-c010 ;
@@ -2679,7 +2679,7 @@
             e:u-t01-c010-r003,
             e:u-t01-c010-r004,
             e:u-t01-c010-r005 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:u-t01-c012 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t01-c012 ;
@@ -2689,7 +2689,7 @@
             e:u-t01-c012-r003,
             e:u-t01-c012-r004,
             e:u-t01-c012-r005 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:u-t01-r010 a st:UnifiedActivity ;
         prov:wasDerivedFrom e:t01-r010 ;
@@ -2697,7 +2697,7 @@
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Inclusion and exclusion criteria" ;
         st:parent e:u-t01-r006 ;
         st:parentName "Administrative procedures" ;
@@ -2708,7 +2708,7 @@
         st:compositeLabel "Week 4 (Visit 4) / Predose" ;
         st:propertyValue e:u-t02-c003-r001,
             e:u-t02-c003-r002 ;
-        st:segment "subsidiary" ;
+        st:segment st:Segment-subsidiary ;
         st:withinColumn e:u-t01-c005 .
 
     e:u-t02-c004 a st:UnifiedColumn ;
@@ -2716,7 +2716,7 @@
         st:compositeLabel "Week 4 (Visit 4) / 0.5-1.5h Postdose" ;
         st:propertyValue e:u-t02-c004-r001,
             e:u-t02-c004-r002 ;
-        st:segment "subsidiary" ;
+        st:segment st:Segment-subsidiary ;
         st:withinColumn e:u-t01-c005 .
 
     e:u-t02-r005 a st:UnifiedActivity ;
@@ -2725,7 +2725,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Biomarkers Plasma" ;
         st:parentName "" ;
         st:qualifiedKey "::Biomarkers Plasma" .
@@ -2736,7 +2736,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Biomarkers Serum" ;
         st:parentName "" ;
         st:qualifiedKey "::Biomarkers Serum" .
@@ -2773,7 +2773,7 @@
     e:t01-r030 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Pharmacokinetic sample" ;
         st:onPage page:13 ;
         st:rowPosition 30 .
@@ -2781,7 +2781,7 @@
     e:t01-r033 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Biomarker sampling" ;
         st:onPage page:13 ;
         st:rowPosition 33 .
@@ -2806,7 +2806,7 @@
             e:u-t01-c015-r003,
             e:u-t01-c015-r004,
             e:u-t01-c015-r005 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:u-t01-r034 a st:UnifiedActivity ;
         prov:wasDerivedFrom e:t01-r034 ;
@@ -2814,7 +2814,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader true ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Study drug administration" ;
         st:parentName "" ;
         st:qualifiedKey "::Study drug administration" .
@@ -2824,7 +2824,7 @@
         st:compositeLabel "Day 1 (Visit 2) / Predose Day 1" ;
         st:propertyValue e:u-t02-c002-r001,
             e:u-t02-c002-r002 ;
-        st:segment "subsidiary" ;
+        st:segment st:Segment-subsidiary ;
         st:withinColumn e:u-t01-c003 .
 
     e:u-t02-c005 a st:UnifiedColumn ;
@@ -2832,7 +2832,7 @@
         st:compositeLabel "Week 4 (Visit 4) / 2-4 h Postdose" ;
         st:propertyValue e:u-t02-c005-r001,
             e:u-t02-c005-r002 ;
-        st:segment "subsidiary" ;
+        st:segment st:Segment-subsidiary ;
         st:withinColumn e:u-t01-c005 .
 
     e:u-t02-c006 a st:UnifiedColumn ;
@@ -2840,12 +2840,12 @@
         st:compositeLabel "Week 4 or later (Visit 4 or subsequent visit) / 4-12 h postdose" ;
         st:propertyValue e:u-t02-c006-r001,
             e:u-t02-c006-r002 ;
-        st:segment "subsidiary" .
+        st:segment st:Segment-subsidiary .
 
     e:t01-r020 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "bMRI [Part A and/or B] (study day and allowed time window)" ;
         st:onPage page:12 ;
         st:rowPosition 20 .
@@ -2853,7 +2853,7 @@
     e:t01-r031 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Pharmacodynamic sampling" ;
         st:onPage page:13 ;
         st:rowPosition 31 .
@@ -2861,7 +2861,7 @@
     e:t01-r035 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Study drug dispensation" ;
         st:onPage page:13 ;
         st:rowPosition 35 .
@@ -2869,7 +2869,7 @@
     e:t01-r036 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Study drug intake at the site" ;
         st:onPage page:13 ;
         st:rowPosition 36 .
@@ -2880,7 +2880,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader true ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Laboratory assessments" ;
         st:parentName "" ;
         st:qualifiedKey "::Laboratory assessments" .
@@ -2891,7 +2891,7 @@
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Pharmacokinetic sample" ;
         st:parent e:u-t01-r023 ;
         st:parentName "Laboratory assessments" ;
@@ -2903,7 +2903,7 @@
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Biomarker sampling" ;
         st:parent e:u-t01-r023 ;
         st:parentName "Laboratory assessments" ;
@@ -2914,14 +2914,14 @@
         st:compositeLabel "Week 26 (Visit 8) / ET / Predose" ;
         st:propertyValue e:u-t02-c007-r001,
             e:u-t02-c007-r002 ;
-        st:segment "subsidiary" ;
+        st:segment st:Segment-subsidiary ;
         st:withinColumn e:u-t01-c009,
             e:u-t01-c014 .
 
     e:t01-r016 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "12-lead ECG" ;
         st:onPage page:12 ;
         st:rowPosition 16 .
@@ -2929,7 +2929,7 @@
     e:t01-r037 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Stud drug collection and accountability" ;
         st:onPage page:13 ;
         st:rowPosition 37 .
@@ -2941,7 +2941,7 @@
     e:t02-r003 a st:SourceActivityRow ;
         dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "PK" ;
         st:onPage page:15 ;
         st:rowPosition 3 .
@@ -2952,7 +2952,7 @@
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "bMRI [Part A and/or B] (study day and allowed time window)" ;
         st:parentName "Clinical procedures / assessments" ;
         st:qualifiedKey "Clinical procedures / assessments::bMRI [Part A and/or B] (study day and allowed time window)" .
@@ -2963,7 +2963,7 @@
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Pharmacodynamic sampling" ;
         st:parent e:u-t01-r023 ;
         st:parentName "Laboratory assessments" ;
@@ -2975,7 +2975,7 @@
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Study drug dispensation" ;
         st:parent e:u-t01-r034 ;
         st:parentName "Study drug administration" ;
@@ -2987,7 +2987,7 @@
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Study drug intake at the site" ;
         st:parent e:u-t01-r034 ;
         st:parentName "Study drug administration" ;
@@ -2999,7 +2999,7 @@
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Stud drug collection and accountability" ;
         st:parent e:u-t01-r034 ;
         st:parentName "Study drug administration" ;
@@ -3013,7 +3013,7 @@
     e:t01-r015 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "mRS, NIHSS assessment" ;
         st:onPage page:12 ;
         st:rowPosition 15 .
@@ -3027,7 +3027,7 @@
         st:hierarchyPosition 1 ;
         st:level 1 ;
         st:propertyName "Week" ;
-        st:propertyType "week" ;
+        st:propertyType st:PropertyType-week ;
         st:rowPosition 1 .
 
     e:t02-r002 a st:SourcePropertyRow ;
@@ -3035,13 +3035,13 @@
         st:hierarchyPosition 2 ;
         st:level 2 ;
         st:propertyName "Timepoint" ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:rowPosition 2 .
 
     e:t02-r004 a st:SourceActivityRow ;
         dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "PD" ;
         st:onPage page:15 ;
         st:rowPosition 4 .
@@ -3052,7 +3052,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader true ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Administrative procedures" ;
         st:parentName "" ;
         st:qualifiedKey "::Administrative procedures" .
@@ -3063,7 +3063,7 @@
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Randomization / Visit registration via IxRS" ;
         st:parent e:u-t01-r021 ;
         st:parentName "IxRS" ;
@@ -3075,7 +3075,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "PK" ;
         st:parentName "" ;
         st:qualifiedKey "::PK" .
@@ -3083,7 +3083,7 @@
     e:t01-r022 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Randomization / Visit registration via IxRS" ;
         st:onPage page:12 ;
         st:rowPosition 22 .
@@ -3096,7 +3096,7 @@
             e:u-t01-c011-r003,
             e:u-t01-c011-r004,
             e:u-t01-c011-r005 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:u-t01-r015 a st:UnifiedActivity ;
         prov:wasDerivedFrom e:t01-r015 ;
@@ -3104,7 +3104,7 @@
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "mRS, NIHSS assessment" ;
         st:parentName "Clinical procedures / assessments" ;
         st:qualifiedKey "Clinical procedures / assessments::mRS, NIHSS assessment" .
@@ -3115,7 +3115,7 @@
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "12-lead ECG" ;
         st:parentName "Clinical procedures / assessments" ;
         st:qualifiedKey "Clinical procedures / assessments::12-lead ECG" .
@@ -3126,7 +3126,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "PD" ;
         st:parentName "" ;
         st:qualifiedKey "::PD" .
@@ -3147,7 +3147,7 @@
     e:t01-r017 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Vital signs (BP and HR)" ;
         st:onPage page:12 ;
         st:rowPosition 17 .
@@ -3155,7 +3155,7 @@
     e:t01-r024 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Safety blood sample" ;
         st:onPage page:12 ;
         st:rowPosition 24 .
@@ -3166,7 +3166,7 @@
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Vital signs (BP and HR)" ;
         st:parentName "Clinical procedures / assessments" ;
         st:qualifiedKey "Clinical procedures / assessments::Vital signs (BP and HR)" .
@@ -3179,7 +3179,7 @@
             e:u-t01-c013-r003,
             e:u-t01-c013-r004,
             e:u-t01-c013-r005 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:u-t01-r024 a st:UnifiedActivity ;
         prov:wasDerivedFrom e:t01-r024 ;
@@ -3187,7 +3187,7 @@
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Safety blood sample" ;
         st:parent e:u-t01-r023 ;
         st:parentName "Laboratory assessments" ;
@@ -3205,7 +3205,7 @@
             e:u-t01-c007-r003,
             e:u-t01-c007-r004,
             e:u-t01-c007-r005 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:t01-c007 a st:SourceColumn ;
         dct:isPartOf e:t01 ;
@@ -3223,7 +3223,7 @@
             e:u-t01-c002-r003,
             e:u-t01-c002-r004,
             e:u-t01-c002-r005 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:u-t01-r018 a st:UnifiedActivity ;
         prov:wasDerivedFrom e:t01-r018 ;
@@ -3231,7 +3231,7 @@
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Adverse events" ;
         st:parentName "Clinical procedures / assessments" ;
         st:qualifiedKey "Clinical procedures / assessments::Adverse events" .
@@ -3243,7 +3243,7 @@
     e:t01-r018 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Adverse events" ;
         st:onPage page:12 ;
         st:rowPosition 18 .
@@ -3251,7 +3251,7 @@
     e:t01-r019 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Outcome events" ;
         st:onPage page:12 ;
         st:rowPosition 19 .
@@ -3262,7 +3262,7 @@
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Outcome events" ;
         st:parentName "Clinical procedures / assessments" ;
         st:qualifiedKey "Clinical procedures / assessments::Outcome events" .
@@ -3276,14 +3276,14 @@
         st:hierarchyPosition 1 ;
         st:level 1 ;
         st:propertyName "Study periods" ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:rowPosition 1 .
 
     e:t01-r002 a st:SourcePropertyRow ;
         dct:isPartOf e:t01 ;
         st:hierarchyPosition 2 ;
         st:propertyName "Duration" ;
-        st:propertyType "other" ;
+        st:propertyType st:PropertyType-other ;
         st:rowPosition 2 .
 
     e:t01-r003 a st:SourcePropertyRow ;
@@ -3291,14 +3291,14 @@
         st:hierarchyPosition 3 ;
         st:level 2 ;
         st:propertyName "Visit number" ;
-        st:propertyType "visit" ;
+        st:propertyType st:PropertyType-visit ;
         st:rowPosition 3 .
 
     e:t01-r004 a st:SourcePropertyRow ;
         dct:isPartOf e:t01 ;
         st:hierarchyPosition 4 ;
         st:propertyName "Visit type" ;
-        st:propertyType "modality" ;
+        st:propertyType st:PropertyType-modality ;
         st:rowPosition 4 .
 
     e:t01-r005 a st:SourcePropertyRow ;
@@ -3306,13 +3306,13 @@
         st:hierarchyPosition 5 ;
         st:level 3 ;
         st:propertyName "Week [W] Study day and allowed deviations" ;
-        st:propertyType "week" ;
+        st:propertyType st:PropertyType-week ;
         st:rowPosition 5 .
 
     e:t01-r013 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Prior and Concomitant medication" ;
         st:onPage page:12 ;
         st:rowPosition 13 .
@@ -3325,7 +3325,7 @@
             e:u-t01-c005-r003,
             e:u-t01-c005-r004,
             e:u-t01-c005-r005 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:t01-c003 a st:SourceColumn ;
         dct:isPartOf e:t01 ;
@@ -3339,7 +3339,7 @@
             e:u-t01-c009-r003,
             e:u-t01-c009-r004,
             e:u-t01-c009-r005 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:u-t01-c014 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t01-c014 ;
@@ -3349,7 +3349,7 @@
             e:u-t01-c014-r003,
             e:u-t01-c014-r004,
             e:u-t01-c014-r005 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:u-t01-r013 a st:UnifiedActivity ;
         prov:wasDerivedFrom e:t01-r013 ;
@@ -3357,7 +3357,7 @@
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Prior and Concomitant medication" ;
         st:parent e:u-t01-r006 ;
         st:parentName "Administrative procedures" ;
@@ -3371,7 +3371,7 @@
             e:u-t01-c003-r003,
             e:u-t01-c003-r004,
             e:u-t01-c003-r005 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     page:12 a fabio:Page,
             st:Page ;
@@ -3385,7 +3385,7 @@
         st:lastPage page:15 ;
         st:purpose "Within-visit timing of PK, PD, biomarker and genetics samples at Visits 2, 4 (or later), 8 / ET" ;
         st:tableNumber 2 ;
-        st:tableType "subsidiary" .
+        st:tableType st:TableType-subsidiary .
 
     e:t01 a doco:Table,
             st:SourceTable ;
@@ -3394,6 +3394,6 @@
         st:lastPage page:13 ;
         st:purpose "Main study schedule: screening, intervention period (Visits 2-12, early termination 12a) and safety follow-up (Visit 13)" ;
         st:tableNumber 1 ;
-        st:tableType "main_soa" .
+        st:tableType st:TableType-main_soa .
 }
 

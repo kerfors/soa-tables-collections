@@ -13,8 +13,8 @@
         prov:generatedAtTime "2026-12-03T18:47:41.824289+00:00"^^xsd:dateTime ;
         prov:hadPrimarySource <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999> ;
         st:aboutStudy <https://kerfors.github.io/soa-tables/id/study/NCT04320615> ;
-        st:codeCommit "1690e19572e0d28b2abe652ce56cf76b37ba621e" ;
-        st:collectionsCommit "c056a884f9fcc032d8dbe23fff87d9fc125d88ce" ;
+        st:codeCommit "c0486422695d348c5c96b18eff6109180f4481a8" ;
+        st:collectionsCommit "cdfa662289a48e91a722e0fbd33ad6d0f6f784f5" ;
         st:consolidator "soa_tables.consolidate v1.2" ;
         st:schemaVersion "1.9" .
 
@@ -1844,58 +1844,58 @@
 
     e:match-t01-r029--t03-r016 a st:Match ;
         st:decidedBy e:decision-ccorr-001 ;
-        st:matchKind "merged" ;
+        st:matchKind st:MatchKind-merged ;
         st:matchedRow e:t01-r029,
             e:t03-r016 ;
-        st:reviewStatus "decided" ;
+        st:reviewStatus st:ReviewStatus-decided ;
         st:score 1.0 .
 
     e:u-t01-n-a a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t01-n-a ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToColumn e:u-t01-c002 ;
         st:text "Results from standard-of-care tests or examinations performed prior to obtaining informed consent and within 48 hours before randomization may be used; such tests do not need to be repeated for screening." .
 
     e:u-t01-n-b a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t01-n-b ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToColumn e:u-t01-c002 ;
         st:text "Informed consent must be documented before any study-specific screening procedure is performed." .
 
     e:u-t01-n-c a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t01-n-c ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToActivity e:u-t01-r009 ;
         st:text "A complete physical examination, performed at screening and per the investigator’s discretion during the study, includes an evaluation of the head, eyes, ears, nose, and throat, and the cardiovascular, dermatologic, musculoskeletal, respiratory, gastrointestinal, genitourinary, and neurologic systems. Any abnormality identified at screening should be recorded on the General Medical History and Baseline Conditions eCRF. New or worsened clinically significant abnormalities identified during the study should be reported as adverse events." .
 
     e:u-t01-n-d a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t01-n-d ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToActivity e:u-t01-r011 ;
         st:text "COVID-19 test (SARS-CoV2 PCR) to confirm diagnosis should be performed within 7 days of randomization." .
 
     e:u-t01-n-e a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t01-n-e ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToActivity e:u-t01-r012 ;
         st:text "Screening chest X-ray or CT scans should be performed within 48 hours prior to randomization. If additional chest X-rays/CT scans are taken per local practice during the study, this information should be provided in the eCRF." .
 
     e:u-t01-n-f a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t01-n-f ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToActivity e:u-t01-r014 ;
         st:text "For women of childbearing potential, including those who have had a tubal ligation, positive urine test results will be confirmed with a serum pregnancy test. Study drug infusion must not be administered unless the serum pregnancy test result is negative." .
 
     e:u-t01-n-g a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t01-n-g,
             e:t02-n-c ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToActivity e:u-t01-r015 ;
         st:text "If arterial blood gases are measured." .
 
     e:u-t01-n-h a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t01-n-h ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToActivity e:u-t01-r016,
             e:u-t01-r017 ;
         st:text "All vital sign measurements (i.e., respiratory rate, pulse rate, systolic and diastolic blood pressures, and body temperature), oxygen saturation and NEWS2-specific assessments (i.e., consciousness and presence or absence of oxygen support) should be recorded together twice daily with approximately 12 hours in between while the patient remains hospitalized. If measured more than once during a 12-hour period, the worst values (highest temperature, respiratory rate, and heart rate; lowest blood pressure, oxygen saturation, and consciousness level) during that period should be recorded on the eCRF." .
@@ -1904,7 +1904,7 @@
         prov:wasDerivedFrom e:t01-n-i,
             e:t02-n-d,
             e:t03-n-d ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToActivity e:u-t01-r018 ;
         st:text "Assessment of clinical status using the ordinal scale should be recorded at baseline on Day 1/Visit 1 then again daily every morning (between 8 am and 12 pm) for patients who remain hospitalized." .
 
@@ -1912,7 +1912,7 @@
         prov:wasDerivedFrom e:t01-n-j,
             e:t02-n-e,
             e:t03-n-e ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:documentReference e:u-t01-n-j-d01 ;
         st:refersToActivity e:u-t01-r019 ;
         st:text "After informed consent has been obtained but prior to initiation of study drug, only serious adverse events caused by a protocol-mandated intervention should be reported. After initiation of study drug, all adverse events will be reported until 60 days after the final dose of study drug. After this period, the Sponsor should be notified if the investigator becomes aware of any serious adverse event that is believed to be related to prior study drug treatment (see Section 5.6)." .
@@ -1921,33 +1921,33 @@
         prov:wasDerivedFrom e:t01-n-k,
             e:t02-n-f,
             e:t03-n-f ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToActivity e:u-t01-r020 ;
         st:text "Medication (e.g., prescription drugs, over-the-counter drugs, vaccines, herbal or homeopathic remedies, nutritional supplements) used by a patient in addition to protocol-mandated treatment from 7 days prior to initiation of study drug to the study completion/discontinuation visit." .
 
     e:u-t01-n-l a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t01-n-l,
             e:t02-n-g ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToActivity e:u-t01-r021 ;
         st:text "Hematology includes WBC count, RBC count, hemoglobin, hematocrit, platelet count, differential count (neutrophils, eosinophils, basophils, monocytes, lymphocytes), and lymphocyte subsets (T cells, B cells, and NK cells; if the test is available at the site)." .
 
     e:u-t01-n-m a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t01-n-m,
             e:t02-n-h ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToActivity e:u-t01-r022 ;
         st:text "Chemistry panel (serum or plasma) includes bicarbonate or total carbon dioxide (if considered standard of care for the region), sodium, potassium, chloride, glucose, BUN or urea, creatinine, total protein, albumin, phosphorus, calcium, total bilirubin, ALP, ALT, and/or AST, uric acid, LDH, ferritin, and D-dimer." .
 
     e:u-t01-n-n a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t01-n-n ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToActivity e:u-t01-r023 ;
         st:text "Study drug should be administered after collection of all samples for pharmacodynamic and exploratory biomarker analyses. The initial study drug infusion should be given within 4 hours of randomization. If the clinical signs or symptoms worsen or do not improve (reflected by sustained fever or at least a one-category worsening on the 7-category ordinal scale of clinical status), one additional infusion of blinded treatment of TCZ or placebo can be given, 8–24 hours after the initial infusion." .
 
     e:u-t01-n-o a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t01-n-o ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToActivity e:u-t01-r025 ;
         st:refersToCell e:m-t01-r025-t01-c003,
             e:m-t01-r025-t01-c004 ;
@@ -1955,13 +1955,13 @@
 
     e:u-t01-n-p a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t01-n-p ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToActivity e:u-t01-r026 ;
         st:text "Patents receiving a second infusion of study drug should provide an extra PK sample prior to and 15 minutes (to 1 hour) after the end of the infusion, on the opposite arm as the infusion." .
 
     e:u-t01-n-q a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t01-n-q ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToActivity e:u-t01-r026 ;
         st:refersToCell e:m-t01-r026-t01-c003,
             e:m-t01-r026-t01-c004 ;
@@ -1970,28 +1970,28 @@
     e:u-t01-n-r a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t01-n-r,
             e:t02-n-i ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToActivity e:u-t01-r028 ;
         st:text "Viral load will be assessed by nasopharyngeal swab. Patients who are intubated and undergo bronchoalveolar lavage will have samples taken for virological assessment. It may only be possible to access one nostril if a patient has a nasogastric tube in place, in which case sites may collect a sample from one nostril only and where possible the same nostril should be used." .
 
     e:u-t01-n-s a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t01-n-s,
             e:t02-n-j ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToActivity e:u-t01-r030 ;
         st:text "For sites capable of sample collection for analysis of T cells by high-dimensional cytometry." .
 
     e:u-t01-n-t a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t01-n-t,
             e:t02-n-k ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToActivity e:u-t01-r031 ;
         st:text "The first draw of blood should not be for PAXgene® tubes to avoid contact with RNA preservation reagent inside the tube." .
 
     e:u-t01-n-tn1 a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t01-n-tn1 ;
-        st:annotationScope "table" ;
-        st:annotationType "footnote" ;
+        st:annotationScope st:AnnotationScope-table ;
+        st:annotationType st:AnnotationType-footnote ;
         st:text "Note: On treatment days, all assessments should be performed prior to dosing, unless otherwise specified." .
 
     e:u-t01-r001 a st:UnifiedProperty ;
@@ -2000,7 +2000,7 @@
             e:t03-r001 ;
         st:level 1 ;
         st:propertyName "Study Period" ;
-        st:propertyType "epoch" .
+        st:propertyType st:PropertyType-epoch .
 
     e:u-t01-r002 a st:UnifiedProperty ;
         prov:wasDerivedFrom e:t01-r002,
@@ -2008,17 +2008,17 @@
             e:t03-r002 ;
         st:level 2 ;
         st:propertyName "Study Day" ;
-        st:propertyType "study_day" .
+        st:propertyType st:PropertyType-study_day .
 
     e:u-t01-r003 a st:UnifiedProperty ;
         prov:wasDerivedFrom e:t01-r003 ;
         st:level 3 ;
         st:propertyName "Time Post Initial Treatment (Assessment Window)" ;
-        st:propertyType "timepoint" .
+        st:propertyType st:PropertyType-timepoint .
 
     e:u-t02-n-a a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t02-n-a ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToColumn e:u-t02-c002,
             e:u-t02-c003,
             e:u-t02-c004,
@@ -2049,46 +2049,46 @@
 
     e:u-t02-n-b a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t02-n-b ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToActivity e:u-t01-r016,
             e:u-t01-r017 ;
         st:text "All vital sign measurements (i.e., respiratory rate, pulse rate, systolic and diastolic blood pressures, and body temperature), oxygen saturation and NEWS2-specific assessments (i.e., consciousness and presence or absence of oxygen support) should be recorded together twice daily with approximately 12 hours in between while the patient remains hospitalized. If measured more than once during a 12-hour period, the worst values (highest temperature, respiratory rate, and heart rate; lowest blood pressure, oxygen saturation, and consciousness level) during that period should be recorded on the eCRF. Following hospital discharge these parameters should be recorded once at each return visit to the clinic. Vital signs and oxygen saturation will not be recorded if follow-up visits are conducted by telephone." .
 
     e:u-t02-n-tn1 a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t02-n-tn1 ;
-        st:annotationScope "table" ;
-        st:annotationType "footnote" ;
+        st:annotationScope st:AnnotationScope-table ;
+        st:annotationType st:AnnotationType-footnote ;
         st:text "Note: For patients who have been discharged, all assessments should be performed within ±3 days of the scheduled onsite visit." .
 
     e:u-t03-n-a a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t03-n-a ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToColumn e:u-t03-c002,
             e:u-t03-c003 ;
         st:text "If patients are unable to return for onsite visits at Day 35 and/or Day 45, these may be conducted by telephone or home visits. Patients should return to the site for a Day 60 Study Completion visit." .
 
     e:u-t03-n-b a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t03-n-b ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToActivity e:u-t01-r028 ;
         st:text "Patients who remain in hospital will have viral load assessed by nasopharyngeal swabs; these will be done if there is evidence of on-going infection." .
 
     e:u-t03-n-c a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t03-n-c ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToActivity e:u-t01-r016,
             e:u-t01-r017 ;
         st:text "For patients who remain in hospital, vital sign measurements and NEWS2-specific assessments should be conducted twice daily. Following hospital discharge, these parameters should be recorded once at each return visit to the clinic. Vital signs and oxygen saturation will not be recorded if follow-up visits are conducted by telephone." .
 
     e:u-t03-n-g a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t03-n-g ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToActivity e:u-t01-r021 ;
         st:text "Hematology includes WBC count, RBC count, hemoglobin, hematocrit, platelet count, differential count (neutrophils, eosinophils, basophils, monocytes, lymphocytes), and lymphocyte subsets (T cells, B cells, and NK cells). Hematology labs will not be performed if follow-up visits are conducted by telephone." .
 
     e:u-t03-n-h a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t03-n-h ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToActivity e:u-t01-r022 ;
         st:text "Chemistry panel (serum or plasma) includes bicarbonate or total carbon dioxide (if considered standard of care for the region), sodium, potassium, chloride, glucose, BUN or urea, creatinine, total protein, albumin, phosphorus, calcium, total bilirubin, ALP, ALT, and/or AST, uric acid, LDH, ferritin, and D-dimer. Chemistry labs will not be performed if follow-up visits are conducted by telephone." .
 
@@ -2423,7 +2423,7 @@
     e:t01-r024 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Central Labs" ;
         st:onPage page:78 ;
         st:rowPosition 24 .
@@ -3464,7 +3464,7 @@
     e:t02-r012 a st:SourceActivityRow ;
         dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "exact" ;
+        st:matchStatus st:MatchStatus-exact ;
         st:name "Central Labs" ;
         st:onPage page:81 ;
         st:rowPosition 12 .
@@ -3824,7 +3824,7 @@
     e:t03-r012 a st:SourceActivityRow ;
         dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "exact" ;
+        st:matchStatus st:MatchStatus-exact ;
         st:name "Central Labs" ;
         st:onPage page:84 ;
         st:rowPosition 12 .
@@ -3869,7 +3869,7 @@
         st:position 1 ;
         st:propertyName "Study Period" ;
         st:propertyRow e:t01-r001 ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:value "Screening" .
 
     e:u-t01-c002-r002 a st:ColumnPropertyValue ;
@@ -3877,7 +3877,7 @@
         st:position 2 ;
         st:propertyName "Study Day" ;
         st:propertyRow e:t01-r002 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "−2 to 0" .
 
     e:u-t01-c002-r003 a st:ColumnPropertyValue ;
@@ -3885,7 +3885,7 @@
         st:position 3 ;
         st:propertyName "Time Post Initial Treatment (Assessment Window)" ;
         st:propertyRow e:t01-r003 ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:value "" .
 
     e:u-t01-c003-r001 a st:ColumnPropertyValue ;
@@ -3893,7 +3893,7 @@
         st:position 1 ;
         st:propertyName "Study Period" ;
         st:propertyRow e:t01-r001 ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:value "Baseline" .
 
     e:u-t01-c003-r002 a st:ColumnPropertyValue ;
@@ -3901,7 +3901,7 @@
         st:position 2 ;
         st:propertyName "Study Day" ;
         st:propertyRow e:t01-r002 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "1" .
 
     e:u-t01-c003-r003 a st:ColumnPropertyValue ;
@@ -3909,7 +3909,7 @@
         st:position 3 ;
         st:propertyName "Time Post Initial Treatment (Assessment Window)" ;
         st:propertyRow e:t01-r003 ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:value "0 Pre-dose (−4 hrs)" .
 
     e:u-t01-c004-r001 a st:ColumnPropertyValue ;
@@ -3917,7 +3917,7 @@
         st:position 1 ;
         st:propertyName "Study Period" ;
         st:propertyRow e:t01-r001 ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:value "" .
 
     e:u-t01-c004-r002 a st:ColumnPropertyValue ;
@@ -3925,7 +3925,7 @@
         st:position 2 ;
         st:propertyName "Study Day" ;
         st:propertyRow e:t01-r002 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "1" .
 
     e:u-t01-c004-r003 a st:ColumnPropertyValue ;
@@ -3933,7 +3933,7 @@
         st:position 3 ;
         st:propertyName "Time Post Initial Treatment (Assessment Window)" ;
         st:propertyRow e:t01-r003 ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:value "15 min After end of infusion (+1 hr)" .
 
     e:u-t01-c005-r001 a st:ColumnPropertyValue ;
@@ -3941,7 +3941,7 @@
         st:position 1 ;
         st:propertyName "Study Period" ;
         st:propertyRow e:t01-r001 ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:value "" .
 
     e:u-t01-c005-r002 a st:ColumnPropertyValue ;
@@ -3949,7 +3949,7 @@
         st:position 2 ;
         st:propertyName "Study Day" ;
         st:propertyRow e:t01-r002 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "2" .
 
     e:u-t01-c005-r003 a st:ColumnPropertyValue ;
@@ -3957,7 +3957,7 @@
         st:position 3 ;
         st:propertyName "Time Post Initial Treatment (Assessment Window)" ;
         st:propertyRow e:t01-r003 ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:value "24 hrs (±4 hrs)" .
 
     e:u-t01-c006-r001 a st:ColumnPropertyValue ;
@@ -3965,7 +3965,7 @@
         st:position 1 ;
         st:propertyName "Study Period" ;
         st:propertyRow e:t01-r001 ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:value "" .
 
     e:u-t01-c006-r002 a st:ColumnPropertyValue ;
@@ -3973,7 +3973,7 @@
         st:position 2 ;
         st:propertyName "Study Day" ;
         st:propertyRow e:t01-r002 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "2" .
 
     e:u-t01-c006-r003 a st:ColumnPropertyValue ;
@@ -3981,12 +3981,12 @@
         st:position 3 ;
         st:propertyName "Time Post Initial Treatment (Assessment Window)" ;
         st:propertyRow e:t01-r003 ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:value "36 hrs (±4 hrs)" .
 
     e:u-t01-n-j-d01 a st:DocumentReference ;
         st:position 1 ;
-        st:referenceKind "section" ;
+        st:referenceKind st:ReferenceKind-section ;
         st:target "5.6" .
 
     e:u-t01-r004 a st:UnifiedActivity ;
@@ -3995,7 +3995,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Informed consent" ;
         st:parentName "" ;
         st:qualifiedKey "::Informed consent" .
@@ -4006,7 +4006,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Demographic data" ;
         st:parentName "" ;
         st:qualifiedKey "::Demographic data" .
@@ -4017,7 +4017,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Randomization" ;
         st:parentName "" ;
         st:qualifiedKey "::Randomization" .
@@ -4028,7 +4028,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Medical history" ;
         st:parentName "" ;
         st:qualifiedKey "::Medical history" .
@@ -4039,7 +4039,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Weight" ;
         st:parentName "" ;
         st:qualifiedKey "::Weight" .
@@ -4050,7 +4050,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "ECG" ;
         st:parentName "" ;
         st:qualifiedKey "::ECG" .
@@ -4060,7 +4060,7 @@
         st:position 1 ;
         st:propertyName "Period" ;
         st:propertyRow e:t02-r001 ;
-        st:propertyType "period" ;
+        st:propertyType st:PropertyType-period ;
         st:value "Days 3–28" .
 
     e:u-t02-c002-r002 a st:ColumnPropertyValue ;
@@ -4068,7 +4068,7 @@
         st:position 2 ;
         st:propertyName "Study Day" ;
         st:propertyRow e:t02-r002 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "3" .
 
     e:u-t02-c003-r001 a st:ColumnPropertyValue ;
@@ -4076,7 +4076,7 @@
         st:position 1 ;
         st:propertyName "Period" ;
         st:propertyRow e:t02-r001 ;
-        st:propertyType "period" ;
+        st:propertyType st:PropertyType-period ;
         st:value "Days 3–28" .
 
     e:u-t02-c003-r002 a st:ColumnPropertyValue ;
@@ -4084,7 +4084,7 @@
         st:position 2 ;
         st:propertyName "Study Day" ;
         st:propertyRow e:t02-r002 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "4" .
 
     e:u-t02-c004-r001 a st:ColumnPropertyValue ;
@@ -4092,7 +4092,7 @@
         st:position 1 ;
         st:propertyName "Period" ;
         st:propertyRow e:t02-r001 ;
-        st:propertyType "period" ;
+        st:propertyType st:PropertyType-period ;
         st:value "Days 3–28" .
 
     e:u-t02-c004-r002 a st:ColumnPropertyValue ;
@@ -4100,7 +4100,7 @@
         st:position 2 ;
         st:propertyName "Study Day" ;
         st:propertyRow e:t02-r002 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "5" .
 
     e:u-t02-c005-r001 a st:ColumnPropertyValue ;
@@ -4108,7 +4108,7 @@
         st:position 1 ;
         st:propertyName "Period" ;
         st:propertyRow e:t02-r001 ;
-        st:propertyType "period" ;
+        st:propertyType st:PropertyType-period ;
         st:value "Days 3–28" .
 
     e:u-t02-c005-r002 a st:ColumnPropertyValue ;
@@ -4116,7 +4116,7 @@
         st:position 2 ;
         st:propertyName "Study Day" ;
         st:propertyRow e:t02-r002 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "6" .
 
     e:u-t02-c006-r001 a st:ColumnPropertyValue ;
@@ -4124,7 +4124,7 @@
         st:position 1 ;
         st:propertyName "Period" ;
         st:propertyRow e:t02-r001 ;
-        st:propertyType "period" ;
+        st:propertyType st:PropertyType-period ;
         st:value "Days 3–28" .
 
     e:u-t02-c006-r002 a st:ColumnPropertyValue ;
@@ -4132,7 +4132,7 @@
         st:position 2 ;
         st:propertyName "Study Day" ;
         st:propertyRow e:t02-r002 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "7" .
 
     e:u-t02-c007-r001 a st:ColumnPropertyValue ;
@@ -4140,7 +4140,7 @@
         st:position 1 ;
         st:propertyName "Period" ;
         st:propertyRow e:t02-r001 ;
-        st:propertyType "period" ;
+        st:propertyType st:PropertyType-period ;
         st:value "Days 3–28" .
 
     e:u-t02-c007-r002 a st:ColumnPropertyValue ;
@@ -4148,7 +4148,7 @@
         st:position 2 ;
         st:propertyName "Study Day" ;
         st:propertyRow e:t02-r002 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "8" .
 
     e:u-t02-c008-r001 a st:ColumnPropertyValue ;
@@ -4156,7 +4156,7 @@
         st:position 1 ;
         st:propertyName "Period" ;
         st:propertyRow e:t02-r001 ;
-        st:propertyType "period" ;
+        st:propertyType st:PropertyType-period ;
         st:value "Days 3–28" .
 
     e:u-t02-c008-r002 a st:ColumnPropertyValue ;
@@ -4164,7 +4164,7 @@
         st:position 2 ;
         st:propertyName "Study Day" ;
         st:propertyRow e:t02-r002 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "9" .
 
     e:u-t02-c009-r001 a st:ColumnPropertyValue ;
@@ -4172,7 +4172,7 @@
         st:position 1 ;
         st:propertyName "Period" ;
         st:propertyRow e:t02-r001 ;
-        st:propertyType "period" ;
+        st:propertyType st:PropertyType-period ;
         st:value "Days 3–28" .
 
     e:u-t02-c009-r002 a st:ColumnPropertyValue ;
@@ -4180,7 +4180,7 @@
         st:position 2 ;
         st:propertyName "Study Day" ;
         st:propertyRow e:t02-r002 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "10" .
 
     e:u-t02-c010-r001 a st:ColumnPropertyValue ;
@@ -4188,7 +4188,7 @@
         st:position 1 ;
         st:propertyName "Period" ;
         st:propertyRow e:t02-r001 ;
-        st:propertyType "period" ;
+        st:propertyType st:PropertyType-period ;
         st:value "Days 3–28" .
 
     e:u-t02-c010-r002 a st:ColumnPropertyValue ;
@@ -4196,7 +4196,7 @@
         st:position 2 ;
         st:propertyName "Study Day" ;
         st:propertyRow e:t02-r002 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "11" .
 
     e:u-t02-c011-r001 a st:ColumnPropertyValue ;
@@ -4204,7 +4204,7 @@
         st:position 1 ;
         st:propertyName "Period" ;
         st:propertyRow e:t02-r001 ;
-        st:propertyType "period" ;
+        st:propertyType st:PropertyType-period ;
         st:value "Days 3–28" .
 
     e:u-t02-c011-r002 a st:ColumnPropertyValue ;
@@ -4212,7 +4212,7 @@
         st:position 2 ;
         st:propertyName "Study Day" ;
         st:propertyRow e:t02-r002 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "12" .
 
     e:u-t02-c012-r001 a st:ColumnPropertyValue ;
@@ -4220,7 +4220,7 @@
         st:position 1 ;
         st:propertyName "Period" ;
         st:propertyRow e:t02-r001 ;
-        st:propertyType "period" ;
+        st:propertyType st:PropertyType-period ;
         st:value "Days 3–28" .
 
     e:u-t02-c012-r002 a st:ColumnPropertyValue ;
@@ -4228,7 +4228,7 @@
         st:position 2 ;
         st:propertyName "Study Day" ;
         st:propertyRow e:t02-r002 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "13" .
 
     e:u-t02-c013-r001 a st:ColumnPropertyValue ;
@@ -4236,7 +4236,7 @@
         st:position 1 ;
         st:propertyName "Period" ;
         st:propertyRow e:t02-r001 ;
-        st:propertyType "period" ;
+        st:propertyType st:PropertyType-period ;
         st:value "Days 3–28" .
 
     e:u-t02-c013-r002 a st:ColumnPropertyValue ;
@@ -4244,7 +4244,7 @@
         st:position 2 ;
         st:propertyName "Study Day" ;
         st:propertyRow e:t02-r002 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "14" .
 
     e:u-t02-c014-r001 a st:ColumnPropertyValue ;
@@ -4252,7 +4252,7 @@
         st:position 1 ;
         st:propertyName "Period" ;
         st:propertyRow e:t02-r001 ;
-        st:propertyType "period" ;
+        st:propertyType st:PropertyType-period ;
         st:value "Days 3–28" .
 
     e:u-t02-c014-r002 a st:ColumnPropertyValue ;
@@ -4260,7 +4260,7 @@
         st:position 2 ;
         st:propertyName "Study Day" ;
         st:propertyRow e:t02-r002 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "15" .
 
     e:u-t02-c015-r001 a st:ColumnPropertyValue ;
@@ -4268,7 +4268,7 @@
         st:position 1 ;
         st:propertyName "Period" ;
         st:propertyRow e:t02-r001 ;
-        st:propertyType "period" ;
+        st:propertyType st:PropertyType-period ;
         st:value "Days 3–28" .
 
     e:u-t02-c015-r002 a st:ColumnPropertyValue ;
@@ -4276,7 +4276,7 @@
         st:position 2 ;
         st:propertyName "Study Day" ;
         st:propertyRow e:t02-r002 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "16" .
 
     e:u-t02-c016-r001 a st:ColumnPropertyValue ;
@@ -4284,7 +4284,7 @@
         st:position 1 ;
         st:propertyName "Period" ;
         st:propertyRow e:t02-r001 ;
-        st:propertyType "period" ;
+        st:propertyType st:PropertyType-period ;
         st:value "Days 3–28" .
 
     e:u-t02-c016-r002 a st:ColumnPropertyValue ;
@@ -4292,7 +4292,7 @@
         st:position 2 ;
         st:propertyName "Study Day" ;
         st:propertyRow e:t02-r002 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "17" .
 
     e:u-t02-c017-r001 a st:ColumnPropertyValue ;
@@ -4300,7 +4300,7 @@
         st:position 1 ;
         st:propertyName "Period" ;
         st:propertyRow e:t02-r001 ;
-        st:propertyType "period" ;
+        st:propertyType st:PropertyType-period ;
         st:value "Days 3–28" .
 
     e:u-t02-c017-r002 a st:ColumnPropertyValue ;
@@ -4308,7 +4308,7 @@
         st:position 2 ;
         st:propertyName "Study Day" ;
         st:propertyRow e:t02-r002 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "18" .
 
     e:u-t02-c018-r001 a st:ColumnPropertyValue ;
@@ -4316,7 +4316,7 @@
         st:position 1 ;
         st:propertyName "Period" ;
         st:propertyRow e:t02-r001 ;
-        st:propertyType "period" ;
+        st:propertyType st:PropertyType-period ;
         st:value "Days 3–28" .
 
     e:u-t02-c018-r002 a st:ColumnPropertyValue ;
@@ -4324,7 +4324,7 @@
         st:position 2 ;
         st:propertyName "Study Day" ;
         st:propertyRow e:t02-r002 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "19" .
 
     e:u-t02-c019-r001 a st:ColumnPropertyValue ;
@@ -4332,7 +4332,7 @@
         st:position 1 ;
         st:propertyName "Period" ;
         st:propertyRow e:t02-r001 ;
-        st:propertyType "period" ;
+        st:propertyType st:PropertyType-period ;
         st:value "Days 3–28" .
 
     e:u-t02-c019-r002 a st:ColumnPropertyValue ;
@@ -4340,7 +4340,7 @@
         st:position 2 ;
         st:propertyName "Study Day" ;
         st:propertyRow e:t02-r002 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "20" .
 
     e:u-t02-c020-r001 a st:ColumnPropertyValue ;
@@ -4348,7 +4348,7 @@
         st:position 1 ;
         st:propertyName "Period" ;
         st:propertyRow e:t02-r001 ;
-        st:propertyType "period" ;
+        st:propertyType st:PropertyType-period ;
         st:value "Days 3–28" .
 
     e:u-t02-c020-r002 a st:ColumnPropertyValue ;
@@ -4356,7 +4356,7 @@
         st:position 2 ;
         st:propertyName "Study Day" ;
         st:propertyRow e:t02-r002 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "21" .
 
     e:u-t02-c021-r001 a st:ColumnPropertyValue ;
@@ -4364,7 +4364,7 @@
         st:position 1 ;
         st:propertyName "Period" ;
         st:propertyRow e:t02-r001 ;
-        st:propertyType "period" ;
+        st:propertyType st:PropertyType-period ;
         st:value "Days 3–28" .
 
     e:u-t02-c021-r002 a st:ColumnPropertyValue ;
@@ -4372,7 +4372,7 @@
         st:position 2 ;
         st:propertyName "Study Day" ;
         st:propertyRow e:t02-r002 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "22" .
 
     e:u-t02-c022-r001 a st:ColumnPropertyValue ;
@@ -4380,7 +4380,7 @@
         st:position 1 ;
         st:propertyName "Period" ;
         st:propertyRow e:t02-r001 ;
-        st:propertyType "period" ;
+        st:propertyType st:PropertyType-period ;
         st:value "Days 3–28" .
 
     e:u-t02-c022-r002 a st:ColumnPropertyValue ;
@@ -4388,7 +4388,7 @@
         st:position 2 ;
         st:propertyName "Study Day" ;
         st:propertyRow e:t02-r002 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "23" .
 
     e:u-t02-c023-r001 a st:ColumnPropertyValue ;
@@ -4396,7 +4396,7 @@
         st:position 1 ;
         st:propertyName "Period" ;
         st:propertyRow e:t02-r001 ;
-        st:propertyType "period" ;
+        st:propertyType st:PropertyType-period ;
         st:value "Days 3–28" .
 
     e:u-t02-c023-r002 a st:ColumnPropertyValue ;
@@ -4404,7 +4404,7 @@
         st:position 2 ;
         st:propertyName "Study Day" ;
         st:propertyRow e:t02-r002 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "24" .
 
     e:u-t02-c024-r001 a st:ColumnPropertyValue ;
@@ -4412,7 +4412,7 @@
         st:position 1 ;
         st:propertyName "Period" ;
         st:propertyRow e:t02-r001 ;
-        st:propertyType "period" ;
+        st:propertyType st:PropertyType-period ;
         st:value "Days 3–28" .
 
     e:u-t02-c024-r002 a st:ColumnPropertyValue ;
@@ -4420,7 +4420,7 @@
         st:position 2 ;
         st:propertyName "Study Day" ;
         st:propertyRow e:t02-r002 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "25" .
 
     e:u-t02-c025-r001 a st:ColumnPropertyValue ;
@@ -4428,7 +4428,7 @@
         st:position 1 ;
         st:propertyName "Period" ;
         st:propertyRow e:t02-r001 ;
-        st:propertyType "period" ;
+        st:propertyType st:PropertyType-period ;
         st:value "Days 3–28" .
 
     e:u-t02-c025-r002 a st:ColumnPropertyValue ;
@@ -4436,7 +4436,7 @@
         st:position 2 ;
         st:propertyName "Study Day" ;
         st:propertyRow e:t02-r002 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "26" .
 
     e:u-t02-c026-r001 a st:ColumnPropertyValue ;
@@ -4444,7 +4444,7 @@
         st:position 1 ;
         st:propertyName "Period" ;
         st:propertyRow e:t02-r001 ;
-        st:propertyType "period" ;
+        st:propertyType st:PropertyType-period ;
         st:value "Days 3–28" .
 
     e:u-t02-c026-r002 a st:ColumnPropertyValue ;
@@ -4452,7 +4452,7 @@
         st:position 2 ;
         st:propertyName "Study Day" ;
         st:propertyRow e:t02-r002 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "27" .
 
     e:u-t02-c027-r001 a st:ColumnPropertyValue ;
@@ -4460,7 +4460,7 @@
         st:position 1 ;
         st:propertyName "Period" ;
         st:propertyRow e:t02-r001 ;
-        st:propertyType "period" ;
+        st:propertyType st:PropertyType-period ;
         st:value "Days 3–28" .
 
     e:u-t02-c027-r002 a st:ColumnPropertyValue ;
@@ -4468,7 +4468,7 @@
         st:position 2 ;
         st:propertyName "Study Day" ;
         st:propertyRow e:t02-r002 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "28" .
 
     e:u-t02-c028-r001 a st:ColumnPropertyValue ;
@@ -4476,7 +4476,7 @@
         st:position 1 ;
         st:propertyName "Period" ;
         st:propertyRow e:t02-r001 ;
-        st:propertyType "period" ;
+        st:propertyType st:PropertyType-period ;
         st:value "Study Completion/Discontinuation" .
 
     e:u-t02-c028-r002 a st:ColumnPropertyValue ;
@@ -4484,7 +4484,7 @@
         st:position 2 ;
         st:propertyName "Study Day" ;
         st:propertyRow e:t02-r002 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "" .
 
     e:u-t03-c002-r001 a st:ColumnPropertyValue ;
@@ -4492,7 +4492,7 @@
         st:position 1 ;
         st:propertyName "Visit" ;
         st:propertyRow e:t03-r001 ;
-        st:propertyType "visit" ;
+        st:propertyType st:PropertyType-visit ;
         st:value "" .
 
     e:u-t03-c002-r002 a st:ColumnPropertyValue ;
@@ -4500,7 +4500,7 @@
         st:position 2 ;
         st:propertyName "Study Day (Assessment Window)" ;
         st:propertyRow e:t03-r002 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "35 (±3 days)" .
 
     e:u-t03-c003-r001 a st:ColumnPropertyValue ;
@@ -4508,7 +4508,7 @@
         st:position 1 ;
         st:propertyName "Visit" ;
         st:propertyRow e:t03-r001 ;
-        st:propertyType "visit" ;
+        st:propertyType st:PropertyType-visit ;
         st:value "" .
 
     e:u-t03-c003-r002 a st:ColumnPropertyValue ;
@@ -4516,7 +4516,7 @@
         st:position 2 ;
         st:propertyName "Study Day (Assessment Window)" ;
         st:propertyRow e:t03-r002 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "45 (±3 days)" .
 
     e:u-t03-c004-r001 a st:ColumnPropertyValue ;
@@ -4524,7 +4524,7 @@
         st:position 1 ;
         st:propertyName "Visit" ;
         st:propertyRow e:t03-r001 ;
-        st:propertyType "visit" ;
+        st:propertyType st:PropertyType-visit ;
         st:value "Study Completion" .
 
     e:u-t03-c004-r002 a st:ColumnPropertyValue ;
@@ -4532,7 +4532,7 @@
         st:position 2 ;
         st:propertyName "Study Day (Assessment Window)" ;
         st:propertyRow e:t03-r002 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "60 (±3 days)" .
 
     <https://kerfors.github.io/soa-tables/id/study/NCT04320615> a st:Study ;
@@ -4544,13 +4544,13 @@
         st:decidedByPerson "Kerstin Forsberg" ;
         st:decisionSource e:t03-r016 ;
         st:decisionTarget e:t01-r029 ;
-        st:op "keep" ;
+        st:op st:DecisionOp-keep ;
         st:reason "Case only." .
 
     e:t01-r004 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Informed consent" ;
         st:onPage page:77 ;
         st:rowPosition 4 .
@@ -4558,7 +4558,7 @@
     e:t01-r006 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Demographic data" ;
         st:onPage page:77 ;
         st:rowPosition 6 .
@@ -4566,7 +4566,7 @@
     e:t01-r007 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Randomization" ;
         st:onPage page:77 ;
         st:rowPosition 7 .
@@ -4574,7 +4574,7 @@
     e:t01-r008 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Medical history" ;
         st:onPage page:77 ;
         st:rowPosition 8 .
@@ -4582,7 +4582,7 @@
     e:t01-r009 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Complete physical examination" ;
         st:onPage page:77 ;
         st:rowPosition 9 .
@@ -4590,7 +4590,7 @@
     e:t01-r010 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Weight" ;
         st:onPage page:77 ;
         st:rowPosition 10 .
@@ -4598,7 +4598,7 @@
     e:t01-r011 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "COVID-19 diagnosis" ;
         st:onPage page:77 ;
         st:rowPosition 11 .
@@ -4606,7 +4606,7 @@
     e:t01-r012 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Chest X-ray/CT scan" ;
         st:onPage page:77 ;
         st:rowPosition 12 .
@@ -4614,7 +4614,7 @@
     e:t01-r013 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "ECG" ;
         st:onPage page:77 ;
         st:rowPosition 13 .
@@ -4622,7 +4622,7 @@
     e:t01-r014 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Pregnancy test" ;
         st:onPage page:77 ;
         st:rowPosition 14 .
@@ -4630,7 +4630,7 @@
     e:t01-r023 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Study drug administration" ;
         st:onPage page:78 ;
         st:rowPosition 23 .
@@ -4638,7 +4638,7 @@
     e:t01-r031 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Whole blood in PAXgene® tubes for RNA analyses" ;
         st:onPage page:78 ;
         st:rowPosition 31 .
@@ -4646,7 +4646,7 @@
     e:t03-r003 a st:SourceActivityRow ;
         dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "exact" ;
+        st:matchStatus st:MatchStatus-exact ;
         st:name "Chest X-ray/CT scan" ;
         st:onPage page:84 ;
         st:rowPosition 3 .
@@ -4657,7 +4657,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Inclusion/exclusion criteria" ;
         st:parentName "" ;
         st:qualifiedKey "::Inclusion/exclusion criteria" .
@@ -4668,7 +4668,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Complete physical examination" ;
         st:parentName "" ;
         st:qualifiedKey "::Complete physical examination" .
@@ -4679,7 +4679,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "COVID-19 diagnosis" ;
         st:parentName "" ;
         st:qualifiedKey "::COVID-19 diagnosis" .
@@ -4690,7 +4690,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Pregnancy test" ;
         st:parentName "" ;
         st:qualifiedKey "::Pregnancy test" .
@@ -4701,7 +4701,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Study drug administration" ;
         st:parentName "" ;
         st:qualifiedKey "::Study drug administration" .
@@ -4709,7 +4709,7 @@
     e:t01-r005 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Inclusion/exclusion criteria" ;
         st:onPage page:77 ;
         st:rowPosition 5 .
@@ -4717,7 +4717,7 @@
     e:t01-r018 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Ordinal scoring" ;
         st:onPage page:77 ;
         st:rowPosition 18 .
@@ -4725,7 +4725,7 @@
     e:t01-r019 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Adverse events" ;
         st:onPage page:77 ;
         st:rowPosition 19 .
@@ -4733,7 +4733,7 @@
     e:t01-r020 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Concomitant medications" ;
         st:onPage page:77 ;
         st:rowPosition 20 .
@@ -4741,7 +4741,7 @@
     e:t01-r027 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Serum sample for exploratory biomarkers" ;
         st:onPage page:78 ;
         st:rowPosition 27 .
@@ -4749,7 +4749,7 @@
     e:t01-r028 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "SARS-CoV-2 viral load" ;
         st:onPage page:78 ;
         st:rowPosition 28 .
@@ -4757,7 +4757,7 @@
     e:t01-r030 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Cryopreserved PBMCs" ;
         st:onPage page:78 ;
         st:rowPosition 30 .
@@ -4765,7 +4765,7 @@
     e:t02-r017 a st:SourceActivityRow ;
         dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "exact" ;
+        st:matchStatus st:MatchStatus-exact ;
         st:name "Serum SARS-CoV-2 antibody titer" ;
         st:onPage page:81 ;
         st:rowPosition 17 .
@@ -4773,7 +4773,7 @@
     e:t03-r013 a st:SourceActivityRow ;
         dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "exact" ;
+        st:matchStatus st:MatchStatus-exact ;
         st:name "Serum PD (CRP, IL-6, sIL-6R)" ;
         st:onPage page:84 ;
         st:rowPosition 13 .
@@ -4781,7 +4781,7 @@
     e:t03-r014 a st:SourceActivityRow ;
         dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "exact" ;
+        st:matchStatus st:MatchStatus-exact ;
         st:name "Serum PK" ;
         st:onPage page:84 ;
         st:rowPosition 14 .
@@ -4789,7 +4789,7 @@
     e:t03-r015 a st:SourceActivityRow ;
         dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "exact" ;
+        st:matchStatus st:MatchStatus-exact ;
         st:name "Serum sample for exploratory biomarkers" ;
         st:onPage page:84 ;
         st:rowPosition 15 .
@@ -4797,7 +4797,7 @@
     e:t01-r021 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Hematology" ;
         st:onPage page:78 ;
         st:rowPosition 21 .
@@ -4805,7 +4805,7 @@
     e:t01-r022 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Chemistry" ;
         st:onPage page:78 ;
         st:rowPosition 22 .
@@ -4813,7 +4813,7 @@
     e:t01-r029 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Serum SARS-CoV-2 antibody titer" ;
         st:onPage page:78 ;
         st:rowPosition 29 .
@@ -4823,7 +4823,7 @@
         st:hierarchyPosition 1 ;
         st:level 1 ;
         st:propertyName "Visit" ;
-        st:propertyType "visit" ;
+        st:propertyType st:PropertyType-visit ;
         st:rowPosition 1 .
 
     e:t03-r002 a st:SourcePropertyRow ;
@@ -4831,13 +4831,13 @@
         st:hierarchyPosition 2 ;
         st:level 2 ;
         st:propertyName "Study Day (Assessment Window)" ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:rowPosition 2 .
 
     e:t03-r004 a st:SourceActivityRow ;
         dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "exact" ;
+        st:matchStatus st:MatchStatus-exact ;
         st:name "SARS-CoV-2 viral load" ;
         st:onPage page:84 ;
         st:rowPosition 4 .
@@ -4845,7 +4845,7 @@
     e:t03-r005 a st:SourceActivityRow ;
         dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "exact" ;
+        st:matchStatus st:MatchStatus-exact ;
         st:name "Vital signs" ;
         st:onPage page:84 ;
         st:rowPosition 5 .
@@ -4853,7 +4853,7 @@
     e:t03-r006 a st:SourceActivityRow ;
         dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "exact" ;
+        st:matchStatus st:MatchStatus-exact ;
         st:name "SpO2" ;
         st:onPage page:84 ;
         st:rowPosition 6 .
@@ -4861,7 +4861,7 @@
     e:t03-r007 a st:SourceActivityRow ;
         dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "exact" ;
+        st:matchStatus st:MatchStatus-exact ;
         st:name "Ordinal scoring" ;
         st:onPage page:84 ;
         st:rowPosition 7 .
@@ -4869,7 +4869,7 @@
     e:t03-r008 a st:SourceActivityRow ;
         dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "exact" ;
+        st:matchStatus st:MatchStatus-exact ;
         st:name "Adverse events" ;
         st:onPage page:84 ;
         st:rowPosition 8 .
@@ -4877,7 +4877,7 @@
     e:t03-r009 a st:SourceActivityRow ;
         dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "exact" ;
+        st:matchStatus st:MatchStatus-exact ;
         st:name "Concomitant medications" ;
         st:onPage page:84 ;
         st:rowPosition 9 .
@@ -4885,7 +4885,7 @@
     e:t03-r010 a st:SourceActivityRow ;
         dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "exact" ;
+        st:matchStatus st:MatchStatus-exact ;
         st:name "Hematology" ;
         st:onPage page:84 ;
         st:rowPosition 10 .
@@ -4893,7 +4893,7 @@
     e:t03-r011 a st:SourceActivityRow ;
         dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "exact" ;
+        st:matchStatus st:MatchStatus-exact ;
         st:name "Chemistry" ;
         st:onPage page:84 ;
         st:rowPosition 11 .
@@ -4902,7 +4902,7 @@
         dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
         st:matchDecision e:decision-ccorr-001 ;
-        st:matchStatus "fuzzy_auto" ;
+        st:matchStatus st:MatchStatus-fuzzy_auto ;
         st:name "Serum SARS-Cov-2 antibody titer" ;
         st:onPage page:84 ;
         st:rowPosition 16 .
@@ -4915,7 +4915,7 @@
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "fuzzy_auto" ;
+        st:matchStatus st:MatchStatus-fuzzy_auto ;
         st:name "Serum SARS-CoV-2 antibody titer" ;
         st:parent e:u-t01-r024 ;
         st:parentName "Central Labs" ;
@@ -4924,7 +4924,7 @@
     e:t01-r025 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Serum PD (CRP, IL-6, sIL-6R)" ;
         st:onPage page:78 ;
         st:rowPosition 25 .
@@ -4932,7 +4932,7 @@
     e:t01-r026 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Serum PK" ;
         st:onPage page:78 ;
         st:rowPosition 26 .
@@ -4940,7 +4940,7 @@
     e:t02-r019 a st:SourceActivityRow ;
         dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "exact" ;
+        st:matchStatus st:MatchStatus-exact ;
         st:name "Whole blood in PAXgene® tubes for RNA analyses" ;
         st:onPage page:82 ;
         st:rowPosition 19 .
@@ -4951,7 +4951,7 @@
         st:propertyValue e:u-t01-c004-r001,
             e:u-t01-c004-r002,
             e:u-t01-c004-r003 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:u-t01-c006 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t01-c006 ;
@@ -4959,7 +4959,7 @@
         st:propertyValue e:u-t01-c006-r001,
             e:u-t01-c006-r002,
             e:u-t01-c006-r003 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:t01-c004 a st:SourceColumn ;
         dct:isPartOf e:t01 ;
@@ -4974,7 +4974,7 @@
         st:hierarchyPosition 1 ;
         st:level 1 ;
         st:propertyName "Study Period" ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:rowPosition 1 .
 
     e:t01-r002 a st:SourcePropertyRow ;
@@ -4982,7 +4982,7 @@
         st:hierarchyPosition 2 ;
         st:level 2 ;
         st:propertyName "Study Day" ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:rowPosition 2 .
 
     e:t01-r003 a st:SourcePropertyRow ;
@@ -4990,13 +4990,13 @@
         st:hierarchyPosition 3 ;
         st:level 3 ;
         st:propertyName "Time Post Initial Treatment (Assessment Window)" ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:rowPosition 3 .
 
     e:t01-r015 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "PaO2/FiO2" ;
         st:onPage page:77 ;
         st:rowPosition 15 .
@@ -5004,7 +5004,7 @@
     e:t01-r016 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "SpO2" ;
         st:onPage page:77 ;
         st:rowPosition 16 .
@@ -5012,7 +5012,7 @@
     e:t01-r017 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Vital signs" ;
         st:onPage page:77 ;
         st:rowPosition 17 .
@@ -5020,7 +5020,7 @@
     e:t02-r003 a st:SourceActivityRow ;
         dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "exact" ;
+        st:matchStatus st:MatchStatus-exact ;
         st:name "Chest X-ray/CT scan" ;
         st:onPage page:81 ;
         st:rowPosition 3 .
@@ -5028,7 +5028,7 @@
     e:t02-r014 a st:SourceActivityRow ;
         dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "exact" ;
+        st:matchStatus st:MatchStatus-exact ;
         st:name "Serum PK" ;
         st:onPage page:81 ;
         st:rowPosition 14 .
@@ -5040,7 +5040,7 @@
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "exact" ;
+        st:matchStatus st:MatchStatus-exact ;
         st:name "Whole blood in PAXgene® tubes for RNA analyses" ;
         st:parent e:u-t01-r024 ;
         st:parentName "Central Labs" ;
@@ -5117,7 +5117,7 @@
     e:t02-r013 a st:SourceActivityRow ;
         dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "exact" ;
+        st:matchStatus st:MatchStatus-exact ;
         st:name "Serum PD (CRP, IL-6, sIL-6R)" ;
         st:onPage page:81 ;
         st:rowPosition 13 .
@@ -5125,7 +5125,7 @@
     e:t02-r015 a st:SourceActivityRow ;
         dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "exact" ;
+        st:matchStatus st:MatchStatus-exact ;
         st:name "Serum sample for exploratory biomarkers" ;
         st:onPage page:81 ;
         st:rowPosition 15 .
@@ -5133,7 +5133,7 @@
     e:t02-r018 a st:SourceActivityRow ;
         dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "exact" ;
+        st:matchStatus st:MatchStatus-exact ;
         st:name "Cryopreserved PBMCs" ;
         st:onPage page:81 ;
         st:rowPosition 18 .
@@ -5146,7 +5146,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader true ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "exact" ;
+        st:matchStatus st:MatchStatus-exact ;
         st:name "Central Labs" ;
         st:parentName "" ;
         st:qualifiedKey "::Central Labs" .
@@ -5156,119 +5156,119 @@
         st:compositeLabel "Days 3–28 / 8" ;
         st:propertyValue e:u-t02-c007-r001,
             e:u-t02-c007-r002 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:u-t02-c008 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t02-c008 ;
         st:compositeLabel "Days 3–28 / 9" ;
         st:propertyValue e:u-t02-c008-r001,
             e:u-t02-c008-r002 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:u-t02-c010 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t02-c010 ;
         st:compositeLabel "Days 3–28 / 11" ;
         st:propertyValue e:u-t02-c010-r001,
             e:u-t02-c010-r002 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:u-t02-c011 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t02-c011 ;
         st:compositeLabel "Days 3–28 / 12" ;
         st:propertyValue e:u-t02-c011-r001,
             e:u-t02-c011-r002 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:u-t02-c012 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t02-c012 ;
         st:compositeLabel "Days 3–28 / 13" ;
         st:propertyValue e:u-t02-c012-r001,
             e:u-t02-c012-r002 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:u-t02-c014 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t02-c014 ;
         st:compositeLabel "Days 3–28 / 15" ;
         st:propertyValue e:u-t02-c014-r001,
             e:u-t02-c014-r002 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:u-t02-c015 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t02-c015 ;
         st:compositeLabel "Days 3–28 / 16" ;
         st:propertyValue e:u-t02-c015-r001,
             e:u-t02-c015-r002 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:u-t02-c016 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t02-c016 ;
         st:compositeLabel "Days 3–28 / 17" ;
         st:propertyValue e:u-t02-c016-r001,
             e:u-t02-c016-r002 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:u-t02-c017 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t02-c017 ;
         st:compositeLabel "Days 3–28 / 18" ;
         st:propertyValue e:u-t02-c017-r001,
             e:u-t02-c017-r002 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:u-t02-c018 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t02-c018 ;
         st:compositeLabel "Days 3–28 / 19" ;
         st:propertyValue e:u-t02-c018-r001,
             e:u-t02-c018-r002 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:u-t02-c019 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t02-c019 ;
         st:compositeLabel "Days 3–28 / 20" ;
         st:propertyValue e:u-t02-c019-r001,
             e:u-t02-c019-r002 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:u-t02-c021 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t02-c021 ;
         st:compositeLabel "Days 3–28 / 22" ;
         st:propertyValue e:u-t02-c021-r001,
             e:u-t02-c021-r002 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:u-t02-c022 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t02-c022 ;
         st:compositeLabel "Days 3–28 / 23" ;
         st:propertyValue e:u-t02-c022-r001,
             e:u-t02-c022-r002 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:u-t02-c023 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t02-c023 ;
         st:compositeLabel "Days 3–28 / 24" ;
         st:propertyValue e:u-t02-c023-r001,
             e:u-t02-c023-r002 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:u-t02-c024 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t02-c024 ;
         st:compositeLabel "Days 3–28 / 25" ;
         st:propertyValue e:u-t02-c024-r001,
             e:u-t02-c024-r002 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:u-t02-c025 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t02-c025 ;
         st:compositeLabel "Days 3–28 / 26" ;
         st:propertyValue e:u-t02-c025-r001,
             e:u-t02-c025-r002 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:u-t02-c026 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t02-c026 ;
         st:compositeLabel "Days 3–28 / 27" ;
         st:propertyValue e:u-t02-c026-r001,
             e:u-t02-c026-r002 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:t02-c003 a st:SourceColumn ;
         dct:isPartOf e:t02 ;
@@ -5285,7 +5285,7 @@
     e:t02-r010 a st:SourceActivityRow ;
         dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "exact" ;
+        st:matchStatus st:MatchStatus-exact ;
         st:name "Hematology" ;
         st:onPage page:81 ;
         st:rowPosition 10 .
@@ -5293,7 +5293,7 @@
     e:t02-r011 a st:SourceActivityRow ;
         dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "exact" ;
+        st:matchStatus st:MatchStatus-exact ;
         st:name "Chemistry" ;
         st:onPage page:81 ;
         st:rowPosition 11 .
@@ -5306,7 +5306,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "exact" ;
+        st:matchStatus st:MatchStatus-exact ;
         st:name "Chest X-ray/CT scan" ;
         st:parentName "" ;
         st:qualifiedKey "::Chest X-ray/CT scan" .
@@ -5316,21 +5316,21 @@
         st:compositeLabel "Days 3–28 / 4" ;
         st:propertyValue e:u-t02-c003-r001,
             e:u-t02-c003-r002 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:u-t02-c004 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t02-c004 ;
         st:compositeLabel "Days 3–28 / 5" ;
         st:propertyValue e:u-t02-c004-r001,
             e:u-t02-c004-r002 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:u-t02-c005 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t02-c005 ;
         st:compositeLabel "Days 3–28 / 6" ;
         st:propertyValue e:u-t02-c005-r001,
             e:u-t02-c005-r002 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999> a fabio:DigitalManifestation,
             prov:Entity,
@@ -5348,7 +5348,7 @@
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "exact" ;
+        st:matchStatus st:MatchStatus-exact ;
         st:name "Cryopreserved PBMCs" ;
         st:parent e:u-t01-r024 ;
         st:parentName "Central Labs" ;
@@ -5359,7 +5359,7 @@
         st:compositeLabel "45 (±3 days)" ;
         st:propertyValue e:u-t03-c003-r001,
             e:u-t03-c003-r002 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:t02-c009 a st:SourceColumn ;
         dct:isPartOf e:t02 ;
@@ -5373,7 +5373,7 @@
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "exact" ;
+        st:matchStatus st:MatchStatus-exact ;
         st:name "Serum sample for exploratory biomarkers" ;
         st:parent e:u-t01-r024 ;
         st:parentName "Central Labs" ;
@@ -5384,7 +5384,7 @@
         st:compositeLabel "Days 3–28 / 10" ;
         st:propertyValue e:u-t02-c009-r001,
             e:u-t02-c009-r002 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     page:78 a fabio:Page,
             st:Page ;
@@ -5394,7 +5394,7 @@
     e:t02-r016 a st:SourceActivityRow ;
         dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "exact" ;
+        st:matchStatus st:MatchStatus-exact ;
         st:name "SARS-CoV-2 viral load" ;
         st:onPage page:81 ;
         st:rowPosition 16 .
@@ -5408,7 +5408,7 @@
         st:compositeLabel "35 (±3 days)" ;
         st:propertyValue e:u-t03-c002-r001,
             e:u-t03-c002-r002 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:u-t01-c005 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t01-c005 ;
@@ -5416,7 +5416,7 @@
         st:propertyValue e:u-t01-c005-r001,
             e:u-t01-c005-r002,
             e:u-t01-c005-r003 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:u-t01-r025 a st:UnifiedActivity ;
         prov:wasDerivedFrom e:t01-r025,
@@ -5426,7 +5426,7 @@
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "exact" ;
+        st:matchStatus st:MatchStatus-exact ;
         st:name "Serum PD (CRP, IL-6, sIL-6R)" ;
         st:parent e:u-t01-r024 ;
         st:parentName "Central Labs" ;
@@ -5440,7 +5440,7 @@
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "exact" ;
+        st:matchStatus st:MatchStatus-exact ;
         st:name "Serum PK" ;
         st:parent e:u-t01-r024 ;
         st:parentName "Central Labs" ;
@@ -5451,7 +5451,7 @@
         st:compositeLabel "Study Completion / 60 (±3 days)" ;
         st:propertyValue e:u-t03-c004-r001,
             e:u-t03-c004-r002 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:t01-c002 a st:SourceColumn ;
         dct:isPartOf e:t01 ;
@@ -5474,7 +5474,7 @@
         st:compositeLabel "Days 3–28 / 3" ;
         st:propertyValue e:u-t02-c002-r001,
             e:u-t02-c002-r002 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     page:84 a fabio:Page,
             st:Page ;
@@ -5495,7 +5495,7 @@
         st:propertyValue e:u-t01-c002-r001,
             e:u-t01-c002-r002,
             e:u-t01-c002-r003 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:u-t01-r021 a st:UnifiedActivity ;
         prov:wasDerivedFrom e:t01-r021,
@@ -5505,7 +5505,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "exact" ;
+        st:matchStatus st:MatchStatus-exact ;
         st:name "Hematology" ;
         st:parentName "" ;
         st:qualifiedKey "::Hematology" .
@@ -5518,7 +5518,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "exact" ;
+        st:matchStatus st:MatchStatus-exact ;
         st:name "Chemistry" ;
         st:parentName "" ;
         st:qualifiedKey "::Chemistry" .
@@ -5528,14 +5528,14 @@
         st:compositeLabel "Days 3–28 / 14" ;
         st:propertyValue e:u-t02-c013-r001,
             e:u-t02-c013-r002 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:u-t02-c020 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t02-c020 ;
         st:compositeLabel "Days 3–28 / 21" ;
         st:propertyValue e:u-t02-c020-r001,
             e:u-t02-c020-r002 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:t02-c006 a st:SourceColumn ;
         dct:isPartOf e:t02 ;
@@ -5546,14 +5546,14 @@
         st:compositeLabel "Days 3–28 / 7" ;
         st:propertyValue e:u-t02-c006-r001,
             e:u-t02-c006-r002 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:u-t02-c028 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t02-c028 ;
         st:compositeLabel "Study Completion/Discontinuation" ;
         st:propertyValue e:u-t02-c028-r001,
             e:u-t02-c028-r002 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     page:81 a fabio:Page,
             st:Page ;
@@ -5576,7 +5576,7 @@
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "exact" ;
+        st:matchStatus st:MatchStatus-exact ;
         st:name "SARS-CoV-2 viral load" ;
         st:parent e:u-t01-r024 ;
         st:parentName "Central Labs" ;
@@ -5587,7 +5587,7 @@
         st:compositeLabel "Days 3–28 / 28" ;
         st:propertyValue e:u-t02-c027-r001,
             e:u-t02-c027-r002 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     page:77 a fabio:Page,
             st:Page ;
@@ -5600,7 +5600,7 @@
         st:propertyValue e:u-t01-c003-r001,
             e:u-t01-c003-r002,
             e:u-t01-c003-r003 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:t01-c003 a st:SourceColumn ;
         dct:isPartOf e:t01 ;
@@ -5613,14 +5613,14 @@
         st:lastPage page:85 ;
         st:purpose "Post-Day-28 follow-up visits (Days 35, 45) and Day 60 Study Completion" ;
         st:tableNumber 3 ;
-        st:tableType "main_soa" .
+        st:tableType st:TableType-main_soa .
 
     e:t02-r001 a st:SourcePropertyRow ;
         dct:isPartOf e:t02 ;
         st:hierarchyPosition 1 ;
         st:level 1 ;
         st:propertyName "Period" ;
-        st:propertyType "period" ;
+        st:propertyType st:PropertyType-period ;
         st:rowPosition 1 .
 
     e:t02-r002 a st:SourcePropertyRow ;
@@ -5628,13 +5628,13 @@
         st:hierarchyPosition 2 ;
         st:level 2 ;
         st:propertyName "Study Day" ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:rowPosition 2 .
 
     e:t02-r004 a st:SourceActivityRow ;
         dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "exact" ;
+        st:matchStatus st:MatchStatus-exact ;
         st:name "Vital signs" ;
         st:onPage page:81 ;
         st:rowPosition 4 .
@@ -5642,7 +5642,7 @@
     e:t02-r005 a st:SourceActivityRow ;
         dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "exact" ;
+        st:matchStatus st:MatchStatus-exact ;
         st:name "PaO2/FiO2" ;
         st:onPage page:81 ;
         st:rowPosition 5 .
@@ -5650,7 +5650,7 @@
     e:t02-r006 a st:SourceActivityRow ;
         dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "exact" ;
+        st:matchStatus st:MatchStatus-exact ;
         st:name "SpO2" ;
         st:onPage page:81 ;
         st:rowPosition 6 .
@@ -5658,7 +5658,7 @@
     e:t02-r007 a st:SourceActivityRow ;
         dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "exact" ;
+        st:matchStatus st:MatchStatus-exact ;
         st:name "Ordinal scoring" ;
         st:onPage page:81 ;
         st:rowPosition 7 .
@@ -5666,7 +5666,7 @@
     e:t02-r008 a st:SourceActivityRow ;
         dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "exact" ;
+        st:matchStatus st:MatchStatus-exact ;
         st:name "Adverse events" ;
         st:onPage page:81 ;
         st:rowPosition 8 .
@@ -5674,7 +5674,7 @@
     e:t02-r009 a st:SourceActivityRow ;
         dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "exact" ;
+        st:matchStatus st:MatchStatus-exact ;
         st:name "Concomitant medications" ;
         st:onPage page:81 ;
         st:rowPosition 9 .
@@ -5686,7 +5686,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "exact" ;
+        st:matchStatus st:MatchStatus-exact ;
         st:name "PaO2/FiO2" ;
         st:parentName "" ;
         st:qualifiedKey "::PaO2/FiO2" .
@@ -5699,7 +5699,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "exact" ;
+        st:matchStatus st:MatchStatus-exact ;
         st:name "Ordinal scoring" ;
         st:parentName "" ;
         st:qualifiedKey "::Ordinal scoring" .
@@ -5712,7 +5712,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "exact" ;
+        st:matchStatus st:MatchStatus-exact ;
         st:name "Adverse events" ;
         st:parentName "" ;
         st:qualifiedKey "::Adverse events" .
@@ -5725,7 +5725,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "exact" ;
+        st:matchStatus st:MatchStatus-exact ;
         st:name "Concomitant medications" ;
         st:parentName "" ;
         st:qualifiedKey "::Concomitant medications" .
@@ -5738,7 +5738,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "exact" ;
+        st:matchStatus st:MatchStatus-exact ;
         st:name "SpO2" ;
         st:parentName "" ;
         st:qualifiedKey "::SpO2" .
@@ -5751,7 +5751,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "exact" ;
+        st:matchStatus st:MatchStatus-exact ;
         st:name "Vital signs" ;
         st:parentName "" ;
         st:qualifiedKey "::Vital signs" .
@@ -5763,7 +5763,7 @@
         st:lastPage page:80 ;
         st:purpose "Screening, baseline and Day 1-2 (initial treatment) schedule" ;
         st:tableNumber 1 ;
-        st:tableType "main_soa" .
+        st:tableType st:TableType-main_soa .
 
     e:t02 a doco:Table,
             st:SourceTable ;
@@ -5772,6 +5772,6 @@
         st:lastPage page:83 ;
         st:purpose "Daily in-hospital/follow-up schedule Days 3-28 plus Study Completion/Discontinuation" ;
         st:tableNumber 2 ;
-        st:tableType "main_soa" .
+        st:tableType st:TableType-main_soa .
 }
 

@@ -13,8 +13,8 @@
         prov:generatedAtTime "2026-12-03T18:47:30.387290+00:00"^^xsd:dateTime ;
         prov:hadPrimarySource <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040> ;
         st:aboutStudy <https://kerfors.github.io/soa-tables/id/study/CDISC_Pilot> ;
-        st:codeCommit "1690e19572e0d28b2abe652ce56cf76b37ba621e" ;
-        st:collectionsCommit "c056a884f9fcc032d8dbe23fff87d9fc125d88ce" ;
+        st:codeCommit "c0486422695d348c5c96b18eff6109180f4481a8" ;
+        st:collectionsCommit "cdfa662289a48e91a722e0fbd33ad6d0f6f784f5" ;
         st:consolidator "soa_tables.consolidate v1.2" ;
         st:schemaVersion "1.9" .
 
@@ -23,11 +23,11 @@
         st:compositeLabel "" ;
         st:propertyValue e:u-t01-c008-r001,
             e:u-t01-c008-r002 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:u-t01-n-P a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t01-n-P ;
-        st:annotationType "legend" ;
+        st:annotationType st:AnnotationType-legend ;
         st:refersToActivity e:u-t01-r028,
             e:u-t01-r029,
             e:u-t01-r030,
@@ -40,7 +40,7 @@
 
     e:u-t01-n-X a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t01-n-X ;
-        st:annotationType "legend" ;
+        st:annotationType st:AnnotationType-legend ;
         st:refersToActivity e:u-t01-r003,
             e:u-t01-r004,
             e:u-t01-r005,
@@ -226,14 +226,14 @@
 
     e:u-t01-n-a a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t01-n-a ;
-        st:annotationType "legend" ;
+        st:annotationType st:AnnotationType-legend ;
         st:refersToActivity e:u-t01-r023 ;
         st:refersToCell e:m-t01-r023-t01-c003 ;
         st:text "Performed at this visit if patient is an insulin-dependent diabetic." .
 
     e:u-t01-n-b a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t01-n-b ;
-        st:annotationType "legend" ;
+        st:annotationType st:AnnotationType-legend ;
         st:refersToActivity e:u-t01-r031 ;
         st:refersToCell e:m-t01-r031-t01-c010,
             e:m-t01-r031-t01-c011,
@@ -245,13 +245,13 @@
         prov:wasDerivedFrom e:t01-r001 ;
         st:level 1 ;
         st:propertyName "VISIT" ;
-        st:propertyType "visit" .
+        st:propertyType st:PropertyType-visit .
 
     e:u-t01-r002 a st:UnifiedProperty ;
         prov:wasDerivedFrom e:t01-r002 ;
         st:level 2 ;
         st:propertyName "WEEK" ;
-        st:propertyType "week" .
+        st:propertyType st:PropertyType-week .
 
     page:54 a fabio:Page,
             st:Page ;
@@ -2054,7 +2054,7 @@
         st:position 1 ;
         st:propertyName "VISIT" ;
         st:propertyRow e:t01-r001 ;
-        st:propertyType "visit" ;
+        st:propertyType st:PropertyType-visit ;
         st:value "1" .
 
     e:u-t01-c003-r002 a st:ColumnPropertyValue ;
@@ -2062,7 +2062,7 @@
         st:position 2 ;
         st:propertyName "WEEK" ;
         st:propertyRow e:t01-r002 ;
-        st:propertyType "week" ;
+        st:propertyType st:PropertyType-week ;
         st:value "-2" .
 
     e:u-t01-c004-r001 a st:ColumnPropertyValue ;
@@ -2070,7 +2070,7 @@
         st:position 1 ;
         st:propertyName "VISIT" ;
         st:propertyRow e:t01-r001 ;
-        st:propertyType "visit" ;
+        st:propertyType st:PropertyType-visit ;
         st:value "2" .
 
     e:u-t01-c004-r002 a st:ColumnPropertyValue ;
@@ -2078,7 +2078,7 @@
         st:position 2 ;
         st:propertyName "WEEK" ;
         st:propertyRow e:t01-r002 ;
-        st:propertyType "week" ;
+        st:propertyType st:PropertyType-week ;
         st:value "-.3" .
 
     e:u-t01-c005-r001 a st:ColumnPropertyValue ;
@@ -2086,7 +2086,7 @@
         st:position 1 ;
         st:propertyName "VISIT" ;
         st:propertyRow e:t01-r001 ;
-        st:propertyType "visit" ;
+        st:propertyType st:PropertyType-visit ;
         st:value "3" .
 
     e:u-t01-c005-r002 a st:ColumnPropertyValue ;
@@ -2094,7 +2094,7 @@
         st:position 2 ;
         st:propertyName "WEEK" ;
         st:propertyRow e:t01-r002 ;
-        st:propertyType "week" ;
+        st:propertyType st:PropertyType-week ;
         st:value "0" .
 
     e:u-t01-c006-r001 a st:ColumnPropertyValue ;
@@ -2102,7 +2102,7 @@
         st:position 1 ;
         st:propertyName "VISIT" ;
         st:propertyRow e:t01-r001 ;
-        st:propertyType "visit" ;
+        st:propertyType st:PropertyType-visit ;
         st:value "4" .
 
     e:u-t01-c006-r002 a st:ColumnPropertyValue ;
@@ -2110,7 +2110,7 @@
         st:position 2 ;
         st:propertyName "WEEK" ;
         st:propertyRow e:t01-r002 ;
-        st:propertyType "week" ;
+        st:propertyType st:PropertyType-week ;
         st:value "2" .
 
     e:u-t01-c007-r001 a st:ColumnPropertyValue ;
@@ -2118,7 +2118,7 @@
         st:position 1 ;
         st:propertyName "VISIT" ;
         st:propertyRow e:t01-r001 ;
-        st:propertyType "visit" ;
+        st:propertyType st:PropertyType-visit ;
         st:value "5" .
 
     e:u-t01-c007-r002 a st:ColumnPropertyValue ;
@@ -2126,7 +2126,7 @@
         st:position 2 ;
         st:propertyName "WEEK" ;
         st:propertyRow e:t01-r002 ;
-        st:propertyType "week" ;
+        st:propertyType st:PropertyType-week ;
         st:value "4" .
 
     e:u-t01-c008-r001 a st:ColumnPropertyValue ;
@@ -2134,7 +2134,7 @@
         st:position 1 ;
         st:propertyName "VISIT" ;
         st:propertyRow e:t01-r001 ;
-        st:propertyType "visit" ;
+        st:propertyType st:PropertyType-visit ;
         st:value "" .
 
     e:u-t01-c008-r002 a st:ColumnPropertyValue ;
@@ -2142,7 +2142,7 @@
         st:position 2 ;
         st:propertyName "WEEK" ;
         st:propertyRow e:t01-r002 ;
-        st:propertyType "week" ;
+        st:propertyType st:PropertyType-week ;
         st:value "" .
 
     e:u-t01-c009-r001 a st:ColumnPropertyValue ;
@@ -2150,7 +2150,7 @@
         st:position 1 ;
         st:propertyName "VISIT" ;
         st:propertyRow e:t01-r001 ;
-        st:propertyType "visit" ;
+        st:propertyType st:PropertyType-visit ;
         st:value "7" .
 
     e:u-t01-c009-r002 a st:ColumnPropertyValue ;
@@ -2158,7 +2158,7 @@
         st:position 2 ;
         st:propertyName "WEEK" ;
         st:propertyRow e:t01-r002 ;
-        st:propertyType "week" ;
+        st:propertyType st:PropertyType-week ;
         st:value "6" .
 
     e:u-t01-c010-r001 a st:ColumnPropertyValue ;
@@ -2166,7 +2166,7 @@
         st:position 1 ;
         st:propertyName "VISIT" ;
         st:propertyRow e:t01-r001 ;
-        st:propertyType "visit" ;
+        st:propertyType st:PropertyType-visit ;
         st:value "8" .
 
     e:u-t01-c010-r002 a st:ColumnPropertyValue ;
@@ -2174,7 +2174,7 @@
         st:position 2 ;
         st:propertyName "WEEK" ;
         st:propertyRow e:t01-r002 ;
-        st:propertyType "week" ;
+        st:propertyType st:PropertyType-week ;
         st:value "8" .
 
     e:u-t01-c011-r001 a st:ColumnPropertyValue ;
@@ -2182,7 +2182,7 @@
         st:position 1 ;
         st:propertyName "VISIT" ;
         st:propertyRow e:t01-r001 ;
-        st:propertyType "visit" ;
+        st:propertyType st:PropertyType-visit ;
         st:value "9" .
 
     e:u-t01-c011-r002 a st:ColumnPropertyValue ;
@@ -2190,7 +2190,7 @@
         st:position 2 ;
         st:propertyName "WEEK" ;
         st:propertyRow e:t01-r002 ;
-        st:propertyType "week" ;
+        st:propertyType st:PropertyType-week ;
         st:value "12" .
 
     e:u-t01-c012-r001 a st:ColumnPropertyValue ;
@@ -2198,7 +2198,7 @@
         st:position 1 ;
         st:propertyName "VISIT" ;
         st:propertyRow e:t01-r001 ;
-        st:propertyType "visit" ;
+        st:propertyType st:PropertyType-visit ;
         st:value "10" .
 
     e:u-t01-c012-r002 a st:ColumnPropertyValue ;
@@ -2206,7 +2206,7 @@
         st:position 2 ;
         st:propertyName "WEEK" ;
         st:propertyRow e:t01-r002 ;
-        st:propertyType "week" ;
+        st:propertyType st:PropertyType-week ;
         st:value "16" .
 
     e:u-t01-c013-r001 a st:ColumnPropertyValue ;
@@ -2214,7 +2214,7 @@
         st:position 1 ;
         st:propertyName "VISIT" ;
         st:propertyRow e:t01-r001 ;
-        st:propertyType "visit" ;
+        st:propertyType st:PropertyType-visit ;
         st:value "11" .
 
     e:u-t01-c013-r002 a st:ColumnPropertyValue ;
@@ -2222,7 +2222,7 @@
         st:position 2 ;
         st:propertyName "WEEK" ;
         st:propertyRow e:t01-r002 ;
-        st:propertyType "week" ;
+        st:propertyType st:PropertyType-week ;
         st:value "20" .
 
     e:u-t01-c014-r001 a st:ColumnPropertyValue ;
@@ -2230,7 +2230,7 @@
         st:position 1 ;
         st:propertyName "VISIT" ;
         st:propertyRow e:t01-r001 ;
-        st:propertyType "visit" ;
+        st:propertyType st:PropertyType-visit ;
         st:value "12" .
 
     e:u-t01-c014-r002 a st:ColumnPropertyValue ;
@@ -2238,7 +2238,7 @@
         st:position 2 ;
         st:propertyName "WEEK" ;
         st:propertyRow e:t01-r002 ;
-        st:propertyType "week" ;
+        st:propertyType st:PropertyType-week ;
         st:value "24" .
 
     e:u-t01-c015-r001 a st:ColumnPropertyValue ;
@@ -2246,7 +2246,7 @@
         st:position 1 ;
         st:propertyName "VISIT" ;
         st:propertyRow e:t01-r001 ;
-        st:propertyType "visit" ;
+        st:propertyType st:PropertyType-visit ;
         st:value "13" .
 
     e:u-t01-c015-r002 a st:ColumnPropertyValue ;
@@ -2254,7 +2254,7 @@
         st:position 2 ;
         st:propertyName "WEEK" ;
         st:propertyRow e:t01-r002 ;
-        st:propertyType "week" ;
+        st:propertyType st:PropertyType-week ;
         st:value "26" .
 
     e:u-t01-c016-r001 a st:ColumnPropertyValue ;
@@ -2262,7 +2262,7 @@
         st:position 1 ;
         st:propertyName "VISIT" ;
         st:propertyRow e:t01-r001 ;
-        st:propertyType "visit" ;
+        st:propertyType st:PropertyType-visit ;
         st:value "ET" .
 
     e:u-t01-c016-r002 a st:ColumnPropertyValue ;
@@ -2270,7 +2270,7 @@
         st:position 2 ;
         st:propertyName "WEEK" ;
         st:propertyRow e:t01-r002 ;
-        st:propertyType "week" ;
+        st:propertyType st:PropertyType-week ;
         st:value "" .
 
     e:u-t01-c017-r001 a st:ColumnPropertyValue ;
@@ -2278,7 +2278,7 @@
         st:position 1 ;
         st:propertyName "VISIT" ;
         st:propertyRow e:t01-r001 ;
-        st:propertyType "visit" ;
+        st:propertyType st:PropertyType-visit ;
         st:value "RT" .
 
     e:u-t01-c017-r002 a st:ColumnPropertyValue ;
@@ -2286,7 +2286,7 @@
         st:position 2 ;
         st:propertyName "WEEK" ;
         st:propertyRow e:t01-r002 ;
-        st:propertyType "week" ;
+        st:propertyType st:PropertyType-week ;
         st:value "" .
 
     <https://kerfors.github.io/soa-tables/id/study/CDISC_Pilot> a st:Study ;
@@ -2295,7 +2295,7 @@
     e:t01-r003 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Informed consent" ;
         st:onPage page:53 ;
         st:rowPosition 3 .
@@ -2303,7 +2303,7 @@
     e:t01-r004 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Patient number assigned" ;
         st:onPage page:53 ;
         st:rowPosition 4 .
@@ -2311,7 +2311,7 @@
     e:t01-r005 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Hachinski ≤4" ;
         st:onPage page:53 ;
         st:rowPosition 5 .
@@ -2319,7 +2319,7 @@
     e:t01-r006 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "MMSE 10-23" ;
         st:onPage page:53 ;
         st:rowPosition 6 .
@@ -2327,7 +2327,7 @@
     e:t01-r008 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Medical History" ;
         st:onPage page:53 ;
         st:rowPosition 8 .
@@ -2335,7 +2335,7 @@
     e:t01-r009 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Habits" ;
         st:onPage page:53 ;
         st:rowPosition 9 .
@@ -2343,7 +2343,7 @@
     e:t01-r010 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Chest x-ray" ;
         st:onPage page:53 ;
         st:rowPosition 10 .
@@ -2351,7 +2351,7 @@
     e:t01-r011 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Apo E genotyping" ;
         st:onPage page:53 ;
         st:rowPosition 11 .
@@ -2359,7 +2359,7 @@
     e:t01-r012 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Patient randomized" ;
         st:onPage page:53 ;
         st:rowPosition 12 .
@@ -2367,7 +2367,7 @@
     e:t01-r014 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Ambulatory ECG placed" ;
         st:onPage page:53 ;
         st:rowPosition 14 .
@@ -2375,7 +2375,7 @@
     e:t01-r015 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Ambulatory ECG removed" ;
         st:onPage page:53 ;
         st:rowPosition 15 .
@@ -2383,7 +2383,7 @@
     e:t01-r017 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Placebo TTS test" ;
         st:onPage page:53 ;
         st:rowPosition 17 .
@@ -2391,7 +2391,7 @@
     e:t01-r018 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "CT Scan (if not within last year and patient passes all other screens)" ;
         st:onPage page:53 ;
         st:rowPosition 18 .
@@ -2399,7 +2399,7 @@
     e:t01-r023 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Hemoglobin A1C" ;
         st:onPage page:53 ;
         st:rowPosition 23 .
@@ -2410,7 +2410,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Informed consent" ;
         st:parentName "" ;
         st:qualifiedKey "::Informed consent" .
@@ -2421,7 +2421,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Patient number assigned" ;
         st:parentName "" ;
         st:qualifiedKey "::Patient number assigned" .
@@ -2432,7 +2432,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Hachinski ≤4" ;
         st:parentName "" ;
         st:qualifiedKey "::Hachinski ≤4" .
@@ -2443,7 +2443,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "MMSE 10-23" ;
         st:parentName "" ;
         st:qualifiedKey "::MMSE 10-23" .
@@ -2454,7 +2454,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Medical History" ;
         st:parentName "" ;
         st:qualifiedKey "::Medical History" .
@@ -2465,7 +2465,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Habits" ;
         st:parentName "" ;
         st:qualifiedKey "::Habits" .
@@ -2476,7 +2476,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Chest x-ray" ;
         st:parentName "" ;
         st:qualifiedKey "::Chest x-ray" .
@@ -2487,7 +2487,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Apo E genotyping" ;
         st:parentName "" ;
         st:qualifiedKey "::Apo E genotyping" .
@@ -2498,7 +2498,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Patient randomized" ;
         st:parentName "" ;
         st:qualifiedKey "::Patient randomized" .
@@ -2509,7 +2509,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Ambulatory ECG placed" ;
         st:parentName "" ;
         st:qualifiedKey "::Ambulatory ECG placed" .
@@ -2520,7 +2520,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Ambulatory ECG removed" ;
         st:parentName "" ;
         st:qualifiedKey "::Ambulatory ECG removed" .
@@ -2531,7 +2531,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Placebo TTS test" ;
         st:parentName "" ;
         st:qualifiedKey "::Placebo TTS test" .
@@ -2542,7 +2542,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "CT Scan (if not within last year and patient passes all other screens)" ;
         st:parentName "" ;
         st:qualifiedKey "::CT Scan (if not within last year and patient passes all other screens)" .
@@ -2553,7 +2553,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Hemoglobin A1C" ;
         st:parentName "" ;
         st:qualifiedKey "::Hemoglobin A1C" .
@@ -2566,7 +2566,7 @@
     e:t01-r027 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "TTS Acceptability Survey" ;
         st:onPage page:53 ;
         st:rowPosition 27 .
@@ -2576,7 +2576,7 @@
         st:compositeLabel "2 / -.3" ;
         st:propertyValue e:u-t01-c004-r001,
             e:u-t01-c004-r002 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:u-t01-r027 a st:UnifiedActivity ;
         prov:wasDerivedFrom e:t01-r027 ;
@@ -2584,7 +2584,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "TTS Acceptability Survey" ;
         st:parentName "" ;
         st:qualifiedKey "::TTS Acceptability Survey" .
@@ -2596,7 +2596,7 @@
     e:t01-r007 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Physical examination" ;
         st:onPage page:53 ;
         st:rowPosition 7 .
@@ -2607,7 +2607,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Physical examination" ;
         st:parentName "" ;
         st:qualifiedKey "::Physical examination" .
@@ -2615,7 +2615,7 @@
     e:t01-r021 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Laboratory (Urinalysis)" ;
         st:onPage page:53 ;
         st:rowPosition 21 .
@@ -2626,7 +2626,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Laboratory (Urinalysis)" ;
         st:parentName "" ;
         st:qualifiedKey "::Laboratory (Urinalysis)" .
@@ -2636,7 +2636,7 @@
         st:compositeLabel "RT" ;
         st:propertyValue e:u-t01-c017-r001,
             e:u-t01-c017-r002 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:t01-c017 a st:SourceColumn ;
         dct:isPartOf e:t01 ;
@@ -2645,7 +2645,7 @@
     e:t01-r022 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Plasma Specimen (Xanomeline)" ;
         st:onPage page:53 ;
         st:rowPosition 22 .
@@ -2653,7 +2653,7 @@
     e:t01-r028 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "ADAS-Cog" ;
         st:onPage page:53 ;
         st:rowPosition 28 .
@@ -2661,7 +2661,7 @@
     e:t01-r029 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "CIBIC+" ;
         st:onPage page:53 ;
         st:rowPosition 29 .
@@ -2669,7 +2669,7 @@
     e:t01-r030 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "DAD" ;
         st:onPage page:53 ;
         st:rowPosition 30 .
@@ -2680,7 +2680,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Plasma Specimen (Xanomeline)" ;
         st:parentName "" ;
         st:qualifiedKey "::Plasma Specimen (Xanomeline)" .
@@ -2691,7 +2691,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "ADAS-Cog" ;
         st:parentName "" ;
         st:qualifiedKey "::ADAS-Cog" .
@@ -2702,7 +2702,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "CIBIC+" ;
         st:parentName "" ;
         st:qualifiedKey "::CIBIC+" .
@@ -2713,7 +2713,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "DAD" ;
         st:parentName "" ;
         st:qualifiedKey "::DAD" .
@@ -2723,21 +2723,21 @@
         st:compositeLabel "5 / 4" ;
         st:propertyValue e:u-t01-c007-r001,
             e:u-t01-c007-r002 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:u-t01-c009 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t01-c009 ;
         st:compositeLabel "7 / 6" ;
         st:propertyValue e:u-t01-c009-r001,
             e:u-t01-c009-r002 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:u-t01-c013 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t01-c013 ;
         st:compositeLabel "11 / 20" ;
         st:propertyValue e:u-t01-c013-r001,
             e:u-t01-c013-r002 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:t01-c007 a st:SourceColumn ;
         dct:isPartOf e:t01 ;
@@ -2756,14 +2756,14 @@
         st:compositeLabel "9 / 12" ;
         st:propertyValue e:u-t01-c011-r001,
             e:u-t01-c011-r002 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:u-t01-c015 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t01-c015 ;
         st:compositeLabel "13 / 26" ;
         st:propertyValue e:u-t01-c015-r001,
             e:u-t01-c015-r002 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:t01-c011 a st:SourceColumn ;
         dct:isPartOf e:t01 ;
@@ -2776,7 +2776,7 @@
     e:t01-r016 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "ECG" ;
         st:onPage page:53 ;
         st:rowPosition 16 .
@@ -2784,7 +2784,7 @@
     e:t01-r020 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Laboratory (Chem/Hemat):" ;
         st:onPage page:53 ;
         st:rowPosition 20 .
@@ -2792,7 +2792,7 @@
     e:t01-r024 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Study drug record" ;
         st:onPage page:53 ;
         st:rowPosition 24 .
@@ -2800,7 +2800,7 @@
     e:t01-r025 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Medications dispensed" ;
         st:onPage page:53 ;
         st:rowPosition 25 .
@@ -2808,7 +2808,7 @@
     e:t01-r026 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Medications returned" ;
         st:onPage page:53 ;
         st:rowPosition 26 .
@@ -2818,21 +2818,21 @@
         st:compositeLabel "4 / 2" ;
         st:propertyValue e:u-t01-c006-r001,
             e:u-t01-c006-r002 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:u-t01-c010 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t01-c010 ;
         st:compositeLabel "8 / 8" ;
         st:propertyValue e:u-t01-c010-r001,
             e:u-t01-c010-r002 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:u-t01-c012 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t01-c012 ;
         st:compositeLabel "10 / 16" ;
         st:propertyValue e:u-t01-c012-r001,
             e:u-t01-c012-r002 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:u-t01-r016 a st:UnifiedActivity ;
         prov:wasDerivedFrom e:t01-r016 ;
@@ -2840,7 +2840,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "ECG" ;
         st:parentName "" ;
         st:qualifiedKey "::ECG" .
@@ -2851,7 +2851,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Laboratory (Chem/Hemat):" ;
         st:parentName "" ;
         st:qualifiedKey "::Laboratory (Chem/Hemat):" .
@@ -2862,7 +2862,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Study drug record" ;
         st:parentName "" ;
         st:qualifiedKey "::Study drug record" .
@@ -2873,7 +2873,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Medications dispensed" ;
         st:parentName "" ;
         st:qualifiedKey "::Medications dispensed" .
@@ -2884,7 +2884,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Medications returned" ;
         st:parentName "" ;
         st:qualifiedKey "::Medications returned" .
@@ -2906,14 +2906,14 @@
         st:compositeLabel "3 / 0" ;
         st:propertyValue e:u-t01-c005-r001,
             e:u-t01-c005-r002 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:u-t01-c014 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t01-c014 ;
         st:compositeLabel "12 / 24" ;
         st:propertyValue e:u-t01-c014-r001,
             e:u-t01-c014-r002 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:t01-c005 a st:SourceColumn ;
         dct:isPartOf e:t01 ;
@@ -2926,7 +2926,7 @@
     e:t01-r019 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Concomitant Medications" ;
         st:onPage page:53 ;
         st:rowPosition 19 .
@@ -2934,7 +2934,7 @@
     e:t01-r031 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "NPI-X" ;
         st:onPage page:53 ;
         st:rowPosition 31 .
@@ -2945,7 +2945,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Concomitant Medications" ;
         st:parentName "" ;
         st:qualifiedKey "::Concomitant Medications" .
@@ -2953,7 +2953,7 @@
     e:t01-r013 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Vital signs/Temperature" ;
         st:onPage page:53 ;
         st:rowPosition 13 .
@@ -2961,7 +2961,7 @@
     e:t01-r032 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Adverse events" ;
         st:onPage page:53 ;
         st:rowPosition 32 .
@@ -2972,7 +2972,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Vital signs/Temperature" ;
         st:parentName "" ;
         st:qualifiedKey "::Vital signs/Temperature" .
@@ -2983,7 +2983,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Adverse events" ;
         st:parentName "" ;
         st:qualifiedKey "::Adverse events" .
@@ -2993,7 +2993,7 @@
         st:hierarchyPosition 1 ;
         st:level 1 ;
         st:propertyName "VISIT" ;
-        st:propertyType "visit" ;
+        st:propertyType st:PropertyType-visit ;
         st:rowPosition 1 .
 
     e:t01-r002 a st:SourcePropertyRow ;
@@ -3001,7 +3001,7 @@
         st:hierarchyPosition 2 ;
         st:level 2 ;
         st:propertyName "WEEK" ;
-        st:propertyType "week" ;
+        st:propertyType st:PropertyType-week ;
         st:rowPosition 2 .
 
     e:u-t01-c016 a st:UnifiedColumn ;
@@ -3009,7 +3009,7 @@
         st:compositeLabel "ET" ;
         st:propertyValue e:u-t01-c016-r001,
             e:u-t01-c016-r002 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:u-t01-r031 a st:UnifiedActivity ;
         prov:wasDerivedFrom e:t01-r031 ;
@@ -3017,7 +3017,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "NPI-X" ;
         st:parentName "" ;
         st:qualifiedKey "::NPI-X" .
@@ -3031,7 +3031,7 @@
         st:compositeLabel "1 / -2" ;
         st:propertyValue e:u-t01-c003-r001,
             e:u-t01-c003-r002 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:t01-c003 a st:SourceColumn ;
         dct:isPartOf e:t01 ;
@@ -3049,6 +3049,6 @@
         st:lastPage page:54 ;
         st:purpose "Main schedule of events (Protocol Attachment LZZT.1) covering screening through week 26 plus Early Termination and Retrieval visits" ;
         st:tableNumber 1 ;
-        st:tableType "main_soa" .
+        st:tableType st:TableType-main_soa .
 }
 

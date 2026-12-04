@@ -13,8 +13,8 @@
         prov:generatedAtTime "2026-12-03T18:47:38.340811+00:00"^^xsd:dateTime ;
         prov:hadPrimarySource <https://kerfors.github.io/soa-tables/id/sha256/50c1d6b5f6fd373e632efe858b5bdaa2e00f21f5d8e9cd03d8a0935cd0dd153a> ;
         st:aboutStudy <https://kerfors.github.io/soa-tables/id/study/NCT03637764> ;
-        st:codeCommit "1690e19572e0d28b2abe652ce56cf76b37ba621e" ;
-        st:collectionsCommit "c056a884f9fcc032d8dbe23fff87d9fc125d88ce" ;
+        st:codeCommit "c0486422695d348c5c96b18eff6109180f4481a8" ;
+        st:collectionsCommit "cdfa662289a48e91a722e0fbd33ad6d0f6f784f5" ;
         st:consolidator "soa_tables.consolidate v1.2" ;
         st:schemaVersion "1.9" .
 
@@ -24,7 +24,7 @@
         st:decidedByPerson "Kerstin Forsberg" ;
         st:decisionSource e:t02-r011 ;
         st:decisionTarget e:u-t01-r028 ;
-        st:op "refines" ;
+        st:op st:DecisionOp-refines ;
         st:reason "Table 1 note pr7 on this row: 'See Pharmacokinetics and immunogenicity Flow Chart'; Table 2 gives the per-sample timing." .
 
     e:decision-ccorr-002 a prov:Activity,
@@ -33,7 +33,7 @@
         st:decidedByPerson "Kerstin Forsberg" ;
         st:decisionSource e:t02-r014 ;
         st:decisionTarget e:u-t01-r029 ;
-        st:op "refines" ;
+        st:op st:DecisionOp-refines ;
         st:reason "Table 1 note pr7 on this row: 'See Pharmacokinetics and immunogenicity Flow Chart'; Table 2 gives the per-sample timing." .
 
     e:decision-ccorr-003 a prov:Activity,
@@ -42,7 +42,7 @@
         st:decidedByPerson "Kerstin Forsberg" ;
         st:decisionSource e:t03 ;
         st:decisionTarget e:u-t01-r030 ;
-        st:op "refines" ;
+        st:op st:DecisionOp-refines ;
         st:reason "Table 1 note pr8 on this row: 'See Biomarker Flow Chart'; Table 3 gives the collections by cycle." .
 
     e:decision-ccorr-004 a prov:Activity,
@@ -51,7 +51,7 @@
         st:decidedByPerson "Kerstin Forsberg" ;
         st:decisionSource e:t02-r010 ;
         st:decisionTarget e:u-t01-r024 ;
-        st:op "refines" ;
+        st:op st:DecisionOp-refines ;
         st:reason "Table 2 gives the infusion timing for the administration row of Table 1; no source note." .
 
     e:decision-ccorr-005 a prov:Activity,
@@ -60,7 +60,7 @@
         st:decidedByPerson "Kerstin Forsberg" ;
         st:decisionSource e:t02-r009 ;
         st:decisionTarget e:u-t01-r025 ;
-        st:op "refines" ;
+        st:op st:DecisionOp-refines ;
         st:reason "Table 2 gives the infusion timing for the administration row of Table 1; no source note." .
 
     e:m-t01-r004-t01-c002 a st:ConsolidatedCell ;
@@ -1445,7 +1445,7 @@
 
     e:u-t01-n-a a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t01-n-a ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToColumn e:u-t01-c004,
             e:u-t01-c005,
             e:u-t01-c006,
@@ -1454,13 +1454,13 @@
 
     e:u-t01-n-b a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t01-n-b ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToActivity e:u-t01-r012 ;
         st:text "Women of child bearing potential must have a negative serum pregnancy test result within 7 days prior to first IMP administration." .
 
     e:u-t01-n-c a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t01-n-c ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToActivity e:u-t01-r006,
             e:u-t01-r007,
             e:u-t01-r008,
@@ -1489,20 +1489,20 @@
 
     e:u-t01-n-n1 a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t01-n-n1 ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToActivity e:u-t01-r004 ;
         st:text "Informed Consent: Informed consent may be signed prior to D -28." .
 
     e:u-t01-n-n2 a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t01-n-n2 ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:documentReference e:u-t01-n-n2-d01 ;
         st:refersToActivity e:u-t01-r017 ;
         st:text "Section 10.3 Before each transfusion." .
 
     e:u-t01-n-pr1 a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t01-n-pr1 ;
-        st:annotationType "source_note" ;
+        st:annotationType st:AnnotationType-source_note ;
         st:documentReference e:u-t01-n-pr1-d01 ;
         st:refersToActivity e:u-t01-r006,
             e:u-t01-r007 ;
@@ -1510,7 +1510,7 @@
 
     e:u-t01-n-pr2 a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t01-n-pr2 ;
-        st:annotationType "source_note" ;
+        st:annotationType st:AnnotationType-source_note ;
         st:documentReference e:u-t01-n-pr2-d01 ;
         st:refersToActivity e:u-t01-r008,
             e:u-t01-r009 ;
@@ -1518,14 +1518,14 @@
 
     e:u-t01-n-pr3 a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t01-n-pr3 ;
-        st:annotationType "source_note" ;
+        st:annotationType st:AnnotationType-source_note ;
         st:documentReference e:u-t01-n-pr3-d01 ;
         st:refersToActivity e:u-t01-r010 ;
         st:text "See Section 8.2.3" .
 
     e:u-t01-n-pr4 a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t01-n-pr4 ;
-        st:annotationType "source_note" ;
+        st:annotationType st:AnnotationType-source_note ;
         st:documentReference e:u-t01-n-pr4-d01,
             e:u-t01-n-pr4-d02 ;
         st:refersToActivity e:u-t01-r013 ;
@@ -1533,7 +1533,7 @@
 
     e:u-t01-n-pr5 a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t01-n-pr5 ;
-        st:annotationType "source_note" ;
+        st:annotationType st:AnnotationType-source_note ;
         st:documentReference e:u-t01-n-pr5-d01 ;
         st:refersToActivity e:u-t01-r014,
             e:u-t01-r015,
@@ -1544,7 +1544,7 @@
 
     e:u-t01-n-pr6 a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t01-n-pr6 ;
-        st:annotationType "source_note" ;
+        st:annotationType st:AnnotationType-source_note ;
         st:documentReference e:u-t01-n-pr6-d01 ;
         st:refersToActivity e:u-t01-r021,
             e:u-t01-r022,
@@ -1553,14 +1553,14 @@
 
     e:u-t01-n-pr7 a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t01-n-pr7 ;
-        st:annotationType "source_note" ;
+        st:annotationType st:AnnotationType-source_note ;
         st:refersToActivity e:u-t01-r028,
             e:u-t01-r029 ;
         st:text "See Pharmacokinetics and immunogenicity Flow Chart" .
 
     e:u-t01-n-pr8 a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t01-n-pr8 ;
-        st:annotationType "source_note" ;
+        st:annotationType st:AnnotationType-source_note ;
         st:refersToActivity e:u-t01-r030 ;
         st:text "See Biomarker Flow Chart" .
 
@@ -1570,7 +1570,7 @@
             e:t03-r001 ;
         st:level 1 ;
         st:propertyName "Study Phase" ;
-        st:propertyType "epoch" .
+        st:propertyType st:PropertyType-epoch .
 
     e:u-t01-r002 a st:UnifiedProperty ;
         prov:wasDerivedFrom e:t01-r002,
@@ -1578,7 +1578,7 @@
             e:t03-r002 ;
         st:level 2 ;
         st:propertyName "Cycle / Follow-up Period" ;
-        st:propertyType "period" .
+        st:propertyType st:PropertyType-period .
 
     e:u-t01-r003 a st:UnifiedProperty ;
         prov:wasDerivedFrom e:t01-r003,
@@ -1586,18 +1586,18 @@
             e:t03-r003 ;
         st:level 3 ;
         st:propertyName "Study Day / Visit Timing" ;
-        st:propertyType "study_day" .
+        st:propertyType st:PropertyType-study_day .
 
     e:u-t02-n-a a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t02-n-a ;
-        st:annotationType "source_note" ;
+        st:annotationType st:AnnotationType-source_note ;
         st:refersToActivity e:u-t02-r011,
             e:u-t02-r014 ;
         st:text "Refer to the laboratory manual for sample collection, processing and shipping." .
 
     e:u-t02-n-b a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t02-n-b ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToActivity e:u-t02-r013,
             e:u-t02-r016 ;
         st:refersToCell e:m-t02-r013-t02-c002,
@@ -1614,7 +1614,7 @@
 
     e:u-t02-n-c a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t02-n-c ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToActivity e:u-t02-r015 ;
         st:refersToCell e:m-t02-r012-t02-c011,
             e:m-t02-r012-t02-c014,
@@ -1624,20 +1624,20 @@
 
     e:u-t02-n-d a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t02-n-d ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToActivity e:u-t02-r013 ;
         st:refersToCell e:m-t02-r013-t02-c008 ;
         st:text "P04 sample must be collected even if the participant withdraws the study without receiving the second administration of isatuximab." .
 
     e:u-t02-n-e a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t02-n-e ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToActivity e:u-t02-r014 ;
         st:text "After start of study treatment, if 1 drug is prematurely discontinued, ADA samples for this drug will be collected and tested on Day 1 of the 2 next cycles. The ADA sample collection for other drug should be done as planned." .
 
     e:u-t02-n-f a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t02-n-f ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToActivity e:u-t02-r013 ;
         st:refersToCell e:m-t02-r013-t02-c005,
             e:m-t02-r013-t02-c010,
@@ -1647,7 +1647,7 @@
 
     e:u-t02-n-g a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t02-n-g ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToActivity e:u-t02-r016 ;
         st:refersToCell e:m-t02-r013-t02-c008,
             e:m-t02-r013-t02-c009,
@@ -1659,14 +1659,14 @@
 
     e:u-t02-n-h a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t02-n-h ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToActivity e:u-t02-r016 ;
         st:refersToCell e:m-t02-r016-t02-c023 ;
         st:text "After FUP 90(±7) days after last isatuximab administration no further ADA will be sampled even if the status is positive or inconclusive." .
 
     e:u-t02-n-i a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t02-n-i ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToActivity e:u-t02-r011,
             e:u-t02-r013,
             e:u-t02-r014,
@@ -1675,7 +1675,7 @@
 
     e:u-t02-n-j a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t02-n-j ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToActivity e:u-t02-r012,
             e:u-t02-r015 ;
         st:refersToCell e:m-t02-r012-t02-c020,
@@ -1686,53 +1686,53 @@
         prov:wasDerivedFrom e:t02-r004 ;
         st:level 4 ;
         st:propertyName "Sample RNT (h) Ref: SOI Atezolizumab" ;
-        st:propertyType "timepoint" .
+        st:propertyType st:PropertyType-timepoint .
 
     e:u-t02-r005 a st:UnifiedProperty ;
         prov:wasDerivedFrom e:t02-r005 ;
         st:propertyName "Sample time window Atezolizumab" ;
-        st:propertyType "window" .
+        st:propertyType st:PropertyType-window .
 
     e:u-t02-r006 a st:UnifiedProperty ;
         prov:wasDerivedFrom e:t02-r006 ;
         st:level 5 ;
         st:propertyName "Sample RNT (h) Ref: SOI Isatuximab" ;
-        st:propertyType "timepoint" .
+        st:propertyType st:PropertyType-timepoint .
 
     e:u-t02-r007 a st:UnifiedProperty ;
         prov:wasDerivedFrom e:t02-r007 ;
         st:propertyName "Sample time window Isatuximab" ;
-        st:propertyType "window" .
+        st:propertyType st:PropertyType-window .
 
     e:u-t03-n-a a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t03-n-a ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToColumn e:u-t03-c005 ;
         st:text "Biomarker blood draw may be performed within 1 working day prior to IMP administration." .
 
     e:u-t03-n-n1 a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t03-n-n1 ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToActivity e:u-t03-r007,
             e:u-t03-r008 ;
         st:text "Only for Phase 2 Stage 2 participants" .
 
     e:u-t03-n-n2 a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t03-n-n2 ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToActivity e:u-t03-r009,
             e:u-t03-r010 ;
         st:text "Only Phase 2 Stage 2 participants, if sufficient clinical response is observable in Phase 1 and Phase 2 Stage 1 participants" .
 
     e:u-t03-n-n3 a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t03-n-n3 ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToActivity e:u-t03-r012 ;
         st:text "Mandatory for all GBM participants. For HCC, SCCHN, and EOC participants, provision of adequate archival tumor tissue is allowed to replace mandatory baseline biopsy" .
 
     e:u-t03-n-n4 a st:UnifiedAnnotation ;
         prov:wasDerivedFrom e:t03-n-n4 ;
-        st:annotationType "footnote" ;
+        st:annotationType st:AnnotationType-footnote ;
         st:refersToActivity e:u-t03-r015,
             e:u-t03-r017,
             e:u-t03-r019 ;
@@ -2190,7 +2190,7 @@
     e:t01-r011 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Laboratory Assessments" ;
         st:onPage page:19 ;
         st:rowPosition 11 .
@@ -2408,7 +2408,7 @@
     e:t01-r020 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Disease Assessment" ;
         st:onPage page:20 ;
         st:rowPosition 20 .
@@ -2626,7 +2626,7 @@
     e:t01-r028 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "PK" ;
         st:onPage page:21 ;
         st:rowPosition 28 .
@@ -2634,7 +2634,7 @@
     e:t01-r029 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "ADA" ;
         st:onPage page:21 ;
         st:rowPosition 29 .
@@ -2642,7 +2642,7 @@
     e:t01-r030 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Tumor Biopsy, Archival Tumor Tissue Collection, Biomarker Blood Draw" ;
         st:onPage page:21 ;
         st:rowPosition 30 .
@@ -2715,7 +2715,7 @@
     e:t02-r008 a st:SourceActivityRow ;
         dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "IMP administration (IV infusion)" ;
         st:onPage page:22 ;
         st:rowPosition 8 .
@@ -3268,7 +3268,7 @@
     e:t03-r004 a st:SourceActivityRow ;
         dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Peripheral Blood" ;
         st:onPage page:24 ;
         st:rowPosition 4 .
@@ -3411,7 +3411,7 @@
     e:t03-r011 a st:SourceActivityRow ;
         dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Archival Pre-Treatment Tumor Tissue Collection (for HCC, SCCHN, EOC and GBM)" ;
         st:onPage page:24 ;
         st:rowPosition 11 .
@@ -3424,7 +3424,7 @@
     e:t03-r013 a st:SourceActivityRow ;
         dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Baseline or on treatment tumor biopsy core in order of priority (Biopsy to be performed for HCC, SCCHN, and EOC if adequate archival tissue is not available)" ;
         st:onPage page:24 ;
         st:rowPosition 13 .
@@ -3432,7 +3432,7 @@
     e:t03-r014 a st:SourceActivityRow ;
         dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Core 1" ;
         st:onPage page:24 ;
         st:rowPosition 14 .
@@ -3450,7 +3450,7 @@
     e:t03-r016 a st:SourceActivityRow ;
         dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Core 2" ;
         st:onPage page:24 ;
         st:rowPosition 16 .
@@ -3468,7 +3468,7 @@
     e:t03-r018 a st:SourceActivityRow ;
         dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Core 3" ;
         st:onPage page:24 ;
         st:rowPosition 18 .
@@ -3488,7 +3488,7 @@
         st:position 1 ;
         st:propertyName "Study Phase" ;
         st:propertyRow e:t01-r001 ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:value "Screening (up to 28 days before Day 1)" .
 
     e:u-t01-c002-r002 a st:ColumnPropertyValue ;
@@ -3496,7 +3496,7 @@
         st:position 2 ;
         st:propertyName "Cycle / Follow-up Period" ;
         st:propertyRow e:t01-r002 ;
-        st:propertyType "period" ;
+        st:propertyType st:PropertyType-period ;
         st:value "Screening (up to 28 days before Day 1)" .
 
     e:u-t01-c002-r003 a st:ColumnPropertyValue ;
@@ -3504,7 +3504,7 @@
         st:position 3 ;
         st:propertyName "Study Day / Visit Timing" ;
         st:propertyRow e:t01-r003 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "D-28 to D-15" .
 
     e:u-t01-c003-r001 a st:ColumnPropertyValue ;
@@ -3512,7 +3512,7 @@
         st:position 1 ;
         st:propertyName "Study Phase" ;
         st:propertyRow e:t01-r001 ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:value "Screening (up to 28 days before Day 1)" .
 
     e:u-t01-c003-r002 a st:ColumnPropertyValue ;
@@ -3520,7 +3520,7 @@
         st:position 2 ;
         st:propertyName "Cycle / Follow-up Period" ;
         st:propertyRow e:t01-r002 ;
-        st:propertyType "period" ;
+        st:propertyType st:PropertyType-period ;
         st:value "Screening (up to 28 days before Day 1)" .
 
     e:u-t01-c003-r003 a st:ColumnPropertyValue ;
@@ -3528,7 +3528,7 @@
         st:position 3 ;
         st:propertyName "Study Day / Visit Timing" ;
         st:propertyRow e:t01-r003 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "D-14 to D-1" .
 
     e:u-t01-c004-r001 a st:ColumnPropertyValue ;
@@ -3536,7 +3536,7 @@
         st:position 1 ;
         st:propertyName "Study Phase" ;
         st:propertyRow e:t01-r001 ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:value "Treatment Phase" .
 
     e:u-t01-c004-r002 a st:ColumnPropertyValue ;
@@ -3544,7 +3544,7 @@
         st:position 2 ;
         st:propertyName "Cycle / Follow-up Period" ;
         st:propertyRow e:t01-r002 ;
-        st:propertyType "period" ;
+        st:propertyType st:PropertyType-period ;
         st:value "Cycle 1" .
 
     e:u-t01-c004-r003 a st:ColumnPropertyValue ;
@@ -3552,7 +3552,7 @@
         st:position 3 ;
         st:propertyName "Study Day / Visit Timing" ;
         st:propertyRow e:t01-r003 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "D1 (±1)" .
 
     e:u-t01-c005-r001 a st:ColumnPropertyValue ;
@@ -3560,7 +3560,7 @@
         st:position 1 ;
         st:propertyName "Study Phase" ;
         st:propertyRow e:t01-r001 ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:value "Treatment Phase" .
 
     e:u-t01-c005-r002 a st:ColumnPropertyValue ;
@@ -3568,7 +3568,7 @@
         st:position 2 ;
         st:propertyName "Cycle / Follow-up Period" ;
         st:propertyRow e:t01-r002 ;
-        st:propertyType "period" ;
+        st:propertyType st:PropertyType-period ;
         st:value "Cycle 1" .
 
     e:u-t01-c005-r003 a st:ColumnPropertyValue ;
@@ -3576,7 +3576,7 @@
         st:position 3 ;
         st:propertyName "Study Day / Visit Timing" ;
         st:propertyRow e:t01-r003 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "D8 (± 1)" .
 
     e:u-t01-c006-r001 a st:ColumnPropertyValue ;
@@ -3584,7 +3584,7 @@
         st:position 1 ;
         st:propertyName "Study Phase" ;
         st:propertyRow e:t01-r001 ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:value "Treatment Phase" .
 
     e:u-t01-c006-r002 a st:ColumnPropertyValue ;
@@ -3592,7 +3592,7 @@
         st:position 2 ;
         st:propertyName "Cycle / Follow-up Period" ;
         st:propertyRow e:t01-r002 ;
-        st:propertyType "period" ;
+        st:propertyType st:PropertyType-period ;
         st:value "Cycle 1" .
 
     e:u-t01-c006-r003 a st:ColumnPropertyValue ;
@@ -3600,7 +3600,7 @@
         st:position 3 ;
         st:propertyName "Study Day / Visit Timing" ;
         st:propertyRow e:t01-r003 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "D15 (±1)" .
 
     e:u-t01-c007-r001 a st:ColumnPropertyValue ;
@@ -3608,7 +3608,7 @@
         st:position 1 ;
         st:propertyName "Study Phase" ;
         st:propertyRow e:t01-r001 ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:value "Treatment Phase" .
 
     e:u-t01-c007-r002 a st:ColumnPropertyValue ;
@@ -3616,7 +3616,7 @@
         st:position 2 ;
         st:propertyName "Cycle / Follow-up Period" ;
         st:propertyRow e:t01-r002 ;
-        st:propertyType "period" ;
+        st:propertyType st:PropertyType-period ;
         st:value "Cycle 2 and Beyond" .
 
     e:u-t01-c007-r003 a st:ColumnPropertyValue ;
@@ -3624,7 +3624,7 @@
         st:position 3 ;
         st:propertyName "Study Day / Visit Timing" ;
         st:propertyRow e:t01-r003 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "D1 (± 2)" .
 
     e:u-t01-c008-r001 a st:ColumnPropertyValue ;
@@ -3632,7 +3632,7 @@
         st:position 1 ;
         st:propertyName "Study Phase" ;
         st:propertyRow e:t01-r001 ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:value "End of Treatment (EOT)" .
 
     e:u-t01-c008-r002 a st:ColumnPropertyValue ;
@@ -3640,7 +3640,7 @@
         st:position 2 ;
         st:propertyName "Cycle / Follow-up Period" ;
         st:propertyRow e:t01-r002 ;
-        st:propertyType "period" ;
+        st:propertyType st:PropertyType-period ;
         st:value "" .
 
     e:u-t01-c008-r003 a st:ColumnPropertyValue ;
@@ -3648,7 +3648,7 @@
         st:position 3 ;
         st:propertyName "Study Day / Visit Timing" ;
         st:propertyRow e:t01-r003 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "30 (±7) days after last IMPs admin" .
 
     e:u-t01-c009-r001 a st:ColumnPropertyValue ;
@@ -3656,7 +3656,7 @@
         st:position 1 ;
         st:propertyName "Study Phase" ;
         st:propertyRow e:t01-r001 ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:value "Post Treatment Follow-up Phase" .
 
     e:u-t01-c009-r002 a st:ColumnPropertyValue ;
@@ -3664,7 +3664,7 @@
         st:position 2 ;
         st:propertyName "Cycle / Follow-up Period" ;
         st:propertyRow e:t01-r002 ;
-        st:propertyType "period" ;
+        st:propertyType st:PropertyType-period ;
         st:value "Safety follow-up Period" .
 
     e:u-t01-c009-r003 a st:ColumnPropertyValue ;
@@ -3672,7 +3672,7 @@
         st:position 3 ;
         st:propertyName "Study Day / Visit Timing" ;
         st:propertyRow e:t01-r003 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "At 60 (±7) days after last IMPs admin" .
 
     e:u-t01-c010-r001 a st:ColumnPropertyValue ;
@@ -3680,7 +3680,7 @@
         st:position 1 ;
         st:propertyName "Study Phase" ;
         st:propertyRow e:t01-r001 ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:value "Post Treatment Follow-up Phase" .
 
     e:u-t01-c010-r002 a st:ColumnPropertyValue ;
@@ -3688,7 +3688,7 @@
         st:position 2 ;
         st:propertyName "Cycle / Follow-up Period" ;
         st:propertyRow e:t01-r002 ;
-        st:propertyType "period" ;
+        st:propertyType st:PropertyType-period ;
         st:value "Safety follow-up Period" .
 
     e:u-t01-c010-r003 a st:ColumnPropertyValue ;
@@ -3696,7 +3696,7 @@
         st:position 3 ;
         st:propertyName "Study Day / Visit Timing" ;
         st:propertyRow e:t01-r003 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "At 90 (±7) days after last IMPs admin" .
 
     e:u-t01-c011-r001 a st:ColumnPropertyValue ;
@@ -3704,7 +3704,7 @@
         st:position 1 ;
         st:propertyName "Study Phase" ;
         st:propertyRow e:t01-r001 ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:value "Post Treatment Follow-up Phase" .
 
     e:u-t01-c011-r002 a st:ColumnPropertyValue ;
@@ -3712,7 +3712,7 @@
         st:position 2 ;
         st:propertyName "Cycle / Follow-up Period" ;
         st:propertyRow e:t01-r002 ;
-        st:propertyType "period" ;
+        st:propertyType st:PropertyType-period ;
         st:value "Survival follow-up" .
 
     e:u-t01-c011-r003 a st:ColumnPropertyValue ;
@@ -3720,47 +3720,47 @@
         st:position 3 ;
         st:propertyName "Study Day / Visit Timing" ;
         st:propertyRow e:t01-r003 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "Every 90 days (±7) after last safety follow-up" .
 
     e:u-t01-n-n2-d01 a st:DocumentReference ;
         st:position 1 ;
-        st:referenceKind "section" ;
+        st:referenceKind st:ReferenceKind-section ;
         st:target "10.3" .
 
     e:u-t01-n-pr1-d01 a st:DocumentReference ;
         st:position 1 ;
-        st:referenceKind "section" ;
+        st:referenceKind st:ReferenceKind-section ;
         st:target "8.2.1" .
 
     e:u-t01-n-pr2-d01 a st:DocumentReference ;
         st:position 1 ;
-        st:referenceKind "section" ;
+        st:referenceKind st:ReferenceKind-section ;
         st:target "8.2.2" .
 
     e:u-t01-n-pr3-d01 a st:DocumentReference ;
         st:position 1 ;
-        st:referenceKind "section" ;
+        st:referenceKind st:ReferenceKind-section ;
         st:target "8.2.3" .
 
     e:u-t01-n-pr4-d01 a st:DocumentReference ;
         st:position 1 ;
-        st:referenceKind "section" ;
+        st:referenceKind st:ReferenceKind-section ;
         st:target "10.3" .
 
     e:u-t01-n-pr4-d02 a st:DocumentReference ;
         st:position 2 ;
-        st:referenceKind "table" ;
+        st:referenceKind st:ReferenceKind-table ;
         st:target "12" .
 
     e:u-t01-n-pr5-d01 a st:DocumentReference ;
         st:position 1 ;
-        st:referenceKind "section" ;
+        st:referenceKind st:ReferenceKind-section ;
         st:target "10.3" .
 
     e:u-t01-n-pr6-d01 a st:DocumentReference ;
         st:position 1 ;
-        st:referenceKind "section" ;
+        st:referenceKind st:ReferenceKind-section ;
         st:target "8.1" .
 
     e:u-t01-r032 a st:UnifiedActivity ;
@@ -3769,7 +3769,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Survival Status" ;
         st:parentName "" ;
         st:qualifiedKey "::Survival Status" .
@@ -3779,7 +3779,7 @@
         st:position 1 ;
         st:propertyName "Study Phase" ;
         st:propertyRow e:t02-r001 ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:value "Treatment Phase" .
 
     e:u-t02-c002-r002 a st:ColumnPropertyValue ;
@@ -3787,7 +3787,7 @@
         st:position 2 ;
         st:propertyName "Cycle" ;
         st:propertyRow e:t02-r002 ;
-        st:propertyType "cycle" ;
+        st:propertyType st:PropertyType-cycle ;
         st:value "Cycle 1" .
 
     e:u-t02-c002-r003 a st:ColumnPropertyValue ;
@@ -3795,7 +3795,7 @@
         st:position 3 ;
         st:propertyName "Day within the Cycle" ;
         st:propertyRow e:t02-r003 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "D1" .
 
     e:u-t02-c002-r004 a st:ColumnPropertyValue ;
@@ -3803,14 +3803,14 @@
         st:position 4 ;
         st:propertyName "Sample RNT (h) Ref: SOI Atezolizumab" ;
         st:propertyRow e:t02-r004 ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:value "SOI" .
 
     e:u-t02-c002-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Sample time window Atezolizumab" ;
         st:propertyRow e:t02-r005 ;
-        st:propertyType "window" ;
+        st:propertyType st:PropertyType-window ;
         st:value "[-24h, SOI]" .
 
     e:u-t02-c002-r006 a st:ColumnPropertyValue ;
@@ -3818,14 +3818,14 @@
         st:position 6 ;
         st:propertyName "Sample RNT (h) Ref: SOI Isatuximab" ;
         st:propertyRow e:t02-r006 ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:value "SOI" .
 
     e:u-t02-c002-r007 a st:ColumnPropertyValue ;
         st:position 7 ;
         st:propertyName "Sample time window Isatuximab" ;
         st:propertyRow e:t02-r007 ;
-        st:propertyType "window" ;
+        st:propertyType st:PropertyType-window ;
         st:value "-" .
 
     e:u-t02-c003-r001 a st:ColumnPropertyValue ;
@@ -3833,7 +3833,7 @@
         st:position 1 ;
         st:propertyName "Study Phase" ;
         st:propertyRow e:t02-r001 ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:value "Treatment Phase" .
 
     e:u-t02-c003-r002 a st:ColumnPropertyValue ;
@@ -3841,7 +3841,7 @@
         st:position 2 ;
         st:propertyName "Cycle" ;
         st:propertyRow e:t02-r002 ;
-        st:propertyType "cycle" ;
+        st:propertyType st:PropertyType-cycle ;
         st:value "Cycle 1" .
 
     e:u-t02-c003-r003 a st:ColumnPropertyValue ;
@@ -3849,7 +3849,7 @@
         st:position 3 ;
         st:propertyName "Day within the Cycle" ;
         st:propertyRow e:t02-r003 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "D1" .
 
     e:u-t02-c003-r004 a st:ColumnPropertyValue ;
@@ -3857,14 +3857,14 @@
         st:position 4 ;
         st:propertyName "Sample RNT (h) Ref: SOI Atezolizumab" ;
         st:propertyRow e:t02-r004 ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:value "EOI" .
 
     e:u-t02-c003-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Sample time window Atezolizumab" ;
         st:propertyRow e:t02-r005 ;
-        st:propertyType "window" ;
+        st:propertyType st:PropertyType-window ;
         st:value "±5 min" .
 
     e:u-t02-c003-r006 a st:ColumnPropertyValue ;
@@ -3872,14 +3872,14 @@
         st:position 6 ;
         st:propertyName "Sample RNT (h) Ref: SOI Isatuximab" ;
         st:propertyRow e:t02-r006 ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:value "-" .
 
     e:u-t02-c003-r007 a st:ColumnPropertyValue ;
         st:position 7 ;
         st:propertyName "Sample time window Isatuximab" ;
         st:propertyRow e:t02-r007 ;
-        st:propertyType "window" ;
+        st:propertyType st:PropertyType-window ;
         st:value "-" .
 
     e:u-t02-c004-r001 a st:ColumnPropertyValue ;
@@ -3887,7 +3887,7 @@
         st:position 1 ;
         st:propertyName "Study Phase" ;
         st:propertyRow e:t02-r001 ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:value "Treatment Phase" .
 
     e:u-t02-c004-r002 a st:ColumnPropertyValue ;
@@ -3895,7 +3895,7 @@
         st:position 2 ;
         st:propertyName "Cycle" ;
         st:propertyRow e:t02-r002 ;
-        st:propertyType "cycle" ;
+        st:propertyType st:PropertyType-cycle ;
         st:value "Cycle 1" .
 
     e:u-t02-c004-r003 a st:ColumnPropertyValue ;
@@ -3903,7 +3903,7 @@
         st:position 3 ;
         st:propertyName "Day within the Cycle" ;
         st:propertyRow e:t02-r003 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "D1" .
 
     e:u-t02-c004-r004 a st:ColumnPropertyValue ;
@@ -3911,14 +3911,14 @@
         st:position 4 ;
         st:propertyName "Sample RNT (h) Ref: SOI Atezolizumab" ;
         st:propertyRow e:t02-r004 ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:value "EOI +30 min" .
 
     e:u-t02-c004-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Sample time window Atezolizumab" ;
         st:propertyRow e:t02-r005 ;
-        st:propertyType "window" ;
+        st:propertyType st:PropertyType-window ;
         st:value "±10 min" .
 
     e:u-t02-c004-r006 a st:ColumnPropertyValue ;
@@ -3926,14 +3926,14 @@
         st:position 6 ;
         st:propertyName "Sample RNT (h) Ref: SOI Isatuximab" ;
         st:propertyRow e:t02-r006 ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:value "-" .
 
     e:u-t02-c004-r007 a st:ColumnPropertyValue ;
         st:position 7 ;
         st:propertyName "Sample time window Isatuximab" ;
         st:propertyRow e:t02-r007 ;
-        st:propertyType "window" ;
+        st:propertyType st:PropertyType-window ;
         st:value "-" .
 
     e:u-t02-c005-r001 a st:ColumnPropertyValue ;
@@ -3941,7 +3941,7 @@
         st:position 1 ;
         st:propertyName "Study Phase" ;
         st:propertyRow e:t02-r001 ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:value "Treatment Phase" .
 
     e:u-t02-c005-r002 a st:ColumnPropertyValue ;
@@ -3949,7 +3949,7 @@
         st:position 2 ;
         st:propertyName "Cycle" ;
         st:propertyRow e:t02-r002 ;
-        st:propertyType "cycle" ;
+        st:propertyType st:PropertyType-cycle ;
         st:value "Cycle 1" .
 
     e:u-t02-c005-r003 a st:ColumnPropertyValue ;
@@ -3957,7 +3957,7 @@
         st:position 3 ;
         st:propertyName "Day within the Cycle" ;
         st:propertyRow e:t02-r003 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "D1" .
 
     e:u-t02-c005-r004 a st:ColumnPropertyValue ;
@@ -3965,14 +3965,14 @@
         st:position 4 ;
         st:propertyName "Sample RNT (h) Ref: SOI Atezolizumab" ;
         st:propertyRow e:t02-r004 ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:value "-" .
 
     e:u-t02-c005-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Sample time window Atezolizumab" ;
         st:propertyRow e:t02-r005 ;
-        st:propertyType "window" ;
+        st:propertyType st:PropertyType-window ;
         st:value "-" .
 
     e:u-t02-c005-r006 a st:ColumnPropertyValue ;
@@ -3980,14 +3980,14 @@
         st:position 6 ;
         st:propertyName "Sample RNT (h) Ref: SOI Isatuximab" ;
         st:propertyRow e:t02-r006 ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:value "EOI" .
 
     e:u-t02-c005-r007 a st:ColumnPropertyValue ;
         st:position 7 ;
         st:propertyName "Sample time window Isatuximab" ;
         st:propertyRow e:t02-r007 ;
-        st:propertyType "window" ;
+        st:propertyType st:PropertyType-window ;
         st:value "±10 min" .
 
     e:u-t02-c006-r001 a st:ColumnPropertyValue ;
@@ -3995,7 +3995,7 @@
         st:position 1 ;
         st:propertyName "Study Phase" ;
         st:propertyRow e:t02-r001 ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:value "Treatment Phase" .
 
     e:u-t02-c006-r002 a st:ColumnPropertyValue ;
@@ -4003,7 +4003,7 @@
         st:position 2 ;
         st:propertyName "Cycle" ;
         st:propertyRow e:t02-r002 ;
-        st:propertyType "cycle" ;
+        st:propertyType st:PropertyType-cycle ;
         st:value "Cycle 1" .
 
     e:u-t02-c006-r003 a st:ColumnPropertyValue ;
@@ -4011,7 +4011,7 @@
         st:position 3 ;
         st:propertyName "Day within the Cycle" ;
         st:propertyRow e:t02-r003 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "D1" .
 
     e:u-t02-c006-r004 a st:ColumnPropertyValue ;
@@ -4019,14 +4019,14 @@
         st:position 4 ;
         st:propertyName "Sample RNT (h) Ref: SOI Atezolizumab" ;
         st:propertyRow e:t02-r004 ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:value "-" .
 
     e:u-t02-c006-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Sample time window Atezolizumab" ;
         st:propertyRow e:t02-r005 ;
-        st:propertyType "window" ;
+        st:propertyType st:PropertyType-window ;
         st:value "-" .
 
     e:u-t02-c006-r006 a st:ColumnPropertyValue ;
@@ -4034,14 +4034,14 @@
         st:position 6 ;
         st:propertyName "Sample RNT (h) Ref: SOI Isatuximab" ;
         st:propertyRow e:t02-r006 ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:value "EOI +4h" .
 
     e:u-t02-c006-r007 a st:ColumnPropertyValue ;
         st:position 7 ;
         st:propertyName "Sample time window Isatuximab" ;
         st:propertyRow e:t02-r007 ;
-        st:propertyType "window" ;
+        st:propertyType st:PropertyType-window ;
         st:value "±30 min" .
 
     e:u-t02-c007-r001 a st:ColumnPropertyValue ;
@@ -4049,7 +4049,7 @@
         st:position 1 ;
         st:propertyName "Study Phase" ;
         st:propertyRow e:t02-r001 ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:value "Treatment Phase" .
 
     e:u-t02-c007-r002 a st:ColumnPropertyValue ;
@@ -4057,7 +4057,7 @@
         st:position 2 ;
         st:propertyName "Cycle" ;
         st:propertyRow e:t02-r002 ;
-        st:propertyType "cycle" ;
+        st:propertyType st:PropertyType-cycle ;
         st:value "Cycle 1" .
 
     e:u-t02-c007-r003 a st:ColumnPropertyValue ;
@@ -4065,7 +4065,7 @@
         st:position 3 ;
         st:propertyName "Day within the Cycle" ;
         st:propertyRow e:t02-r003 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "D1" .
 
     e:u-t02-c007-r004 a st:ColumnPropertyValue ;
@@ -4073,14 +4073,14 @@
         st:position 4 ;
         st:propertyName "Sample RNT (h) Ref: SOI Atezolizumab" ;
         st:propertyRow e:t02-r004 ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:value "-" .
 
     e:u-t02-c007-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Sample time window Atezolizumab" ;
         st:propertyRow e:t02-r005 ;
-        st:propertyType "window" ;
+        st:propertyType st:PropertyType-window ;
         st:value "-" .
 
     e:u-t02-c007-r006 a st:ColumnPropertyValue ;
@@ -4088,14 +4088,14 @@
         st:position 6 ;
         st:propertyName "Sample RNT (h) Ref: SOI Isatuximab" ;
         st:propertyRow e:t02-r006 ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:value "72h" .
 
     e:u-t02-c007-r007 a st:ColumnPropertyValue ;
         st:position 7 ;
         st:propertyName "Sample time window Isatuximab" ;
         st:propertyRow e:t02-r007 ;
-        st:propertyType "window" ;
+        st:propertyType st:PropertyType-window ;
         st:value "±5 h" .
 
     e:u-t02-c008-r001 a st:ColumnPropertyValue ;
@@ -4103,7 +4103,7 @@
         st:position 1 ;
         st:propertyName "Study Phase" ;
         st:propertyRow e:t02-r001 ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:value "Treatment Phase" .
 
     e:u-t02-c008-r002 a st:ColumnPropertyValue ;
@@ -4111,7 +4111,7 @@
         st:position 2 ;
         st:propertyName "Cycle" ;
         st:propertyRow e:t02-r002 ;
-        st:propertyType "cycle" ;
+        st:propertyType st:PropertyType-cycle ;
         st:value "Cycle 1" .
 
     e:u-t02-c008-r003 a st:ColumnPropertyValue ;
@@ -4119,7 +4119,7 @@
         st:position 3 ;
         st:propertyName "Day within the Cycle" ;
         st:propertyRow e:t02-r003 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "D1" .
 
     e:u-t02-c008-r004 a st:ColumnPropertyValue ;
@@ -4127,14 +4127,14 @@
         st:position 4 ;
         st:propertyName "Sample RNT (h) Ref: SOI Atezolizumab" ;
         st:propertyRow e:t02-r004 ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:value "-" .
 
     e:u-t02-c008-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Sample time window Atezolizumab" ;
         st:propertyRow e:t02-r005 ;
-        st:propertyType "window" ;
+        st:propertyType st:PropertyType-window ;
         st:value "-" .
 
     e:u-t02-c008-r006 a st:ColumnPropertyValue ;
@@ -4142,14 +4142,14 @@
         st:position 6 ;
         st:propertyName "Sample RNT (h) Ref: SOI Isatuximab" ;
         st:propertyRow e:t02-r006 ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:value "168h (SOI of Day 8)" .
 
     e:u-t02-c008-r007 a st:ColumnPropertyValue ;
         st:position 7 ;
         st:propertyName "Sample time window Isatuximab" ;
         st:propertyRow e:t02-r007 ;
-        st:propertyType "window" ;
+        st:propertyType st:PropertyType-window ;
         st:value "[-24h, SOI]" .
 
     e:u-t02-c009-r001 a st:ColumnPropertyValue ;
@@ -4157,7 +4157,7 @@
         st:position 1 ;
         st:propertyName "Study Phase" ;
         st:propertyRow e:t02-r001 ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:value "Treatment Phase" .
 
     e:u-t02-c009-r002 a st:ColumnPropertyValue ;
@@ -4165,7 +4165,7 @@
         st:position 2 ;
         st:propertyName "Cycle" ;
         st:propertyRow e:t02-r002 ;
-        st:propertyType "cycle" ;
+        st:propertyType st:PropertyType-cycle ;
         st:value "Cycle 1" .
 
     e:u-t02-c009-r003 a st:ColumnPropertyValue ;
@@ -4173,7 +4173,7 @@
         st:position 3 ;
         st:propertyName "Day within the Cycle" ;
         st:propertyRow e:t02-r003 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "D15" .
 
     e:u-t02-c009-r004 a st:ColumnPropertyValue ;
@@ -4181,14 +4181,14 @@
         st:position 4 ;
         st:propertyName "Sample RNT (h) Ref: SOI Atezolizumab" ;
         st:propertyRow e:t02-r004 ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:value "-" .
 
     e:u-t02-c009-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Sample time window Atezolizumab" ;
         st:propertyRow e:t02-r005 ;
-        st:propertyType "window" ;
+        st:propertyType st:PropertyType-window ;
         st:value "-" .
 
     e:u-t02-c009-r006 a st:ColumnPropertyValue ;
@@ -4196,14 +4196,14 @@
         st:position 6 ;
         st:propertyName "Sample RNT (h) Ref: SOI Isatuximab" ;
         st:propertyRow e:t02-r006 ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:value "SOI" .
 
     e:u-t02-c009-r007 a st:ColumnPropertyValue ;
         st:position 7 ;
         st:propertyName "Sample time window Isatuximab" ;
         st:propertyRow e:t02-r007 ;
-        st:propertyType "window" ;
+        st:propertyType st:PropertyType-window ;
         st:value "[-24h, SOI]" .
 
     e:u-t02-c010-r001 a st:ColumnPropertyValue ;
@@ -4211,7 +4211,7 @@
         st:position 1 ;
         st:propertyName "Study Phase" ;
         st:propertyRow e:t02-r001 ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:value "Treatment Phase" .
 
     e:u-t02-c010-r002 a st:ColumnPropertyValue ;
@@ -4219,7 +4219,7 @@
         st:position 2 ;
         st:propertyName "Cycle" ;
         st:propertyRow e:t02-r002 ;
-        st:propertyType "cycle" ;
+        st:propertyType st:PropertyType-cycle ;
         st:value "Cycle 1" .
 
     e:u-t02-c010-r003 a st:ColumnPropertyValue ;
@@ -4227,7 +4227,7 @@
         st:position 3 ;
         st:propertyName "Day within the Cycle" ;
         st:propertyRow e:t02-r003 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "D15" .
 
     e:u-t02-c010-r004 a st:ColumnPropertyValue ;
@@ -4235,14 +4235,14 @@
         st:position 4 ;
         st:propertyName "Sample RNT (h) Ref: SOI Atezolizumab" ;
         st:propertyRow e:t02-r004 ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:value "-" .
 
     e:u-t02-c010-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Sample time window Atezolizumab" ;
         st:propertyRow e:t02-r005 ;
-        st:propertyType "window" ;
+        st:propertyType st:PropertyType-window ;
         st:value "-" .
 
     e:u-t02-c010-r006 a st:ColumnPropertyValue ;
@@ -4250,14 +4250,14 @@
         st:position 6 ;
         st:propertyName "Sample RNT (h) Ref: SOI Isatuximab" ;
         st:propertyRow e:t02-r006 ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:value "EOI" .
 
     e:u-t02-c010-r007 a st:ColumnPropertyValue ;
         st:position 7 ;
         st:propertyName "Sample time window Isatuximab" ;
         st:propertyRow e:t02-r007 ;
-        st:propertyType "window" ;
+        st:propertyType st:PropertyType-window ;
         st:value "±10 min" .
 
     e:u-t02-c011-r001 a st:ColumnPropertyValue ;
@@ -4265,7 +4265,7 @@
         st:position 1 ;
         st:propertyName "Study Phase" ;
         st:propertyRow e:t02-r001 ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:value "Treatment Phase" .
 
     e:u-t02-c011-r002 a st:ColumnPropertyValue ;
@@ -4273,7 +4273,7 @@
         st:position 2 ;
         st:propertyName "Cycle" ;
         st:propertyRow e:t02-r002 ;
-        st:propertyType "cycle" ;
+        st:propertyType st:PropertyType-cycle ;
         st:value "Cycle 2" .
 
     e:u-t02-c011-r003 a st:ColumnPropertyValue ;
@@ -4281,7 +4281,7 @@
         st:position 3 ;
         st:propertyName "Day within the Cycle" ;
         st:propertyRow e:t02-r003 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "D1" .
 
     e:u-t02-c011-r004 a st:ColumnPropertyValue ;
@@ -4289,14 +4289,14 @@
         st:position 4 ;
         st:propertyName "Sample RNT (h) Ref: SOI Atezolizumab" ;
         st:propertyRow e:t02-r004 ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:value "SOI" .
 
     e:u-t02-c011-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Sample time window Atezolizumab" ;
         st:propertyRow e:t02-r005 ;
-        st:propertyType "window" ;
+        st:propertyType st:PropertyType-window ;
         st:value "[-24h, SOI]" .
 
     e:u-t02-c011-r006 a st:ColumnPropertyValue ;
@@ -4304,14 +4304,14 @@
         st:position 6 ;
         st:propertyName "Sample RNT (h) Ref: SOI Isatuximab" ;
         st:propertyRow e:t02-r006 ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:value "SOI" .
 
     e:u-t02-c011-r007 a st:ColumnPropertyValue ;
         st:position 7 ;
         st:propertyName "Sample time window Isatuximab" ;
         st:propertyRow e:t02-r007 ;
-        st:propertyType "window" ;
+        st:propertyType st:PropertyType-window ;
         st:value "-" .
 
     e:u-t02-c012-r001 a st:ColumnPropertyValue ;
@@ -4319,7 +4319,7 @@
         st:position 1 ;
         st:propertyName "Study Phase" ;
         st:propertyRow e:t02-r001 ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:value "Treatment Phase" .
 
     e:u-t02-c012-r002 a st:ColumnPropertyValue ;
@@ -4327,7 +4327,7 @@
         st:position 2 ;
         st:propertyName "Cycle" ;
         st:propertyRow e:t02-r002 ;
-        st:propertyType "cycle" ;
+        st:propertyType st:PropertyType-cycle ;
         st:value "Cycle 2" .
 
     e:u-t02-c012-r003 a st:ColumnPropertyValue ;
@@ -4335,7 +4335,7 @@
         st:position 3 ;
         st:propertyName "Day within the Cycle" ;
         st:propertyRow e:t02-r003 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "D1" .
 
     e:u-t02-c012-r004 a st:ColumnPropertyValue ;
@@ -4343,14 +4343,14 @@
         st:position 4 ;
         st:propertyName "Sample RNT (h) Ref: SOI Atezolizumab" ;
         st:propertyRow e:t02-r004 ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:value "-" .
 
     e:u-t02-c012-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Sample time window Atezolizumab" ;
         st:propertyRow e:t02-r005 ;
-        st:propertyType "window" ;
+        st:propertyType st:PropertyType-window ;
         st:value "-" .
 
     e:u-t02-c012-r006 a st:ColumnPropertyValue ;
@@ -4358,14 +4358,14 @@
         st:position 6 ;
         st:propertyName "Sample RNT (h) Ref: SOI Isatuximab" ;
         st:propertyRow e:t02-r006 ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:value "-" .
 
     e:u-t02-c012-r007 a st:ColumnPropertyValue ;
         st:position 7 ;
         st:propertyName "Sample time window Isatuximab" ;
         st:propertyRow e:t02-r007 ;
-        st:propertyType "window" ;
+        st:propertyType st:PropertyType-window ;
         st:value "-" .
 
     e:u-t02-c013-r001 a st:ColumnPropertyValue ;
@@ -4373,7 +4373,7 @@
         st:position 1 ;
         st:propertyName "Study Phase" ;
         st:propertyRow e:t02-r001 ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:value "Treatment Phase" .
 
     e:u-t02-c013-r002 a st:ColumnPropertyValue ;
@@ -4381,7 +4381,7 @@
         st:position 2 ;
         st:propertyName "Cycle" ;
         st:propertyRow e:t02-r002 ;
-        st:propertyType "cycle" ;
+        st:propertyType st:PropertyType-cycle ;
         st:value "Cycle 2" .
 
     e:u-t02-c013-r003 a st:ColumnPropertyValue ;
@@ -4389,7 +4389,7 @@
         st:position 3 ;
         st:propertyName "Day within the Cycle" ;
         st:propertyRow e:t02-r003 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "D1" .
 
     e:u-t02-c013-r004 a st:ColumnPropertyValue ;
@@ -4397,14 +4397,14 @@
         st:position 4 ;
         st:propertyName "Sample RNT (h) Ref: SOI Atezolizumab" ;
         st:propertyRow e:t02-r004 ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:value "-" .
 
     e:u-t02-c013-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Sample time window Atezolizumab" ;
         st:propertyRow e:t02-r005 ;
-        st:propertyType "window" ;
+        st:propertyType st:PropertyType-window ;
         st:value "-" .
 
     e:u-t02-c013-r006 a st:ColumnPropertyValue ;
@@ -4412,14 +4412,14 @@
         st:position 6 ;
         st:propertyName "Sample RNT (h) Ref: SOI Isatuximab" ;
         st:propertyRow e:t02-r006 ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:value "EOI" .
 
     e:u-t02-c013-r007 a st:ColumnPropertyValue ;
         st:position 7 ;
         st:propertyName "Sample time window Isatuximab" ;
         st:propertyRow e:t02-r007 ;
-        st:propertyType "window" ;
+        st:propertyType st:PropertyType-window ;
         st:value "±10 min" .
 
     e:u-t02-c014-r001 a st:ColumnPropertyValue ;
@@ -4427,7 +4427,7 @@
         st:position 1 ;
         st:propertyName "Study Phase" ;
         st:propertyRow e:t02-r001 ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:value "Treatment Phase" .
 
     e:u-t02-c014-r002 a st:ColumnPropertyValue ;
@@ -4435,7 +4435,7 @@
         st:position 2 ;
         st:propertyName "Cycle" ;
         st:propertyRow e:t02-r002 ;
-        st:propertyType "cycle" ;
+        st:propertyType st:PropertyType-cycle ;
         st:value "Cycle 3" .
 
     e:u-t02-c014-r003 a st:ColumnPropertyValue ;
@@ -4443,7 +4443,7 @@
         st:position 3 ;
         st:propertyName "Day within the Cycle" ;
         st:propertyRow e:t02-r003 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "D1" .
 
     e:u-t02-c014-r004 a st:ColumnPropertyValue ;
@@ -4451,14 +4451,14 @@
         st:position 4 ;
         st:propertyName "Sample RNT (h) Ref: SOI Atezolizumab" ;
         st:propertyRow e:t02-r004 ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:value "SOI" .
 
     e:u-t02-c014-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Sample time window Atezolizumab" ;
         st:propertyRow e:t02-r005 ;
-        st:propertyType "window" ;
+        st:propertyType st:PropertyType-window ;
         st:value "[-24h, SOI]" .
 
     e:u-t02-c014-r006 a st:ColumnPropertyValue ;
@@ -4466,14 +4466,14 @@
         st:position 6 ;
         st:propertyName "Sample RNT (h) Ref: SOI Isatuximab" ;
         st:propertyRow e:t02-r006 ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:value "SOI" .
 
     e:u-t02-c014-r007 a st:ColumnPropertyValue ;
         st:position 7 ;
         st:propertyName "Sample time window Isatuximab" ;
         st:propertyRow e:t02-r007 ;
-        st:propertyType "window" ;
+        st:propertyType st:PropertyType-window ;
         st:value "-" .
 
     e:u-t02-c015-r001 a st:ColumnPropertyValue ;
@@ -4481,7 +4481,7 @@
         st:position 1 ;
         st:propertyName "Study Phase" ;
         st:propertyRow e:t02-r001 ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:value "Treatment Phase" .
 
     e:u-t02-c015-r002 a st:ColumnPropertyValue ;
@@ -4489,7 +4489,7 @@
         st:position 2 ;
         st:propertyName "Cycle" ;
         st:propertyRow e:t02-r002 ;
-        st:propertyType "cycle" ;
+        st:propertyType st:PropertyType-cycle ;
         st:value "Cycle 3" .
 
     e:u-t02-c015-r003 a st:ColumnPropertyValue ;
@@ -4497,7 +4497,7 @@
         st:position 3 ;
         st:propertyName "Day within the Cycle" ;
         st:propertyRow e:t02-r003 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "D1" .
 
     e:u-t02-c015-r004 a st:ColumnPropertyValue ;
@@ -4505,14 +4505,14 @@
         st:position 4 ;
         st:propertyName "Sample RNT (h) Ref: SOI Atezolizumab" ;
         st:propertyRow e:t02-r004 ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:value "-" .
 
     e:u-t02-c015-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Sample time window Atezolizumab" ;
         st:propertyRow e:t02-r005 ;
-        st:propertyType "window" ;
+        st:propertyType st:PropertyType-window ;
         st:value "-" .
 
     e:u-t02-c015-r006 a st:ColumnPropertyValue ;
@@ -4520,14 +4520,14 @@
         st:position 6 ;
         st:propertyName "Sample RNT (h) Ref: SOI Isatuximab" ;
         st:propertyRow e:t02-r006 ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:value "-" .
 
     e:u-t02-c015-r007 a st:ColumnPropertyValue ;
         st:position 7 ;
         st:propertyName "Sample time window Isatuximab" ;
         st:propertyRow e:t02-r007 ;
-        st:propertyType "window" ;
+        st:propertyType st:PropertyType-window ;
         st:value "-" .
 
     e:u-t02-c016-r001 a st:ColumnPropertyValue ;
@@ -4535,7 +4535,7 @@
         st:position 1 ;
         st:propertyName "Study Phase" ;
         st:propertyRow e:t02-r001 ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:value "Treatment Phase" .
 
     e:u-t02-c016-r002 a st:ColumnPropertyValue ;
@@ -4543,7 +4543,7 @@
         st:position 2 ;
         st:propertyName "Cycle" ;
         st:propertyRow e:t02-r002 ;
-        st:propertyType "cycle" ;
+        st:propertyType st:PropertyType-cycle ;
         st:value "Cycle 4" .
 
     e:u-t02-c016-r003 a st:ColumnPropertyValue ;
@@ -4551,7 +4551,7 @@
         st:position 3 ;
         st:propertyName "Day within the Cycle" ;
         st:propertyRow e:t02-r003 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "D1" .
 
     e:u-t02-c016-r004 a st:ColumnPropertyValue ;
@@ -4559,14 +4559,14 @@
         st:position 4 ;
         st:propertyName "Sample RNT (h) Ref: SOI Atezolizumab" ;
         st:propertyRow e:t02-r004 ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:value "SOI" .
 
     e:u-t02-c016-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Sample time window Atezolizumab" ;
         st:propertyRow e:t02-r005 ;
-        st:propertyType "window" ;
+        st:propertyType st:PropertyType-window ;
         st:value "[-24h, SOI]" .
 
     e:u-t02-c016-r006 a st:ColumnPropertyValue ;
@@ -4574,14 +4574,14 @@
         st:position 6 ;
         st:propertyName "Sample RNT (h) Ref: SOI Isatuximab" ;
         st:propertyRow e:t02-r006 ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:value "SOI" .
 
     e:u-t02-c016-r007 a st:ColumnPropertyValue ;
         st:position 7 ;
         st:propertyName "Sample time window Isatuximab" ;
         st:propertyRow e:t02-r007 ;
-        st:propertyType "window" ;
+        st:propertyType st:PropertyType-window ;
         st:value "-" .
 
     e:u-t02-c017-r001 a st:ColumnPropertyValue ;
@@ -4589,7 +4589,7 @@
         st:position 1 ;
         st:propertyName "Study Phase" ;
         st:propertyRow e:t02-r001 ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:value "Treatment Phase" .
 
     e:u-t02-c017-r002 a st:ColumnPropertyValue ;
@@ -4597,7 +4597,7 @@
         st:position 2 ;
         st:propertyName "Cycle" ;
         st:propertyRow e:t02-r002 ;
-        st:propertyType "cycle" ;
+        st:propertyType st:PropertyType-cycle ;
         st:value "Cycle 4" .
 
     e:u-t02-c017-r003 a st:ColumnPropertyValue ;
@@ -4605,7 +4605,7 @@
         st:position 3 ;
         st:propertyName "Day within the Cycle" ;
         st:propertyRow e:t02-r003 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "D1" .
 
     e:u-t02-c017-r004 a st:ColumnPropertyValue ;
@@ -4613,14 +4613,14 @@
         st:position 4 ;
         st:propertyName "Sample RNT (h) Ref: SOI Atezolizumab" ;
         st:propertyRow e:t02-r004 ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:value "-" .
 
     e:u-t02-c017-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Sample time window Atezolizumab" ;
         st:propertyRow e:t02-r005 ;
-        st:propertyType "window" ;
+        st:propertyType st:PropertyType-window ;
         st:value "-" .
 
     e:u-t02-c017-r006 a st:ColumnPropertyValue ;
@@ -4628,14 +4628,14 @@
         st:position 6 ;
         st:propertyName "Sample RNT (h) Ref: SOI Isatuximab" ;
         st:propertyRow e:t02-r006 ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:value "-" .
 
     e:u-t02-c017-r007 a st:ColumnPropertyValue ;
         st:position 7 ;
         st:propertyName "Sample time window Isatuximab" ;
         st:propertyRow e:t02-r007 ;
-        st:propertyType "window" ;
+        st:propertyType st:PropertyType-window ;
         st:value "-" .
 
     e:u-t02-c018-r001 a st:ColumnPropertyValue ;
@@ -4643,7 +4643,7 @@
         st:position 1 ;
         st:propertyName "Study Phase" ;
         st:propertyRow e:t02-r001 ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:value "Treatment Phase" .
 
     e:u-t02-c018-r002 a st:ColumnPropertyValue ;
@@ -4651,7 +4651,7 @@
         st:position 2 ;
         st:propertyName "Cycle" ;
         st:propertyRow e:t02-r002 ;
-        st:propertyType "cycle" ;
+        st:propertyType st:PropertyType-cycle ;
         st:value "Cycle 4" .
 
     e:u-t02-c018-r003 a st:ColumnPropertyValue ;
@@ -4659,7 +4659,7 @@
         st:position 3 ;
         st:propertyName "Day within the Cycle" ;
         st:propertyRow e:t02-r003 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "D1" .
 
     e:u-t02-c018-r004 a st:ColumnPropertyValue ;
@@ -4667,14 +4667,14 @@
         st:position 4 ;
         st:propertyName "Sample RNT (h) Ref: SOI Atezolizumab" ;
         st:propertyRow e:t02-r004 ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:value "-" .
 
     e:u-t02-c018-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Sample time window Atezolizumab" ;
         st:propertyRow e:t02-r005 ;
-        st:propertyType "window" ;
+        st:propertyType st:PropertyType-window ;
         st:value "-" .
 
     e:u-t02-c018-r006 a st:ColumnPropertyValue ;
@@ -4682,14 +4682,14 @@
         st:position 6 ;
         st:propertyName "Sample RNT (h) Ref: SOI Isatuximab" ;
         st:propertyRow e:t02-r006 ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:value "EOI" .
 
     e:u-t02-c018-r007 a st:ColumnPropertyValue ;
         st:position 7 ;
         st:propertyName "Sample time window Isatuximab" ;
         st:propertyRow e:t02-r007 ;
-        st:propertyType "window" ;
+        st:propertyType st:PropertyType-window ;
         st:value "±10 min" .
 
     e:u-t02-c019-r001 a st:ColumnPropertyValue ;
@@ -4697,7 +4697,7 @@
         st:position 1 ;
         st:propertyName "Study Phase" ;
         st:propertyRow e:t02-r001 ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:value "Treatment Phase" .
 
     e:u-t02-c019-r002 a st:ColumnPropertyValue ;
@@ -4705,7 +4705,7 @@
         st:position 2 ;
         st:propertyName "Cycle" ;
         st:propertyRow e:t02-r002 ;
-        st:propertyType "cycle" ;
+        st:propertyType st:PropertyType-cycle ;
         st:value "Cycle 4" .
 
     e:u-t02-c019-r003 a st:ColumnPropertyValue ;
@@ -4713,7 +4713,7 @@
         st:position 3 ;
         st:propertyName "Day within the Cycle" ;
         st:propertyRow e:t02-r003 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "D1" .
 
     e:u-t02-c019-r004 a st:ColumnPropertyValue ;
@@ -4721,14 +4721,14 @@
         st:position 4 ;
         st:propertyName "Sample RNT (h) Ref: SOI Atezolizumab" ;
         st:propertyRow e:t02-r004 ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:value "-" .
 
     e:u-t02-c019-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Sample time window Atezolizumab" ;
         st:propertyRow e:t02-r005 ;
-        st:propertyType "window" ;
+        st:propertyType st:PropertyType-window ;
         st:value "-" .
 
     e:u-t02-c019-r006 a st:ColumnPropertyValue ;
@@ -4736,14 +4736,14 @@
         st:position 6 ;
         st:propertyName "Sample RNT (h) Ref: SOI Isatuximab" ;
         st:propertyRow e:t02-r006 ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:value "EOI +1h" .
 
     e:u-t02-c019-r007 a st:ColumnPropertyValue ;
         st:position 7 ;
         st:propertyName "Sample time window Isatuximab" ;
         st:propertyRow e:t02-r007 ;
-        st:propertyType "window" ;
+        st:propertyType st:PropertyType-window ;
         st:value "±10 min" .
 
     e:u-t02-c020-r001 a st:ColumnPropertyValue ;
@@ -4751,7 +4751,7 @@
         st:position 1 ;
         st:propertyName "Study Phase" ;
         st:propertyRow e:t02-r001 ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:value "Treatment Phase" .
 
     e:u-t02-c020-r002 a st:ColumnPropertyValue ;
@@ -4759,7 +4759,7 @@
         st:position 2 ;
         st:propertyName "Cycle" ;
         st:propertyRow e:t02-r002 ;
-        st:propertyType "cycle" ;
+        st:propertyType st:PropertyType-cycle ;
         st:value "Subsequent Cycles" .
 
     e:u-t02-c020-r003 a st:ColumnPropertyValue ;
@@ -4767,7 +4767,7 @@
         st:position 3 ;
         st:propertyName "Day within the Cycle" ;
         st:propertyRow e:t02-r003 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "D1" .
 
     e:u-t02-c020-r004 a st:ColumnPropertyValue ;
@@ -4775,14 +4775,14 @@
         st:position 4 ;
         st:propertyName "Sample RNT (h) Ref: SOI Atezolizumab" ;
         st:propertyRow e:t02-r004 ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:value "SOI" .
 
     e:u-t02-c020-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Sample time window Atezolizumab" ;
         st:propertyRow e:t02-r005 ;
-        st:propertyType "window" ;
+        st:propertyType st:PropertyType-window ;
         st:value "[-24h, SOI]" .
 
     e:u-t02-c020-r006 a st:ColumnPropertyValue ;
@@ -4790,14 +4790,14 @@
         st:position 6 ;
         st:propertyName "Sample RNT (h) Ref: SOI Isatuximab" ;
         st:propertyRow e:t02-r006 ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:value "SOI" .
 
     e:u-t02-c020-r007 a st:ColumnPropertyValue ;
         st:position 7 ;
         st:propertyName "Sample time window Isatuximab" ;
         st:propertyRow e:t02-r007 ;
-        st:propertyType "window" ;
+        st:propertyType st:PropertyType-window ;
         st:value "-" .
 
     e:u-t02-c021-r001 a st:ColumnPropertyValue ;
@@ -4805,7 +4805,7 @@
         st:position 1 ;
         st:propertyName "Study Phase" ;
         st:propertyRow e:t02-r001 ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:value "Treatment Phase" .
 
     e:u-t02-c021-r002 a st:ColumnPropertyValue ;
@@ -4813,7 +4813,7 @@
         st:position 2 ;
         st:propertyName "Cycle" ;
         st:propertyRow e:t02-r002 ;
-        st:propertyType "cycle" ;
+        st:propertyType st:PropertyType-cycle ;
         st:value "Subsequent Cycles" .
 
     e:u-t02-c021-r003 a st:ColumnPropertyValue ;
@@ -4821,7 +4821,7 @@
         st:position 3 ;
         st:propertyName "Day within the Cycle" ;
         st:propertyRow e:t02-r003 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "D1" .
 
     e:u-t02-c021-r004 a st:ColumnPropertyValue ;
@@ -4829,14 +4829,14 @@
         st:position 4 ;
         st:propertyName "Sample RNT (h) Ref: SOI Atezolizumab" ;
         st:propertyRow e:t02-r004 ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:value "-" .
 
     e:u-t02-c021-r005 a st:ColumnPropertyValue ;
         st:position 5 ;
         st:propertyName "Sample time window Atezolizumab" ;
         st:propertyRow e:t02-r005 ;
-        st:propertyType "window" ;
+        st:propertyType st:PropertyType-window ;
         st:value "-" .
 
     e:u-t02-c021-r006 a st:ColumnPropertyValue ;
@@ -4844,14 +4844,14 @@
         st:position 6 ;
         st:propertyName "Sample RNT (h) Ref: SOI Isatuximab" ;
         st:propertyRow e:t02-r006 ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:value "-" .
 
     e:u-t02-c021-r007 a st:ColumnPropertyValue ;
         st:position 7 ;
         st:propertyName "Sample time window Isatuximab" ;
         st:propertyRow e:t02-r007 ;
-        st:propertyType "window" ;
+        st:propertyType st:PropertyType-window ;
         st:value "-" .
 
     e:u-t02-c022-r001 a st:ColumnPropertyValue ;
@@ -4859,7 +4859,7 @@
         st:position 1 ;
         st:propertyName "Study Phase" ;
         st:propertyRow e:t02-r001 ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:value "Post-treatment" .
 
     e:u-t02-c022-r002 a st:ColumnPropertyValue ;
@@ -4867,7 +4867,7 @@
         st:position 2 ;
         st:propertyName "Cycle" ;
         st:propertyRow e:t02-r002 ;
-        st:propertyType "cycle" ;
+        st:propertyType st:PropertyType-cycle ;
         st:value "EOT" .
 
     e:u-t02-c022-r004 a st:ColumnPropertyValue ;
@@ -4875,14 +4875,14 @@
         st:position 3 ;
         st:propertyName "Sample RNT (h) Ref: SOI Atezolizumab" ;
         st:propertyRow e:t02-r004 ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:value "-" .
 
     e:u-t02-c022-r005 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Sample time window Atezolizumab" ;
         st:propertyRow e:t02-r005 ;
-        st:propertyType "window" ;
+        st:propertyType st:PropertyType-window ;
         st:value "-" .
 
     e:u-t02-c022-r006 a st:ColumnPropertyValue ;
@@ -4890,14 +4890,14 @@
         st:position 5 ;
         st:propertyName "Sample RNT (h) Ref: SOI Isatuximab" ;
         st:propertyRow e:t02-r006 ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:value "-" .
 
     e:u-t02-c022-r007 a st:ColumnPropertyValue ;
         st:position 6 ;
         st:propertyName "Sample time window Isatuximab" ;
         st:propertyRow e:t02-r007 ;
-        st:propertyType "window" ;
+        st:propertyType st:PropertyType-window ;
         st:value "-" .
 
     e:u-t02-c023-r001 a st:ColumnPropertyValue ;
@@ -4905,7 +4905,7 @@
         st:position 1 ;
         st:propertyName "Study Phase" ;
         st:propertyRow e:t02-r001 ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:value "Post-treatment" .
 
     e:u-t02-c023-r002 a st:ColumnPropertyValue ;
@@ -4913,7 +4913,7 @@
         st:position 2 ;
         st:propertyName "Cycle" ;
         st:propertyRow e:t02-r002 ;
-        st:propertyType "cycle" ;
+        st:propertyType st:PropertyType-cycle ;
         st:value "FUP (90±7 days)" .
 
     e:u-t02-c023-r004 a st:ColumnPropertyValue ;
@@ -4921,14 +4921,14 @@
         st:position 3 ;
         st:propertyName "Sample RNT (h) Ref: SOI Atezolizumab" ;
         st:propertyRow e:t02-r004 ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:value "-" .
 
     e:u-t02-c023-r005 a st:ColumnPropertyValue ;
         st:position 4 ;
         st:propertyName "Sample time window Atezolizumab" ;
         st:propertyRow e:t02-r005 ;
-        st:propertyType "window" ;
+        st:propertyType st:PropertyType-window ;
         st:value "-" .
 
     e:u-t02-c023-r006 a st:ColumnPropertyValue ;
@@ -4936,14 +4936,14 @@
         st:position 5 ;
         st:propertyName "Sample RNT (h) Ref: SOI Isatuximab" ;
         st:propertyRow e:t02-r006 ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:value "-" .
 
     e:u-t02-c023-r007 a st:ColumnPropertyValue ;
         st:position 6 ;
         st:propertyName "Sample time window Isatuximab" ;
         st:propertyRow e:t02-r007 ;
-        st:propertyType "window" ;
+        st:propertyType st:PropertyType-window ;
         st:value "-" .
 
     e:u-t03-c004-r001 a st:ColumnPropertyValue ;
@@ -4951,7 +4951,7 @@
         st:position 1 ;
         st:propertyName "Study phase" ;
         st:propertyRow e:t03-r001 ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:value "Screening" .
 
     e:u-t03-c004-r003 a st:ColumnPropertyValue ;
@@ -4959,7 +4959,7 @@
         st:position 2 ;
         st:propertyName "Day / timing" ;
         st:propertyRow e:t03-r003 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "D-28 to D-1" .
 
     e:u-t03-c005-r001 a st:ColumnPropertyValue ;
@@ -4967,7 +4967,7 @@
         st:position 1 ;
         st:propertyName "Study phase" ;
         st:propertyRow e:t03-r001 ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:value "Treatment Phase" .
 
     e:u-t03-c005-r002 a st:ColumnPropertyValue ;
@@ -4975,7 +4975,7 @@
         st:position 2 ;
         st:propertyName "Cycle / visit" ;
         st:propertyRow e:t03-r002 ;
-        st:propertyType "cycle" ;
+        st:propertyType st:PropertyType-cycle ;
         st:value "Cycle 1" .
 
     e:u-t03-c005-r003 a st:ColumnPropertyValue ;
@@ -4983,7 +4983,7 @@
         st:position 3 ;
         st:propertyName "Day / timing" ;
         st:propertyRow e:t03-r003 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "D1 (-1 day)" .
 
     e:u-t03-c006-r001 a st:ColumnPropertyValue ;
@@ -4991,7 +4991,7 @@
         st:position 1 ;
         st:propertyName "Study phase" ;
         st:propertyRow e:t03-r001 ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:value "Treatment Phase" .
 
     e:u-t03-c006-r002 a st:ColumnPropertyValue ;
@@ -4999,7 +4999,7 @@
         st:position 2 ;
         st:propertyName "Cycle / visit" ;
         st:propertyRow e:t03-r002 ;
-        st:propertyType "cycle" ;
+        st:propertyType st:PropertyType-cycle ;
         st:value "Cycle 2" .
 
     e:u-t03-c006-r003 a st:ColumnPropertyValue ;
@@ -5007,7 +5007,7 @@
         st:position 3 ;
         st:propertyName "Day / timing" ;
         st:propertyRow e:t03-r003 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "D1" .
 
     e:u-t03-c007-r001 a st:ColumnPropertyValue ;
@@ -5015,7 +5015,7 @@
         st:position 1 ;
         st:propertyName "Study phase" ;
         st:propertyRow e:t03-r001 ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:value "Treatment Phase" .
 
     e:u-t03-c007-r002 a st:ColumnPropertyValue ;
@@ -5023,7 +5023,7 @@
         st:position 2 ;
         st:propertyName "Cycle / visit" ;
         st:propertyRow e:t03-r002 ;
-        st:propertyType "cycle" ;
+        st:propertyType st:PropertyType-cycle ;
         st:value "Cycle 3" .
 
     e:u-t03-c007-r003 a st:ColumnPropertyValue ;
@@ -5031,7 +5031,7 @@
         st:position 3 ;
         st:propertyName "Day / timing" ;
         st:propertyRow e:t03-r003 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "D1" .
 
     e:u-t03-c008-r001 a st:ColumnPropertyValue ;
@@ -5039,7 +5039,7 @@
         st:position 1 ;
         st:propertyName "Study phase" ;
         st:propertyRow e:t03-r001 ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:value "Treatment Phase" .
 
     e:u-t03-c008-r002 a st:ColumnPropertyValue ;
@@ -5047,7 +5047,7 @@
         st:position 2 ;
         st:propertyName "Cycle / visit" ;
         st:propertyRow e:t03-r002 ;
-        st:propertyType "cycle" ;
+        st:propertyType st:PropertyType-cycle ;
         st:value "Cycle 5 and Beyond" .
 
     e:u-t03-c008-r003 a st:ColumnPropertyValue ;
@@ -5055,7 +5055,7 @@
         st:position 3 ;
         st:propertyName "Day / timing" ;
         st:propertyRow e:t03-r003 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "D1" .
 
     e:u-t03-c009-r001 a st:ColumnPropertyValue ;
@@ -5063,7 +5063,7 @@
         st:position 1 ;
         st:propertyName "Study phase" ;
         st:propertyRow e:t03-r001 ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:value "Post-Treatment Phase" .
 
     e:u-t03-c009-r002 a st:ColumnPropertyValue ;
@@ -5071,7 +5071,7 @@
         st:position 2 ;
         st:propertyName "Cycle / visit" ;
         st:propertyRow e:t03-r002 ;
-        st:propertyType "cycle" ;
+        st:propertyType st:PropertyType-cycle ;
         st:value "EOT" .
 
     e:u-t03-c009-r003 a st:ColumnPropertyValue ;
@@ -5079,7 +5079,7 @@
         st:position 3 ;
         st:propertyName "Day / timing" ;
         st:propertyRow e:t03-r003 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "30 (±7) days after last IMP admin" .
 
     e:u-t03-c010-r001 a st:ColumnPropertyValue ;
@@ -5087,7 +5087,7 @@
         st:position 1 ;
         st:propertyName "Study phase" ;
         st:propertyRow e:t03-r001 ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:value "Post-Treatment Phase" .
 
     e:u-t03-c010-r002 a st:ColumnPropertyValue ;
@@ -5095,7 +5095,7 @@
         st:position 2 ;
         st:propertyName "Cycle / visit" ;
         st:propertyRow e:t03-r002 ;
-        st:propertyType "cycle" ;
+        st:propertyType st:PropertyType-cycle ;
         st:value "Follow-up" .
 
     e:u-t03-c010-r003 a st:ColumnPropertyValue ;
@@ -5103,7 +5103,7 @@
         st:position 3 ;
         st:propertyName "Day / timing" ;
         st:propertyRow e:t03-r003 ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:value "60 (±7) days after last IMP admin" .
 
     e:u-t03-r005 a st:UnifiedActivity ;
@@ -5112,7 +5112,7 @@
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Immune genetic markers" ;
         st:parent e:u-t03-r004 ;
         st:parentName "Peripheral Blood" ;
@@ -5124,7 +5124,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader true ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Archival Pre-Treatment Tumor Tissue Collection (for HCC, SCCHN, EOC and GBM)" ;
         st:parentName "" ;
         st:qualifiedKey "::Archival Pre-Treatment Tumor Tissue Collection (for HCC, SCCHN, EOC and GBM)" .
@@ -5135,7 +5135,7 @@
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Core 1" ;
         st:parent e:u-t03-r013 ;
         st:parentName "Baseline or on treatment tumor biopsy core in order of priority (Biopsy to be performed for HCC, SCCHN, and EOC if adequate archival tissue is not available)" ;
@@ -5147,7 +5147,7 @@
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Core 2" ;
         st:parent e:u-t03-r013 ;
         st:parentName "Baseline or on treatment tumor biopsy core in order of priority (Biopsy to be performed for HCC, SCCHN, and EOC if adequate archival tissue is not available)" ;
@@ -5159,7 +5159,7 @@
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Core 3" ;
         st:parent e:u-t03-r013 ;
         st:parentName "Baseline or on treatment tumor biopsy core in order of priority (Biopsy to be performed for HCC, SCCHN, and EOC if adequate archival tissue is not available)" ;
@@ -5207,7 +5207,7 @@
     e:t01-r032 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Survival Status" ;
         st:onPage page:21 ;
         st:rowPosition 32 .
@@ -5215,7 +5215,7 @@
     e:t02-r011 a st:SourceActivityRow ;
         dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Pharmacokinetics" ;
         st:onPage page:22 ;
         st:rowPosition 11 .
@@ -5223,7 +5223,7 @@
     e:t02-r014 a st:SourceActivityRow ;
         dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Immunogenicity (ADA)" ;
         st:onPage page:22 ;
         st:rowPosition 14 .
@@ -5231,7 +5231,7 @@
     e:t03-r005 a st:SourceActivityRow ;
         dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Immune genetic markers" ;
         st:onPage page:24 ;
         st:rowPosition 5 .
@@ -5239,7 +5239,7 @@
     e:t03-r012 a st:SourceActivityRow ;
         dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "If feasible, biomarker analyses listed below for “Baseline or on treatment tumor biopsy core”" ;
         st:onPage page:24 ;
         st:rowPosition 12 .
@@ -5250,7 +5250,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Demography, Medical/Surgical and Disease History" ;
         st:parentName "" ;
         st:qualifiedKey "::Demography, Medical/Surgical and Disease History" .
@@ -5261,7 +5261,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "PK" ;
         st:parentName "" ;
         st:qualifiedKey "::PK" .
@@ -5272,7 +5272,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "ADA" ;
         st:parentName "" ;
         st:qualifiedKey "::ADA" .
@@ -5283,7 +5283,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Tumor Biopsy, Archival Tumor Tissue Collection, Biomarker Blood Draw" ;
         st:parentName "" ;
         st:qualifiedKey "::Tumor Biopsy, Archival Tumor Tissue Collection, Biomarker Blood Draw" .
@@ -5294,7 +5294,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader true ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "IMP administration (IV infusion)" ;
         st:parentName "" ;
         st:qualifiedKey "::IMP administration (IV infusion)" .
@@ -5305,7 +5305,7 @@
         st:propertyValue e:u-t03-c010-r001,
             e:u-t03-c010-r002,
             e:u-t03-c010-r003 ;
-        st:segment "subsidiary" .
+        st:segment st:Segment-subsidiary .
 
     e:u-t03-r012 a st:UnifiedActivity ;
         prov:wasDerivedFrom e:t03-r012 ;
@@ -5313,7 +5313,7 @@
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "If feasible, biomarker analyses listed below for “Baseline or on treatment tumor biopsy core”" ;
         st:parent e:u-t03-r011 ;
         st:parentName "Archival Pre-Treatment Tumor Tissue Collection (for HCC, SCCHN, EOC and GBM)" ;
@@ -5322,7 +5322,7 @@
     e:t01-r004 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Informed consent/ Inclusion and exclusion criteria" ;
         st:onPage page:18 ;
         st:rowPosition 4 .
@@ -5330,7 +5330,7 @@
     e:t01-r005 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Demography, Medical/Surgical and Disease History" ;
         st:onPage page:18 ;
         st:rowPosition 5 .
@@ -5338,7 +5338,7 @@
     e:t01-r017 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Blood Typing Interference Test" ;
         st:onPage page:20 ;
         st:rowPosition 17 .
@@ -5346,7 +5346,7 @@
     e:t01-r018 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Serology HBV and HCV (for HCC only)" ;
         st:onPage page:20 ;
         st:rowPosition 18 .
@@ -5354,7 +5354,7 @@
     e:t01-r025 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Atezolizumab Administration" ;
         st:onPage page:20 ;
         st:rowPosition 25 .
@@ -5366,7 +5366,7 @@
     e:t03-r015 a st:SourceActivityRow ;
         dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "CD38 and PD-L1 expression, immune contexture (IHC analyses)" ;
         st:onPage page:24 ;
         st:rowPosition 15 .
@@ -5374,7 +5374,7 @@
     e:t03-r017 a st:SourceActivityRow ;
         dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "CD38 and PD-L1 expression, immune contexture (IHC analyses)" ;
         st:onPage page:24 ;
         st:rowPosition 17 .
@@ -5382,7 +5382,7 @@
     e:t03-r019 a st:SourceActivityRow ;
         dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Transcriptomic analysis" ;
         st:onPage page:24 ;
         st:rowPosition 19 .
@@ -5393,7 +5393,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Informed consent/ Inclusion and exclusion criteria" ;
         st:parentName "" ;
         st:qualifiedKey "::Informed consent/ Inclusion and exclusion criteria" .
@@ -5404,7 +5404,7 @@
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Blood Typing Interference Test" ;
         st:parent e:u-t01-r011 ;
         st:parentName "Laboratory Assessments" ;
@@ -5416,7 +5416,7 @@
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Serology HBV and HCV (for HCC only)" ;
         st:parent e:u-t01-r011 ;
         st:parentName "Laboratory Assessments" ;
@@ -5428,7 +5428,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader true ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Disease Assessment" ;
         st:parentName "" ;
         st:qualifiedKey "::Disease Assessment" .
@@ -5439,7 +5439,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Atezolizumab Administration" ;
         st:parentName "" ;
         st:qualifiedKey "::Atezolizumab Administration" .
@@ -5450,7 +5450,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader true ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Baseline or on treatment tumor biopsy core in order of priority (Biopsy to be performed for HCC, SCCHN, and EOC if adequate archival tissue is not available)" ;
         st:parentName "" ;
         st:qualifiedKey "::Baseline or on treatment tumor biopsy core in order of priority (Biopsy to be performed for HCC, SCCHN, and EOC if adequate archival tissue is not available)" .
@@ -5461,7 +5461,7 @@
         st:hierarchyLevel 2 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "CD38 and PD-L1 expression, immune contexture (IHC analyses)" ;
         st:parent e:u-t03-r014 ;
         st:parentName "Core 1" ;
@@ -5473,7 +5473,7 @@
         st:hierarchyLevel 2 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "CD38 and PD-L1 expression, immune contexture (IHC analyses)" ;
         st:parent e:u-t03-r016 ;
         st:parentName "Core 2" ;
@@ -5485,7 +5485,7 @@
         st:hierarchyLevel 2 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Transcriptomic analysis" ;
         st:parent e:u-t03-r018 ;
         st:parentName "Core 3" ;
@@ -5494,7 +5494,7 @@
     e:t01-r016 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Coagulation (for HCC, SCCHN, and EOC)" ;
         st:onPage page:19 ;
         st:rowPosition 16 .
@@ -5505,7 +5505,7 @@
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Coagulation (for HCC, SCCHN, and EOC)" ;
         st:parent e:u-t01-r011 ;
         st:parentName "Laboratory Assessments" ;
@@ -5517,7 +5517,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Subsequent Anticancer Therapy Status" ;
         st:parentName "" ;
         st:qualifiedKey "::Subsequent Anticancer Therapy Status" .
@@ -5532,7 +5532,7 @@
             e:u-t02-c006-r005,
             e:u-t02-c006-r006,
             e:u-t02-c006-r007 ;
-        st:segment "subsidiary" .
+        st:segment st:Segment-subsidiary .
 
     e:u-t02-c007 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t02-c007 ;
@@ -5544,7 +5544,7 @@
             e:u-t02-c007-r005,
             e:u-t02-c007-r006,
             e:u-t02-c007-r007 ;
-        st:segment "subsidiary" .
+        st:segment st:Segment-subsidiary .
 
     e:u-t02-c019 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t02-c019 ;
@@ -5556,7 +5556,7 @@
             e:u-t02-c019-r005,
             e:u-t02-c019-r006,
             e:u-t02-c019-r007 ;
-        st:segment "subsidiary" .
+        st:segment st:Segment-subsidiary .
 
     e:u-t02-c022 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t02-c022 ;
@@ -5567,7 +5567,7 @@
             e:u-t02-c022-r005,
             e:u-t02-c022-r006,
             e:u-t02-c022-r007 ;
-        st:segment "subsidiary" .
+        st:segment st:Segment-subsidiary .
 
     e:u-t02-c023 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t02-c023 ;
@@ -5578,7 +5578,7 @@
             e:u-t02-c023-r005,
             e:u-t02-c023-r006,
             e:u-t02-c023-r007 ;
-        st:segment "subsidiary" .
+        st:segment st:Segment-subsidiary .
 
     e:u-t02-r011 a st:UnifiedActivity ;
         prov:wasDerivedFrom e:t02-r011 ;
@@ -5586,7 +5586,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader true ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Pharmacokinetics" ;
         st:parentName "" ;
         st:qualifiedKey "::Pharmacokinetics" .
@@ -5597,7 +5597,7 @@
         st:propertyValue e:u-t03-c008-r001,
             e:u-t03-c008-r002,
             e:u-t03-c008-r003 ;
-        st:segment "subsidiary" .
+        st:segment st:Segment-subsidiary .
 
     e:u-t03-c009 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t03-c009 ;
@@ -5605,7 +5605,7 @@
         st:propertyValue e:u-t03-c009-r001,
             e:u-t03-c009-r002,
             e:u-t03-c009-r003 ;
-        st:segment "subsidiary" .
+        st:segment st:Segment-subsidiary .
 
     e:u-t03-r006 a st:UnifiedActivity ;
         prov:wasDerivedFrom e:t03-r006 ;
@@ -5613,7 +5613,7 @@
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Tumor mutational profile (plasma cell free DNA)" ;
         st:parent e:u-t03-r004 ;
         st:parentName "Peripheral Blood" ;
@@ -5622,7 +5622,7 @@
     e:t01-r010 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "12-Lead ECG" ;
         st:onPage page:19 ;
         st:rowPosition 10 .
@@ -5630,7 +5630,7 @@
     e:t01-r024 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Isatuximab Administration" ;
         st:onPage page:20 ;
         st:rowPosition 24 .
@@ -5638,7 +5638,7 @@
     e:t01-r031 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Subsequent Anticancer Therapy Status" ;
         st:onPage page:21 ;
         st:rowPosition 31 .
@@ -5674,7 +5674,7 @@
     e:t03-r006 a st:SourceActivityRow ;
         dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Tumor mutational profile (plasma cell free DNA)" ;
         st:onPage page:24 ;
         st:rowPosition 6 .
@@ -5682,7 +5682,7 @@
     e:t03-r009 a st:SourceActivityRow ;
         dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Adaptive immunity" ;
         st:onPage page:24 ;
         st:rowPosition 9 .
@@ -5693,7 +5693,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "12-Lead ECG" ;
         st:parentName "" ;
         st:qualifiedKey "::12-Lead ECG" .
@@ -5708,7 +5708,7 @@
             e:u-t02-c002-r005,
             e:u-t02-c002-r006,
             e:u-t02-c002-r007 ;
-        st:segment "subsidiary" .
+        st:segment st:Segment-subsidiary .
 
     e:u-t02-c003 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t02-c003 ;
@@ -5720,7 +5720,7 @@
             e:u-t02-c003-r005,
             e:u-t02-c003-r006,
             e:u-t02-c003-r007 ;
-        st:segment "subsidiary" .
+        st:segment st:Segment-subsidiary .
 
     e:u-t02-c004 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t02-c004 ;
@@ -5732,7 +5732,7 @@
             e:u-t02-c004-r005,
             e:u-t02-c004-r006,
             e:u-t02-c004-r007 ;
-        st:segment "subsidiary" .
+        st:segment st:Segment-subsidiary .
 
     e:u-t02-c005 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t02-c005 ;
@@ -5744,7 +5744,7 @@
             e:u-t02-c005-r005,
             e:u-t02-c005-r006,
             e:u-t02-c005-r007 ;
-        st:segment "subsidiary" .
+        st:segment st:Segment-subsidiary .
 
     e:u-t02-c008 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t02-c008 ;
@@ -5756,7 +5756,7 @@
             e:u-t02-c008-r005,
             e:u-t02-c008-r006,
             e:u-t02-c008-r007 ;
-        st:segment "subsidiary" .
+        st:segment st:Segment-subsidiary .
 
     e:u-t02-c009 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t02-c009 ;
@@ -5768,7 +5768,7 @@
             e:u-t02-c009-r005,
             e:u-t02-c009-r006,
             e:u-t02-c009-r007 ;
-        st:segment "subsidiary" .
+        st:segment st:Segment-subsidiary .
 
     e:u-t02-c010 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t02-c010 ;
@@ -5780,7 +5780,7 @@
             e:u-t02-c010-r005,
             e:u-t02-c010-r006,
             e:u-t02-c010-r007 ;
-        st:segment "subsidiary" .
+        st:segment st:Segment-subsidiary .
 
     e:u-t02-c011 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t02-c011 ;
@@ -5792,7 +5792,7 @@
             e:u-t02-c011-r005,
             e:u-t02-c011-r006,
             e:u-t02-c011-r007 ;
-        st:segment "subsidiary" .
+        st:segment st:Segment-subsidiary .
 
     e:u-t02-c012 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t02-c012 ;
@@ -5804,7 +5804,7 @@
             e:u-t02-c012-r005,
             e:u-t02-c012-r006,
             e:u-t02-c012-r007 ;
-        st:segment "subsidiary" .
+        st:segment st:Segment-subsidiary .
 
     e:u-t02-c013 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t02-c013 ;
@@ -5816,7 +5816,7 @@
             e:u-t02-c013-r005,
             e:u-t02-c013-r006,
             e:u-t02-c013-r007 ;
-        st:segment "subsidiary" .
+        st:segment st:Segment-subsidiary .
 
     e:u-t02-c014 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t02-c014 ;
@@ -5828,7 +5828,7 @@
             e:u-t02-c014-r005,
             e:u-t02-c014-r006,
             e:u-t02-c014-r007 ;
-        st:segment "subsidiary" .
+        st:segment st:Segment-subsidiary .
 
     e:u-t02-c015 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t02-c015 ;
@@ -5840,7 +5840,7 @@
             e:u-t02-c015-r005,
             e:u-t02-c015-r006,
             e:u-t02-c015-r007 ;
-        st:segment "subsidiary" .
+        st:segment st:Segment-subsidiary .
 
     e:u-t02-c016 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t02-c016 ;
@@ -5852,7 +5852,7 @@
             e:u-t02-c016-r005,
             e:u-t02-c016-r006,
             e:u-t02-c016-r007 ;
-        st:segment "subsidiary" .
+        st:segment st:Segment-subsidiary .
 
     e:u-t02-c017 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t02-c017 ;
@@ -5864,7 +5864,7 @@
             e:u-t02-c017-r005,
             e:u-t02-c017-r006,
             e:u-t02-c017-r007 ;
-        st:segment "subsidiary" .
+        st:segment st:Segment-subsidiary .
 
     e:u-t02-c018 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t02-c018 ;
@@ -5876,7 +5876,7 @@
             e:u-t02-c018-r005,
             e:u-t02-c018-r006,
             e:u-t02-c018-r007 ;
-        st:segment "subsidiary" .
+        st:segment st:Segment-subsidiary .
 
     e:u-t02-c020 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t02-c020 ;
@@ -5888,7 +5888,7 @@
             e:u-t02-c020-r005,
             e:u-t02-c020-r006,
             e:u-t02-c020-r007 ;
-        st:segment "subsidiary" .
+        st:segment st:Segment-subsidiary .
 
     e:u-t02-c021 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t02-c021 ;
@@ -5900,7 +5900,7 @@
             e:u-t02-c021-r005,
             e:u-t02-c021-r006,
             e:u-t02-c021-r007 ;
-        st:segment "subsidiary" .
+        st:segment st:Segment-subsidiary .
 
     e:u-t02-r014 a st:UnifiedActivity ;
         prov:wasDerivedFrom e:t02-r014 ;
@@ -5908,7 +5908,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader true ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Immunogenicity (ADA)" ;
         st:parentName "" ;
         st:qualifiedKey "::Immunogenicity (ADA)" .
@@ -5918,7 +5918,7 @@
         st:compositeLabel "Screening / D-28 to D-1" ;
         st:propertyValue e:u-t03-c004-r001,
             e:u-t03-c004-r003 ;
-        st:segment "subsidiary" .
+        st:segment st:Segment-subsidiary .
 
     e:u-t03-c007 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t03-c007 ;
@@ -5926,7 +5926,7 @@
         st:propertyValue e:u-t03-c007-r001,
             e:u-t03-c007-r002,
             e:u-t03-c007-r003 ;
-        st:segment "subsidiary" .
+        st:segment st:Segment-subsidiary .
 
     e:u-t03-r009 a st:UnifiedActivity ;
         prov:wasDerivedFrom e:t03-r009 ;
@@ -5934,7 +5934,7 @@
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Adaptive immunity" ;
         st:parent e:u-t03-r004 ;
         st:parentName "Peripheral Blood" ;
@@ -5943,7 +5943,7 @@
     e:t01-r012 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Pregnancy test (WOCBP only)" ;
         st:onPage page:19 ;
         st:rowPosition 12 .
@@ -5951,7 +5951,7 @@
     e:t01-r022 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Brain MRI (for GBM only)" ;
         st:onPage page:20 ;
         st:rowPosition 22 .
@@ -5959,7 +5959,7 @@
     e:t01-r023 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "AFP (for HCC) / CA125 (for EOC)" ;
         st:onPage page:20 ;
         st:rowPosition 23 .
@@ -6043,7 +6043,7 @@
     e:t03-r010 a st:SourceActivityRow ;
         dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Plasma or serum Metabolites" ;
         st:onPage page:24 ;
         st:rowPosition 10 .
@@ -6054,7 +6054,7 @@
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Pregnancy test (WOCBP only)" ;
         st:parent e:u-t01-r011 ;
         st:parentName "Laboratory Assessments" ;
@@ -6066,7 +6066,7 @@
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Brain MRI (for GBM only)" ;
         st:parent e:u-t01-r020 ;
         st:parentName "Disease Assessment" ;
@@ -6078,7 +6078,7 @@
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "AFP (for HCC) / CA125 (for EOC)" ;
         st:parent e:u-t01-r020 ;
         st:parentName "Disease Assessment" ;
@@ -6090,7 +6090,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Isatuximab Administration" ;
         st:parentName "" ;
         st:qualifiedKey "::Isatuximab Administration" .
@@ -6101,7 +6101,7 @@
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Atezolizumab" ;
         st:parent e:u-t02-r008 ;
         st:parentName "IMP administration (IV infusion)" ;
@@ -6113,7 +6113,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader true ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Peripheral Blood" ;
         st:parentName "" ;
         st:qualifiedKey "::Peripheral Blood" .
@@ -6124,7 +6124,7 @@
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Plasma or serum Metabolites" ;
         st:parent e:u-t03-r004 ;
         st:parentName "Peripheral Blood" ;
@@ -6143,7 +6143,7 @@
     e:t01-r015 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Coagulation(GBM)" ;
         st:onPage page:19 ;
         st:rowPosition 15 .
@@ -6151,7 +6151,7 @@
     e:t01-r021 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "CT/MRI (for HCC, SCCHN, and EOC)" ;
         st:onPage page:20 ;
         st:rowPosition 21 .
@@ -6165,13 +6165,13 @@
         st:hierarchyPosition 2 ;
         st:level 2 ;
         st:propertyName "Cycle / visit" ;
-        st:propertyType "cycle" ;
+        st:propertyType st:PropertyType-cycle ;
         st:rowPosition 2 .
 
     e:t03-r007 a st:SourceActivityRow ;
         dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Immunophenotyping" ;
         st:onPage page:24 ;
         st:rowPosition 7 .
@@ -6182,7 +6182,7 @@
         st:propertyValue e:u-t01-c011-r001,
             e:u-t01-c011-r002,
             e:u-t01-c011-r003 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:u-t01-r021 a st:UnifiedActivity ;
         prov:wasDerivedFrom e:t01-r021 ;
@@ -6190,7 +6190,7 @@
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "CT/MRI (for HCC, SCCHN, and EOC)" ;
         st:parent e:u-t01-r020 ;
         st:parentName "Disease Assessment" ;
@@ -6202,7 +6202,7 @@
         st:propertyValue e:u-t03-c005-r001,
             e:u-t03-c005-r002,
             e:u-t03-c005-r003 ;
-        st:segment "subsidiary" .
+        st:segment st:Segment-subsidiary .
 
     e:u-t03-r007 a st:UnifiedActivity ;
         prov:wasDerivedFrom e:t03-r007 ;
@@ -6210,7 +6210,7 @@
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Immunophenotyping" ;
         st:parent e:u-t03-r004 ;
         st:parentName "Peripheral Blood" ;
@@ -6233,7 +6233,7 @@
     e:t01-r006 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Physical examination" ;
         st:onPage page:18 ;
         st:rowPosition 6 .
@@ -6241,7 +6241,7 @@
     e:t01-r009 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Resting O2 saturation for SCCHN" ;
         st:onPage page:18 ;
         st:rowPosition 9 .
@@ -6249,7 +6249,7 @@
     e:t02-r009 a st:SourceActivityRow ;
         dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Atezolizumab" ;
         st:onPage page:22 ;
         st:rowPosition 9 .
@@ -6259,7 +6259,7 @@
         st:hierarchyPosition 1 ;
         st:level 1 ;
         st:propertyName "Study phase" ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:rowPosition 1 .
 
     e:t03-r003 a st:SourcePropertyRow ;
@@ -6267,13 +6267,13 @@
         st:hierarchyPosition 3 ;
         st:level 3 ;
         st:propertyName "Day / timing" ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:rowPosition 3 .
 
     e:t03-r008 a st:SourceActivityRow ;
         dct:isPartOf e:t03 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Plasma or serum cytokines" ;
         st:onPage page:24 ;
         st:rowPosition 8 .
@@ -6284,7 +6284,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader true ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Laboratory Assessments" ;
         st:parentName "" ;
         st:qualifiedKey "::Laboratory Assessments" .
@@ -6295,7 +6295,7 @@
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Coagulation(GBM)" ;
         st:parent e:u-t01-r011 ;
         st:parentName "Laboratory Assessments" ;
@@ -6307,7 +6307,7 @@
         st:propertyValue e:u-t03-c006-r001,
             e:u-t03-c006-r002,
             e:u-t03-c006-r003 ;
-        st:segment "subsidiary" .
+        st:segment st:Segment-subsidiary .
 
     e:u-t03-r008 a st:UnifiedActivity ;
         prov:wasDerivedFrom e:t03-r008 ;
@@ -6315,7 +6315,7 @@
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Plasma or serum cytokines" ;
         st:parent e:u-t03-r004 ;
         st:parentName "Peripheral Blood" ;
@@ -6329,7 +6329,7 @@
     e:t01-r013 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Blood Chemistry" ;
         st:onPage page:19 ;
         st:rowPosition 13 .
@@ -6337,7 +6337,7 @@
     e:t01-r014 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Hematology" ;
         st:onPage page:19 ;
         st:rowPosition 14 .
@@ -6345,7 +6345,7 @@
     e:t01-r019 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Urinalysis (at baseline and if required) /urine dipstick" ;
         st:onPage page:20 ;
         st:rowPosition 19 .
@@ -6360,7 +6360,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Physical examination" ;
         st:parentName "" ;
         st:qualifiedKey "::Physical examination" .
@@ -6371,7 +6371,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Resting O2 saturation for SCCHN" ;
         st:parentName "" ;
         st:qualifiedKey "::Resting O2 saturation for SCCHN" .
@@ -6382,7 +6382,7 @@
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Urinalysis (at baseline and if required) /urine dipstick" ;
         st:parent e:u-t01-r011 ;
         st:parentName "Laboratory Assessments" ;
@@ -6396,7 +6396,7 @@
     e:t01-r007 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Height (at baseline only) /Weight/ ECOG (HCC,SCCHN,EOC) or Karnofsky PS (GBM)" ;
         st:onPage page:18 ;
         st:rowPosition 7 .
@@ -6404,7 +6404,7 @@
     e:t01-r008 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Vital Signs" ;
         st:onPage page:18 ;
         st:rowPosition 8 .
@@ -6415,7 +6415,7 @@
         st:propertyValue e:u-t01-c002-r001,
             e:u-t01-c002-r002,
             e:u-t01-c002-r003 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:u-t01-c009 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t01-c009 ;
@@ -6423,7 +6423,7 @@
         st:propertyValue e:u-t01-c009-r001,
             e:u-t01-c009-r002,
             e:u-t01-c009-r003 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:u-t01-r013 a st:UnifiedActivity ;
         prov:wasDerivedFrom e:t01-r013 ;
@@ -6431,7 +6431,7 @@
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Blood Chemistry" ;
         st:parent e:u-t01-r011 ;
         st:parentName "Laboratory Assessments" ;
@@ -6443,7 +6443,7 @@
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Hematology" ;
         st:parent e:u-t01-r011 ;
         st:parentName "Laboratory Assessments" ;
@@ -6455,7 +6455,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "AE/SAE Assessment" ;
         st:parentName "" ;
         st:qualifiedKey "::AE/SAE Assessment" .
@@ -6466,7 +6466,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Prior/Concomitant Medication" ;
         st:parentName "" ;
         st:qualifiedKey "::Prior/Concomitant Medication" .
@@ -6484,7 +6484,7 @@
         st:hierarchyPosition 1 ;
         st:level 1 ;
         st:propertyName "Study Phase" ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:rowPosition 1 .
 
     e:t01-r002 a st:SourcePropertyRow ;
@@ -6492,7 +6492,7 @@
         st:hierarchyPosition 2 ;
         st:level 2 ;
         st:propertyName "Cycle / Follow-up Period" ;
-        st:propertyType "period" ;
+        st:propertyType st:PropertyType-period ;
         st:rowPosition 2 .
 
     e:t01-r003 a st:SourcePropertyRow ;
@@ -6500,13 +6500,13 @@
         st:hierarchyPosition 3 ;
         st:level 3 ;
         st:propertyName "Study Day / Visit Timing" ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:rowPosition 3 .
 
     e:t01-r026 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "AE/SAE Assessment" ;
         st:onPage page:21 ;
         st:rowPosition 26 .
@@ -6514,7 +6514,7 @@
     e:t01-r027 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Prior/Concomitant Medication" ;
         st:onPage page:21 ;
         st:rowPosition 27 .
@@ -6525,7 +6525,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Height (at baseline only) /Weight/ ECOG (HCC,SCCHN,EOC) or Karnofsky PS (GBM)" ;
         st:parentName "" ;
         st:qualifiedKey "::Height (at baseline only) /Weight/ ECOG (HCC,SCCHN,EOC) or Karnofsky PS (GBM)" .
@@ -6536,7 +6536,7 @@
         st:hierarchyLevel 0 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Vital Signs" ;
         st:parentName "" ;
         st:qualifiedKey "::Vital Signs" .
@@ -6547,7 +6547,7 @@
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Isatuximab" ;
         st:parent e:u-t02-r008 ;
         st:parentName "IMP administration (IV infusion)" ;
@@ -6567,7 +6567,7 @@
         st:propertyValue e:u-t01-c005-r001,
             e:u-t01-c005-r002,
             e:u-t01-c005-r003 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:u-t01-c006 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t01-c006 ;
@@ -6575,7 +6575,7 @@
         st:propertyValue e:u-t01-c006-r001,
             e:u-t01-c006-r002,
             e:u-t01-c006-r003 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:t01-c004 a st:SourceColumn ;
         dct:isPartOf e:t01 ;
@@ -6584,7 +6584,7 @@
     e:t02-r010 a st:SourceActivityRow ;
         dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Isatuximab" ;
         st:onPage page:22 ;
         st:rowPosition 10 .
@@ -6595,7 +6595,7 @@
         st:propertyValue e:u-t01-c004-r001,
             e:u-t01-c004-r002,
             e:u-t01-c004-r003 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:u-t01-c010 a st:UnifiedColumn ;
         prov:wasDerivedFrom e:t01-c010 ;
@@ -6603,7 +6603,7 @@
         st:propertyValue e:u-t01-c010-r001,
             e:u-t01-c010-r002,
             e:u-t01-c010-r003 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:t01-c010 a st:SourceColumn ;
         dct:isPartOf e:t01 ;
@@ -6615,7 +6615,7 @@
         st:propertyValue e:u-t01-c008-r001,
             e:u-t01-c008-r002,
             e:u-t01-c008-r003 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     page:24 a fabio:Page,
             st:Page ;
@@ -6632,7 +6632,7 @@
         st:propertyValue e:u-t01-c003-r001,
             e:u-t01-c003-r002,
             e:u-t01-c003-r003 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:t01-c003 a st:SourceColumn ;
         dct:isPartOf e:t01 ;
@@ -6648,14 +6648,14 @@
         st:propertyValue e:u-t01-c007-r001,
             e:u-t01-c007-r002,
             e:u-t01-c007-r003 ;
-        st:segment "main" .
+        st:segment st:Segment-main .
 
     e:t02-r003 a st:SourcePropertyRow ;
         dct:isPartOf e:t02 ;
         st:hierarchyPosition 3 ;
         st:level 3 ;
         st:propertyName "Day within the Cycle" ;
-        st:propertyType "study_day" ;
+        st:propertyType st:PropertyType-study_day ;
         st:rowPosition 3 .
 
     e:t02-r001 a st:SourcePropertyRow ;
@@ -6663,7 +6663,7 @@
         st:hierarchyPosition 1 ;
         st:level 1 ;
         st:propertyName "Study Phase" ;
-        st:propertyType "epoch" ;
+        st:propertyType st:PropertyType-epoch ;
         st:rowPosition 1 .
 
     e:t02-r002 a st:SourcePropertyRow ;
@@ -6671,7 +6671,7 @@
         st:hierarchyPosition 2 ;
         st:level 2 ;
         st:propertyName "Cycle" ;
-        st:propertyType "cycle" ;
+        st:propertyType st:PropertyType-cycle ;
         st:rowPosition 2 .
 
     e:t02-r004 a st:SourcePropertyRow ;
@@ -6679,14 +6679,14 @@
         st:hierarchyPosition 4 ;
         st:level 4 ;
         st:propertyName "Sample RNT (h) Ref: SOI Atezolizumab" ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:rowPosition 4 .
 
     e:t02-r005 a st:SourcePropertyRow ;
         dct:isPartOf e:t02 ;
         st:hierarchyPosition 5 ;
         st:propertyName "Sample time window Atezolizumab" ;
-        st:propertyType "window" ;
+        st:propertyType st:PropertyType-window ;
         st:rowPosition 5 .
 
     e:t02-r006 a st:SourcePropertyRow ;
@@ -6694,20 +6694,20 @@
         st:hierarchyPosition 6 ;
         st:level 5 ;
         st:propertyName "Sample RNT (h) Ref: SOI Isatuximab" ;
-        st:propertyType "timepoint" ;
+        st:propertyType st:PropertyType-timepoint ;
         st:rowPosition 6 .
 
     e:t02-r007 a st:SourcePropertyRow ;
         dct:isPartOf e:t02 ;
         st:hierarchyPosition 7 ;
         st:propertyName "Sample time window Isatuximab" ;
-        st:propertyType "window" ;
+        st:propertyType st:PropertyType-window ;
         st:rowPosition 7 .
 
     e:t02-r012 a st:SourceActivityRow ;
         dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Atezolizumab Sample ID" ;
         st:onPage page:22 ;
         st:rowPosition 12 .
@@ -6715,7 +6715,7 @@
     e:t02-r013 a st:SourceActivityRow ;
         dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Isatuximab Sample ID" ;
         st:onPage page:22 ;
         st:rowPosition 13 .
@@ -6723,7 +6723,7 @@
     e:t02-r015 a st:SourceActivityRow ;
         dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Atezolizumab" ;
         st:onPage page:22 ;
         st:rowPosition 15 .
@@ -6731,7 +6731,7 @@
     e:t02-r016 a st:SourceActivityRow ;
         dct:isPartOf e:t02 ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Isatuximab" ;
         st:onPage page:22 ;
         st:rowPosition 16 .
@@ -6742,7 +6742,7 @@
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Atezolizumab Sample ID" ;
         st:parent e:u-t02-r011 ;
         st:parentName "Pharmacokinetics" ;
@@ -6754,7 +6754,7 @@
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Atezolizumab" ;
         st:parent e:u-t02-r014 ;
         st:parentName "Immunogenicity (ADA)" ;
@@ -6766,7 +6766,7 @@
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Isatuximab Sample ID" ;
         st:parent e:u-t02-r011 ;
         st:parentName "Pharmacokinetics" ;
@@ -6778,7 +6778,7 @@
         st:hierarchyLevel 1 ;
         st:isSectionHeader false ;
         st:matchConfidence 1.0 ;
-        st:matchStatus "new" ;
+        st:matchStatus st:MatchStatus-new ;
         st:name "Isatuximab" ;
         st:parent e:u-t02-r014 ;
         st:parentName "Immunogenicity (ADA)" ;
@@ -6791,7 +6791,7 @@
         st:lastPage page:24 ;
         st:purpose "Exploratory biomarker blood draws and tumor tissue/biopsy collection by cycle" ;
         st:tableNumber 3 ;
-        st:tableType "subsidiary" .
+        st:tableType st:TableType-subsidiary .
 
     e:t02 a doco:Table,
             st:SourceTable ;
@@ -6800,7 +6800,7 @@
         st:lastPage page:23 ;
         st:purpose "Per-sample PK and ADA timing (relative to start/end of infusion) for atezolizumab and isatuximab, with IMP infusion timing" ;
         st:tableNumber 2 ;
-        st:tableType "subsidiary" .
+        st:tableType st:TableType-subsidiary .
 
     e:t01 a doco:Table,
             st:SourceTable ;
@@ -6809,6 +6809,6 @@
         st:lastPage page:21 ;
         st:purpose "Main study schedule: screening, treatment cycles, end of treatment and post-treatment follow-up" ;
         st:tableNumber 1 ;
-        st:tableType "main_soa" .
+        st:tableType st:TableType-main_soa .
 }
 
