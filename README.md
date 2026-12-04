@@ -51,9 +51,11 @@ its master protocol prints (the cpmp sub-studies of H0P-MC-CPMP). Where `collect
 
 ## RDF
 
-One TriG file per protocol, holding one named graph (the protocol's transcription). The vocabulary is the SHACL file
+One TriG file per protocol, holding one named graph (the protocol's transcription). The SoA-specific terms (`st:`) and
+the closed shapes are the SHACL file
 [`schemas/rdf/soa-tables-facts.shacl.ttl`](https://github.com/kerfors/soa-tables/blob/main/schemas/rdf/soa-tables-facts.shacl.ttl)
-in soa-tables. To load every protocol into one dataset (Python, rdflib), from the repository root:
+in soa-tables; provenance and document structure use PROV-O, Dublin Core terms, FaBiO and DoCO (see
+[Vocabularies](https://github.com/kerfors/soa-tables/blob/main/documents/rdf-interface.md#vocabularies)). To load every protocol into one dataset (Python, rdflib), from the repository root:
 
 ```python
 from pathlib import Path
@@ -62,7 +64,7 @@ from rdflib import Dataset
 ds = Dataset()
 for f in sorted(Path("collections").glob("*/protocols/*/soa-tables/rdf/*_facts.trig")):
     ds.parse(f, format="trig")
-ds.serialize("soa-tables-facts.nq", format="nquads")  # optional: all protocols as one N-Quads file (about 64 MB)
+ds.serialize("soa-tables-facts.nq", format="nquads")  # optional: all protocols as one N-Quads file (about 69 MB)
 ```
 
 ## License
