@@ -43,6 +43,13 @@ soa-tables [`documents/rdf-interface.md`](https://github.com/kerfors/soa-tables/
 columns of its own, e.g. `document_file`) and sheet `protocols` (`nct_id`, `soa_pages`, `protocol_url`; `soa_pages`
 may list several comma-separated ranges).
 
+**`soa_pages` are physical positions in the file of record** (`<id>.pdf`; the PDF viewer's page counter), not the page
+numbers printed on the pages (decided 2026-12-04). Printed numbers are often missing, sometimes a sub-document's own
+numbering, and in cpmp one lower than the physical page. The document page in the transcripts is the number in
+`soa_pages`. usdm_data is the exception: its `soa_pages` are printed page numbers, and its column `soa_pages_physical`
+gives the physical ranges (as many ranges, each of the same length; one or two pages higher in 14 protocols), taken
+from `pages.json` `physical_page`. The extract notebook cuts `soa_pages_physical` where given, otherwise `soa_pages`.
+
 **`sponsor` is the sponsor as printed on the protocol document**, the file of record — the organisation name as the
 document gives it, not the current lead sponsor in ClinicalTrials.gov / AACT, which can name a later owner
 (NCT03739203: Allergan on the document, AbbVie in AACT). A sub-study whose document prints no sponsor takes the sponsor
