@@ -30,7 +30,7 @@ collections/{collection}/
         │   ├── resolved/                 # Layer 2
         │   ├── consolidated/             # Layer 3 + consolidation corrections sidecar
         │   └── rdf/{protocol}_facts.trig # transcription facts as RDF
-        └── doc-transcript/               # where published (pilot: NCT04456686, NCT04304508)
+        └── doc-transcript/               # where published (protocols passing checks C1–C4)
             ├── {protocol}_checks.json    # check report (C1–C7), line ids only, no protocol text
             └── rdf/{protocol}_structure.trig  # document structure graph {M}/csp-text-v1
 ```
