@@ -25,16 +25,25 @@ collections/{collection}/
     └── {protocol}/
         ├── {protocol}_soa.pdf            # SoA pages excerpted from the protocol
         ├── {protocol}_soa_pages/         # rendered page images + pages.json
-        └── soa-tables/
-            ├── extracted/                # Layer 1: extraction JSON, corrections, extraction log, review page
-            ├── resolved/                 # Layer 2
-            ├── consolidated/             # Layer 3 + consolidation corrections sidecar
-            └── rdf/{protocol}_facts.trig # transcription facts as RDF
+        ├── soa-tables/
+        │   ├── extracted/                # Layer 1: extraction JSON, corrections, extraction log, review page
+        │   ├── resolved/                 # Layer 2
+        │   ├── consolidated/             # Layer 3 + consolidation corrections sidecar
+        │   └── rdf/{protocol}_facts.trig # transcription facts as RDF
+        └── doc-transcript/               # where published (pilot: NCT04456686, NCT04304508)
+            ├── {protocol}_checks.json    # check report (C1–C7), line ids only, no protocol text
+            └── rdf/{protocol}_structure.trig  # document structure graph {M}/csp-text-v1
 ```
 
 Full protocol PDFs are not stored here. `register.csv` names each file of record (the posted protocol document) by
 its sha256 and source address; the RDF identifies the file by the same hash. The RDF interface is described in
 soa-tables [`documents/rdf-interface.md`](https://github.com/kerfors/soa-tables/blob/main/documents/rdf-interface.md).
+
+The `doc-transcript/` folder holds the document structure graph from
+[doc-transcript](https://github.com/kerfors/doc-transcript): sections, headings, lists, labelled items, table and figure boxes, pages
+and the link from the SoA table box to the soa-tables `SourceTable` (`dct:hasPart`). Its own terms (`ct:`) are at
+[kerfors.github.io/doc-transcript/id/terms/](https://kerfors.github.io/doc-transcript/id/terms/). The text graph
+(paragraph and item text, anchors) is not published.
 
 ## Manifest
 
@@ -71,6 +80,8 @@ from rdflib import Dataset
 ds = Dataset()
 for f in sorted(Path("collections").glob("*/protocols/*/soa-tables/rdf/*_facts.trig")):
     ds.parse(f, format="trig")
+for f in sorted(Path("collections").glob("*/protocols/*/doc-transcript/rdf/*_structure.trig")):
+    ds.parse(f, format="trig")  # doc-transcript structure graphs, where published
 ds.serialize("soa-tables-facts.nq", format="nquads")  # optional: all protocols as one N-Quads file (about 69 MB)
 ```
 
