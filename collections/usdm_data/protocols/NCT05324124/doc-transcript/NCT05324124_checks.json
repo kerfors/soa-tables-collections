@@ -1,0 +1,141 @@
+{
+ "results": {
+  "C1 line accounting": {
+   "pass": true,
+   "detail": "1961 content lines; missing [] duplicated [] extra []"
+  },
+  "C2 page coverage": {
+   "pass": true,
+   "detail": "68 pages; image pages [64]; uncovered []"
+  },
+  "C3 label order": {
+   "pass": true,
+   "detail": "99 numbered sections; 0 in restarted numbering scopes"
+  },
+  "C4 SoA boxes vs soa-tables": {
+   "pass": true,
+   "detail": "1 of 1 soa-tables tables linked: [('s-1.3-t01', 't01', (10, 13), (10, 13), [10, 11, 12, 13])]"
+  },
+  "C5 headings / TOC / bookmarks": {
+   "pass": false,
+   "detail": "99 printed, 94 TOC, 100 bookmarks"
+  },
+  "C6 rebuild identical": {
+   "pass": true,
+   "detail": "sorted N-Quads, structure and text"
+  },
+  "C7 verbatim, lines (pypdf text layer)": {
+   "pass": false,
+   "detail": "1445 lines outside table/figure boxes; not found 22"
+  },
+  "C7b verbatim, anchors (lines joined per page)": {
+   "pass": false,
+   "detail": "700 anchors; not found 20 (reading order differs between extractors)"
+  }
+ },
+ "c5_diffs": [
+  [
+   "8.2.5.1",
+   [
+    "not in TOC"
+   ]
+  ],
+  [
+   "9.3.1.1",
+   [
+    "not in TOC"
+   ]
+  ],
+  [
+   "9.3.1.2",
+   [
+    "not in TOC"
+   ]
+  ],
+  [
+   "9.3.2.1",
+   [
+    "not in TOC"
+   ]
+  ],
+  [
+   "9.3.2.2",
+   [
+    "not in TOC"
+   ]
+  ],
+  [
+   "10.2.1",
+   [
+    "not printed as heading"
+   ]
+  ],
+  [
+   "10.3",
+   [
+    "not in TOC"
+   ]
+  ]
+ ],
+ "c7_line_misses": [
+  "7:18",
+  "14:20",
+  "14:23",
+  "15:4",
+  "15:6",
+  "15:8",
+  "17:27",
+  "21:14",
+  "38:10",
+  "39:23",
+  "39:37",
+  "48:9",
+  "48:10",
+  "48:12",
+  "48:13",
+  "65:8",
+  "66:19",
+  "66:20",
+  "67:12",
+  "67:14",
+  "68:1",
+  "68:4"
+ ],
+ "review": [
+  {
+   "page": 13,
+   "issue": "table box continued on a scanned page; its text is the OCR layer of the image"
+  }
+ ],
+ "counts": {
+  "pages": 68,
+  "numbered_sections": 99,
+  "scoped_sections": 0,
+  "toc_entries": 94,
+  "bookmarks": 100,
+  "content_lines": 1961,
+  "printed_page_labels": 66,
+  "cover": true,
+  "appended_pages": 1
+ },
+ "soa_links": [
+  [
+   "s-1.3-t01",
+   "t01",
+   [
+    10,
+    13
+   ],
+   [
+    10,
+    13
+   ],
+   [
+    10,
+    11,
+    12,
+    13
+   ]
+  ]
+ ]
+}
