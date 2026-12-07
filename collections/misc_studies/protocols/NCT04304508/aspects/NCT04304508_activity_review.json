@@ -4,7 +4,7 @@
  "protocol_id": "NCT04304508",
  "file_iri": "https://kerfors.github.io/soa-tables/id/sha256/a3ead0a3d5aba97ddcc503b9effb4f100c905662818ebfec846e9b2361cfb816",
  "graph": "https://kerfors.github.io/soa-tables/id/sha256/a3ead0a3d5aba97ddcc503b9effb4f100c905662818ebfec846e9b2361cfb816/activity-details-v1",
- "producer_commit": "1ae7ae228fde6eed5ad3c16ce79f2fe0f0827f80",
+ "producer_commit": "885a3f2d48ef18f286c5fe692b568482d754bf01",
  "decisions_file": "NCT04304508_activity_review_decisions.json",
  "decisions": [],
  "rows": [
@@ -734,7 +734,7 @@
      "status": "found"
     }
    ],
-   "ai_reason": "The hematology panel is listed in the protocol-required safety laboratory assessments (Table 10–1), which the 'Safety blood sample' activity schedules."
+   "ai_reason": "Hematology is part of the protocol-required safety laboratory assessments (Table 10–1), done by the central laboratory. The Safety blood sample activity schedules these."
   },
   "panels-02": {
    "kind": "panels",
@@ -862,7 +862,7 @@
      "status": "found"
     }
    ],
-   "ai_reason": "Clinical chemistry is part of the Table 10–1 safety laboratory assessments done by the central laboratory, which the 'Safety blood sample' activity schedules."
+   "ai_reason": "Clinical chemistry is part of the safety laboratory assessments in Table 10–1, done by the central laboratory. These are scheduled under Safety blood sample, whose note also names creatinine, eGFR, AST and ALT."
   },
   "panels-03": {
    "kind": "panels",
@@ -963,7 +963,7 @@
      "status": "found"
     }
    ],
-   "ai_reason": "The PD parameters are blood-sampled at the SoA time points. Both the 'Pharmacodynamic sampling' row and the 'PD' row cover this panel."
+   "ai_reason": "The PD parameters are taken from blood samples at the time points in Section 1.3. These match the Pharmacodynamic sampling activity and the PD row of Table 1-1."
   },
   "panels-04": {
    "kind": "panels",
@@ -1031,7 +1031,7 @@
      "status": "found"
     }
    ],
-   "ai_reason": "The exploratory biomarker blood samples are scheduled by the biomarker sampling rows. The text does not say which analytes are measured in plasma and which in serum, so the whole panel is linked to both rows."
+   "ai_reason": "Blood samples for exploratory biomarkers are scheduled as Biomarker sampling and in the Table 1-1 rows for plasma and serum biomarkers. The text does not say which analytes are measured in plasma and which in serum, so both rows are linked to the whole panel."
   },
   "measurements-01": {
    "kind": "measurements",
