@@ -27,6 +27,7 @@ regenerated with soa-tables. soa2usdm-collections is frozen and keeps the Toward
 
 ```
 register.csv                              # file of record per protocol: sha256, File IRI, source
+document_traits.csv                       # known hard spots per protocol: scanned pages, redactions, transcript faults
 collections/{collection}/
 ├── collection.json
 ├── studies_protocols.xlsx
