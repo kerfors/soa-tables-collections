@@ -1,0 +1,3920 @@
+{
+ "schema": "cdisc-links-view 1.0",
+ "protocol_id": "NCT05176314",
+ "graph": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1",
+ "rule_version": "lab-cdisc-links 1.0.0",
+ "cdisc_for_all_pin": "cosmos Package 19; sdtm-ct 2026-09-25; ncit-flat 26.09d; nci-code-cui-map 2026-07-11; nsv-registry 2026-04-03; sdtmig 3.4; sdtmig-fragments 3.4; sdtm-model 2.0",
+ "cdisc_for_all_commit": "32161d1080977543b0dae29969f044c0bcd2b410",
+ "graph_producer_commit": "6d80db6dba1ad6d3999134591cdd29b87d86692e",
+ "producer_commit": "6d80db6dba1ad6d3999134591cdd29b87d86692e",
+ "links": [
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0001",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/lab_and_purpose-01",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/lab_and_purpose-01",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/soa-tables-v1/u-t01-r013"
+   ],
+   "activity_names": [
+    "Pregnancy test"
+   ],
+   "detail_label": "Pregnancy test",
+   "item_text": "Pregnancy test",
+   "domain": "LB",
+   "test": {
+    "testcd": "HCG",
+    "test_name": "Choriogonadotropin Beta",
+    "nci_code": "C64851",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64851"
+   },
+   "specialization": null,
+   "specialization_options": [
+    {
+     "id": "HCGURIN",
+     "short_name": "HCG Presence in Urine",
+     "specimen": "URINE",
+     "method": null
+    },
+    {
+     "id": "HCGSERPL",
+     "short_name": "HCG Presence in Serum or Plasma",
+     "specimen": "SERUM OR PLASMA",
+     "method": null
+    },
+    {
+     "id": "HCGCNCTSERPL",
+     "short_name": "HCG Concentration in Serum or Plasma",
+     "specimen": "SERUM OR PLASMA",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_full",
+   "matched_text": "pregnancy test",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "no_evidence",
+    "reason": "Test: pregnancy test fits beta hCG; specialization: serum is used at screening and urine thereafter, so one specialization cannot cover both."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0002",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-01/item/1",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-01",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/soa-tables-v1/u-t01-r019"
+   ],
+   "activity_names": [
+    "Clinical laboratory tests"
+   ],
+   "detail_label": "Hematology",
+   "item_text": "Hematocrit",
+   "domain": "LB",
+   "test": {
+    "testcd": "HCT",
+    "test_name": "Hematocrit",
+    "nci_code": "C64796",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64796"
+   },
+   "specialization": {
+    "id": "HCTBLD",
+    "iri": "https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/HCTBLD",
+    "short_name": "Hematocrit of Blood",
+    "specimen": "BLOOD",
+    "method": null,
+    "unit": "fraction of 1",
+    "unit_options": "fraction of 1"
+   },
+   "specialization_options": [
+    {
+     "id": "HCTBLD",
+     "short_name": "Hematocrit of Blood",
+     "specimen": "BLOOD",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_full",
+   "matched_text": "hematocrit",
+   "specialization_rule": "single",
+   "review_status": "autoAccepted",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "agree",
+    "reason": "Test: hematocrit matches; specialization: blood fits hematology."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0003",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-01/item/2",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-01",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/soa-tables-v1/u-t01-r019"
+   ],
+   "activity_names": [
+    "Clinical laboratory tests"
+   ],
+   "detail_label": "Hematology",
+   "item_text": "Hemoglobin",
+   "domain": "LB",
+   "test": {
+    "testcd": "HGB",
+    "test_name": "Hemoglobin",
+    "nci_code": "C64848",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64848"
+   },
+   "specialization": null,
+   "specialization_options": [
+    {
+     "id": "HGBBLDPRES",
+     "short_name": "Hemoglobin Presence in Blood",
+     "specimen": "BLOOD",
+     "method": null
+    },
+    {
+     "id": "HGBBLDDIP",
+     "short_name": "Hemoglobin in Blood by Dipstick",
+     "specimen": "BLOOD",
+     "method": "DIPSTICK MEASUREMENT METHOD"
+    },
+    {
+     "id": "HGBBLD",
+     "short_name": "Hemoglobin Concentration in Blood",
+     "specimen": "BLOOD",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_full",
+   "matched_text": "hemoglobin",
+   "specialization_rule": "no-method",
+   "review_status": "toReview",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "no_evidence",
+    "reason": "Test: hemoglobin matches; specialization: none was chosen, though hematology implies blood concentration."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0004",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-01/item/3",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-01",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/soa-tables-v1/u-t01-r019"
+   ],
+   "activity_names": [
+    "Clinical laboratory tests"
+   ],
+   "detail_label": "Hematology",
+   "item_text": "Erythrocyte count (RBC)",
+   "domain": "LB",
+   "test": {
+    "testcd": "RBC",
+    "test_name": "Erythrocytes",
+    "nci_code": "C51946",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C51946"
+   },
+   "specialization": {
+    "id": "RBCBLD",
+    "iri": "https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/RBCBLD",
+    "short_name": "Erythrocyte Count in Blood",
+    "specimen": "BLOOD",
+    "method": null,
+    "unit": "10^12/L",
+    "unit_options": "10^12/L"
+   },
+   "specialization_options": [
+    {
+     "id": "RBCURINSEDPRES",
+     "short_name": "Erythrocyte Presence in Urine Sediment",
+     "specimen": "URINE SEDIMENT",
+     "method": null
+    },
+    {
+     "id": "RBCURINPRES",
+     "short_name": "Erythrocyte Presence in Urine",
+     "specimen": "URINE",
+     "method": null
+    },
+    {
+     "id": "RBCURINDIP",
+     "short_name": "Erythrocyte Concentration in Urine by Dipstick",
+     "specimen": "URINE",
+     "method": "DIPSTICK MEASUREMENT METHOD"
+    },
+    {
+     "id": "RBCURIN",
+     "short_name": "Erythrocyte Concentration in Urine",
+     "specimen": "URINE",
+     "method": null
+    },
+    {
+     "id": "RBCBLD",
+     "short_name": "Erythrocyte Count in Blood",
+     "specimen": "BLOOD",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_main",
+   "matched_text": "erythrocyte count",
+   "specialization_rule": "no-method+category:panel_label",
+   "review_status": "toReview",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "agree",
+    "reason": "Test: RBC count matches Erythrocytes; specialization: blood count fits hematology."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0005",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-01/item/7",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-01",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/soa-tables-v1/u-t01-r019"
+   ],
+   "activity_names": [
+    "Clinical laboratory tests"
+   ],
+   "detail_label": "Hematology",
+   "item_text": "Leukocytes (WBC)",
+   "domain": "LB",
+   "test": {
+    "testcd": "WBC",
+    "test_name": "Leukocytes",
+    "nci_code": "C51948",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C51948"
+   },
+   "specialization": {
+    "id": "WBCBLD",
+    "iri": "https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/WBCBLD",
+    "short_name": "Leukocyte Count in Blood",
+    "specimen": "BLOOD",
+    "method": null,
+    "unit": "10^9/L",
+    "unit_options": "10^9/L"
+   },
+   "specialization_options": [
+    {
+     "id": "WBCURINSEDPRES",
+     "short_name": "Leukocyte Presence in Urine Sediment",
+     "specimen": "URINE SEDIMENT",
+     "method": null
+    },
+    {
+     "id": "WBCURINPRES",
+     "short_name": "Leukocyte Presence in Urine",
+     "specimen": "URINE",
+     "method": null
+    },
+    {
+     "id": "WBCURINDIP",
+     "short_name": "Leukocyte Concentration in Urine by Dipstick",
+     "specimen": "URINE",
+     "method": "DIPSTICK MEASUREMENT METHOD"
+    },
+    {
+     "id": "WBCURIN",
+     "short_name": "Leukocyte Concentration in Urine",
+     "specimen": "URINE",
+     "method": null
+    },
+    {
+     "id": "WBCBLD",
+     "short_name": "Leukocyte Count in Blood",
+     "specimen": "BLOOD",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_main",
+   "matched_text": "leukocytes",
+   "specialization_rule": "no-method+category:panel_label",
+   "review_status": "toReview",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "agree",
+    "reason": "Test: WBC matches Leukocytes; specialization: blood count fits hematology."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0006",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-01/item/8",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-01",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/soa-tables-v1/u-t01-r019"
+   ],
+   "activity_names": [
+    "Clinical laboratory tests"
+   ],
+   "detail_label": "Hematology",
+   "item_text": "Platelets",
+   "domain": "LB",
+   "test": {
+    "testcd": "PLAT",
+    "test_name": "Platelets",
+    "nci_code": "C51951",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C51951"
+   },
+   "specialization": {
+    "id": "PLATBLD",
+    "iri": "https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/PLATBLD",
+    "short_name": "Platelet Count in Blood",
+    "specimen": "BLOOD",
+    "method": null,
+    "unit": "10^9/L",
+    "unit_options": "10^9/L"
+   },
+   "specialization_options": [
+    {
+     "id": "PLATBLD",
+     "short_name": "Platelet Count in Blood",
+     "specimen": "BLOOD",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_full",
+   "matched_text": "platelets",
+   "specialization_rule": "single",
+   "review_status": "autoAccepted",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "agree",
+    "reason": "Test: platelets matches; specialization: blood count fits hematology."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0007",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-01/item/10",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-01",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/soa-tables-v1/u-t01-r019"
+   ],
+   "activity_names": [
+    "Clinical laboratory tests"
+   ],
+   "detail_label": "Hematology",
+   "item_text": "Eosinophils",
+   "domain": "LB",
+   "test": {
+    "testcd": "EOS",
+    "test_name": "Eosinophils",
+    "nci_code": "C64550",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64550"
+   },
+   "specialization": {
+    "id": "EOSBLD",
+    "iri": "https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/EOSBLD",
+    "short_name": "Eosinophil Count in Blood",
+    "specimen": "BLOOD",
+    "method": null,
+    "unit": "10^9/L",
+    "unit_options": "10^9/L"
+   },
+   "specialization_options": [
+    {
+     "id": "EOSBLD",
+     "short_name": "Eosinophil Count in Blood",
+     "specimen": "BLOOD",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_full",
+   "matched_text": "eosinophils",
+   "specialization_rule": "single",
+   "review_status": "autoAccepted",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "agree",
+    "reason": "Test: eosinophils matches; specialization: blood fits hematology, though absolute vs percent is not stated."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0008",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-01/item/11",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-01",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/soa-tables-v1/u-t01-r019"
+   ],
+   "activity_names": [
+    "Clinical laboratory tests"
+   ],
+   "detail_label": "Hematology",
+   "item_text": "Lymphocytes",
+   "domain": "LB",
+   "test": {
+    "testcd": "LYM",
+    "test_name": "Lymphocytes",
+    "nci_code": "C51949",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C51949"
+   },
+   "specialization": {
+    "id": "LYMPHBLD",
+    "iri": "https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/LYMPHBLD",
+    "short_name": "Lymphocyte Count in Blood",
+    "specimen": "BLOOD",
+    "method": null,
+    "unit": "10^9/L",
+    "unit_options": "10^9/L"
+   },
+   "specialization_options": [
+    {
+     "id": "LYMPHBLD",
+     "short_name": "Lymphocyte Count in Blood",
+     "specimen": "BLOOD",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_full",
+   "matched_text": "lymphocytes",
+   "specialization_rule": "single",
+   "review_status": "autoAccepted",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "agree",
+    "reason": "Test: lymphocytes matches; specialization: blood fits hematology, though absolute vs percent is not stated."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0009",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-01/item/12",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-01",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/soa-tables-v1/u-t01-r019"
+   ],
+   "activity_names": [
+    "Clinical laboratory tests"
+   ],
+   "detail_label": "Hematology",
+   "item_text": "Monocytes",
+   "domain": "LB",
+   "test": {
+    "testcd": "MONO",
+    "test_name": "Monocytes",
+    "nci_code": "C64823",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64823"
+   },
+   "specialization": {
+    "id": "MONOBLD",
+    "iri": "https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/MONOBLD",
+    "short_name": "Monocyte Count in Blood",
+    "specimen": "BLOOD",
+    "method": null,
+    "unit": "10^9/L",
+    "unit_options": "10^9/L"
+   },
+   "specialization_options": [
+    {
+     "id": "MONOBLD",
+     "short_name": "Monocyte Count in Blood",
+     "specimen": "BLOOD",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_full",
+   "matched_text": "monocytes",
+   "specialization_rule": "single",
+   "review_status": "autoAccepted",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "agree",
+    "reason": "Test: monocytes matches; specialization: blood fits hematology, though absolute vs percent is not stated."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0010",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-01/item/13",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-01",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/soa-tables-v1/u-t01-r019"
+   ],
+   "activity_names": [
+    "Clinical laboratory tests"
+   ],
+   "detail_label": "Hematology",
+   "item_text": "Neutrophils",
+   "domain": "LB",
+   "test": {
+    "testcd": "NEUT",
+    "test_name": "Neutrophils",
+    "nci_code": "C63321",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C63321"
+   },
+   "specialization": {
+    "id": "NEUTBLD",
+    "iri": "https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/NEUTBLD",
+    "short_name": "Neutrophils in Blood",
+    "specimen": "BLOOD",
+    "method": null,
+    "unit": "10^9/L",
+    "unit_options": "10^9/L"
+   },
+   "specialization_options": [
+    {
+     "id": "NEUTBLD",
+     "short_name": "Neutrophils in Blood",
+     "specimen": "BLOOD",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_full",
+   "matched_text": "neutrophils",
+   "specialization_rule": "single",
+   "review_status": "autoAccepted",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "agree",
+    "reason": "Test: neutrophils in a hematology panel match; specialization: blood is the implied specimen for hematology."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0011",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-02/item/1",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-02",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/soa-tables-v1/u-t01-r019"
+   ],
+   "activity_names": [
+    "Clinical laboratory tests"
+   ],
+   "detail_label": "Clinical Chemistry",
+   "item_text": "Alanine aminotransferase",
+   "domain": "LB",
+   "test": {
+    "testcd": "ALT",
+    "test_name": "Alanine Aminotransferase",
+    "nci_code": "C64433",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64433"
+   },
+   "specialization": {
+    "id": "ALTSERPL",
+    "iri": "https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/ALTSERPL",
+    "short_name": "Alanine Aminotransferase Concentration in Serum or Plasma",
+    "specimen": "SERUM OR PLASMA",
+    "method": null,
+    "unit": "nkat/L",
+    "unit_options": "U/L;ukat/L;IU/L;nkat/L"
+   },
+   "specialization_options": [
+    {
+     "id": "ALTSERPL",
+     "short_name": "Alanine Aminotransferase Concentration in Serum or Plasma",
+     "specimen": "SERUM OR PLASMA",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_full",
+   "matched_text": "alanine aminotransferase",
+   "specialization_rule": "single",
+   "review_status": "autoAccepted",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "agree",
+    "reason": "Test: ALT matches; specialization: serum or plasma fits a clinical chemistry panel."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0012",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-02/item/2",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-02",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/soa-tables-v1/u-t01-r019"
+   ],
+   "activity_names": [
+    "Clinical laboratory tests"
+   ],
+   "detail_label": "Clinical Chemistry",
+   "item_text": "Albumin",
+   "domain": "LB",
+   "test": {
+    "testcd": "ALB",
+    "test_name": "Albumin",
+    "nci_code": "C64431",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64431"
+   },
+   "specialization": null,
+   "specialization_options": [
+    {
+     "id": "ALBURINPRES",
+     "short_name": "Albumin Presence in Urine",
+     "specimen": "URINE",
+     "method": null
+    },
+    {
+     "id": "ALBURIN",
+     "short_name": "Albumin Concentration in Urine",
+     "specimen": "URINE",
+     "method": null
+    },
+    {
+     "id": "ALBSERPL",
+     "short_name": "Albumin Concentration in Serum or Plasma",
+     "specimen": "SERUM OR PLASMA",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_full",
+   "matched_text": "albumin",
+   "specialization_rule": "category:panel_label",
+   "review_status": "toReview",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "not_applicable",
+    "reason": "Test: albumin matches; specialization: none was chosen, though the clinical chemistry context points to serum or plasma."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0013",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-02/item/3",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-02",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/soa-tables-v1/u-t01-r019"
+   ],
+   "activity_names": [
+    "Clinical laboratory tests"
+   ],
+   "detail_label": "Clinical Chemistry",
+   "item_text": "Alkaline phosphatase",
+   "domain": "LB",
+   "test": {
+    "testcd": "ALP",
+    "test_name": "Alkaline Phosphatase",
+    "nci_code": "C64432",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64432"
+   },
+   "specialization": {
+    "id": "ALPSERPL",
+    "iri": "https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/ALPSERPL",
+    "short_name": "Alkaline Phosphatase Concentration in Serum or Plasma",
+    "specimen": "SERUM OR PLASMA",
+    "method": null,
+    "unit": "ukat/L",
+    "unit_options": "U/L;ukat/L;IU/L"
+   },
+   "specialization_options": [
+    {
+     "id": "ALPSERPL",
+     "short_name": "Alkaline Phosphatase Concentration in Serum or Plasma",
+     "specimen": "SERUM OR PLASMA",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_full",
+   "matched_text": "alkaline phosphatase",
+   "specialization_rule": "single",
+   "review_status": "autoAccepted",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "agree",
+    "reason": "Test: alkaline phosphatase matches; specialization: serum or plasma fits clinical chemistry."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0014",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-02/item/4",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-02",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/soa-tables-v1/u-t01-r019"
+   ],
+   "activity_names": [
+    "Clinical laboratory tests"
+   ],
+   "detail_label": "Clinical Chemistry",
+   "item_text": "Aspartate aminotransferase",
+   "domain": "LB",
+   "test": {
+    "testcd": "AST",
+    "test_name": "Aspartate Aminotransferase",
+    "nci_code": "C64467",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64467"
+   },
+   "specialization": {
+    "id": "ASTSERPL",
+    "iri": "https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/ASTSERPL",
+    "short_name": "Aspartate Aminotransferase in Serum or Plasma",
+    "specimen": "SERUM OR PLASMA",
+    "method": null,
+    "unit": "ukat/L",
+    "unit_options": "U/L;ukat/L;IU/L"
+   },
+   "specialization_options": [
+    {
+     "id": "ASTSERPL",
+     "short_name": "Aspartate Aminotransferase in Serum or Plasma",
+     "specimen": "SERUM OR PLASMA",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_full",
+   "matched_text": "aspartate aminotransferase",
+   "specialization_rule": "single",
+   "review_status": "autoAccepted",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "agree",
+    "reason": "Test: AST matches; specialization: serum or plasma fits clinical chemistry."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0015",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-02/item/5",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-02",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/soa-tables-v1/u-t01-r019"
+   ],
+   "activity_names": [
+    "Clinical laboratory tests"
+   ],
+   "detail_label": "Clinical Chemistry",
+   "item_text": "Bicarbonate",
+   "domain": "LB",
+   "test": {
+    "testcd": "BICARB",
+    "test_name": "Bicarbonate",
+    "nci_code": "C74667",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C74667"
+   },
+   "specialization": {
+    "id": "BICARBBLD",
+    "iri": "https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/BICARBBLD",
+    "short_name": "Bicarbonate Concentration in Blood",
+    "specimen": "BLOOD",
+    "method": null,
+    "unit": "mmol/L",
+    "unit_options": "mEq/L;mEq/dL;mmol/L"
+   },
+   "specialization_options": [
+    {
+     "id": "BICARBBLD",
+     "short_name": "Bicarbonate Concentration in Blood",
+     "specimen": "BLOOD",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_full",
+   "matched_text": "bicarbonate",
+   "specialization_rule": "single",
+   "review_status": "autoAccepted",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "doubt",
+    "reason": "Specialization: a blood specimen is not stated, and a clinical chemistry panel usually implies serum or plasma bicarbonate rather than blood."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0016",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-02/item/7",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-02",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/soa-tables-v1/u-t01-r019"
+   ],
+   "activity_names": [
+    "Clinical laboratory tests"
+   ],
+   "detail_label": "Clinical Chemistry",
+   "item_text": "Calcium",
+   "domain": "LB",
+   "test": {
+    "testcd": "CA",
+    "test_name": "Calcium",
+    "nci_code": "C64488",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64488"
+   },
+   "specialization": null,
+   "specialization_options": [
+    {
+     "id": "CASERPL",
+     "short_name": "Calcium Concentration in Serum or Plasma",
+     "specimen": "SERUM OR PLASMA",
+     "method": null
+    },
+    {
+     "id": "CABLD",
+     "short_name": "Calcium Concentration in Blood",
+     "specimen": "BLOOD",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_full",
+   "matched_text": "calcium",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "not_applicable",
+    "reason": "Test: calcium matches; specialization: none was chosen."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0017",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-02/item/8",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-02",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/soa-tables-v1/u-t01-r019"
+   ],
+   "activity_names": [
+    "Clinical laboratory tests"
+   ],
+   "detail_label": "Clinical Chemistry",
+   "item_text": "Chloride",
+   "domain": "LB",
+   "test": {
+    "testcd": "CL",
+    "test_name": "Chloride",
+    "nci_code": "C64495",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64495"
+   },
+   "specialization": null,
+   "specialization_options": [
+    {
+     "id": "CLSERPL",
+     "short_name": "Chloride Concentration in Serum or Plasma",
+     "specimen": "SERUM OR PLASMA",
+     "method": null
+    },
+    {
+     "id": "CLBLD",
+     "short_name": "Chloride Concentration in Blood",
+     "specimen": "BLOOD",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_full",
+   "matched_text": "chloride",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "not_applicable",
+    "reason": "Test: chloride matches; specialization: none was chosen."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0018",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-02/item/9",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-02",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/soa-tables-v1/u-t01-r019"
+   ],
+   "activity_names": [
+    "Clinical laboratory tests"
+   ],
+   "detail_label": "Clinical Chemistry",
+   "item_text": "Cholesterol",
+   "domain": "LB",
+   "test": {
+    "testcd": "CHOL",
+    "test_name": "Cholesterol",
+    "nci_code": "C105586",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C105586"
+   },
+   "specialization": {
+    "id": "CHOLSERPL",
+    "iri": "https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/CHOLSERPL",
+    "short_name": "Cholesterol in Serum or Plasma",
+    "specimen": "SERUM OR PLASMA",
+    "method": null,
+    "unit": "mmol/L",
+    "unit_options": "mg/dL;mg/L;mmol/L;umol/L"
+   },
+   "specialization_options": [
+    {
+     "id": "CHOLSERPL",
+     "short_name": "Cholesterol in Serum or Plasma",
+     "specimen": "SERUM OR PLASMA",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_full",
+   "matched_text": "cholesterol",
+   "specialization_rule": "single",
+   "review_status": "autoAccepted",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "agree",
+    "reason": "Test: cholesterol matches; specialization: serum or plasma fits clinical chemistry."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0019",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-02/item/10",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-02",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/soa-tables-v1/u-t01-r019"
+   ],
+   "activity_names": [
+    "Clinical laboratory tests"
+   ],
+   "detail_label": "Clinical Chemistry",
+   "item_text": "Creatinine",
+   "domain": "LB",
+   "test": {
+    "testcd": "CREAT",
+    "test_name": "Creatinine",
+    "nci_code": "C64547",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64547"
+   },
+   "specialization": null,
+   "specialization_options": [
+    {
+     "id": "CREATURIN",
+     "short_name": "Creatinine Concentration in Urine",
+     "specimen": "URINE",
+     "method": null
+    },
+    {
+     "id": "CREATSERPL",
+     "short_name": "Creatinine Concentration in Serum or Plasma",
+     "specimen": "SERUM OR PLASMA",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_full",
+   "matched_text": "creatinine",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "not_applicable",
+    "reason": "Test: creatinine matches; specialization: none was chosen."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0020",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-02/item/13",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-02",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/soa-tables-v1/u-t01-r019"
+   ],
+   "activity_names": [
+    "Clinical laboratory tests"
+   ],
+   "detail_label": "Clinical Chemistry",
+   "item_text": "Glucose (random)",
+   "domain": "LB",
+   "test": {
+    "testcd": "GLUC",
+    "test_name": "Glucose",
+    "nci_code": "C105585",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C105585"
+   },
+   "specialization": null,
+   "specialization_options": [
+    {
+     "id": "GLUCURINPRES",
+     "short_name": "Glucose Presence in Urine",
+     "specimen": "URINE",
+     "method": null
+    },
+    {
+     "id": "GLUCURIN",
+     "short_name": "Glucose Concentration in Urine",
+     "specimen": "URINE",
+     "method": null
+    },
+    {
+     "id": "GLUCUA",
+     "short_name": "Glucose Presence in Urine by Test Strip",
+     "specimen": "URINE",
+     "method": "TEST STRIP"
+    },
+    {
+     "id": "GLUCSERPLMT",
+     "short_name": "Glucose Concentration in Serum or Plasma Meal Tolerance Test",
+     "specimen": "SERUM OR PLASMA",
+     "method": null
+    },
+    {
+     "id": "GLUCSERPL",
+     "short_name": "Glucose Concentration in Serum or Plasma",
+     "specimen": "SERUM OR PLASMA",
+     "method": null
+    },
+    {
+     "id": "GLUCSER",
+     "short_name": "Glucose Concentration in Serum",
+     "specimen": "SERUM",
+     "method": null
+    },
+    {
+     "id": "GLUCPL",
+     "short_name": "Glucose Concentration in Plasma",
+     "specimen": "PLASMA",
+     "method": null
+    },
+    {
+     "id": "GLUCBLD",
+     "short_name": "Glucose Concentration in Blood",
+     "specimen": "BLOOD",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_main",
+   "matched_text": "glucose",
+   "specialization_rule": "no-method+category:panel_label",
+   "review_status": "toReview",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "not_applicable",
+    "reason": "Test: random glucose is glucose, and the random timing is not part of the test term; specialization: none was chosen."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0021",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-02/item/14",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-02",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/soa-tables-v1/u-t01-r019"
+   ],
+   "activity_names": [
+    "Clinical laboratory tests"
+   ],
+   "detail_label": "Clinical Chemistry",
+   "item_text": "Potassium",
+   "domain": "LB",
+   "test": {
+    "testcd": "K",
+    "test_name": "Potassium",
+    "nci_code": "C64853",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64853"
+   },
+   "specialization": null,
+   "specialization_options": [
+    {
+     "id": "KURIN",
+     "short_name": "Potassium Concentration in Urine",
+     "specimen": "URINE",
+     "method": null
+    },
+    {
+     "id": "KSERPL",
+     "short_name": "Potassium Concentration in Serum or Plasma",
+     "specimen": "SERUM OR PLASMA",
+     "method": null
+    },
+    {
+     "id": "KBLD",
+     "short_name": "Potassium Concentration in Blood",
+     "specimen": "BLOOD",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_full",
+   "matched_text": "potassium",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "not_applicable",
+    "reason": "Test: potassium matches; specialization: none was chosen."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0022",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-02/item/15",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-02",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/soa-tables-v1/u-t01-r019"
+   ],
+   "activity_names": [
+    "Clinical laboratory tests"
+   ],
+   "detail_label": "Clinical Chemistry",
+   "item_text": "Sodium",
+   "domain": "LB",
+   "test": {
+    "testcd": "SODIUM",
+    "test_name": "Sodium",
+    "nci_code": "C64809",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64809"
+   },
+   "specialization": null,
+   "specialization_options": [
+    {
+     "id": "SODIUMURIN",
+     "short_name": "Sodium Concentration in Urine",
+     "specimen": "URINE",
+     "method": null
+    },
+    {
+     "id": "SODIUMSERPL",
+     "short_name": "Sodium Concentration in Serum or Plasma",
+     "specimen": "SERUM OR PLASMA",
+     "method": null
+    },
+    {
+     "id": "SODIUMBLD",
+     "short_name": "Sodium Concentration in Blood",
+     "specimen": "BLOOD",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_full",
+   "matched_text": "sodium",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "not_applicable",
+    "reason": "Test: sodium matches; specialization: none was chosen."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0023",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-02/item/16",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-02",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/soa-tables-v1/u-t01-r019"
+   ],
+   "activity_names": [
+    "Clinical laboratory tests"
+   ],
+   "detail_label": "Clinical Chemistry",
+   "item_text": "Total bilirubin",
+   "domain": "LB",
+   "test": {
+    "testcd": "BILI",
+    "test_name": "Bilirubin",
+    "nci_code": "C38037",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C38037"
+   },
+   "specialization": null,
+   "specialization_options": [
+    {
+     "id": "BILIURINPRES",
+     "short_name": "Bilirubin Presence in Urine",
+     "specimen": "URINE",
+     "method": null
+    },
+    {
+     "id": "BILIURIN",
+     "short_name": "Bilirubin Concentration in Urine",
+     "specimen": "URINE",
+     "method": null
+    },
+    {
+     "id": "BILISERPL",
+     "short_name": "Bilirubin Concentration in Serum or Plasma",
+     "specimen": "SERUM OR PLASMA",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_full",
+   "matched_text": "total bilirubin",
+   "specialization_rule": "category:panel_label",
+   "review_status": "toReview",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "not_applicable",
+    "reason": "Test: the Bilirubin term is defined as total bilirubin, which matches; specialization: none was chosen."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0024",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-02/item/17",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-02",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/soa-tables-v1/u-t01-r019"
+   ],
+   "activity_names": [
+    "Clinical laboratory tests"
+   ],
+   "detail_label": "Clinical Chemistry",
+   "item_text": "Total protein",
+   "domain": "LB",
+   "test": {
+    "testcd": "PROT",
+    "test_name": "Protein",
+    "nci_code": "C64858",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64858"
+   },
+   "specialization": {
+    "id": "PROTSERPL",
+    "iri": "https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/PROTSERPL",
+    "short_name": "Protein Concentration in Serum or Plasma",
+    "specimen": "SERUM OR PLASMA",
+    "method": null,
+    "unit": "g/L",
+    "unit_options": "g/dL;g/L"
+   },
+   "specialization_options": [
+    {
+     "id": "PROTURINPRES",
+     "short_name": "Protein Presence in Urine",
+     "specimen": "URINE",
+     "method": null
+    },
+    {
+     "id": "PROTURIN",
+     "short_name": "Protein Concentration in Urine",
+     "specimen": "URINE",
+     "method": null
+    },
+    {
+     "id": "PROTSERPL",
+     "short_name": "Protein Concentration in Serum or Plasma",
+     "specimen": "SERUM OR PLASMA",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ncit_full",
+   "matched_text": "total protein",
+   "specialization_rule": "category:panel_label",
+   "review_status": "toReview",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "agree",
+    "reason": "Test: the Protein term means total protein, which matches; specialization: serum or plasma fits clinical chemistry."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0025",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-02/item/18",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-02",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/soa-tables-v1/u-t01-r019"
+   ],
+   "activity_names": [
+    "Clinical laboratory tests"
+   ],
+   "detail_label": "Clinical Chemistry",
+   "item_text": "Uric acid",
+   "domain": "LB",
+   "test": {
+    "testcd": "URATE",
+    "test_name": "Urate",
+    "nci_code": "C64814",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64814"
+   },
+   "specialization": {
+    "id": "URATESERPL",
+    "iri": "https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/URATESERPL",
+    "short_name": "Urate Concentration in Serum or Plasma",
+    "specimen": "SERUM OR PLASMA",
+    "method": null,
+    "unit": "umol/L",
+    "unit_options": "mg/dL;mg/L;umol/L;mmol/L"
+   },
+   "specialization_options": [
+    {
+     "id": "URATESERPL",
+     "short_name": "Urate Concentration in Serum or Plasma",
+     "specimen": "SERUM OR PLASMA",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_full",
+   "matched_text": "uric acid",
+   "specialization_rule": "single",
+   "review_status": "autoAccepted",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "agree",
+    "reason": "Test: uric acid is urate; specialization: serum or plasma fits clinical chemistry."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0026",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-03/item/1",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-03",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/soa-tables-v1/u-t01-r019"
+   ],
+   "activity_names": [
+    "Clinical laboratory tests"
+   ],
+   "detail_label": "Urinalysis",
+   "item_text": "Bilirubin",
+   "domain": "LB",
+   "test": {
+    "testcd": "BILI",
+    "test_name": "Bilirubin",
+    "nci_code": "C38037",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C38037"
+   },
+   "specialization": {
+    "id": "BILIURINPRES",
+    "iri": "https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/BILIURINPRES",
+    "short_name": "Bilirubin Presence in Urine",
+    "specimen": "URINE",
+    "method": null,
+    "unit": null,
+    "unit_options": null
+   },
+   "specialization_options": [
+    {
+     "id": "BILIURINPRES",
+     "short_name": "Bilirubin Presence in Urine",
+     "specimen": "URINE",
+     "method": null
+    },
+    {
+     "id": "BILIURIN",
+     "short_name": "Bilirubin Concentration in Urine",
+     "specimen": "URINE",
+     "method": null
+    },
+    {
+     "id": "BILISERPL",
+     "short_name": "Bilirubin Concentration in Serum or Plasma",
+     "specimen": "SERUM OR PLASMA",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_full",
+   "matched_text": "bilirubin",
+   "specialization_rule": "specimen:panel_label+category:panel_label",
+   "review_status": "toReview",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "doubt",
+    "reason": "Specialization: urine is implied by urinalysis, but the protocol does not say whether presence or concentration is reported."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0027",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-03/item/3",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-03",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/soa-tables-v1/u-t01-r019"
+   ],
+   "activity_names": [
+    "Clinical laboratory tests"
+   ],
+   "detail_label": "Urinalysis",
+   "item_text": "Glucose",
+   "domain": "LB",
+   "test": {
+    "testcd": "GLUC",
+    "test_name": "Glucose",
+    "nci_code": "C105585",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C105585"
+   },
+   "specialization": null,
+   "specialization_options": [
+    {
+     "id": "GLUCURINPRES",
+     "short_name": "Glucose Presence in Urine",
+     "specimen": "URINE",
+     "method": null
+    },
+    {
+     "id": "GLUCURIN",
+     "short_name": "Glucose Concentration in Urine",
+     "specimen": "URINE",
+     "method": null
+    },
+    {
+     "id": "GLUCUA",
+     "short_name": "Glucose Presence in Urine by Test Strip",
+     "specimen": "URINE",
+     "method": "TEST STRIP"
+    },
+    {
+     "id": "GLUCSERPLMT",
+     "short_name": "Glucose Concentration in Serum or Plasma Meal Tolerance Test",
+     "specimen": "SERUM OR PLASMA",
+     "method": null
+    },
+    {
+     "id": "GLUCSERPL",
+     "short_name": "Glucose Concentration in Serum or Plasma",
+     "specimen": "SERUM OR PLASMA",
+     "method": null
+    },
+    {
+     "id": "GLUCSER",
+     "short_name": "Glucose Concentration in Serum",
+     "specimen": "SERUM",
+     "method": null
+    },
+    {
+     "id": "GLUCPL",
+     "short_name": "Glucose Concentration in Plasma",
+     "specimen": "PLASMA",
+     "method": null
+    },
+    {
+     "id": "GLUCBLD",
+     "short_name": "Glucose Concentration in Blood",
+     "specimen": "BLOOD",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_full",
+   "matched_text": "glucose",
+   "specialization_rule": "specimen:panel_label+no-method",
+   "review_status": "toReview",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "not_applicable",
+    "reason": "Test: urine glucose matches; specialization: none was chosen."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0028",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-03/item/4",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-03",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/soa-tables-v1/u-t01-r019"
+   ],
+   "activity_names": [
+    "Clinical laboratory tests"
+   ],
+   "detail_label": "Urinalysis",
+   "item_text": "Ketones",
+   "domain": "LB",
+   "test": {
+    "testcd": "KETONES",
+    "test_name": "Ketones",
+    "nci_code": "C64854",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64854"
+   },
+   "specialization": null,
+   "specialization_options": [
+    {
+     "id": "KETONESURINPRES",
+     "short_name": "Ketone Presence in Urine",
+     "specimen": "URINE",
+     "method": null
+    },
+    {
+     "id": "KETONESURIN",
+     "short_name": "Ketone Concentration in Urine",
+     "specimen": "URINE",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_full",
+   "matched_text": "ketones",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "not_applicable",
+    "reason": "Test: ketones match; specialization: none was chosen."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0029",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-03/item/5",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-03",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/soa-tables-v1/u-t01-r019"
+   ],
+   "activity_names": [
+    "Clinical laboratory tests"
+   ],
+   "detail_label": "Urinalysis",
+   "item_text": "Nitrite",
+   "domain": "LB",
+   "test": {
+    "testcd": "NITRITE",
+    "test_name": "Nitrite",
+    "nci_code": "C64810",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64810"
+   },
+   "specialization": null,
+   "specialization_options": [
+    {
+     "id": "UROBILURINPRES",
+     "short_name": "Urobilinogen Presence in Urine",
+     "specimen": "URINE",
+     "method": null
+    },
+    {
+     "id": "NITRITEURINPRES",
+     "short_name": "Nitrite Presence in Urine",
+     "specimen": "URINE",
+     "method": null
+    },
+    {
+     "id": "NITRITEURIN",
+     "short_name": "Nitrite Concentration in Urine",
+     "specimen": "URINE",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_full",
+   "matched_text": "nitrite",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "not_applicable",
+    "reason": "Test: nitrite matches; specialization: none was chosen, and the urobilinogen candidate listed here is unrelated to nitrite."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0030",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-03/item/6",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-03",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/soa-tables-v1/u-t01-r019"
+   ],
+   "activity_names": [
+    "Clinical laboratory tests"
+   ],
+   "detail_label": "Urinalysis",
+   "item_text": "pH",
+   "domain": "LB",
+   "test": {
+    "testcd": "PH",
+    "test_name": "pH",
+    "nci_code": "C45997",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C45997"
+   },
+   "specialization": {
+    "id": "PHURIN",
+    "iri": "https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/PHURIN",
+    "short_name": "pH concentration in Urine",
+    "specimen": "URINE",
+    "method": null,
+    "unit": null,
+    "unit_options": null
+   },
+   "specialization_options": [
+    {
+     "id": "PHURIN",
+     "short_name": "pH concentration in Urine",
+     "specimen": "URINE",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_full",
+   "matched_text": "ph",
+   "specialization_rule": "single",
+   "review_status": "autoAccepted",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "agree",
+    "reason": "Test: pH matches; specialization: urine fits urinalysis."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0031",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-03/item/7",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-03",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/soa-tables-v1/u-t01-r019"
+   ],
+   "activity_names": [
+    "Clinical laboratory tests"
+   ],
+   "detail_label": "Urinalysis",
+   "item_text": "Protein",
+   "domain": "LB",
+   "test": {
+    "testcd": "PROT",
+    "test_name": "Protein",
+    "nci_code": "C64858",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64858"
+   },
+   "specialization": null,
+   "specialization_options": [
+    {
+     "id": "PROTURINPRES",
+     "short_name": "Protein Presence in Urine",
+     "specimen": "URINE",
+     "method": null
+    },
+    {
+     "id": "PROTURIN",
+     "short_name": "Protein Concentration in Urine",
+     "specimen": "URINE",
+     "method": null
+    },
+    {
+     "id": "PROTSERPL",
+     "short_name": "Protein Concentration in Serum or Plasma",
+     "specimen": "SERUM OR PLASMA",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_full",
+   "matched_text": "protein",
+   "specialization_rule": "specimen:panel_label",
+   "review_status": "toReview",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "not_applicable",
+    "reason": "Test: urine protein matches; specialization: none was chosen."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0032",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-03/item/8",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-03",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/soa-tables-v1/u-t01-r019"
+   ],
+   "activity_names": [
+    "Clinical laboratory tests"
+   ],
+   "detail_label": "Urinalysis",
+   "item_text": "Specific gravity",
+   "domain": "LB",
+   "test": {
+    "testcd": "SPGRAV",
+    "test_name": "Specific Gravity",
+    "nci_code": "C64832",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64832"
+   },
+   "specialization": {
+    "id": "SPGRAVURIN",
+    "iri": "https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/SPGRAVURIN",
+    "short_name": "Specific Gravity in Urine",
+    "specimen": "URINE",
+    "method": null,
+    "unit": null,
+    "unit_options": null
+   },
+   "specialization_options": [
+    {
+     "id": "SPGRAVURIN",
+     "short_name": "Specific Gravity in Urine",
+     "specimen": "URINE",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_full",
+   "matched_text": "specific gravity",
+   "specialization_rule": "single",
+   "review_status": "autoAccepted",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "agree",
+    "reason": "Test: specific gravity matches; specialization: urine fits urinalysis."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0033",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-03/item/9",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-03",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/soa-tables-v1/u-t01-r019"
+   ],
+   "activity_names": [
+    "Clinical laboratory tests"
+   ],
+   "detail_label": "Urinalysis",
+   "item_text": "Urobilinogen",
+   "domain": "LB",
+   "test": {
+    "testcd": "UROBIL",
+    "test_name": "Urobilinogen",
+    "nci_code": "C64816",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64816"
+   },
+   "specialization": {
+    "id": "UROBILURIN",
+    "iri": "https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/UROBILURIN",
+    "short_name": "Urobilinogen Concentration in Urine",
+    "specimen": "URINE",
+    "method": null,
+    "unit": "umol/L",
+    "unit_options": "EU;mg/dL;umol/L"
+   },
+   "specialization_options": [
+    {
+     "id": "UROBILURIN",
+     "short_name": "Urobilinogen Concentration in Urine",
+     "specimen": "URINE",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_full",
+   "matched_text": "urobilinogen",
+   "specialization_rule": "single",
+   "review_status": "autoAccepted",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "doubt",
+    "reason": "Specialization: urine is implied by urinalysis, but the protocol does not say whether a concentration or a presence result is reported."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0034",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-08/item/1",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-08",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/soa-tables-v1/u-t01-r013"
+   ],
+   "activity_names": [
+    "Pregnancy test"
+   ],
+   "detail_label": "Pregnancy test",
+   "item_text": "Pregnancy test",
+   "domain": "LB",
+   "test": {
+    "testcd": "HCG",
+    "test_name": "Choriogonadotropin Beta",
+    "nci_code": "C64851",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64851"
+   },
+   "specialization": null,
+   "specialization_options": [
+    {
+     "id": "HCGURIN",
+     "short_name": "HCG Presence in Urine",
+     "specimen": "URINE",
+     "method": null
+    },
+    {
+     "id": "HCGSERPL",
+     "short_name": "HCG Presence in Serum or Plasma",
+     "specimen": "SERUM OR PLASMA",
+     "method": null
+    },
+    {
+     "id": "HCGCNCTSERPL",
+     "short_name": "HCG Concentration in Serum or Plasma",
+     "specimen": "SERUM OR PLASMA",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_full",
+   "matched_text": "pregnancy test",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "not_applicable",
+    "reason": "Test: a pregnancy test measures hCG, so the choriogonadotropin beta term is reasonable; specialization: none was chosen, and the protocol states serum at screening and urine at other times."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0035",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-09/item/1",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-09",
+   "activities": [],
+   "activity_names": [],
+   "detail_label": "Hematology",
+   "item_text": "Hemoglobin",
+   "domain": "LB",
+   "test": {
+    "testcd": "HGB",
+    "test_name": "Hemoglobin",
+    "nci_code": "C64848",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64848"
+   },
+   "specialization": null,
+   "specialization_options": [
+    {
+     "id": "HGBBLDPRES",
+     "short_name": "Hemoglobin Presence in Blood",
+     "specimen": "BLOOD",
+     "method": null
+    },
+    {
+     "id": "HGBBLDDIP",
+     "short_name": "Hemoglobin in Blood by Dipstick",
+     "specimen": "BLOOD",
+     "method": "DIPSTICK MEASUREMENT METHOD"
+    },
+    {
+     "id": "HGBBLD",
+     "short_name": "Hemoglobin Concentration in Blood",
+     "specimen": "BLOOD",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_full",
+   "matched_text": "hemoglobin",
+   "specialization_rule": "no-method",
+   "review_status": "toReview",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "not_applicable",
+    "reason": "Test: hemoglobin in hematology matches; specialization: none was chosen."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0036",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-09/item/2",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-09",
+   "activities": [],
+   "activity_names": [],
+   "detail_label": "Hematology",
+   "item_text": "Hematocrit",
+   "domain": "LB",
+   "test": {
+    "testcd": "HCT",
+    "test_name": "Hematocrit",
+    "nci_code": "C64796",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64796"
+   },
+   "specialization": {
+    "id": "HCTBLD",
+    "iri": "https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/HCTBLD",
+    "short_name": "Hematocrit of Blood",
+    "specimen": "BLOOD",
+    "method": null,
+    "unit": "fraction of 1",
+    "unit_options": "fraction of 1"
+   },
+   "specialization_options": [
+    {
+     "id": "HCTBLD",
+     "short_name": "Hematocrit of Blood",
+     "specimen": "BLOOD",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_full",
+   "matched_text": "hematocrit",
+   "specialization_rule": "single",
+   "review_status": "autoAccepted",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "agree",
+    "reason": "Test: hematocrit matches; specialization: blood fits hematology."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0037",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-09/item/3",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-09",
+   "activities": [],
+   "activity_names": [],
+   "detail_label": "Hematology",
+   "item_text": "Erythrocytes (RBCs - red blood cells)",
+   "domain": "LB",
+   "test": {
+    "testcd": "RBC",
+    "test_name": "Erythrocytes",
+    "nci_code": "C51946",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C51946"
+   },
+   "specialization": {
+    "id": "RBCBLD",
+    "iri": "https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/RBCBLD",
+    "short_name": "Erythrocyte Count in Blood",
+    "specimen": "BLOOD",
+    "method": null,
+    "unit": "10^12/L",
+    "unit_options": "10^12/L"
+   },
+   "specialization_options": [
+    {
+     "id": "RBCURINSEDPRES",
+     "short_name": "Erythrocyte Presence in Urine Sediment",
+     "specimen": "URINE SEDIMENT",
+     "method": null
+    },
+    {
+     "id": "RBCURINPRES",
+     "short_name": "Erythrocyte Presence in Urine",
+     "specimen": "URINE",
+     "method": null
+    },
+    {
+     "id": "RBCURINDIP",
+     "short_name": "Erythrocyte Concentration in Urine by Dipstick",
+     "specimen": "URINE",
+     "method": "DIPSTICK MEASUREMENT METHOD"
+    },
+    {
+     "id": "RBCURIN",
+     "short_name": "Erythrocyte Concentration in Urine",
+     "specimen": "URINE",
+     "method": null
+    },
+    {
+     "id": "RBCBLD",
+     "short_name": "Erythrocyte Count in Blood",
+     "specimen": "BLOOD",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_main",
+   "matched_text": "erythrocytes",
+   "specialization_rule": "specimen:item",
+   "review_status": "toReview",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "agree",
+    "reason": "Test: erythrocytes match; specialization: a blood count fits hematology."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0038",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-09/item/4",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-09",
+   "activities": [],
+   "activity_names": [],
+   "detail_label": "Hematology",
+   "item_text": "Leukocytes (WBCs - white blood cells)",
+   "domain": "LB",
+   "test": {
+    "testcd": "WBC",
+    "test_name": "Leukocytes",
+    "nci_code": "C51948",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C51948"
+   },
+   "specialization": {
+    "id": "WBCBLD",
+    "iri": "https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/WBCBLD",
+    "short_name": "Leukocyte Count in Blood",
+    "specimen": "BLOOD",
+    "method": null,
+    "unit": "10^9/L",
+    "unit_options": "10^9/L"
+   },
+   "specialization_options": [
+    {
+     "id": "WBCURINSEDPRES",
+     "short_name": "Leukocyte Presence in Urine Sediment",
+     "specimen": "URINE SEDIMENT",
+     "method": null
+    },
+    {
+     "id": "WBCURINPRES",
+     "short_name": "Leukocyte Presence in Urine",
+     "specimen": "URINE",
+     "method": null
+    },
+    {
+     "id": "WBCURINDIP",
+     "short_name": "Leukocyte Concentration in Urine by Dipstick",
+     "specimen": "URINE",
+     "method": "DIPSTICK MEASUREMENT METHOD"
+    },
+    {
+     "id": "WBCURIN",
+     "short_name": "Leukocyte Concentration in Urine",
+     "specimen": "URINE",
+     "method": null
+    },
+    {
+     "id": "WBCBLD",
+     "short_name": "Leukocyte Count in Blood",
+     "specimen": "BLOOD",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_main",
+   "matched_text": "leukocytes",
+   "specialization_rule": "specimen:item",
+   "review_status": "toReview",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "agree",
+    "reason": "Test: leukocytes match; specialization: a blood count fits hematology."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0039",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-09/item/6",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-09",
+   "activities": [],
+   "activity_names": [],
+   "detail_label": "Hematology",
+   "item_text": "Lymphocytes",
+   "domain": "LB",
+   "test": {
+    "testcd": "LYM",
+    "test_name": "Lymphocytes",
+    "nci_code": "C51949",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C51949"
+   },
+   "specialization": {
+    "id": "LYMPHBLD",
+    "iri": "https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/LYMPHBLD",
+    "short_name": "Lymphocyte Count in Blood",
+    "specimen": "BLOOD",
+    "method": null,
+    "unit": "10^9/L",
+    "unit_options": "10^9/L"
+   },
+   "specialization_options": [
+    {
+     "id": "LYMPHBLD",
+     "short_name": "Lymphocyte Count in Blood",
+     "specimen": "BLOOD",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_full",
+   "matched_text": "lymphocytes",
+   "specialization_rule": "single",
+   "review_status": "autoAccepted",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "agree",
+    "reason": "Test: lymphocytes match; specialization: blood fits hematology."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0040",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-09/item/7",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-09",
+   "activities": [],
+   "activity_names": [],
+   "detail_label": "Hematology",
+   "item_text": "Monocytes",
+   "domain": "LB",
+   "test": {
+    "testcd": "MONO",
+    "test_name": "Monocytes",
+    "nci_code": "C64823",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64823"
+   },
+   "specialization": {
+    "id": "MONOBLD",
+    "iri": "https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/MONOBLD",
+    "short_name": "Monocyte Count in Blood",
+    "specimen": "BLOOD",
+    "method": null,
+    "unit": "10^9/L",
+    "unit_options": "10^9/L"
+   },
+   "specialization_options": [
+    {
+     "id": "MONOBLD",
+     "short_name": "Monocyte Count in Blood",
+     "specimen": "BLOOD",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_full",
+   "matched_text": "monocytes",
+   "specialization_rule": "single",
+   "review_status": "autoAccepted",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "agree",
+    "reason": "Test: monocytes match; specialization: blood fits hematology."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0041",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-09/item/8",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-09",
+   "activities": [],
+   "activity_names": [],
+   "detail_label": "Hematology",
+   "item_text": "Basophils",
+   "domain": "LB",
+   "test": {
+    "testcd": "BASO",
+    "test_name": "Basophils",
+    "nci_code": "C64470",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64470"
+   },
+   "specialization": {
+    "id": "BASOBLD",
+    "iri": "https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/BASOBLD",
+    "short_name": "Basophil Count in Blood",
+    "specimen": "BLOOD",
+    "method": null,
+    "unit": "10^9/L",
+    "unit_options": "10^9/L;10^6/L"
+   },
+   "specialization_options": [
+    {
+     "id": "BASOBLD",
+     "short_name": "Basophil Count in Blood",
+     "specimen": "BLOOD",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_full",
+   "matched_text": "basophils",
+   "specialization_rule": "single",
+   "review_status": "autoAccepted",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "agree",
+    "reason": "Test: basophils match; specialization: blood fits hematology."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0042",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-09/item/9",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-09",
+   "activities": [],
+   "activity_names": [],
+   "detail_label": "Hematology",
+   "item_text": "Eosinophils",
+   "domain": "LB",
+   "test": {
+    "testcd": "EOS",
+    "test_name": "Eosinophils",
+    "nci_code": "C64550",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64550"
+   },
+   "specialization": {
+    "id": "EOSBLD",
+    "iri": "https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/EOSBLD",
+    "short_name": "Eosinophil Count in Blood",
+    "specimen": "BLOOD",
+    "method": null,
+    "unit": "10^9/L",
+    "unit_options": "10^9/L"
+   },
+   "specialization_options": [
+    {
+     "id": "EOSBLD",
+     "short_name": "Eosinophil Count in Blood",
+     "specimen": "BLOOD",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_full",
+   "matched_text": "eosinophils",
+   "specialization_rule": "single",
+   "review_status": "autoAccepted",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "agree",
+    "reason": "Test: eosinophils match; specialization: blood fits hematology."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0043",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-09/item/10",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-09",
+   "activities": [],
+   "activity_names": [],
+   "detail_label": "Hematology",
+   "item_text": "Platelets",
+   "domain": "LB",
+   "test": {
+    "testcd": "PLAT",
+    "test_name": "Platelets",
+    "nci_code": "C51951",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C51951"
+   },
+   "specialization": {
+    "id": "PLATBLD",
+    "iri": "https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/PLATBLD",
+    "short_name": "Platelet Count in Blood",
+    "specimen": "BLOOD",
+    "method": null,
+    "unit": "10^9/L",
+    "unit_options": "10^9/L"
+   },
+   "specialization_options": [
+    {
+     "id": "PLATBLD",
+     "short_name": "Platelet Count in Blood",
+     "specimen": "BLOOD",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_full",
+   "matched_text": "platelets",
+   "specialization_rule": "single",
+   "review_status": "autoAccepted",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "agree",
+    "reason": "Test: platelets match; specialization: blood fits hematology."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0044",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-09/item/11",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-09",
+   "activities": [],
+   "activity_names": [],
+   "detail_label": "Hematology",
+   "item_text": "Cell morphology (RBC and WBC)",
+   "domain": "LB",
+   "test": {
+    "testcd": "CEMORPH",
+    "test_name": "Cell Morphology",
+    "nci_code": "C184342",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C184342"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "ct_main",
+   "matched_text": "cell morphology",
+   "specialization_rule": null,
+   "review_status": "autoAccepted",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "not_applicable",
+    "reason": "Test: the generic cell morphology term covers RBC and WBC morphology; specialization: none was chosen."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0045",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-10/item/1",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-10",
+   "activities": [],
+   "activity_names": [],
+   "detail_label": "Clinical Chemistry",
+   "item_text": "Total bilirubin (TBL)",
+   "domain": "LB",
+   "test": {
+    "testcd": "BILI",
+    "test_name": "Bilirubin",
+    "nci_code": "C38037",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C38037"
+   },
+   "specialization": null,
+   "specialization_options": [
+    {
+     "id": "BILIURINPRES",
+     "short_name": "Bilirubin Presence in Urine",
+     "specimen": "URINE",
+     "method": null
+    },
+    {
+     "id": "BILIURIN",
+     "short_name": "Bilirubin Concentration in Urine",
+     "specimen": "URINE",
+     "method": null
+    },
+    {
+     "id": "BILISERPL",
+     "short_name": "Bilirubin Concentration in Serum or Plasma",
+     "specimen": "SERUM OR PLASMA",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_main",
+   "matched_text": "total bilirubin",
+   "specialization_rule": "category:panel_label",
+   "review_status": "toReview",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "not_applicable",
+    "reason": "Test: total bilirubin matches; specialization: none was chosen."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0046",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-10/item/2",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-10",
+   "activities": [],
+   "activity_names": [],
+   "detail_label": "Clinical Chemistry",
+   "item_text": "Direct bilirubin",
+   "domain": "LB",
+   "test": {
+    "testcd": "BILDIR",
+    "test_name": "Direct Bilirubin",
+    "nci_code": "C64481",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64481"
+   },
+   "specialization": {
+    "id": "BILDIRSERPL",
+    "iri": "https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/BILDIRSERPL",
+    "short_name": "Direct Bilirubin Concentration in Serum or Plasma",
+    "specimen": "SERUM OR PLASMA",
+    "method": null,
+    "unit": "umol/L",
+    "unit_options": "mg/dL;mg/L;mmol/L;umol/L"
+   },
+   "specialization_options": [
+    {
+     "id": "BILDIRSERPL",
+     "short_name": "Direct Bilirubin Concentration in Serum or Plasma",
+     "specimen": "SERUM OR PLASMA",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_full",
+   "matched_text": "direct bilirubin",
+   "specialization_rule": "single",
+   "review_status": "autoAccepted",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "agree",
+    "reason": "Test: direct bilirubin matches; specialization: serum or plasma fits clinical chemistry."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0047",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-10/item/3",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-10",
+   "activities": [],
+   "activity_names": [],
+   "detail_label": "Clinical Chemistry",
+   "item_text": "Alkaline phosphatase (ALP)",
+   "domain": "LB",
+   "test": {
+    "testcd": "ALP",
+    "test_name": "Alkaline Phosphatase",
+    "nci_code": "C64432",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64432"
+   },
+   "specialization": {
+    "id": "ALPSERPL",
+    "iri": "https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/ALPSERPL",
+    "short_name": "Alkaline Phosphatase Concentration in Serum or Plasma",
+    "specimen": "SERUM OR PLASMA",
+    "method": null,
+    "unit": "ukat/L",
+    "unit_options": "U/L;ukat/L;IU/L"
+   },
+   "specialization_options": [
+    {
+     "id": "ALPSERPL",
+     "short_name": "Alkaline Phosphatase Concentration in Serum or Plasma",
+     "specimen": "SERUM OR PLASMA",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_main",
+   "matched_text": "alkaline phosphatase",
+   "specialization_rule": "single",
+   "review_status": "autoAccepted",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "agree",
+    "reason": "Test: ALP matches; specialization: serum or plasma fits clinical chemistry."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0048",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-10/item/4",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-10",
+   "activities": [],
+   "activity_names": [],
+   "detail_label": "Clinical Chemistry",
+   "item_text": "Alanine aminotransferase (ALT)",
+   "domain": "LB",
+   "test": {
+    "testcd": "ALT",
+    "test_name": "Alanine Aminotransferase",
+    "nci_code": "C64433",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64433"
+   },
+   "specialization": {
+    "id": "ALTSERPL",
+    "iri": "https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/ALTSERPL",
+    "short_name": "Alanine Aminotransferase Concentration in Serum or Plasma",
+    "specimen": "SERUM OR PLASMA",
+    "method": null,
+    "unit": "nkat/L",
+    "unit_options": "U/L;ukat/L;IU/L;nkat/L"
+   },
+   "specialization_options": [
+    {
+     "id": "ALTSERPL",
+     "short_name": "Alanine Aminotransferase Concentration in Serum or Plasma",
+     "specimen": "SERUM OR PLASMA",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_main",
+   "matched_text": "alanine aminotransferase",
+   "specialization_rule": "single",
+   "review_status": "autoAccepted",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "agree",
+    "reason": "Test: ALT matches; specialization: serum or plasma fits clinical chemistry."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0049",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-10/item/5",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-10",
+   "activities": [],
+   "activity_names": [],
+   "detail_label": "Clinical Chemistry",
+   "item_text": "Aspartate aminotransferase (AST)",
+   "domain": "LB",
+   "test": {
+    "testcd": "AST",
+    "test_name": "Aspartate Aminotransferase",
+    "nci_code": "C64467",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64467"
+   },
+   "specialization": {
+    "id": "ASTSERPL",
+    "iri": "https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/ASTSERPL",
+    "short_name": "Aspartate Aminotransferase in Serum or Plasma",
+    "specimen": "SERUM OR PLASMA",
+    "method": null,
+    "unit": "ukat/L",
+    "unit_options": "U/L;ukat/L;IU/L"
+   },
+   "specialization_options": [
+    {
+     "id": "ASTSERPL",
+     "short_name": "Aspartate Aminotransferase in Serum or Plasma",
+     "specimen": "SERUM OR PLASMA",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_main",
+   "matched_text": "aspartate aminotransferase",
+   "specialization_rule": "single",
+   "review_status": "autoAccepted",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "agree",
+    "reason": "Test: AST matches; specialization: serum or plasma fits clinical chemistry."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0050",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-10/item/6",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-10",
+   "activities": [],
+   "activity_names": [],
+   "detail_label": "Clinical Chemistry",
+   "item_text": "Gamma-glutamyl transferase (GGT)",
+   "domain": "LB",
+   "test": {
+    "testcd": "GGT",
+    "test_name": "Gamma Glutamyl Transferase",
+    "nci_code": "C64847",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64847"
+   },
+   "specialization": {
+    "id": "GGTSERPL",
+    "iri": "https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/GGTSERPL",
+    "short_name": "Gamma Glutamyl Transpeptidase Concentration in Serum or Plasma",
+    "specimen": "SERUM OR PLASMA",
+    "method": null,
+    "unit": "ukat/L",
+    "unit_options": "U/L;IU/L;nkat/L;ukat/L"
+   },
+   "specialization_options": [
+    {
+     "id": "GGTSERPL",
+     "short_name": "Gamma Glutamyl Transpeptidase Concentration in Serum or Plasma",
+     "specimen": "SERUM OR PLASMA",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_paren",
+   "matched_text": "ggt",
+   "specialization_rule": "single",
+   "review_status": "toReview",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "agree",
+    "reason": "Test: GGT (transferase, also called transpeptidase) matches; specialization: serum or plasma fits clinical chemistry."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0051",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-10/item/7",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-10",
+   "activities": [],
+   "activity_names": [],
+   "detail_label": "Clinical Chemistry",
+   "item_text": "Creatine kinase (CK)",
+   "domain": "LB",
+   "test": {
+    "testcd": "CK",
+    "test_name": "Creatine Kinase",
+    "nci_code": "C64489",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64489"
+   },
+   "specialization": null,
+   "specialization_options": [
+    {
+     "id": "CKSERPL",
+     "short_name": "Creatine Kinase Concentration in Serum or Plasma",
+     "specimen": "SERUM OR PLASMA",
+     "method": null
+    },
+    {
+     "id": "CKBLD",
+     "short_name": "Creatine Kinase Concentration in Blood",
+     "specimen": "BLOOD",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_main",
+   "matched_text": "creatine kinase",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "not_applicable",
+    "reason": "Test: creatine kinase matches; specialization: none was chosen."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0052",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-11/item/1",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-11",
+   "activities": [],
+   "activity_names": [],
+   "detail_label": "Other Chemistry",
+   "item_text": "Acetaminophen",
+   "domain": "LB",
+   "test": {
+    "testcd": "ACETAMIN",
+    "test_name": "Acetaminophen",
+    "nci_code": "C135398",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C135398"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "ct_full",
+   "matched_text": "acetaminophen",
+   "specialization_rule": null,
+   "review_status": "autoAccepted",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "not_applicable",
+    "reason": "Test: acetaminophen level matches; specialization: none was chosen or available."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0053",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-11/item/4",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-11",
+   "activities": [],
+   "activity_names": [],
+   "detail_label": "Other Chemistry",
+   "item_text": "Ceruloplasmin",
+   "domain": "LB",
+   "test": {
+    "testcd": "CRLPLSMN",
+    "test_name": "Ceruloplasmin",
+    "nci_code": "C100432",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C100432"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "ct_full",
+   "matched_text": "ceruloplasmin",
+   "specialization_rule": null,
+   "review_status": "autoAccepted",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "not_applicable",
+    "reason": "Test: ceruloplasmin matches; specialization: none was chosen or available."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0054",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-11/item/5",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-11",
+   "activities": [],
+   "activity_names": [],
+   "detail_label": "Other Chemistry",
+   "item_text": "Copper",
+   "domain": "LB",
+   "test": {
+    "testcd": "COPPER",
+    "test_name": "Copper",
+    "nci_code": "C111161",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C111161"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "ct_full",
+   "matched_text": "copper",
+   "specialization_rule": null,
+   "review_status": "autoAccepted",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "not_applicable",
+    "reason": "Test: copper matches; specialization: none was chosen or available."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0055",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-11/item/7",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-11",
+   "activities": [],
+   "activity_names": [],
+   "detail_label": "Other Chemistry",
+   "item_text": "Haptoglobin",
+   "domain": "LB",
+   "test": {
+    "testcd": "HAPTOG",
+    "test_name": "Haptoglobin",
+    "nci_code": "C74740",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C74740"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "ct_full",
+   "matched_text": "haptoglobin",
+   "specialization_rule": null,
+   "review_status": "autoAccepted",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "not_applicable",
+    "reason": "Test: haptoglobin matches; specialization: none was chosen or available."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0056",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-11/item/11",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-11",
+   "activities": [],
+   "activity_names": [],
+   "detail_label": "Other Chemistry",
+   "item_text": "Phosphatidylethanol (PEth)",
+   "domain": "LB",
+   "test": {
+    "testcd": "PPTDETH",
+    "test_name": "Phosphatidylethanol",
+    "nci_code": "C187820",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C187820"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "ct_main",
+   "matched_text": "phosphatidylethanol",
+   "specialization_rule": null,
+   "review_status": "autoAccepted",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "not_applicable",
+    "reason": "Test: phosphatidylethanol matches; specialization: none was chosen or available."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0057",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-12/item/1",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-12",
+   "activities": [],
+   "activity_names": [],
+   "detail_label": "Coagulation",
+   "item_text": "Prothrombin time, international normalized ratio (INR) (PT-INR)",
+   "domain": "LB",
+   "test": {
+    "testcd": "INR",
+    "test_name": "Prothrombin Intl. Normalized Ratio",
+    "nci_code": "C64805",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64805"
+   },
+   "specialization": null,
+   "specialization_options": [
+    {
+     "id": "INRPPP",
+     "short_name": "Prothrombin Intl. Normalized Ratio in Platelet Poor Plasma",
+     "specimen": "PLATELET POOR PLASMA",
+     "method": null
+    },
+    {
+     "id": "INRBLD",
+     "short_name": "Prothrombin Intl. Normalized Ratio in Blood",
+     "specimen": "BLOOD",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_paren",
+   "matched_text": "inr",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "not_applicable",
+    "reason": "Test: PT-INR matches the prothrombin INR term; specialization: none was chosen."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0058",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-14/item/1",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-14",
+   "activities": [],
+   "activity_names": [],
+   "detail_label": "Urine Chemistry",
+   "item_text": "Drug screen",
+   "domain": "LB",
+   "test": {
+    "testcd": "DRUGSCR",
+    "test_name": "Drug Screen",
+    "nci_code": "C78139",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C78139"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "ct_full",
+   "matched_text": "drug screen",
+   "specialization_rule": null,
+   "review_status": "autoAccepted",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "not_applicable",
+    "reason": "Test: drug screen in urine chemistry matches the drug-of-abuse screen term; specialization: none was chosen or available."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0059",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-14/item/2",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-14",
+   "activities": [],
+   "activity_names": [],
+   "detail_label": "Urine Chemistry",
+   "item_text": "Ethyl glucuronide (EtG)",
+   "domain": "LB",
+   "test": {
+    "testcd": "ETG",
+    "test_name": "Ethyl Glucuronide",
+    "nci_code": "C170584",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C170584"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "ct_main",
+   "matched_text": "ethyl glucuronide",
+   "specialization_rule": null,
+   "review_status": "autoAccepted",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "not_applicable",
+    "reason": "Test: ethyl glucuronide matches; specialization: none was chosen or available."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0060",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/lab_and_purpose-02",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/lab_and_purpose-02",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/soa-tables-v1/u-t01-r014"
+   ],
+   "activity_names": [
+    "Urine drug screen (including cotinine)"
+   ],
+   "detail_label": "Urine drug screen (including cotinine)",
+   "item_text": "Urine drug screen (including cotinine)",
+   "domain": "LB",
+   "test": {
+    "testcd": "DRUGSCR",
+    "test_name": "Drug Screen",
+    "nci_code": "C78139",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C78139"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "ai",
+   "matched_text": "Urine drug screen (including cotinine)",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": {
+    "confidence": "medium",
+    "reason": "A urine drug screen maps to Drug Screen; cotinine is named as part of it and may need a separate Cotinine (C92249) record, which the reviewer should check."
+   },
+   "check": null
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0061",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/lab_and_purpose-03",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/lab_and_purpose-03",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/soa-tables-v1/u-t01-r015"
+   ],
+   "activity_names": [
+    "Ethanol test"
+   ],
+   "detail_label": "Ethanol test",
+   "item_text": "Ethanol test",
+   "domain": "LB",
+   "test": {
+    "testcd": "ETHANOL",
+    "test_name": "Ethanol",
+    "nci_code": "C74693",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C74693"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "ai",
+   "matched_text": "Ethanol test",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": {
+    "confidence": "high",
+    "reason": "An ethanol test is a measurement of ethanol."
+   },
+   "check": null
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0062",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-01/item/4",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-01",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/soa-tables-v1/u-t01-r019"
+   ],
+   "activity_names": [
+    "Clinical laboratory tests"
+   ],
+   "detail_label": "Hematology",
+   "item_text": "Mean cell volume",
+   "domain": "LB",
+   "test": {
+    "testcd": "MCV",
+    "test_name": "Ery. Mean Corpuscular Volume",
+    "nci_code": "C64799",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64799"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "ai",
+   "matched_text": "Mean cell volume",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": {
+    "confidence": "high",
+    "reason": "Mean cell volume is the erythrocyte mean corpuscular volume (MCV)."
+   },
+   "check": null
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0063",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-01/item/5",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-01",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/soa-tables-v1/u-t01-r019"
+   ],
+   "activity_names": [
+    "Clinical laboratory tests"
+   ],
+   "detail_label": "Hematology",
+   "item_text": "Mean cell hemoglobin",
+   "domain": "LB",
+   "test": {
+    "testcd": "MCH",
+    "test_name": "Ery. Mean Corpuscular Hemoglobin",
+    "nci_code": "C64797",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64797"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "ai",
+   "matched_text": "Mean cell hemoglobin",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": {
+    "confidence": "high",
+    "reason": "Mean cell hemoglobin is the erythrocyte mean corpuscular hemoglobin (MCH)."
+   },
+   "check": null
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0064",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-01/item/6",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-01",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/soa-tables-v1/u-t01-r019"
+   ],
+   "activity_names": [
+    "Clinical laboratory tests"
+   ],
+   "detail_label": "Hematology",
+   "item_text": "Mean cell hemoglobin concentration",
+   "domain": "LB",
+   "test": {
+    "testcd": "MCHC",
+    "test_name": "Ery. Mean Corpuscular HGB Concentration",
+    "nci_code": "C64798",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64798"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "ai",
+   "matched_text": "Mean cell hemoglobin concentration",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": {
+    "confidence": "high",
+    "reason": "Mean cell hemoglobin concentration is the erythrocyte mean corpuscular hemoglobin concentration (MCHC)."
+   },
+   "check": null
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0065",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-01/item/9",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-01",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/soa-tables-v1/u-t01-r019"
+   ],
+   "activity_names": [
+    "Clinical laboratory tests"
+   ],
+   "detail_label": "Hematology",
+   "item_text": "Differential WBC (Absolute counts and %) of: Basophils",
+   "domain": "LB",
+   "test": {
+    "testcd": "BASO",
+    "test_name": "Basophils",
+    "nci_code": "C64470",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64470"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "ai",
+   "matched_text": "Differential WBC (Absolute counts and %) of: Basophils",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": {
+    "confidence": "medium",
+    "reason": "The absolute basophil count maps to Basophils; the percentage would map to Basophils/Leukocytes (C64471)."
+   },
+   "check": null
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0066",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-02/item/6",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-02",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/soa-tables-v1/u-t01-r019"
+   ],
+   "activity_names": [
+    "Clinical laboratory tests"
+   ],
+   "detail_label": "Clinical Chemistry",
+   "item_text": "Blood urea nitrogen",
+   "domain": "LB",
+   "test": {
+    "testcd": "UREAN",
+    "test_name": "Urea Nitrogen",
+    "nci_code": "C125949",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C125949"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "ai",
+   "matched_text": "Blood urea nitrogen",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": {
+    "confidence": "high",
+    "reason": "Blood urea nitrogen is Urea Nitrogen measured in blood."
+   },
+   "check": null
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0067",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-02/item/11",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-02",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/soa-tables-v1/u-t01-r019"
+   ],
+   "activity_names": [
+    "Clinical laboratory tests"
+   ],
+   "detail_label": "Clinical Chemistry",
+   "item_text": "Creatinine phosphokinase",
+   "domain": "LB",
+   "test": {
+    "testcd": "CK",
+    "test_name": "Creatine Kinase",
+    "nci_code": "C64489",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64489"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "ai",
+   "matched_text": "Creatinine phosphokinase",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": {
+    "confidence": "high",
+    "reason": "Creatine phosphokinase (misspelled 'creatinine') is total Creatine Kinase."
+   },
+   "check": null
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0068",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-02/item/12",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-02",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/soa-tables-v1/u-t01-r019"
+   ],
+   "activity_names": [
+    "Clinical laboratory tests"
+   ],
+   "detail_label": "Clinical Chemistry",
+   "item_text": "Gamma-glutamyl transferase",
+   "domain": "LB",
+   "test": {
+    "testcd": "GGT",
+    "test_name": "Gamma Glutamyl Transferase",
+    "nci_code": "C64847",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64847"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "ai",
+   "matched_text": "Gamma-glutamyl transferase",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": {
+    "confidence": "high",
+    "reason": "Same analyte, gamma glutamyl transferase."
+   },
+   "check": null
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0069",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-03/item/2",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-03",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/soa-tables-v1/u-t01-r019"
+   ],
+   "activity_names": [
+    "Clinical laboratory tests"
+   ],
+   "detail_label": "Urinalysis",
+   "item_text": "Blood",
+   "domain": "LB",
+   "test": {
+    "testcd": "OCCBLD",
+    "test_name": "Occult Blood",
+    "nci_code": "C74686",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C74686"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "ai",
+   "matched_text": "Blood",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": {
+    "confidence": "medium",
+    "reason": "'Blood' in a urinalysis panel usually means dipstick detection of occult blood in urine."
+   },
+   "check": null
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0070",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-03/item/10",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-03",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/soa-tables-v1/u-t01-r019"
+   ],
+   "activity_names": [
+    "Clinical laboratory tests"
+   ],
+   "detail_label": "Urinalysis",
+   "item_text": "Microscopic examination of sediment",
+   "domain": "LB",
+   "test": {
+    "testcd": "SEDEXAM",
+    "test_name": "Sediment Examination",
+    "nci_code": "C105744",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C105744"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "ai",
+   "matched_text": "Microscopic examination of sediment",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": {
+    "confidence": "high",
+    "reason": "Microscopic examination of urine sediment matches Sediment Examination."
+   },
+   "check": null
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0071",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-04/item/1",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-04",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/soa-tables-v1/u-t01-r019"
+   ],
+   "activity_names": [
+    "Clinical laboratory tests"
+   ],
+   "detail_label": "Serology",
+   "item_text": "Hepatitis B surface antigen",
+   "domain": "MB",
+   "test": {
+    "testcd": "HBSAG",
+    "test_name": "Hepatitis B Virus Surface Antigen",
+    "nci_code": "C64850",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C120527/C64850"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "otherDomain_ncit_full",
+   "matched_text": "hepatitis b surface antigen",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": null,
+   "check": null
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0072",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-04/item/3",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-04",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/soa-tables-v1/u-t01-r019"
+   ],
+   "activity_names": [
+    "Clinical laboratory tests"
+   ],
+   "detail_label": "Serology",
+   "item_text": "Human immunodeficiency virus",
+   "domain": "MB",
+   "test": {
+    "testcd": "HIV",
+    "test_name": "Human Immunodeficiency Virus",
+    "nci_code": "C161395",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C120527/C161395"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "otherDomain_ct_full",
+   "matched_text": "human immunodeficiency virus",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": null,
+   "check": null
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0073",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-05/item/1",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-05",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/soa-tables-v1/u-t01-r015"
+   ],
+   "activity_names": [
+    "Ethanol test"
+   ],
+   "detail_label": "Ethanol testing",
+   "item_text": "Ethanol testing",
+   "domain": "LB",
+   "test": {
+    "testcd": "ETHANOL",
+    "test_name": "Ethanol",
+    "nci_code": "C74693",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C74693"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "ai",
+   "matched_text": "Ethanol testing",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": {
+    "confidence": "medium",
+    "reason": "Ethanol testing measures ethanol, but the text describes a procedure without stating the specimen or method."
+   },
+   "check": null
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0074",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-06/item/1",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-06",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/soa-tables-v1/u-t01-r014"
+   ],
+   "activity_names": [
+    "Urine drug screen (including cotinine)"
+   ],
+   "detail_label": "Urine drug screen (including cotinine)",
+   "item_text": "Urine drug screen (including cotinine)",
+   "domain": "LB",
+   "test": {
+    "testcd": "DRUGSCR",
+    "test_name": "Drug Screen",
+    "nci_code": "C78139",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C78139"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "ai",
+   "matched_text": "Urine drug screen (including cotinine)",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": {
+    "confidence": "medium",
+    "reason": "A urine drug screen maps to Drug Screen; cotinine is named as part of it and may need a separate Cotinine (C92249) record, which the reviewer should check."
+   },
+   "check": null
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0075",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-07/item/1",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-07",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/soa-tables-v1/u-t01-r019"
+   ],
+   "activity_names": [
+    "Clinical laboratory tests"
+   ],
+   "detail_label": "Follicle-stimulating hormone",
+   "item_text": "Follicle-stimulating hormone",
+   "domain": "LB",
+   "test": {
+    "testcd": "FSH",
+    "test_name": "Follicle Stimulating Hormone",
+    "nci_code": "C74783",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C74783"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "ai",
+   "matched_text": "Follicle-stimulating hormone",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": {
+    "confidence": "high",
+    "reason": "Same analyte, follicle stimulating hormone."
+   },
+   "check": null
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0076",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-09/item/5",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-09",
+   "activities": [],
+   "activity_names": [],
+   "detail_label": "Hematology",
+   "item_text": "Differential: Neutrophils, segmented",
+   "domain": "LB",
+   "test": {
+    "testcd": "NEUTSG",
+    "test_name": "Neutrophils, Segmented",
+    "nci_code": "C81997",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C81997"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "ai",
+   "matched_text": "Differential: Neutrophils, segmented",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": {
+    "confidence": "high",
+    "reason": "Segmented neutrophils match Neutrophils, Segmented."
+   },
+   "check": null
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0077",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-11/item/2",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-11",
+   "activities": [],
+   "activity_names": [],
+   "detail_label": "Other Chemistry",
+   "item_text": "Acetaminophen protein adducts",
+   "domain": "LB",
+   "test": {
+    "testcd": "APAPCYS",
+    "test_name": "Acetaminophen-Cysteine Adduct",
+    "nci_code": "C172525",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C172525"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "ai",
+   "matched_text": "Acetaminophen protein adducts",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": {
+    "confidence": "low",
+    "reason": "Acetaminophen protein adducts are usually quantified as acetaminophen-cysteine adduct, but the protocol text is broader than this term."
+   },
+   "check": null
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0078",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-11/item/3",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-11",
+   "activities": [],
+   "activity_names": [],
+   "detail_label": "Other Chemistry",
+   "item_text": "Alkaline phosphatase isoenzymes",
+   "domain": "LB",
+   "test": {
+    "testcd": "ALPISOE",
+    "test_name": "Alkaline Phosphatase Isoenzyme",
+    "nci_code": "C139091",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C139091"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "ai",
+   "matched_text": "Alkaline phosphatase isoenzymes",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": {
+    "confidence": "medium",
+    "reason": "Alkaline phosphatase isoenzymes match the Alkaline Phosphatase Isoenzyme term; the protocol text is plural or unspecified."
+   },
+   "check": null
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0079",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-11/item/6",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-11",
+   "activities": [],
+   "activity_names": [],
+   "detail_label": "Other Chemistry",
+   "item_text": "Ethyl alcohol (EtOH)",
+   "domain": "LB",
+   "test": {
+    "testcd": "ETHANOL",
+    "test_name": "Ethanol",
+    "nci_code": "C74693",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C74693"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "ai",
+   "matched_text": "Ethyl alcohol (EtOH)",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": {
+    "confidence": "high",
+    "reason": "Ethyl alcohol (EtOH) is ethanol."
+   },
+   "check": null
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0080",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-11/item/8",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-11",
+   "activities": [],
+   "activity_names": [],
+   "detail_label": "Other Chemistry",
+   "item_text": "Immunoglobulin IgA (quantitative)",
+   "domain": "LB",
+   "test": {
+    "testcd": "IGA",
+    "test_name": "Immunoglobulin A",
+    "nci_code": "C81969",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C81969"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "ai",
+   "matched_text": "Immunoglobulin IgA (quantitative)",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": {
+    "confidence": "high",
+    "reason": "Quantitative IgA is total Immunoglobulin A."
+   },
+   "check": null
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0081",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-11/item/9",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-11",
+   "activities": [],
+   "activity_names": [],
+   "detail_label": "Other Chemistry",
+   "item_text": "Immunoglobulin IgG (quantitative)",
+   "domain": "LB",
+   "test": {
+    "testcd": "IGG",
+    "test_name": "Immunoglobulin G",
+    "nci_code": "C81971",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C81971"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "ai",
+   "matched_text": "Immunoglobulin IgG (quantitative)",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": {
+    "confidence": "high",
+    "reason": "Quantitative IgG is total Immunoglobulin G."
+   },
+   "check": null
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0082",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-11/item/10",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-11",
+   "activities": [],
+   "activity_names": [],
+   "detail_label": "Other Chemistry",
+   "item_text": "Immunoglobulin IgM (quantitative)",
+   "domain": "LB",
+   "test": {
+    "testcd": "IGM",
+    "test_name": "Immunoglobulin M",
+    "nci_code": "C81972",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C81972"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "ai",
+   "matched_text": "Immunoglobulin IgM (quantitative)",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": {
+    "confidence": "high",
+    "reason": "Quantitative IgM is total Immunoglobulin M."
+   },
+   "check": null
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0083",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-13/item/2",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-13",
+   "activities": [],
+   "activity_names": [],
+   "detail_label": "Serology",
+   "item_text": "HAV IgM antibody",
+   "domain": "IS",
+   "test": {
+    "testcd": "MBIMAB",
+    "test_name": "Microbial-induced IgM Antibody",
+    "nci_code": "C187786",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C120525/C187786"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "ai",
+   "matched_text": "HAV IgM antibody",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": {
+    "confidence": "medium",
+    "reason": "In the IS domain, HAV IgM antibody is a microbial-induced IgM antibody, with the virus recorded as the binding agent; the term itself does not name the virus."
+   },
+   "check": null
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0084",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-13/item/3",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-13",
+   "activities": [],
+   "activity_names": [],
+   "detail_label": "Serology",
+   "item_text": "Hepatis B virus (HBV) testing: Hepatitis B surface antigen (HBsAg)",
+   "domain": "MB",
+   "test": {
+    "testcd": "HBV",
+    "test_name": "Hepatitis B Virus",
+    "nci_code": "C189553",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C120527/C189553"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "otherDomain_ct_paren",
+   "matched_text": "hbv",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": null,
+   "check": null
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0085",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-13/item/6",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-13",
+   "activities": [],
+   "activity_names": [],
+   "detail_label": "Serology",
+   "item_text": "Hepatitis B core IgM antibody",
+   "domain": "IS",
+   "test": {
+    "testcd": "MBIMAB",
+    "test_name": "Microbial-induced IgM Antibody",
+    "nci_code": "C187786",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C120525/C187786"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "ai",
+   "matched_text": "Hepatitis B core IgM antibody",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": {
+    "confidence": "medium",
+    "reason": "HBc IgM antibody is a microbial-induced IgM antibody, with hepatitis B core as the binding agent; the term does not name the virus."
+   },
+   "check": null
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0086",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-13/item/7",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-13",
+   "activities": [],
+   "activity_names": [],
+   "detail_label": "Serology",
+   "item_text": "Hepatitis B core IgG antibody",
+   "domain": "IS",
+   "test": {
+    "testcd": "MBIGGAB",
+    "test_name": "Microbial-induced IgG Antibody",
+    "nci_code": "C181394",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C120525/C181394"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "ai",
+   "matched_text": "Hepatitis B core IgG antibody",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": {
+    "confidence": "medium",
+    "reason": "HBc IgG antibody is a microbial-induced IgG antibody, with hepatitis B core as the binding agent; the term does not name the virus."
+   },
+   "check": null
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0087",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-13/item/8",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-13",
+   "activities": [],
+   "activity_names": [],
+   "detail_label": "Serology",
+   "item_text": "HBV DNA",
+   "domain": "MB",
+   "test": {
+    "testcd": "HBDNA",
+    "test_name": "Hepatitis B Virus DNA",
+    "nci_code": "C103404",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C120527/C103404"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "otherDomain_ncit_full",
+   "matched_text": "hbv dna",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": null,
+   "check": null
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0088",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-13/item/9",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-13",
+   "activities": [],
+   "activity_names": [],
+   "detail_label": "Serology",
+   "item_text": "Hepatitis C virus (HCV) testing: HCV antibody",
+   "domain": "MB",
+   "test": {
+    "testcd": "HCV",
+    "test_name": "Hepatitis C Virus",
+    "nci_code": "C189554",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C120527/C189554"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "otherDomain_ct_paren",
+   "matched_text": "hcv",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": null,
+   "check": null
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0089",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-13/item/10",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-13",
+   "activities": [],
+   "activity_names": [],
+   "detail_label": "Serology",
+   "item_text": "HCV RNA",
+   "domain": "MB",
+   "test": {
+    "testcd": "HCRNA",
+    "test_name": "Hepatitis C Virus RNA",
+    "nci_code": "C142330",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C120527/C142330"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "ai",
+   "matched_text": "HCV RNA",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": {
+    "confidence": "high",
+    "reason": "HCV RNA is the same test as Hepatitis C Virus RNA (HCRNA)."
+   },
+   "check": null
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0090",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-13/item/13",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-13",
+   "activities": [],
+   "activity_names": [],
+   "detail_label": "Serology",
+   "item_text": "HEV IgM antibody",
+   "domain": "IS",
+   "test": {
+    "testcd": "MBIMAB",
+    "test_name": "Microbial-induced IgM Antibody",
+    "nci_code": "C187786",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C120525/C187786"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "ai",
+   "matched_text": "HEV IgM antibody",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": {
+    "confidence": "medium",
+    "reason": "HEV IgM antibody is a microbial-induced IgM antibody, with HEV as the binding agent; the term does not name the virus."
+   },
+   "check": null
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0091",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-13/item/14",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-13",
+   "activities": [],
+   "activity_names": [],
+   "detail_label": "Serology",
+   "item_text": "HEV RNA",
+   "domain": "MB",
+   "test": {
+    "testcd": "HERNA",
+    "test_name": "Hepatitis E Virus RNA",
+    "nci_code": "C142331",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C120527/C142331"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "ai",
+   "matched_text": "HEV RNA",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": {
+    "confidence": "high",
+    "reason": "HEV RNA is the same test as Hepatitis E Virus RNA."
+   },
+   "check": null
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0092",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-15/item/4",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-15",
+   "activities": [],
+   "activity_names": [],
+   "detail_label": "Other Serology",
+   "item_text": "Epstein-Barr virus (EBV) testing: EBV antibody",
+   "domain": "MB",
+   "test": {
+    "testcd": "EBV",
+    "test_name": "Epstein-Barr Virus",
+    "nci_code": "C184675",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C120527/C184675"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "otherDomain_ct_paren",
+   "matched_text": "ebv",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": null,
+   "check": null
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0093",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-15/item/5",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-15",
+   "activities": [],
+   "activity_names": [],
+   "detail_label": "Other Serology",
+   "item_text": "EBV DNA",
+   "domain": "MB",
+   "test": {
+    "testcd": "EBDNA",
+    "test_name": "Epstein-Barr DNA",
+    "nci_code": "C166035",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C120527/C166035"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "otherDomain_ncit_full",
+   "matched_text": "ebv dna",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": null,
+   "check": null
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0094",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-15/item/6",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-15",
+   "activities": [],
+   "activity_names": [],
+   "detail_label": "Other Serology",
+   "item_text": "Cytomegalovirus (CMV) testing: CMV antibody",
+   "domain": "MB",
+   "test": {
+    "testcd": "CMV",
+    "test_name": "Cytomegalovirus",
+    "nci_code": "C184672",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C120527/C184672"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "otherDomain_ct_paren",
+   "matched_text": "cmv",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": null,
+   "check": null
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0095",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-15/item/7",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-15",
+   "activities": [],
+   "activity_names": [],
+   "detail_label": "Other Serology",
+   "item_text": "CMV DNA",
+   "domain": "MB",
+   "test": {
+    "testcd": "CMVDNA",
+    "test_name": "Cytomegalovirus DNA",
+    "nci_code": "C161394",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C120527/C161394"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "ai",
+   "matched_text": "CMV DNA",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": {
+    "confidence": "high",
+    "reason": "CMV DNA is the same test as Cytomegalovirus DNA."
+   },
+   "check": null
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/lab-cdisc-links-v1/l-0096",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-15/item/9",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/92ae2e9af5221a0a71534060aa3bd417ff403e8ecf4e826a90fc3c5bcf8b036f/activity-details-v1/panels-15",
+   "activities": [],
+   "activity_names": [],
+   "detail_label": "Other Serology",
+   "item_text": "HSV (Type 1 and 2) DNA",
+   "domain": "MB",
+   "test": {
+    "testcd": "HS12DNA",
+    "test_name": "Herpes Simplex Virus 1/2 DNA",
+    "nci_code": "C199928",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C120527/C199928"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "ai",
+   "matched_text": "HSV (Type 1 and 2) DNA",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": {
+    "confidence": "high",
+    "reason": "HSV type 1 and 2 DNA is the same test as Herpes Simplex Virus 1/2 DNA."
+   },
+   "check": null
+  }
+ ]
+}

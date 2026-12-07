@@ -1,0 +1,978 @@
+{
+ "schema": "cdisc-links-view 1.0",
+ "protocol_id": "NCT04627038",
+ "graph": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/lab-cdisc-links-v1",
+ "rule_version": "lab-cdisc-links 1.0.0",
+ "cdisc_for_all_pin": "cosmos Package 19; sdtm-ct 2026-09-25; ncit-flat 26.09d; nci-code-cui-map 2026-07-11; nsv-registry 2026-04-03; sdtmig 3.4; sdtmig-fragments 3.4; sdtm-model 2.0",
+ "cdisc_for_all_commit": "32161d1080977543b0dae29969f044c0bcd2b410",
+ "graph_producer_commit": "6d80db6dba1ad6d3999134591cdd29b87d86692e",
+ "producer_commit": "6d80db6dba1ad6d3999134591cdd29b87d86692e",
+ "links": [
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/lab-cdisc-links-v1/l-0001",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/activity-details-v1/panels-01/item/2",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/activity-details-v1/panels-01",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/soa-tables-v1/u-t01-r015"
+   ],
+   "activity_names": [
+    "Chemistry"
+   ],
+   "detail_label": "Chemistry",
+   "item_text": "TSH",
+   "domain": "LB",
+   "test": {
+    "testcd": "TSH",
+    "test_name": "Thyrotropin",
+    "nci_code": "C64813",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64813"
+   },
+   "specialization": null,
+   "specialization_options": [
+    {
+     "id": "TSHSERPL",
+     "short_name": "Thyrotropin in Serum or Plasma",
+     "specimen": "SERUM OR PLASMA",
+     "method": null
+    },
+    {
+     "id": "TSHBLD",
+     "short_name": "Thyrotropin in Blood",
+     "specimen": "BLOOD",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_full",
+   "matched_text": "tsh",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "not_applicable",
+    "reason": "Test: TSH matches Thyrotropin; specialization: none was chosen and no specimen is stated."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/lab-cdisc-links-v1/l-0002",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/activity-details-v1/panels-02/item/2",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/activity-details-v1/panels-02",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/soa-tables-v1/u-t01-r020"
+   ],
+   "activity_names": [
+    "Thyroid panel"
+   ],
+   "detail_label": "Additional Thyroid Tests",
+   "item_text": "Total Triiodothyronine (T3)",
+   "domain": "LB",
+   "test": {
+    "testcd": "T3",
+    "test_name": "Triiodothyronine",
+    "nci_code": "C74747",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C74747"
+   },
+   "specialization": {
+    "id": "T3SERPL",
+    "iri": "https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/T3SERPL",
+    "short_name": "Triiodothyronine in Serum or Plasma",
+    "specimen": "SERUM OR PLASMA",
+    "method": null,
+    "unit": "nmol/L",
+    "unit_options": "ng/dL;ng/L;ug/L;nmol/L"
+   },
+   "specialization_options": [
+    {
+     "id": "T3SERPL",
+     "short_name": "Triiodothyronine in Serum or Plasma",
+     "specimen": "SERUM OR PLASMA",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_paren",
+   "matched_text": "t3",
+   "specialization_rule": "single",
+   "review_status": "toReview",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "no_evidence",
+    "reason": "Test: total T3 matches total Triiodothyronine; specialization: no specimen is stated to support serum or plasma."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/lab-cdisc-links-v1/l-0003",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/activity-details-v1/panels-02/item/4",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/activity-details-v1/panels-02",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/soa-tables-v1/u-t01-r020"
+   ],
+   "activity_names": [
+    "Thyroid panel"
+   ],
+   "detail_label": "Additional Thyroid Tests",
+   "item_text": "Total Thyroxine (T4)",
+   "domain": "LB",
+   "test": {
+    "testcd": "T4",
+    "test_name": "Thyroxine",
+    "nci_code": "C74794",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C74794"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "ct_paren",
+   "matched_text": "t4",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "not_applicable",
+    "reason": "Test: total T4 matches total Thyroxine; specialization: no candidates exist."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/lab-cdisc-links-v1/l-0004",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/activity-details-v1/panels-03/item/1",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/activity-details-v1/panels-03",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/soa-tables-v1/u-t01-r024"
+   ],
+   "activity_names": [
+    "Somatostatin-related biomarker sample"
+   ],
+   "detail_label": "Other SST-Regulated Hormones",
+   "item_text": "Growth hormone",
+   "domain": "LB",
+   "test": {
+    "testcd": "SOMATRO",
+    "test_name": "Somatotrophin",
+    "nci_code": "C80360",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C80360"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "ct_full",
+   "matched_text": "growth hormone",
+   "specialization_rule": null,
+   "review_status": "autoAccepted",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "not_applicable",
+    "reason": "Test: growth hormone matches Somatotrophin; specialization: no candidates exist."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/lab-cdisc-links-v1/l-0005",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/activity-details-v1/panels-03/item/2",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/activity-details-v1/panels-03",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/soa-tables-v1/u-t01-r024"
+   ],
+   "activity_names": [
+    "Somatostatin-related biomarker sample"
+   ],
+   "detail_label": "Other SST-Regulated Hormones",
+   "item_text": "Insulin-like Growth Factor-1 (IGF-1)",
+   "domain": "LB",
+   "test": {
+    "testcd": "IGF1",
+    "test_name": "Insulin-like Growth Factor-1",
+    "nci_code": "C74864",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C74864"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "ct_main",
+   "matched_text": "insulin-like growth factor-1",
+   "specialization_rule": null,
+   "review_status": "autoAccepted",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "not_applicable",
+    "reason": "Test: IGF-1 matches Insulin-like Growth Factor-1; specialization: no candidates exist."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/lab-cdisc-links-v1/l-0006",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/activity-details-v1/panels-03/item/3",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/activity-details-v1/panels-03",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/soa-tables-v1/u-t01-r024"
+   ],
+   "activity_names": [
+    "Somatostatin-related biomarker sample"
+   ],
+   "detail_label": "Other SST-Regulated Hormones",
+   "item_text": "Prolactin",
+   "domain": "LB",
+   "test": {
+    "testcd": "PROLCTN",
+    "test_name": "Prolactin",
+    "nci_code": "C74870",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C74870"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "ct_full",
+   "matched_text": "prolactin",
+   "specialization_rule": null,
+   "review_status": "autoAccepted",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "not_applicable",
+    "reason": "Test: prolactin matches; specialization: no candidates exist."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/lab-cdisc-links-v1/l-0007",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/activity-details-v1/panels-03/item/4",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/activity-details-v1/panels-03",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/soa-tables-v1/u-t01-r024"
+   ],
+   "activity_names": [
+    "Somatostatin-related biomarker sample"
+   ],
+   "detail_label": "Other SST-Regulated Hormones",
+   "item_text": "Gastrin",
+   "domain": "LB",
+   "test": {
+    "testcd": "GASTRIN",
+    "test_name": "Gastrin",
+    "nci_code": "C74858",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C74858"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "ct_full",
+   "matched_text": "gastrin",
+   "specialization_rule": null,
+   "review_status": "autoAccepted",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "not_applicable",
+    "reason": "Test: gastrin matches; specialization: no candidates exist."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/lab-cdisc-links-v1/l-0008",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/activity-details-v1/panels-03/item/5",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/activity-details-v1/panels-03",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/soa-tables-v1/u-t01-r024"
+   ],
+   "activity_names": [
+    "Somatostatin-related biomarker sample"
+   ],
+   "detail_label": "Other SST-Regulated Hormones",
+   "item_text": "Glucagon",
+   "domain": "LB",
+   "test": {
+    "testcd": "GLUCAGON",
+    "test_name": "Glucagon",
+    "nci_code": "C74859",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C74859"
+   },
+   "specialization": {
+    "id": "GLUCAGONSERPL",
+    "iri": "https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/GLUCAGONSERPL",
+    "short_name": "Glucagon Measurement in Serum or Plasma",
+    "specimen": "SERUM OR PLASMA",
+    "method": null,
+    "unit": "pmol/L",
+    "unit_options": "pmol/L;nmol/L;ng/L"
+   },
+   "specialization_options": [
+    {
+     "id": "GLUCAGONSERPL",
+     "short_name": "Glucagon Measurement in Serum or Plasma",
+     "specimen": "SERUM OR PLASMA",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_full",
+   "matched_text": "glucagon",
+   "specialization_rule": "single",
+   "review_status": "autoAccepted",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "no_evidence",
+    "reason": "Test: glucagon matches; specialization: no specimen is stated to support serum or plasma."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/lab-cdisc-links-v1/l-0009",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/activity-details-v1/panels-03/item/6",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/activity-details-v1/panels-03",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/soa-tables-v1/u-t01-r024"
+   ],
+   "activity_names": [
+    "Somatostatin-related biomarker sample"
+   ],
+   "detail_label": "Other SST-Regulated Hormones",
+   "item_text": "Insulin",
+   "domain": "LB",
+   "test": {
+    "testcd": "INSULIN",
+    "test_name": "Insulin",
+    "nci_code": "C74788",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C74788"
+   },
+   "specialization": null,
+   "specialization_options": [
+    {
+     "id": "INSULINSERPLMT",
+     "short_name": "Insulin Measurement  in Serum or Plasma Meal Tolerance Test",
+     "specimen": "SERUM OR PLASMA",
+     "method": null
+    },
+    {
+     "id": "INSULINSERPL",
+     "short_name": "Insulin Measurement  in Serum or Plasma",
+     "specimen": "SERUM OR PLASMA",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_full",
+   "matched_text": "insulin",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "not_applicable",
+    "reason": "Test: insulin matches; specialization: none was chosen and no specimen or meal tolerance context is stated."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/lab-cdisc-links-v1/l-0010",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/activity-details-v1/panels-04/item/1",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/activity-details-v1/panels-04",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/soa-tables-v1/u-t01-r017",
+    "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/soa-tables-v1/u-t01-r022",
+    "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/soa-tables-v1/u-t01-r023"
+   ],
+   "activity_names": [
+    "PK sample",
+    "HbA1c",
+    "Serum pregnancy"
+   ],
+   "detail_label": "Other Tests",
+   "item_text": "Amylase",
+   "domain": "LB",
+   "test": {
+    "testcd": "AMYLASE",
+    "test_name": "Amylase",
+    "nci_code": "C64434",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64434"
+   },
+   "specialization": {
+    "id": "AMYLASESERPL",
+    "iri": "https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/AMYLASESERPL",
+    "short_name": "Amylase Measurement in Serum or Plasma",
+    "specimen": "SERUM OR PLASMA",
+    "method": null,
+    "unit": "U/L",
+    "unit_options": "U/L;mg/L"
+   },
+   "specialization_options": [
+    {
+     "id": "AMYLASESERPL",
+     "short_name": "Amylase Measurement in Serum or Plasma",
+     "specimen": "SERUM OR PLASMA",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_full",
+   "matched_text": "amylase",
+   "specialization_rule": "single",
+   "review_status": "autoAccepted",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "no_evidence",
+    "reason": "Test: amylase matches; specialization: no specimen is stated to support serum or plasma."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/lab-cdisc-links-v1/l-0011",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/activity-details-v1/panels-04/item/2",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/activity-details-v1/panels-04",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/soa-tables-v1/u-t01-r017",
+    "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/soa-tables-v1/u-t01-r022",
+    "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/soa-tables-v1/u-t01-r023"
+   ],
+   "activity_names": [
+    "PK sample",
+    "HbA1c",
+    "Serum pregnancy"
+   ],
+   "detail_label": "Other Tests",
+   "item_text": "Lipase",
+   "domain": "LB",
+   "test": {
+    "testcd": "LIPASET",
+    "test_name": "Lipase",
+    "nci_code": "C117748",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C117748"
+   },
+   "specialization": {
+    "id": "LIPASETSERPL",
+    "iri": "https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/LIPASETSERPL",
+    "short_name": "Lipase Measurement in Serum or Plasma",
+    "specimen": "SERUM OR PLASMA",
+    "method": null,
+    "unit": "U/L",
+    "unit_options": "U/L;mg/L"
+   },
+   "specialization_options": [
+    {
+     "id": "LIPASETSERPL",
+     "short_name": "Lipase Measurement in Serum or Plasma",
+     "specimen": "SERUM OR PLASMA",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_full",
+   "matched_text": "lipase",
+   "specialization_rule": "single",
+   "review_status": "autoAccepted",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "no_evidence",
+    "reason": "Test: lipase matches; specialization: no specimen is stated to support serum or plasma."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/lab-cdisc-links-v1/l-0012",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/activity-details-v1/panels-04/item/5",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/activity-details-v1/panels-04",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/soa-tables-v1/u-t01-r017",
+    "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/soa-tables-v1/u-t01-r022",
+    "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/soa-tables-v1/u-t01-r023"
+   ],
+   "activity_names": [
+    "PK sample",
+    "HbA1c",
+    "Serum pregnancy"
+   ],
+   "detail_label": "Other Tests",
+   "item_text": "HbA1c",
+   "domain": "LB",
+   "test": {
+    "testcd": "HBA1C",
+    "test_name": "Hemoglobin A1C",
+    "nci_code": "C64849",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64849"
+   },
+   "specialization": {
+    "id": "HBA1CBLD",
+    "iri": "https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/HBA1CBLD",
+    "short_name": "Hemoglobin A1C Concentration in Blood",
+    "specimen": "BLOOD",
+    "method": null,
+    "unit": "g/dL",
+    "unit_options": "g/dL"
+   },
+   "specialization_options": [
+    {
+     "id": "HBA1CBLD",
+     "short_name": "Hemoglobin A1C Concentration in Blood",
+     "specimen": "BLOOD",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_full",
+   "matched_text": "hba1c",
+   "specialization_rule": "single",
+   "review_status": "autoAccepted",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "agree",
+    "reason": "Test: HbA1c is hemoglobin A1C; specialization: HbA1c is intrinsically a whole-blood measurement, so the blood specialization fits even though no specimen is stated."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/lab-cdisc-links-v1/l-0013",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/activity-details-v1/panels-05/item/1",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/activity-details-v1/panels-05",
+   "activities": [],
+   "activity_names": [],
+   "detail_label": "Thyroid Safety Follow-Up",
+   "item_text": "TSH",
+   "domain": "LB",
+   "test": {
+    "testcd": "TSH",
+    "test_name": "Thyrotropin",
+    "nci_code": "C64813",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64813"
+   },
+   "specialization": null,
+   "specialization_options": [
+    {
+     "id": "TSHSERPL",
+     "short_name": "Thyrotropin in Serum or Plasma",
+     "specimen": "SERUM OR PLASMA",
+     "method": null
+    },
+    {
+     "id": "TSHBLD",
+     "short_name": "Thyrotropin in Blood",
+     "specimen": "BLOOD",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_full",
+   "matched_text": "tsh",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "no_evidence",
+    "reason": "Test: TSH is thyrotropin; specialization: none chosen and the protocol gives no specimen to choose between serum/plasma and blood."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/lab-cdisc-links-v1/l-0014",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/activity-details-v1/panels-05/item/3",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/activity-details-v1/panels-05",
+   "activities": [],
+   "activity_names": [],
+   "detail_label": "Thyroid Safety Follow-Up",
+   "item_text": "Total Triiodothyronine (T3)",
+   "domain": "LB",
+   "test": {
+    "testcd": "T3",
+    "test_name": "Triiodothyronine",
+    "nci_code": "C74747",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C74747"
+   },
+   "specialization": {
+    "id": "T3SERPL",
+    "iri": "https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/T3SERPL",
+    "short_name": "Triiodothyronine in Serum or Plasma",
+    "specimen": "SERUM OR PLASMA",
+    "method": null,
+    "unit": "nmol/L",
+    "unit_options": "ng/dL;ng/L;ug/L;nmol/L"
+   },
+   "specialization_options": [
+    {
+     "id": "T3SERPL",
+     "short_name": "Triiodothyronine in Serum or Plasma",
+     "specimen": "SERUM OR PLASMA",
+     "method": null
+    }
+   ],
+   "alternatives": [],
+   "match_rule": "ct_paren",
+   "matched_text": "t3",
+   "specialization_rule": "single",
+   "review_status": "toReview",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "agree",
+    "reason": "Test: total T3 matches the total triiodothyronine definition; specialization: serum/plasma is the only candidate and the standard specimen for a thyroid panel."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/lab-cdisc-links-v1/l-0015",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/activity-details-v1/panels-05/item/5",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/activity-details-v1/panels-05",
+   "activities": [],
+   "activity_names": [],
+   "detail_label": "Thyroid Safety Follow-Up",
+   "item_text": "Total Thyroxine (T4)",
+   "domain": "LB",
+   "test": {
+    "testcd": "T4",
+    "test_name": "Thyroxine",
+    "nci_code": "C74794",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C74794"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "ct_paren",
+   "matched_text": "t4",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "not_applicable",
+    "reason": "Test: total T4 matches the total thyroxine definition; specialization: no candidates available."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/lab-cdisc-links-v1/l-0016",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/activity-details-v1/panels-05/item/6",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/activity-details-v1/panels-05",
+   "activities": [],
+   "activity_names": [],
+   "detail_label": "Thyroid Safety Follow-Up",
+   "item_text": "Thyroglobulin",
+   "domain": "LB",
+   "test": {
+    "testcd": "TGLOB",
+    "test_name": "Thyroglobulin",
+    "nci_code": "C103446",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C103446"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "ct_full",
+   "matched_text": "thyroglobulin",
+   "specialization_rule": null,
+   "review_status": "autoAccepted",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "not_applicable",
+    "reason": "Test: thyroglobulin matches directly; specialization: no candidates available."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/lab-cdisc-links-v1/l-0017",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/activity-details-v1/panels-05/item/9",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/activity-details-v1/panels-05",
+   "activities": [],
+   "activity_names": [],
+   "detail_label": "Thyroid Safety Follow-Up",
+   "item_text": "Iodine",
+   "domain": "LB",
+   "test": {
+    "testcd": "IODINE",
+    "test_name": "Iodine",
+    "nci_code": "C181193",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C181193"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "ct_full",
+   "matched_text": "iodine",
+   "specialization_rule": null,
+   "review_status": "autoAccepted",
+   "proposal": null,
+   "check": {
+    "test_verdict": "agree",
+    "specialization_verdict": "not_applicable",
+    "reason": "Test: iodine matches total iodine; specialization: no candidates, and the protocol does not say whether urine or serum iodine is meant."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/lab-cdisc-links-v1/l-0018",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/activity-details-v1/lab_and_purpose-02",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/activity-details-v1/lab_and_purpose-02",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/soa-tables-v1/u-t01-r017"
+   ],
+   "activity_names": [
+    "Serum pregnancy"
+   ],
+   "detail_label": "Serum pregnancy",
+   "item_text": "Serum pregnancy",
+   "domain": "LB",
+   "test": {
+    "testcd": "HCG",
+    "test_name": "Choriogonadotropin Beta",
+    "nci_code": "C64851",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64851"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "ai",
+   "matched_text": "Serum pregnancy",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": {
+    "confidence": "medium",
+    "reason": "A serum pregnancy test measures hCG, so it maps to Choriogonadotropin Beta, but the protocol text does not name the analyte."
+   },
+   "check": null
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/lab-cdisc-links-v1/l-0019",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/activity-details-v1/lab_and_purpose-03",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/activity-details-v1/lab_and_purpose-03",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/soa-tables-v1/u-t01-r018"
+   ],
+   "activity_names": [
+    "Urine pregnancy"
+   ],
+   "detail_label": "Urine pregnancy",
+   "item_text": "Urine pregnancy",
+   "domain": "LB",
+   "test": {
+    "testcd": "HCG",
+    "test_name": "Choriogonadotropin Beta",
+    "nci_code": "C64851",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64851"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "ai",
+   "matched_text": "Urine pregnancy",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": {
+    "confidence": "medium",
+    "reason": "A urine pregnancy test detects hCG, which corresponds to the Choriogonadotropin Beta (HCG) test; the protocol text names the purpose rather than the analyte."
+   },
+   "check": null
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/lab-cdisc-links-v1/l-0020",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/activity-details-v1/lab_and_purpose-06",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/activity-details-v1/lab_and_purpose-06",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/soa-tables-v1/u-t01-r016"
+   ],
+   "activity_names": [
+    "Urine drug screen"
+   ],
+   "detail_label": "Urine drug screen",
+   "item_text": "Urine drug screen",
+   "domain": "LB",
+   "test": {
+    "testcd": "DRUGSCR",
+    "test_name": "Drug Screen",
+    "nci_code": "C78139",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C78139"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "ai",
+   "matched_text": "Urine drug screen",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": {
+    "confidence": "high",
+    "reason": "A urine drug screen is the Drug Screen (DRUGSCR) test; urine is only the specimen."
+   },
+   "check": null
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/lab-cdisc-links-v1/l-0021",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/activity-details-v1/panels-01/item/1",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/activity-details-v1/panels-01",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/soa-tables-v1/u-t01-r015"
+   ],
+   "activity_names": [
+    "Chemistry"
+   ],
+   "detail_label": "Chemistry",
+   "item_text": "Cystatin-C",
+   "domain": "LB",
+   "test": {
+    "testcd": "CYSTATC",
+    "test_name": "Cystatin C",
+    "nci_code": "C92290",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C92290"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "ai",
+   "matched_text": "Cystatin-C",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": {
+    "confidence": "high",
+    "reason": "Cystatin-C is the same analyte as Cystatin C (CYSTATC)."
+   },
+   "check": null
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/lab-cdisc-links-v1/l-0022",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/activity-details-v1/panels-02/item/1",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/activity-details-v1/panels-02",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/soa-tables-v1/u-t01-r020"
+   ],
+   "activity_names": [
+    "Thyroid panel"
+   ],
+   "detail_label": "Additional Thyroid Tests",
+   "item_text": "Free Triiodothyronine (FreeT3)",
+   "domain": "LB",
+   "test": {
+    "testcd": "T3FR",
+    "test_name": "Triiodothyronine, Free",
+    "nci_code": "C74787",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C74787"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "ai",
+   "matched_text": "Free Triiodothyronine (FreeT3)",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": {
+    "confidence": "high",
+    "reason": "Free Triiodothyronine is the same analyte as Triiodothyronine, Free."
+   },
+   "check": null
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/lab-cdisc-links-v1/l-0023",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/activity-details-v1/panels-02/item/3",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/activity-details-v1/panels-02",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/soa-tables-v1/u-t01-r020"
+   ],
+   "activity_names": [
+    "Thyroid panel"
+   ],
+   "detail_label": "Additional Thyroid Tests",
+   "item_text": "Free Thyroxine (FreeT4)",
+   "domain": "LB",
+   "test": {
+    "testcd": "T4FR",
+    "test_name": "Thyroxine, Free",
+    "nci_code": "C74786",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C74786"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "ai",
+   "matched_text": "Free Thyroxine (FreeT4)",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": {
+    "confidence": "high",
+    "reason": "Free Thyroxine is the same analyte as Thyroxine, Free."
+   },
+   "check": null
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/lab-cdisc-links-v1/l-0024",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/activity-details-v1/panels-04/item/4",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/activity-details-v1/panels-04",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/soa-tables-v1/u-t01-r017",
+    "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/soa-tables-v1/u-t01-r022",
+    "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/soa-tables-v1/u-t01-r023"
+   ],
+   "activity_names": [
+    "PK sample",
+    "HbA1c",
+    "Serum pregnancy"
+   ],
+   "detail_label": "Other Tests",
+   "item_text": "Serum pregnancy test",
+   "domain": "LB",
+   "test": {
+    "testcd": "HCG",
+    "test_name": "Choriogonadotropin Beta",
+    "nci_code": "C64851",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64851"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "ai",
+   "matched_text": "Serum pregnancy test",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": {
+    "confidence": "medium",
+    "reason": "A serum pregnancy test measures hCG, matching Choriogonadotropin Beta, but the protocol text does not name the analyte."
+   },
+   "check": null
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/lab-cdisc-links-v1/l-0025",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/activity-details-v1/panels-05/item/2",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/activity-details-v1/panels-05",
+   "activities": [],
+   "activity_names": [],
+   "detail_label": "Thyroid Safety Follow-Up",
+   "item_text": "Free Triiodothyronine (FreeT3)",
+   "domain": "LB",
+   "test": {
+    "testcd": "T3FR",
+    "test_name": "Triiodothyronine, Free",
+    "nci_code": "C74787",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C74787"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "ai",
+   "matched_text": "Free Triiodothyronine (FreeT3)",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": {
+    "confidence": "high",
+    "reason": "Free Triiodothyronine is the same analyte as Triiodothyronine, Free."
+   },
+   "check": null
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/lab-cdisc-links-v1/l-0026",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/activity-details-v1/panels-05/item/4",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/activity-details-v1/panels-05",
+   "activities": [],
+   "activity_names": [],
+   "detail_label": "Thyroid Safety Follow-Up",
+   "item_text": "Free Thyroxine (FreeT4)",
+   "domain": "LB",
+   "test": {
+    "testcd": "T4FR",
+    "test_name": "Thyroxine, Free",
+    "nci_code": "C74786",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C74786"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "ai",
+   "matched_text": "Free Thyroxine (FreeT4)",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": {
+    "confidence": "high",
+    "reason": "Free Thyroxine is the same analyte as Thyroxine, Free."
+   },
+   "check": null
+  }
+ ]
+}

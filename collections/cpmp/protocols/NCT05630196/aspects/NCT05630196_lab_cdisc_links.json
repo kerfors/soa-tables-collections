@@ -1,0 +1,101 @@
+{
+ "schema": "cdisc-links-view 1.0",
+ "protocol_id": "NCT05630196",
+ "graph": "https://kerfors.github.io/soa-tables/id/sha256/c9c223546879cb195d25852da627d53dca491bd9d953108ea05aa8b30c850e4c/lab-cdisc-links-v1",
+ "rule_version": "lab-cdisc-links 1.0.0",
+ "cdisc_for_all_pin": "cosmos Package 19; sdtm-ct 2026-09-25; ncit-flat 26.09d; nci-code-cui-map 2026-07-11; nsv-registry 2026-04-03; sdtmig 3.4; sdtmig-fragments 3.4; sdtm-model 2.0",
+ "cdisc_for_all_commit": "32161d1080977543b0dae29969f044c0bcd2b410",
+ "graph_producer_commit": "6d80db6dba1ad6d3999134591cdd29b87d86692e",
+ "producer_commit": "6d80db6dba1ad6d3999134591cdd29b87d86692e",
+ "links": [
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/c9c223546879cb195d25852da627d53dca491bd9d953108ea05aa8b30c850e4c/lab-cdisc-links-v1/l-0001",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/c9c223546879cb195d25852da627d53dca491bd9d953108ea05aa8b30c850e4c/activity-details-v1/panels-02/item/2",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/c9c223546879cb195d25852da627d53dca491bd9d953108ea05aa8b30c850e4c/activity-details-v1/panels-02",
+   "activities": [],
+   "activity_names": [],
+   "detail_label": "Laboratory Samples to be Obtained at the Time of a Systemic Hypersensitivity Event",
+   "item_text": "complements (C3, C3a, and C5a)",
+   "domain": "LB",
+   "test": {
+    "testcd": "C3",
+    "test_name": "Complement C3",
+    "nci_code": "C80174",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C80174"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "ct_paren",
+   "matched_text": "c3",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": null,
+   "check": {
+    "test_verdict": "doubt",
+    "specialization_verdict": "not_applicable",
+    "reason": "Test: this is a third identical link to Complement C3, while C3a and C5a in the text remain unrepresented and appear to need different terms."
+   }
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/c9c223546879cb195d25852da627d53dca491bd9d953108ea05aa8b30c850e4c/lab-cdisc-links-v1/l-0002",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/c9c223546879cb195d25852da627d53dca491bd9d953108ea05aa8b30c850e4c/activity-details-v1/lab_and_purpose-02",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/c9c223546879cb195d25852da627d53dca491bd9d953108ea05aa8b30c850e4c/activity-details-v1/lab_and_purpose-02",
+   "activities": [
+    "https://kerfors.github.io/soa-tables/id/sha256/c9c223546879cb195d25852da627d53dca491bd9d953108ea05aa8b30c850e4c/soa-tables-v1/u-t01-r032"
+   ],
+   "activity_names": [
+    "Urine pregnancy"
+   ],
+   "detail_label": "Urine pregnancy",
+   "item_text": "Urine pregnancy",
+   "domain": "LB",
+   "test": {
+    "testcd": "HCG",
+    "test_name": "Choriogonadotropin Beta",
+    "nci_code": "C64851",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64851"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "ai",
+   "matched_text": "Urine pregnancy",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": {
+    "confidence": "medium",
+    "reason": "A urine pregnancy test detects hCG, which corresponds to the Choriogonadotropin Beta (HCG) test; the protocol text names the purpose rather than the analyte."
+   },
+   "check": null
+  },
+  {
+   "link": "https://kerfors.github.io/soa-tables/id/sha256/c9c223546879cb195d25852da627d53dca491bd9d953108ea05aa8b30c850e4c/lab-cdisc-links-v1/l-0003",
+   "target": "https://kerfors.github.io/soa-tables/id/sha256/c9c223546879cb195d25852da627d53dca491bd9d953108ea05aa8b30c850e4c/activity-details-v1/panels-02/item/1",
+   "detail": "https://kerfors.github.io/soa-tables/id/sha256/c9c223546879cb195d25852da627d53dca491bd9d953108ea05aa8b30c850e4c/activity-details-v1/panels-02",
+   "activities": [],
+   "activity_names": [],
+   "detail_label": "Laboratory Samples to be Obtained at the Time of a Systemic Hypersensitivity Event",
+   "item_text": "total tryptase",
+   "domain": "LB",
+   "test": {
+    "testcd": "TRYPTASE",
+    "test_name": "Tryptase",
+    "nci_code": "C92292",
+    "cdisc_term": "https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C92292"
+   },
+   "specialization": null,
+   "specialization_options": [],
+   "alternatives": [],
+   "match_rule": "ai",
+   "matched_text": "total tryptase",
+   "specialization_rule": null,
+   "review_status": "toReview",
+   "proposal": {
+    "confidence": "high",
+    "reason": "Total tryptase is the tryptase measurement."
+   },
+   "check": null
+  }
+ ]
+}
