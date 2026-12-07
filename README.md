@@ -47,7 +47,7 @@ collections/{collection}/
         └── aspects/                      # one graph per aspect; first aspect: Activity details
             ├── {protocol}_activity_review.html            # review page: details per Activity, quotes on the cited pages
             ├── {protocol}_activity_review_decisions.json  # review decisions sidecar (drafted on the review page)
-            ├── {protocol}_activity_review.json            # Activity details for pages (schema activity-details-view 1.0, join on rows[].iri)
+            ├── {protocol}_activity_review.json            # Activity details for pages (schema activity-details-view 1.1: + highlight boxes; join on rows[].iri)
             ├── pages/{protocol}_p{n}.png                  # images of the pages the quotes cite
             └── rdf/{protocol}_activity_details.trig       # links to soa-tables Activity IRIs, cited quotes, page + quote-hash anchors, PROV
 ```
