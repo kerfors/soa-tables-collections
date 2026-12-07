@@ -1,0 +1,54 @@
+@prefix ct: <https://kerfors.github.io/doc-transcript/id/terms/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix ncit: <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#> .
+@prefix oa: <http://www.w3.org/ns/oa#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+
+<https://kerfors.github.io/soa-tables/id/sha256/303815bbe8368132e351d4712b32d5198defb9121fe41f74c18298f31464eebe/lab-cdisc-links-v1> {
+    <https://kerfors.github.io/soa-tables/id/sha256/303815bbe8368132e351d4712b32d5198defb9121fe41f74c18298f31464eebe/lab-cdisc-links-v1/l-0001> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/303815bbe8368132e351d4712b32d5198defb9121fe41f74c18298f31464eebe/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C80174 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/303815bbe8368132e351d4712b32d5198defb9121fe41f74c18298f31464eebe/activity-details-v1/panels-02/item/2> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C80174> ;
+        ct:checkReason "Test: this repeats the C3 link for text that also names C3a and C5a, which are separate analytes not covered by Complement C3." ;
+        ct:checkVerdictSpecialization "not_applicable" ;
+        ct:checkVerdictTest "doubt" ;
+        ct:matchRule ct:CdiscMatch-ctParen ;
+        ct:matchedColumn "CDISC Submission Value" ;
+        ct:matchedText "c3" ;
+        ct:reviewStatus ct:ReviewStatus-toReview .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/303815bbe8368132e351d4712b32d5198defb9121fe41f74c18298f31464eebe/lab-cdisc-links-v1> a ct:CdiscLinks ;
+        prov:wasGeneratedBy <https://kerfors.github.io/soa-tables/id/sha256/303815bbe8368132e351d4712b32d5198defb9121fe41f74c18298f31464eebe/lab-cdisc-links-v1/run> ;
+        ct:aboutFile <https://kerfors.github.io/soa-tables/id/sha256/303815bbe8368132e351d4712b32d5198defb9121fe41f74c18298f31464eebe> .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/303815bbe8368132e351d4712b32d5198defb9121fe41f74c18298f31464eebe/lab-cdisc-links-v1/input/activity-details> ct:sha256 "ec2c5d351d19ac7c51a7b73f0ab8d25e5f3bfefac9b985c83e3fedcc6ba48036" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/303815bbe8368132e351d4712b32d5198defb9121fe41f74c18298f31464eebe/lab-cdisc-links-v1/input/base/cosmos/cosmos.ttl> ct:sha256 "ccbe3202c832e4513e93dd3e2b6d0ef4e8cd50f075194e0e6a40b1f6df991f26" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/303815bbe8368132e351d4712b32d5198defb9121fe41f74c18298f31464eebe/lab-cdisc-links-v1/input/base/ncit-flat/ncit-flat.ttl> ct:sha256 "b98dd5530b10c2b6169b0c954a55e74c89df3d6c8806ce6a387790cd9be2e60f" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/303815bbe8368132e351d4712b32d5198defb9121fe41f74c18298f31464eebe/lab-cdisc-links-v1/input/base/sdtm-ct/sdtm-ct.ttl> ct:sha256 "fb6a09d0456028ab99134e14f78b3907e653e251ba416ea88f04aa36c640143e" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/303815bbe8368132e351d4712b32d5198defb9121fe41f74c18298f31464eebe/lab-cdisc-links-v1/input/catalog.ttl> ct:sha256 "cfe96d9f39c2324928ee5386d35d49828220420e23c71ceb55717fc29df73a36" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/303815bbe8368132e351d4712b32d5198defb9121fe41f74c18298f31464eebe/lab-cdisc-links-v1/input/linked/links.ttl> ct:sha256 "c5ac1c11098f5cd8bfdacc9d7930ac97c3be2f25edf44a2604de375cdbada592" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/303815bbe8368132e351d4712b32d5198defb9121fe41f74c18298f31464eebe/lab-cdisc-links-v1/run> a prov:Activity ;
+        prov:used <https://kerfors.github.io/soa-tables/id/sha256/303815bbe8368132e351d4712b32d5198defb9121fe41f74c18298f31464eebe/lab-cdisc-links-v1/input/activity-details>,
+            <https://kerfors.github.io/soa-tables/id/sha256/303815bbe8368132e351d4712b32d5198defb9121fe41f74c18298f31464eebe/lab-cdisc-links-v1/input/base/cosmos/cosmos.ttl>,
+            <https://kerfors.github.io/soa-tables/id/sha256/303815bbe8368132e351d4712b32d5198defb9121fe41f74c18298f31464eebe/lab-cdisc-links-v1/input/base/ncit-flat/ncit-flat.ttl>,
+            <https://kerfors.github.io/soa-tables/id/sha256/303815bbe8368132e351d4712b32d5198defb9121fe41f74c18298f31464eebe/lab-cdisc-links-v1/input/base/sdtm-ct/sdtm-ct.ttl>,
+            <https://kerfors.github.io/soa-tables/id/sha256/303815bbe8368132e351d4712b32d5198defb9121fe41f74c18298f31464eebe/lab-cdisc-links-v1/input/catalog.ttl>,
+            <https://kerfors.github.io/soa-tables/id/sha256/303815bbe8368132e351d4712b32d5198defb9121fe41f74c18298f31464eebe/lab-cdisc-links-v1/input/linked/links.ttl> ;
+        ct:cdiscForAllCommit "32161d1080977543b0dae29969f044c0bcd2b410" ;
+        ct:cdiscForAllPin "cosmos Package 19; sdtm-ct 2026-09-25; ncit-flat 26.09d; nci-code-cui-map 2026-07-11; nsv-registry 2026-04-03; sdtmig 3.4; sdtmig-fragments 3.4; sdtm-model 2.0" ;
+        ct:checkModel "claude-opus-5-5" ;
+        ct:checkPromptSha256 "843d0d3e4afc2a84e89b3581621d41f2973d715a6ef1eab8b1b39f3e7539b584" ;
+        ct:checkRequestId "req_011ChnwokP11tBBdEXBzHuUp" ;
+        ct:producerCommit "ac66d88a90b19478c35606db22dd389c92fb4398" ;
+        ct:ruleVersion "lab-cdisc-links 1.0.0" .
+}
+

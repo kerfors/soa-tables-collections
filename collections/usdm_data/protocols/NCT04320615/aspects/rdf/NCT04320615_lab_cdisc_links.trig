@@ -1,0 +1,513 @@
+@prefix ct: <https://kerfors.github.io/doc-transcript/id/terms/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix ncit: <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#> .
+@prefix oa: <http://www.w3.org/ns/oa#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+
+<https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1> {
+    <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1/l-0001> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C64851 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/activity-details-v1/lab_and_purpose-02> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64851> ;
+        ct:checkReason "Test: a pregnancy test measures hCG; specialization: the protocol allows urine or serum, so no single specialization can be determined." ;
+        ct:checkVerdictSpecialization "doubt" ;
+        ct:checkVerdictTest "agree" ;
+        ct:forActivity <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/soa-tables-v1/u-t01-r014> ;
+        ct:matchRule ct:CdiscMatch-ctFull ;
+        ct:matchedColumn "CDISC Synonym(s)" ;
+        ct:matchedText "pregnancy test" ;
+        ct:reviewStatus ct:ReviewStatus-toReview .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1/l-0002> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C119293 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/activity-details-v1/lab_and_purpose-03> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C119293> ;
+        ct:checkReason "Test and specialization: PaO2/FiO2 from arterial blood gases fits the arterial blood ratio specialization." ;
+        ct:checkVerdictSpecialization "agree" ;
+        ct:checkVerdictTest "agree" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/PO2FIO2ARTERIAL> ;
+        ct:forActivity <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/soa-tables-v1/u-t01-r015> ;
+        ct:matchRule ct:CdiscMatch-ctFull ;
+        ct:matchedColumn "CDISC Synonym(s)" ;
+        ct:matchedText "pao2/fio2" ;
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:specializationRule "single" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1/l-0003> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C64548 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/activity-details-v1/lab_and_purpose-06> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64548> ;
+        ct:checkReason "Test: the row lists three analytes (CRP, IL-6, sIL-6R) but is linked only to CRP, so IL-6 and soluble IL-6 receptor are not captured; specialization: the stated serum fits CRP in serum or plasma." ;
+        ct:checkVerdictSpecialization "agree" ;
+        ct:checkVerdictTest "doubt" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/CRPSERPL> ;
+        ct:forActivity <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/soa-tables-v1/u-t01-r025> ;
+        ct:matchRule ct:CdiscMatch-ctParen ;
+        ct:matchedColumn "CDISC Submission Value" ;
+        ct:matchedText "crp" ;
+        ct:reviewStatus ct:ReviewStatus-toReview ;
+        ct:specializationRule "single" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1/l-0004> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C64848 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/activity-details-v1/panels-01/item/3> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64848> ;
+        ct:checkReason "Test: hemoglobin in hematology matches; specialization: none was chosen and the protocol states no specimen or method." ;
+        ct:checkVerdictSpecialization "no_evidence" ;
+        ct:checkVerdictTest "agree" ;
+        ct:forActivity <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/soa-tables-v1/u-t01-r021> ;
+        ct:matchRule ct:CdiscMatch-ctFull ;
+        ct:matchedColumn "CDISC Submission Value",
+            "CDISC Synonym(s)" ;
+        ct:matchedText "hemoglobin" ;
+        ct:reviewStatus ct:ReviewStatus-toReview ;
+        ct:specializationRule "no-method" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1/l-0005> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C64796 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/activity-details-v1/panels-01/item/4> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64796> ;
+        ct:checkReason "Test and specialization: hematocrit in hematology fits a blood hematocrit." ;
+        ct:checkVerdictSpecialization "agree" ;
+        ct:checkVerdictTest "agree" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/HCTBLD> ;
+        ct:forActivity <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/soa-tables-v1/u-t01-r021> ;
+        ct:matchRule ct:CdiscMatch-ctFull ;
+        ct:matchedColumn "CDISC Submission Value",
+            "CDISC Synonym(s)" ;
+        ct:matchedText "hematocrit" ;
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:specializationRule "single" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1/l-0006> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C51951 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/activity-details-v1/panels-01/item/5> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C51951> ;
+        ct:checkReason "Test and specialization: platelet count in hematology fits a blood platelet count." ;
+        ct:checkVerdictSpecialization "agree" ;
+        ct:checkVerdictTest "agree" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/PLATBLD> ;
+        ct:forActivity <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/soa-tables-v1/u-t01-r021> ;
+        ct:matchRule ct:CdiscMatch-ctFull ;
+        ct:matchedColumn "NCI Preferred Term" ;
+        ct:matchedText "platelet count" ;
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:specializationRule "single" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1/l-0007> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C63321 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/activity-details-v1/panels-01/item/6> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C63321> ;
+        ct:checkReason "Test: the differential count covers five cell types but is linked only to neutrophils, so the other four are not captured; specialization: blood fits the hematology context." ;
+        ct:checkVerdictSpecialization "agree" ;
+        ct:checkVerdictTest "doubt" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/NEUTBLD> ;
+        ct:forActivity <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/soa-tables-v1/u-t01-r021> ;
+        ct:matchRule ct:CdiscMatch-ctParen ;
+        ct:matchedColumn "CDISC Submission Value",
+            "CDISC Synonym(s)" ;
+        ct:matchedText "neutrophils" ;
+        ct:reviewStatus ct:ReviewStatus-toReview ;
+        ct:specializationRule "single" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1/l-0008> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C122157 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/activity-details-v1/panels-01/item/7> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C122157> ;
+        ct:checkReason "Test: lymphocyte subsets include T, B and NK cells but are linked only to T-lymphocytes; specialization: blood fits the hematology context." ;
+        ct:checkVerdictSpecialization "agree" ;
+        ct:checkVerdictTest "doubt" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/TLYCEBLD> ;
+        ct:forActivity <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/soa-tables-v1/u-t01-r021> ;
+        ct:matchRule ct:CdiscMatch-ctParen ;
+        ct:matchedColumn "CDISC Synonym(s)" ;
+        ct:matchedText "t cells" ;
+        ct:reviewStatus ct:ReviewStatus-toReview ;
+        ct:specializationRule "single" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1/l-0009> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C64809 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/activity-details-v1/panels-02/item/2> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64809> ;
+        ct:checkReason "Test and specialization: sodium with the stated serum or plasma specimen matches." ;
+        ct:checkVerdictSpecialization "agree" ;
+        ct:checkVerdictTest "agree" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/SODIUMSERPL> ;
+        ct:forActivity <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/soa-tables-v1/u-t01-r022> ;
+        ct:matchRule ct:CdiscMatch-ctFull ;
+        ct:matchedColumn "CDISC Submission Value",
+            "CDISC Synonym(s)" ;
+        ct:matchedText "sodium" ;
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:specializationRule "specimen:specimen_attr" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1/l-0010> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C64853 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/activity-details-v1/panels-02/item/3> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64853> ;
+        ct:checkReason "Test and specialization: potassium with the stated serum or plasma specimen matches." ;
+        ct:checkVerdictSpecialization "agree" ;
+        ct:checkVerdictTest "agree" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/KSERPL> ;
+        ct:forActivity <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/soa-tables-v1/u-t01-r022> ;
+        ct:matchRule ct:CdiscMatch-ctFull ;
+        ct:matchedColumn "CDISC Submission Value",
+            "CDISC Synonym(s)" ;
+        ct:matchedText "potassium" ;
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:specializationRule "specimen:specimen_attr" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1/l-0011> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C64495 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/activity-details-v1/panels-02/item/4> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64495> ;
+        ct:checkReason "Test and specialization: chloride with the stated serum or plasma specimen matches." ;
+        ct:checkVerdictSpecialization "agree" ;
+        ct:checkVerdictTest "agree" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/CLSERPL> ;
+        ct:forActivity <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/soa-tables-v1/u-t01-r022> ;
+        ct:matchRule ct:CdiscMatch-ctFull ;
+        ct:matchedColumn "CDISC Submission Value",
+            "CDISC Synonym(s)" ;
+        ct:matchedText "chloride" ;
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:specializationRule "specimen:specimen_attr" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1/l-0012> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C105585 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/activity-details-v1/panels-02/item/5> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C105585> ;
+        ct:checkReason "Specialization: the protocol states serum or plasma and a glucose serum-or-plasma candidate exists, yet no specialization was chosen." ;
+        ct:checkVerdictSpecialization "doubt" ;
+        ct:checkVerdictTest "agree" ;
+        ct:forActivity <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/soa-tables-v1/u-t01-r022> ;
+        ct:matchRule ct:CdiscMatch-ctFull ;
+        ct:matchedColumn "CDISC Submission Value",
+            "CDISC Synonym(s)" ;
+        ct:matchedText "glucose" ;
+        ct:reviewStatus ct:ReviewStatus-toReview ;
+        ct:specializationRule "specimen:specimen_attr" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1/l-0013> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C64547 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/activity-details-v1/panels-02/item/7> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64547> ;
+        ct:checkReason "Test and specialization: creatinine with the stated serum or plasma specimen matches." ;
+        ct:checkVerdictSpecialization "agree" ;
+        ct:checkVerdictTest "agree" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/CREATSERPL> ;
+        ct:forActivity <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/soa-tables-v1/u-t01-r022> ;
+        ct:matchRule ct:CdiscMatch-ctFull ;
+        ct:matchedColumn "CDISC Submission Value",
+            "CDISC Synonym(s)" ;
+        ct:matchedText "creatinine" ;
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:specializationRule "specimen:specimen_attr" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1/l-0014> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C64858 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/activity-details-v1/panels-02/item/8> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64858> ;
+        ct:checkReason "Test and specialization: total protein with the stated serum or plasma specimen matches." ;
+        ct:checkVerdictSpecialization "agree" ;
+        ct:checkVerdictTest "agree" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/PROTSERPL> ;
+        ct:forActivity <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/soa-tables-v1/u-t01-r022> ;
+        ct:matchRule ct:CdiscMatch-ncitFull ;
+        ct:matchedColumn "NCIt synonyms" ;
+        ct:matchedText "total protein" ;
+        ct:reviewStatus ct:ReviewStatus-toReview ;
+        ct:specializationRule "specimen:specimen_attr" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1/l-0015> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C64431 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/activity-details-v1/panels-02/item/9> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64431> ;
+        ct:checkReason "Test and specialization: albumin with the stated serum or plasma specimen matches." ;
+        ct:checkVerdictSpecialization "agree" ;
+        ct:checkVerdictTest "agree" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/ALBSERPL> ;
+        ct:forActivity <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/soa-tables-v1/u-t01-r022> ;
+        ct:matchRule ct:CdiscMatch-ctFull ;
+        ct:matchedColumn "CDISC Submission Value",
+            "CDISC Synonym(s)" ;
+        ct:matchedText "albumin" ;
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:specializationRule "specimen:specimen_attr" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1/l-0016> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C64857 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/activity-details-v1/panels-02/item/10> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64857> ;
+        ct:checkReason "Test: phosphorus is conventionally represented by the phosphate test; specialization: serum or plasma matches the stated specimen." ;
+        ct:checkVerdictSpecialization "agree" ;
+        ct:checkVerdictTest "agree" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/PHOSSERPL> ;
+        ct:forActivity <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/soa-tables-v1/u-t01-r022> ;
+        ct:matchRule ct:CdiscMatch-ctFull ;
+        ct:matchedColumn "CDISC Synonym(s)" ;
+        ct:matchedText "phosphorus" ;
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:specializationRule "single" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1/l-0017> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C64488 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/activity-details-v1/panels-02/item/11> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64488> ;
+        ct:checkReason "Test and specialization: calcium with the stated serum or plasma specimen matches." ;
+        ct:checkVerdictSpecialization "agree" ;
+        ct:checkVerdictTest "agree" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/CASERPL> ;
+        ct:forActivity <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/soa-tables-v1/u-t01-r022> ;
+        ct:matchRule ct:CdiscMatch-ctFull ;
+        ct:matchedColumn "CDISC Submission Value",
+            "CDISC Synonym(s)" ;
+        ct:matchedText "calcium" ;
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:specializationRule "specimen:specimen_attr" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1/l-0018> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C38037 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/activity-details-v1/panels-02/item/12> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C38037> ;
+        ct:checkReason "Test and specialization: total bilirubin with the stated serum or plasma specimen matches." ;
+        ct:checkVerdictSpecialization "agree" ;
+        ct:checkVerdictTest "agree" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/BILISERPL> ;
+        ct:forActivity <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/soa-tables-v1/u-t01-r022> ;
+        ct:matchRule ct:CdiscMatch-ctFull ;
+        ct:matchedColumn "CDISC Synonym(s)" ;
+        ct:matchedText "total bilirubin" ;
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:specializationRule "specimen:specimen_attr" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1/l-0019> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C64432 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/activity-details-v1/panels-02/item/13> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64432> ;
+        ct:checkReason "Test and specialization: ALP is alkaline phosphatase, and serum or plasma is the stated specimen." ;
+        ct:checkVerdictSpecialization "agree" ;
+        ct:checkVerdictTest "agree" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/ALPSERPL> ;
+        ct:forActivity <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/soa-tables-v1/u-t01-r022> ;
+        ct:matchRule ct:CdiscMatch-ctFull ;
+        ct:matchedColumn "CDISC Submission Value" ;
+        ct:matchedText "alp" ;
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:specializationRule "single" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1/l-0020> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C64814 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/activity-details-v1/panels-02/item/15> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64814> ;
+        ct:checkReason "Test and specialization: uric acid corresponds to urate, and serum or plasma is the stated specimen." ;
+        ct:checkVerdictSpecialization "agree" ;
+        ct:checkVerdictTest "agree" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/URATESERPL> ;
+        ct:forActivity <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/soa-tables-v1/u-t01-r022> ;
+        ct:matchRule ct:CdiscMatch-ctFull ;
+        ct:matchedColumn "CDISC Synonym(s)" ;
+        ct:matchedText "uric acid" ;
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:specializationRule "single" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1/l-0021> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C64855 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/activity-details-v1/panels-02/item/16> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64855> ;
+        ct:checkReason "Test and specialization: LDH is lactate dehydrogenase, and serum or plasma is the stated specimen." ;
+        ct:checkVerdictSpecialization "agree" ;
+        ct:checkVerdictTest "agree" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/LDHSERPL> ;
+        ct:forActivity <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/soa-tables-v1/u-t01-r022> ;
+        ct:matchRule ct:CdiscMatch-ctFull ;
+        ct:matchedColumn "CDISC Submission Value" ;
+        ct:matchedText "ldh" ;
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:specializationRule "single" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1/l-0022> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C82621 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/activity-details-v1/panels-02/item/17> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C82621> ;
+        ct:checkReason "Specialization: platelet-poor plasma does not match the serum or plasma specimen stated for the chemistry panel, although D-dimer is usually measured in citrated plasma." ;
+        ct:checkVerdictSpecialization "doubt" ;
+        ct:checkVerdictTest "agree" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/DDIMERPPP> ;
+        ct:forActivity <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/soa-tables-v1/u-t01-r022> ;
+        ct:matchRule ct:CdiscMatch-ctFull ;
+        ct:matchedColumn "CDISC Submission Value",
+            "CDISC Synonym(s)" ;
+        ct:matchedText "d-dimer" ;
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:specializationRule "single" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1/l-0023> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C74737 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/activity-details-v1/panels-02/item/18> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C74737> ;
+        ct:checkReason "Test and specialization: ferritin with the stated serum or plasma specimen matches." ;
+        ct:checkVerdictSpecialization "agree" ;
+        ct:checkVerdictTest "agree" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/FERRITINSERPL> ;
+        ct:forActivity <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/soa-tables-v1/u-t01-r022> ;
+        ct:matchRule ct:CdiscMatch-ctFull ;
+        ct:matchedColumn "CDISC Submission Value",
+            "CDISC Synonym(s)" ;
+        ct:matchedText "ferritin" ;
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:specializationRule "single" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1/l-0024> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C71251 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/activity-details-v1/panels-03/item/1> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C71251> ;
+        ct:checkReason "Test and specialization: PaO2 is the partial pressure of oxygen in arterial blood." ;
+        ct:checkVerdictSpecialization "agree" ;
+        ct:checkVerdictTest "agree" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/PO2ARTERIAL> ;
+        ct:forActivity <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/soa-tables-v1/u-t01-r015> ;
+        ct:matchRule ct:CdiscMatch-ctParen ;
+        ct:matchedColumn "CDISC Synonym(s)" ;
+        ct:matchedText "pao2" ;
+        ct:reviewStatus ct:ReviewStatus-toReview ;
+        ct:specializationRule "single" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1/l-0025> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C64851 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/activity-details-v1/panels-04/item/1> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64851> ;
+        ct:checkReason "Test: a pregnancy test measures hCG; specialization: the protocol allows urine or serum, so no single specialization can be determined." ;
+        ct:checkVerdictSpecialization "doubt" ;
+        ct:checkVerdictTest "agree" ;
+        ct:forActivity <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/soa-tables-v1/u-t01-r014> ;
+        ct:matchRule ct:CdiscMatch-ctFull ;
+        ct:matchedColumn "CDISC Synonym(s)" ;
+        ct:matchedText "pregnancy test" ;
+        ct:reviewStatus ct:ReviewStatus-toReview .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1/l-0026> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C64548 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/activity-details-v1/panels-06/item/3> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64548> ;
+        ct:checkReason "Test and specialization: CRP with the stated serum specimen fits CRP in serum or plasma." ;
+        ct:checkVerdictSpecialization "agree" ;
+        ct:checkVerdictTest "agree" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/CRPSERPL> ;
+        ct:forActivity <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/soa-tables-v1/u-t01-r025> ;
+        ct:matchRule ct:CdiscMatch-ctFull ;
+        ct:matchedColumn "CDISC Submission Value" ;
+        ct:matchedText "crp" ;
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:specializationRule "single" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1/input/activity-details> ct:sha256 "084b429ce7e0ed6333468abe8f5c819fcd55997b575456641530e7a6b17aa2d2" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1/input/base/cosmos/cosmos.ttl> ct:sha256 "ccbe3202c832e4513e93dd3e2b6d0ef4e8cd50f075194e0e6a40b1f6df991f26" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1/input/base/ncit-flat/ncit-flat.ttl> ct:sha256 "b98dd5530b10c2b6169b0c954a55e74c89df3d6c8806ce6a387790cd9be2e60f" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1/input/base/sdtm-ct/sdtm-ct.ttl> ct:sha256 "fb6a09d0456028ab99134e14f78b3907e653e251ba416ea88f04aa36c640143e" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1/input/catalog.ttl> ct:sha256 "cfe96d9f39c2324928ee5386d35d49828220420e23c71ceb55717fc29df73a36" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1/input/linked/links.ttl> ct:sha256 "c5ac1c11098f5cd8bfdacc9d7930ac97c3be2f25edf44a2604de375cdbada592" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1/run> a prov:Activity ;
+        prov:used <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1/input/activity-details>,
+            <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1/input/base/cosmos/cosmos.ttl>,
+            <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1/input/base/ncit-flat/ncit-flat.ttl>,
+            <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1/input/base/sdtm-ct/sdtm-ct.ttl>,
+            <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1/input/catalog.ttl>,
+            <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1/input/linked/links.ttl> ;
+        ct:cdiscForAllCommit "32161d1080977543b0dae29969f044c0bcd2b410" ;
+        ct:cdiscForAllPin "cosmos Package 19; sdtm-ct 2026-09-25; ncit-flat 26.09d; nci-code-cui-map 2026-07-11; nsv-registry 2026-04-03; sdtmig 3.4; sdtmig-fragments 3.4; sdtm-model 2.0" ;
+        ct:checkModel "claude-opus-5-5" ;
+        ct:checkPromptSha256 "843d0d3e4afc2a84e89b3581621d41f2973d715a6ef1eab8b1b39f3e7539b584" ;
+        ct:checkRequestId "req_011ChnwxNqhqC4TTPXFDL1Eh" ;
+        ct:producerCommit "ac66d88a90b19478c35606db22dd389c92fb4398" ;
+        ct:ruleVersion "lab-cdisc-links 1.0.0" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1> a ct:CdiscLinks ;
+        prov:wasGeneratedBy <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999/lab-cdisc-links-v1/run> ;
+        ct:aboutFile <https://kerfors.github.io/soa-tables/id/sha256/dc26cd9c421c95f05c747d09585b31afa1ca37e4812eeffb5b8538bd76c31999> .
+}
+

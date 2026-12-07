@@ -1,0 +1,835 @@
+@prefix ct: <https://kerfors.github.io/doc-transcript/id/terms/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix ncit: <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#> .
+@prefix oa: <http://www.w3.org/ns/oa#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+
+<https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1> {
+    <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1/l-0001> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C156470 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/activity-details-v1/lab_and_purpose-05> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C156470> ;
+        ct:checkReason "Test: PK here means pharmacokinetic drug-concentration sampling by LC/MS/MS, not the enzyme pyruvate kinase." ;
+        ct:checkVerdictSpecialization "not_applicable" ;
+        ct:checkVerdictTest "wrong" ;
+        ct:forActivity <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/soa-tables-v1/u-t01-r032> ;
+        ct:matchRule ct:CdiscMatch-ctParen ;
+        ct:matchedColumn "CDISC Synonym(s)" ;
+        ct:matchedText "pk" ;
+        ct:reviewStatus ct:ReviewStatus-toReview .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1/l-0002> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C64848 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/activity-details-v1/panels-01/item/1> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64848> ;
+        ct:checkReason "Test: hemoglobin in hematology matches Hemoglobin; no specialization was chosen." ;
+        ct:checkVerdictSpecialization "not_applicable" ;
+        ct:checkVerdictTest "agree" ;
+        ct:forActivity <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/soa-tables-v1/u-t01-r028> ;
+        ct:matchRule ct:CdiscMatch-ctFull ;
+        ct:matchedColumn "CDISC Submission Value",
+            "CDISC Synonym(s)" ;
+        ct:matchedText "hemoglobin" ;
+        ct:reviewStatus ct:ReviewStatus-toReview ;
+        ct:specializationRule "no-method" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1/l-0003> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C64796 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/activity-details-v1/panels-01/item/2> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64796> ;
+        ct:checkReason "Test and specialization: hematocrit in blood matches the stated blood specimen." ;
+        ct:checkVerdictSpecialization "agree" ;
+        ct:checkVerdictTest "agree" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/HCTBLD> ;
+        ct:forActivity <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/soa-tables-v1/u-t01-r028> ;
+        ct:matchRule ct:CdiscMatch-ctFull ;
+        ct:matchedColumn "CDISC Submission Value",
+            "CDISC Synonym(s)" ;
+        ct:matchedText "hematocrit" ;
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:specializationRule "single" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1/l-0004> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C51946 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/activity-details-v1/panels-01/item/3> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C51946> ;
+        ct:checkReason "Test and specialization: RBC count in hematology blood matches Erythrocyte Count in Blood." ;
+        ct:checkVerdictSpecialization "agree" ;
+        ct:checkVerdictTest "agree" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/RBCBLD> ;
+        ct:forActivity <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/soa-tables-v1/u-t01-r028> ;
+        ct:matchRule ct:CdiscMatch-ctMain ;
+        ct:matchedColumn "NCI Preferred Term" ;
+        ct:matchedText "erythrocyte count" ;
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:specializationRule "specimen:specimen_attr" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1/l-0005> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C64799 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/activity-details-v1/panels-01/item/4> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64799> ;
+        ct:checkReason "Test and specialization: MCV matches Ery. Mean Corpuscular Volume, and the standard erythrocyte-based specialization fits." ;
+        ct:checkVerdictSpecialization "agree" ;
+        ct:checkVerdictTest "agree" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/MCV> ;
+        ct:forActivity <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/soa-tables-v1/u-t01-r028> ;
+        ct:matchRule ct:CdiscMatch-ctParen ;
+        ct:matchedColumn "CDISC Submission Value" ;
+        ct:matchedText "mcv" ;
+        ct:reviewStatus ct:ReviewStatus-toReview ;
+        ct:specializationRule "single" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1/l-0006> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C64798 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/activity-details-v1/panels-01/item/5> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64798> ;
+        ct:checkReason "Test and specialization: MCHC matches, and the standard erythrocyte-based specialization fits." ;
+        ct:checkVerdictSpecialization "agree" ;
+        ct:checkVerdictTest "agree" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/MCHC> ;
+        ct:forActivity <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/soa-tables-v1/u-t01-r028> ;
+        ct:matchRule ct:CdiscMatch-ctParen ;
+        ct:matchedColumn "CDISC Submission Value" ;
+        ct:matchedText "mchc" ;
+        ct:reviewStatus ct:ReviewStatus-toReview ;
+        ct:specializationRule "single" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1/l-0007> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C51948 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/activity-details-v1/panels-01/item/6> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C51948> ;
+        ct:checkReason "Test and specialization: WBC in blood matches Leukocyte Count in Blood." ;
+        ct:checkVerdictSpecialization "agree" ;
+        ct:checkVerdictTest "agree" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/WBCBLD> ;
+        ct:forActivity <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/soa-tables-v1/u-t01-r028> ;
+        ct:matchRule ct:CdiscMatch-ctMain ;
+        ct:matchedColumn "CDISC Submission Value",
+            "CDISC Synonym(s)" ;
+        ct:matchedText "leukocytes" ;
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:specializationRule "specimen:specimen_attr" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1/l-0008> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C63321 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/activity-details-v1/panels-01/item/7> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C63321> ;
+        ct:checkReason "Test and specialization: segmented plus band neutrophils corresponds to total neutrophils in blood." ;
+        ct:checkVerdictSpecialization "agree" ;
+        ct:checkVerdictTest "agree" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/NEUTBLD> ;
+        ct:forActivity <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/soa-tables-v1/u-t01-r028> ;
+        ct:matchRule ct:CdiscMatch-ctMain ;
+        ct:matchedColumn "CDISC Submission Value",
+            "CDISC Synonym(s)" ;
+        ct:matchedText "neutrophils" ;
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:specializationRule "single" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1/l-0009> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C51949 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/activity-details-v1/panels-01/item/8> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C51949> ;
+        ct:checkReason "Test and specialization: lymphocytes in blood match." ;
+        ct:checkVerdictSpecialization "agree" ;
+        ct:checkVerdictTest "agree" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/LYMPHBLD> ;
+        ct:forActivity <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/soa-tables-v1/u-t01-r028> ;
+        ct:matchRule ct:CdiscMatch-ctFull ;
+        ct:matchedColumn "CDISC Submission Value",
+            "CDISC Synonym(s)" ;
+        ct:matchedText "lymphocytes" ;
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:specializationRule "single" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1/l-0010> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C64823 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/activity-details-v1/panels-01/item/9> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64823> ;
+        ct:checkReason "Test and specialization: monocytes in blood match." ;
+        ct:checkVerdictSpecialization "agree" ;
+        ct:checkVerdictTest "agree" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/MONOBLD> ;
+        ct:forActivity <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/soa-tables-v1/u-t01-r028> ;
+        ct:matchRule ct:CdiscMatch-ctFull ;
+        ct:matchedColumn "CDISC Submission Value",
+            "CDISC Synonym(s)" ;
+        ct:matchedText "monocytes" ;
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:specializationRule "single" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1/l-0011> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C64550 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/activity-details-v1/panels-01/item/10> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64550> ;
+        ct:checkReason "Test and specialization: eosinophils in blood match." ;
+        ct:checkVerdictSpecialization "agree" ;
+        ct:checkVerdictTest "agree" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/EOSBLD> ;
+        ct:forActivity <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/soa-tables-v1/u-t01-r028> ;
+        ct:matchRule ct:CdiscMatch-ctFull ;
+        ct:matchedColumn "CDISC Submission Value",
+            "CDISC Synonym(s)" ;
+        ct:matchedText "eosinophils" ;
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:specializationRule "single" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1/l-0012> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C64470 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/activity-details-v1/panels-01/item/11> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64470> ;
+        ct:checkReason "Test and specialization: basophils in blood match." ;
+        ct:checkVerdictSpecialization "agree" ;
+        ct:checkVerdictTest "agree" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/BASOBLD> ;
+        ct:forActivity <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/soa-tables-v1/u-t01-r028> ;
+        ct:matchRule ct:CdiscMatch-ctFull ;
+        ct:matchedColumn "CDISC Submission Value",
+            "CDISC Synonym(s)" ;
+        ct:matchedText "basophils" ;
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:specializationRule "single" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1/l-0013> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C51951 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/activity-details-v1/panels-01/item/12> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C51951> ;
+        ct:checkReason "Test and specialization: platelets in blood match." ;
+        ct:checkVerdictSpecialization "agree" ;
+        ct:checkVerdictTest "agree" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/PLATBLD> ;
+        ct:forActivity <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/soa-tables-v1/u-t01-r028> ;
+        ct:matchRule ct:CdiscMatch-ctFull ;
+        ct:matchedColumn "CDISC Submission Value",
+            "CDISC Synonym(s)" ;
+        ct:matchedText "platelets" ;
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:specializationRule "single" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1/l-0014> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C64809 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/activity-details-v1/panels-02/item/1> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64809> ;
+        ct:checkReason "Test: sodium in serum chemistry matches Sodium; no specialization was chosen, although serum is stated." ;
+        ct:checkVerdictSpecialization "not_applicable" ;
+        ct:checkVerdictTest "agree" ;
+        ct:forActivity <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/soa-tables-v1/u-t01-r029> ;
+        ct:matchRule ct:CdiscMatch-ctFull ;
+        ct:matchedColumn "CDISC Submission Value",
+            "CDISC Synonym(s)" ;
+        ct:matchedText "sodium" ;
+        ct:reviewStatus ct:ReviewStatus-toReview ;
+        ct:specializationRule "specimen:specimen_attr" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1/l-0015> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C64495 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/activity-details-v1/panels-02/item/2> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64495> ;
+        ct:checkReason "Test and specialization: chloride with the stated serum specimen matches the serum-or-plasma specialization." ;
+        ct:checkVerdictSpecialization "agree" ;
+        ct:checkVerdictTest "agree" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/CLSERPL> ;
+        ct:forActivity <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/soa-tables-v1/u-t01-r029> ;
+        ct:matchRule ct:CdiscMatch-ctFull ;
+        ct:matchedColumn "CDISC Submission Value",
+            "CDISC Synonym(s)" ;
+        ct:matchedText "chloride" ;
+        ct:reviewStatus ct:ReviewStatus-toReview ;
+        ct:specializationRule "specimen:activity" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1/l-0016> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C64853 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/activity-details-v1/panels-02/item/3> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64853> ;
+        ct:checkReason "Test: potassium matches Potassium; no specialization was chosen, although serum is stated." ;
+        ct:checkVerdictSpecialization "not_applicable" ;
+        ct:checkVerdictTest "agree" ;
+        ct:forActivity <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/soa-tables-v1/u-t01-r029> ;
+        ct:matchRule ct:CdiscMatch-ctFull ;
+        ct:matchedColumn "CDISC Submission Value",
+            "CDISC Synonym(s)" ;
+        ct:matchedText "potassium" ;
+        ct:reviewStatus ct:ReviewStatus-toReview ;
+        ct:specializationRule "specimen:specimen_attr" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1/l-0017> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C38037 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/activity-details-v1/panels-02/item/4> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C38037> ;
+        ct:checkReason "Test and specialization: total bilirubin in serum matches Bilirubin in serum or plasma." ;
+        ct:checkVerdictSpecialization "agree" ;
+        ct:checkVerdictTest "agree" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/BILISERPL> ;
+        ct:forActivity <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/soa-tables-v1/u-t01-r029> ;
+        ct:matchRule ct:CdiscMatch-ctFull ;
+        ct:matchedColumn "CDISC Synonym(s)" ;
+        ct:matchedText "total bilirubin" ;
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:specializationRule "specimen:specimen_attr" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1/l-0018> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C64481 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/activity-details-v1/panels-02/item/5> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64481> ;
+        ct:checkReason "Test and specialization: direct bilirubin in serum matches." ;
+        ct:checkVerdictSpecialization "agree" ;
+        ct:checkVerdictTest "agree" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/BILDIRSERPL> ;
+        ct:forActivity <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/soa-tables-v1/u-t01-r029> ;
+        ct:matchRule ct:CdiscMatch-ctFull ;
+        ct:matchedColumn "CDISC Submission Value",
+            "CDISC Synonym(s)" ;
+        ct:matchedText "direct bilirubin" ;
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:specializationRule "single" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1/l-0019> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C64432 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/activity-details-v1/panels-02/item/6> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64432> ;
+        ct:checkReason "Test and specialization: alkaline phosphatase in serum matches." ;
+        ct:checkVerdictSpecialization "agree" ;
+        ct:checkVerdictTest "agree" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/ALPSERPL> ;
+        ct:forActivity <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/soa-tables-v1/u-t01-r029> ;
+        ct:matchRule ct:CdiscMatch-ctFull ;
+        ct:matchedColumn "CDISC Submission Value",
+            "CDISC Synonym(s)" ;
+        ct:matchedText "alkaline phosphatase" ;
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:specializationRule "single" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1/l-0020> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C64433 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/activity-details-v1/panels-02/item/7> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64433> ;
+        ct:checkReason "Test and specialization: ALT in serum matches." ;
+        ct:checkVerdictSpecialization "agree" ;
+        ct:checkVerdictTest "agree" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/ALTSERPL> ;
+        ct:forActivity <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/soa-tables-v1/u-t01-r029> ;
+        ct:matchRule ct:CdiscMatch-ctMain ;
+        ct:matchedColumn "CDISC Submission Value",
+            "CDISC Synonym(s)" ;
+        ct:matchedText "alanine aminotransferase" ;
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:specializationRule "single" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1/l-0021> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C64467 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/activity-details-v1/panels-02/item/8> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64467> ;
+        ct:checkReason "Test and specialization: AST in serum matches." ;
+        ct:checkVerdictSpecialization "agree" ;
+        ct:checkVerdictTest "agree" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/ASTSERPL> ;
+        ct:forActivity <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/soa-tables-v1/u-t01-r029> ;
+        ct:matchRule ct:CdiscMatch-ctMain ;
+        ct:matchedColumn "CDISC Submission Value",
+            "CDISC Synonym(s)" ;
+        ct:matchedText "aspartate aminotransferase" ;
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:specializationRule "single" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1/l-0022> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C64547 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/activity-details-v1/panels-02/item/10> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64547> ;
+        ct:checkReason "Test and specialization: creatinine in serum matches." ;
+        ct:checkVerdictSpecialization "agree" ;
+        ct:checkVerdictTest "agree" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/CREATSERPL> ;
+        ct:forActivity <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/soa-tables-v1/u-t01-r029> ;
+        ct:matchRule ct:CdiscMatch-ctFull ;
+        ct:matchedColumn "CDISC Submission Value",
+            "CDISC Synonym(s)" ;
+        ct:matchedText "creatinine" ;
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:specializationRule "specimen:specimen_attr" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1/l-0023> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C64488 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/activity-details-v1/panels-02/item/11> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64488> ;
+        ct:checkReason "Test and specialization: calcium in serum matches." ;
+        ct:checkVerdictSpecialization "agree" ;
+        ct:checkVerdictTest "agree" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/CASERPL> ;
+        ct:forActivity <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/soa-tables-v1/u-t01-r029> ;
+        ct:matchRule ct:CdiscMatch-ctFull ;
+        ct:matchedColumn "CDISC Submission Value",
+            "CDISC Synonym(s)" ;
+        ct:matchedText "calcium" ;
+        ct:reviewStatus ct:ReviewStatus-toReview ;
+        ct:specializationRule "specimen:activity" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1/l-0024> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C64858 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/activity-details-v1/panels-02/item/12> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64858> ;
+        ct:checkReason "Test and specialization: total protein in serum matches Protein in serum or plasma." ;
+        ct:checkVerdictSpecialization "agree" ;
+        ct:checkVerdictTest "agree" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/PROTSERPL> ;
+        ct:forActivity <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/soa-tables-v1/u-t01-r029> ;
+        ct:matchRule ct:CdiscMatch-ncitFull ;
+        ct:matchedColumn "NCIt synonyms" ;
+        ct:matchedText "total protein" ;
+        ct:reviewStatus ct:ReviewStatus-toReview ;
+        ct:specializationRule "specimen:specimen_attr" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1/l-0025> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C64431 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/activity-details-v1/panels-02/item/13> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64431> ;
+        ct:checkReason "Test and specialization: albumin in serum matches." ;
+        ct:checkVerdictSpecialization "agree" ;
+        ct:checkVerdictTest "agree" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/ALBSERPL> ;
+        ct:forActivity <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/soa-tables-v1/u-t01-r029> ;
+        ct:matchRule ct:CdiscMatch-ctFull ;
+        ct:matchedColumn "CDISC Submission Value",
+            "CDISC Synonym(s)" ;
+        ct:matchedText "albumin" ;
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:specializationRule "specimen:specimen_attr" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1/l-0026> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C64848 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/activity-details-v1/panels-06/item/1> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64848> ;
+        ct:checkReason "Test: hemoglobin in hepatic hematology matches; no specialization was chosen." ;
+        ct:checkVerdictSpecialization "not_applicable" ;
+        ct:checkVerdictTest "agree" ;
+        ct:matchRule ct:CdiscMatch-ctFull ;
+        ct:matchedColumn "CDISC Submission Value",
+            "CDISC Synonym(s)" ;
+        ct:matchedText "hemoglobin" ;
+        ct:reviewStatus ct:ReviewStatus-toReview ;
+        ct:specializationRule "no-method" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1/l-0027> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C64796 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/activity-details-v1/panels-06/item/2> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64796> ;
+        ct:checkReason "Test and specialization: hematocrit in blood matches." ;
+        ct:checkVerdictSpecialization "agree" ;
+        ct:checkVerdictTest "agree" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/HCTBLD> ;
+        ct:matchRule ct:CdiscMatch-ctFull ;
+        ct:matchedColumn "CDISC Submission Value",
+            "CDISC Synonym(s)" ;
+        ct:matchedText "hematocrit" ;
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:specializationRule "single" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1/l-0028> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C51946 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/activity-details-v1/panels-06/item/3> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C51946> ;
+        ct:checkReason "Test and specialization: RBC in a hematology blood panel matches Erythrocyte Count in Blood." ;
+        ct:checkVerdictSpecialization "agree" ;
+        ct:checkVerdictTest "agree" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/RBCBLD> ;
+        ct:matchRule ct:CdiscMatch-ctFull ;
+        ct:matchedColumn "CDISC Submission Value" ;
+        ct:matchedText "rbc" ;
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:specializationRule "specimen:specimen_attr" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1/l-0029> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C51948 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/activity-details-v1/panels-06/item/4> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C51948> ;
+        ct:checkReason "Test and specialization: WBC in blood matches Leukocyte Count in Blood." ;
+        ct:checkVerdictSpecialization "agree" ;
+        ct:checkVerdictTest "agree" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/WBCBLD> ;
+        ct:matchRule ct:CdiscMatch-ctFull ;
+        ct:matchedColumn "CDISC Submission Value" ;
+        ct:matchedText "wbc" ;
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:specializationRule "specimen:specimen_attr" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1/l-0030> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C81997 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/activity-details-v1/panels-06/item/5> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C81997> ;
+        ct:checkReason "Test and specialization: segmented neutrophils in blood match." ;
+        ct:checkVerdictSpecialization "agree" ;
+        ct:checkVerdictTest "agree" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/NEUTSGBLD> ;
+        ct:matchRule ct:CdiscMatch-ctFull ;
+        ct:matchedColumn "CDISC Submission Value",
+            "CDISC Synonym(s)" ;
+        ct:matchedText "neutrophils, segmented" ;
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:specializationRule "single" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1/l-0031> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C51949 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/activity-details-v1/panels-06/item/6> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C51949> ;
+        ct:checkReason "Test and specialization: lymphocytes in blood match." ;
+        ct:checkVerdictSpecialization "agree" ;
+        ct:checkVerdictTest "agree" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/LYMPHBLD> ;
+        ct:matchRule ct:CdiscMatch-ctFull ;
+        ct:matchedColumn "CDISC Submission Value",
+            "CDISC Synonym(s)" ;
+        ct:matchedText "lymphocytes" ;
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:specializationRule "single" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1/l-0032> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C64823 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/activity-details-v1/panels-06/item/7> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64823> ;
+        ct:checkReason "Test and specialization: monocytes in blood match." ;
+        ct:checkVerdictSpecialization "agree" ;
+        ct:checkVerdictTest "agree" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/MONOBLD> ;
+        ct:matchRule ct:CdiscMatch-ctFull ;
+        ct:matchedColumn "CDISC Submission Value",
+            "CDISC Synonym(s)" ;
+        ct:matchedText "monocytes" ;
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:specializationRule "single" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1/l-0033> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C64550 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/activity-details-v1/panels-06/item/8> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64550> ;
+        ct:checkReason "Test and specialization: eosinophils in blood match." ;
+        ct:checkVerdictSpecialization "agree" ;
+        ct:checkVerdictTest "agree" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/EOSBLD> ;
+        ct:matchRule ct:CdiscMatch-ctFull ;
+        ct:matchedColumn "CDISC Submission Value",
+            "CDISC Synonym(s)" ;
+        ct:matchedText "eosinophils" ;
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:specializationRule "single" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1/l-0034> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C64470 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/activity-details-v1/panels-06/item/9> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64470> ;
+        ct:checkReason "Test and specialization: basophils in blood match." ;
+        ct:checkVerdictSpecialization "agree" ;
+        ct:checkVerdictTest "agree" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/BASOBLD> ;
+        ct:matchRule ct:CdiscMatch-ctFull ;
+        ct:matchedColumn "CDISC Submission Value",
+            "CDISC Synonym(s)" ;
+        ct:matchedText "basophils" ;
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:specializationRule "single" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1/l-0035> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C51951 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/activity-details-v1/panels-06/item/10> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C51951> ;
+        ct:checkReason "Test and specialization: platelets in blood match." ;
+        ct:checkVerdictSpecialization "agree" ;
+        ct:checkVerdictTest "agree" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/PLATBLD> ;
+        ct:matchRule ct:CdiscMatch-ctFull ;
+        ct:matchedColumn "CDISC Submission Value",
+            "CDISC Synonym(s)" ;
+        ct:matchedText "platelets" ;
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:specializationRule "single" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1/l-0036> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C38037 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/activity-details-v1/panels-07/item/1> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C38037> ;
+        ct:checkReason "Test: total bilirubin in hepatic chemistry matches Bilirubin; no specialization was chosen." ;
+        ct:checkVerdictSpecialization "not_applicable" ;
+        ct:checkVerdictTest "agree" ;
+        ct:matchRule ct:CdiscMatch-ctFull ;
+        ct:matchedColumn "CDISC Synonym(s)" ;
+        ct:matchedText "total bilirubin" ;
+        ct:reviewStatus ct:ReviewStatus-toReview ;
+        ct:specializationRule "category:panel_label" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1/l-0037> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C64481 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/activity-details-v1/panels-07/item/2> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64481> ;
+        ct:checkReason "Test and specialization: direct bilirubin in a chemistry panel collected from blood is consistent with serum or plasma." ;
+        ct:checkVerdictSpecialization "agree" ;
+        ct:checkVerdictTest "agree" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/BILDIRSERPL> ;
+        ct:matchRule ct:CdiscMatch-ctFull ;
+        ct:matchedColumn "CDISC Submission Value",
+            "CDISC Synonym(s)" ;
+        ct:matchedText "direct bilirubin" ;
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:specializationRule "single" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1/l-0038> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C64432 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/activity-details-v1/panels-07/item/3> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64432> ;
+        ct:checkReason "Test and specialization: alkaline phosphatase in a chemistry panel is consistent with serum or plasma." ;
+        ct:checkVerdictSpecialization "agree" ;
+        ct:checkVerdictTest "agree" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/ALPSERPL> ;
+        ct:matchRule ct:CdiscMatch-ctFull ;
+        ct:matchedColumn "CDISC Submission Value",
+            "CDISC Synonym(s)" ;
+        ct:matchedText "alkaline phosphatase" ;
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:specializationRule "single" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1/l-0039> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C64433 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/activity-details-v1/panels-07/item/4> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64433> ;
+        ct:checkReason "Test and specialization: ALT in hepatic chemistry is consistent with serum or plasma." ;
+        ct:checkVerdictSpecialization "agree" ;
+        ct:checkVerdictTest "agree" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/ALTSERPL> ;
+        ct:matchRule ct:CdiscMatch-ctFull ;
+        ct:matchedColumn "CDISC Submission Value" ;
+        ct:matchedText "alt" ;
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:specializationRule "single" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1/l-0040> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C64467 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/activity-details-v1/panels-07/item/5> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64467> ;
+        ct:checkReason "Test and specialization: AST in hepatic chemistry is consistent with serum or plasma." ;
+        ct:checkVerdictSpecialization "agree" ;
+        ct:checkVerdictTest "agree" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/ASTSERPL> ;
+        ct:matchRule ct:CdiscMatch-ctFull ;
+        ct:matchedColumn "CDISC Submission Value" ;
+        ct:matchedText "ast" ;
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:specializationRule "single" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1/l-0041> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C64847 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/activity-details-v1/panels-07/item/6> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64847> ;
+        ct:checkReason "Test and specialization: GGT in hepatic chemistry is consistent with serum or plasma." ;
+        ct:checkVerdictSpecialization "agree" ;
+        ct:checkVerdictTest "agree" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/GGTSERPL> ;
+        ct:matchRule ct:CdiscMatch-ctFull ;
+        ct:matchedColumn "CDISC Submission Value" ;
+        ct:matchedText "ggt" ;
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:specializationRule "single" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1/l-0042> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C64489 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/activity-details-v1/panels-07/item/7> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C64489> ;
+        ct:checkReason "Specialization: CPK is creatine kinase, but the blood-specimen specialization is doubtful when the other analytes in this chemistry panel were mapped to serum or plasma, and 'Blood' likely denotes only the collection sample." ;
+        ct:checkVerdictSpecialization "doubt" ;
+        ct:checkVerdictTest "agree" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/CKBLD> ;
+        ct:matchRule ct:CdiscMatch-ctFull ;
+        ct:matchedColumn "CDISC Synonym(s)" ;
+        ct:matchedText "cpk" ;
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:specializationRule "specimen:specimen_attr" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1/l-0043> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C74740 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/activity-details-v1/panels-08/item/1> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C74740> ;
+        ct:checkReason "Test: haptoglobin matches Haptoglobin; no specialization was chosen." ;
+        ct:checkVerdictSpecialization "not_applicable" ;
+        ct:checkVerdictTest "agree" ;
+        ct:matchRule ct:CdiscMatch-ctFull ;
+        ct:matchedColumn "CDISC Submission Value",
+            "CDISC Synonym(s)" ;
+        ct:matchedText "haptoglobin" ;
+        ct:reviewStatus ct:ReviewStatus-autoAccepted .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1/l-0044> a oa:Annotation,
+            ct:CdiscLink ;
+        dct:isPartOf <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1> ;
+        oa:hasBody ncit:C62656 ;
+        oa:hasTarget <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/activity-details-v1/panels-09/item/1> ;
+        oa:motivatedBy oa:identifying ;
+        ct:cdiscTerm <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C65047/C62656> ;
+        ct:checkReason "Test and specialization: prothrombin time with the stated blood specimen matches PT in Blood, although platelet-poor plasma is the usual test specimen." ;
+        ct:checkVerdictSpecialization "agree" ;
+        ct:checkVerdictTest "agree" ;
+        ct:datasetSpecialization <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/PTBLD> ;
+        ct:matchRule ct:CdiscMatch-ctFull ;
+        ct:matchedColumn "CDISC Submission Value",
+            "CDISC Synonym(s)",
+            "NCI Preferred Term" ;
+        ct:matchedText "prothrombin time" ;
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:specializationRule "specimen:specimen_attr" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1/input/activity-details> ct:sha256 "0b6ee0601fd94a9cf6abcb7f4b65dea0d7fef67ffa9cae0b428658ba6c4521db" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1/input/base/cosmos/cosmos.ttl> ct:sha256 "ccbe3202c832e4513e93dd3e2b6d0ef4e8cd50f075194e0e6a40b1f6df991f26" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1/input/base/ncit-flat/ncit-flat.ttl> ct:sha256 "b98dd5530b10c2b6169b0c954a55e74c89df3d6c8806ce6a387790cd9be2e60f" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1/input/base/sdtm-ct/sdtm-ct.ttl> ct:sha256 "fb6a09d0456028ab99134e14f78b3907e653e251ba416ea88f04aa36c640143e" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1/input/catalog.ttl> ct:sha256 "cfe96d9f39c2324928ee5386d35d49828220420e23c71ceb55717fc29df73a36" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1/input/linked/links.ttl> ct:sha256 "c5ac1c11098f5cd8bfdacc9d7930ac97c3be2f25edf44a2604de375cdbada592" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1/run> a prov:Activity ;
+        prov:used <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1/input/activity-details>,
+            <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1/input/base/cosmos/cosmos.ttl>,
+            <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1/input/base/ncit-flat/ncit-flat.ttl>,
+            <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1/input/base/sdtm-ct/sdtm-ct.ttl>,
+            <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1/input/catalog.ttl>,
+            <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1/input/linked/links.ttl> ;
+        ct:cdiscForAllCommit "32161d1080977543b0dae29969f044c0bcd2b410" ;
+        ct:cdiscForAllPin "cosmos Package 19; sdtm-ct 2026-09-25; ncit-flat 26.09d; nci-code-cui-map 2026-07-11; nsv-registry 2026-04-03; sdtmig 3.4; sdtmig-fragments 3.4; sdtm-model 2.0" ;
+        ct:checkModel "claude-opus-5-5" ;
+        ct:checkPromptSha256 "843d0d3e4afc2a84e89b3581621d41f2973d715a6ef1eab8b1b39f3e7539b584" ;
+        ct:checkRequestId "req_011ChnwuGoEX9gSiD4g8Mvkg" ;
+        ct:producerCommit "ac66d88a90b19478c35606db22dd389c92fb4398" ;
+        ct:ruleVersion "lab-cdisc-links 1.0.0" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1> a ct:CdiscLinks ;
+        prov:wasGeneratedBy <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/lab-cdisc-links-v1/run> ;
+        ct:aboutFile <https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852> .
+}
+
