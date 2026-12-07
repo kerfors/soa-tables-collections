@@ -48,7 +48,7 @@ collections/{collection}/
             ├── {protocol}_activity_review.html            # review page: details per Activity, quotes on the cited pages
             ├── {protocol}_activity_review_decisions.json  # review decisions sidecar (drafted on the review page)
             ├── {protocol}_activity_review.json            # Activity details for pages (schema activity-details-view 1.1: + highlight boxes; join on rows[].iri)
-            ├── context/{protocol}_*.json                  # only where Towards CDISC has no context: AI context reading (doc-transcript context_read.py), run record, empty panel members
+            ├── context/{protocol}_*.json                  # protocol context the details are read from: Towards CDISC (copied from soa2usdm-collections cdecda0) or, where it has none, doc-transcript context_read.py with its run record
             ├── pages/{protocol}_p{n}.png                  # images of the pages the quotes cite
             └── rdf/{protocol}_activity_details.trig       # links to soa-tables Activity IRIs, cited quotes, page + quote-hash anchors, PROV
 ```
