@@ -41,7 +41,7 @@ collections/{collection}/
         │   ├── resolved/                 # Layer 2
         │   ├── consolidated/             # Layer 3 + consolidation corrections sidecar
         │   └── rdf/{protocol}_facts.trig # transcription facts as RDF
-        ├── doc-transcript/               # where published (protocols passing checks C1–C4)
+        ├── doc-transcript/               # evidence layer for the aspects; failed checks in checks.json, shortfalls in document_traits.csv
         │   ├── {protocol}_checks.json    # check report (C1–C7), line ids only, no protocol text
         │   └── rdf/{protocol}_structure.trig  # document structure graph {M}/csp-text-v1
         └── aspects/                      # one graph per aspect; first aspect: Activity details
