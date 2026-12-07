@@ -61,6 +61,8 @@
         .decisions.open { color: var(--warn); font-weight: 600; }
         a.decisions { text-decoration: none; }
         a.decisions:hover { text-decoration: underline; }
+        a.traits { font-size: 11px; color: var(--warn); text-decoration: none; white-space: nowrap; }
+        a.traits:hover { text-decoration: underline; }
 
         .pending { color: #9aa4af; font-style: italic; font-size: 11px; }
         .pending-row { opacity: 0.55; }
@@ -72,7 +74,7 @@
     <div class="header">
         <div>
             <h1>misc_studies</h1>
-            <div class="sub">soa-tables — Schedule of Activities transcription · 5 protocols · 5 processed · 0 pending · generated 2026-11-24 08:47 UTC</div>
+            <div class="sub">soa-tables — Schedule of Activities transcription · 5 protocols · 5 processed · 0 pending · generated 2026-12-07 17:31 UTC</div>
         </div>
     </div>
     <div class="crumbs"><a href="../../../index.html">Collections</a><span class="sep">›</span><span class="cur">misc_studies</span></div>
@@ -83,9 +85,9 @@
         <div class="table-wrap">
         <table>
             <thead><tr class="groups">
-                <th colspan="6"></th><th class="grp" colspan="4" title="Layers 1 and 2 work table by table; the review checks each table against its source pages">Per table, against the source pages</th><th class="grp" colspan="2" title="Layer 3 unifies the tables of a protocol; its matches are reviewed in the consolidated view">Per protocol, across tables</th>
+                <th colspan="6"></th><th class="grp" colspan="4" title="Layers 1 and 2 work table by table; the review checks each table against its source pages">Per table, against the source pages</th><th class="grp" colspan="2" title="Layer 3 unifies the tables of a protocol; its matches are reviewed in the consolidated view">Per protocol, across tables</th><th class="grp" title="Layer 4 is not soa-tables: doc-transcript reads the protocol text and links its details to the consolidated Activities">Per protocol, from the protocol text</th>
             </tr><tr>
-                <th>NCT ID</th><th>Sponsor</th><th>Study Code</th><th>Acronym</th><th>SoA pp</th><th>Source</th><th class="grp-start" title="Layer 1 — extraction JSON per table (viewer), with its table type">1. Extraction (JSON)</th><th title="Layer 2 — resolved JSON per table (viewer): IDs, hierarchy, relationships; table type after corrections">2. Resolution (JSON)</th><th title="Review the extraction against its source pages and take the open decisions">Extraction review</th><th title="The extractor's own account of the run (extraction log)">Log</th><th class="grp-start" title="Layer 3 — protocol-level unified SoA (HTML + JSON), and the review of its matches across tables">3. Consolidation (view + review, JSON)</th><th title="Unified activity rows whose name is redacted in the public protocol (CCI) — of total unified activities">Redacted</th>
+                <th>NCT ID</th><th>Sponsor</th><th>Study Code</th><th>Acronym</th><th>SoA pp</th><th>Source</th><th class="grp-start" title="Layer 1 — extraction JSON per table (viewer), with its table type">1. Extraction (JSON)</th><th title="Layer 2 — resolved JSON per table (viewer): IDs, hierarchy, relationships; table type after corrections">2. Resolution (JSON)</th><th title="Review the extraction against its source pages and take the open decisions">Extraction review</th><th title="The extractor's own account of the run (extraction log)">Log</th><th class="grp-start" title="Layer 3 — protocol-level unified SoA (HTML + JSON), and the review of its matches across tables">3. Consolidation (view + review, JSON)</th><th title="Unified activity rows whose name is redacted in the public protocol (CCI) — of total unified activities">Redacted</th><th class="grp-start" title="Details of the protocol text (panels, tests, procedures) linked to the consolidated Activities by doc-transcript, reviewed by a person">4. Activity details</th>
             </tr></thead>
             <tbody>
                 <tr class="ready" id="NCT01797120">
@@ -101,6 +103,7 @@
             <td class="viz"><a href="NCT01797120/soa-tables/extracted/NCT01797120_extraction_log.html" class="link-report" title="The extractor's own account of the run: what it decided and where it was unsure">extraction log</a></td>
             <td class="viz grp-start"><a href="NCT01797120/soa-tables/consolidated/NCT01797120_consolidated.html" class="link-table" title="Protocol-level SoA — all tables unified">View</a> <a href="NCT01797120/soa-tables/consolidated/NCT01797120_consolidated_viewer.html" class="link-json" title="Consolidated JSON data">json</a> <a href="NCT01797120/soa-tables/rdf/NCT01797120_facts.trig" class="link-rdf" title="Transcription facts as RDF (TriG)">RDF</a></td>
             <td class="stats"></td>
+            <td class="viz grp-start"></td>
         </tr><tr class="ready" id="NCT02701985">
             <td class="nct"><a href="https://clinicaltrials.gov/study/NCT02701985" target="_blank">NCT02701985</a></td>
             <td class="sponsor">Hoffmann-La Roche</td>
@@ -114,19 +117,22 @@
             <td class="viz"><a href="NCT02701985/soa-tables/extracted/NCT02701985_extraction_log.html" class="link-report" title="The extractor's own account of the run: what it decided and where it was unsure">extraction log</a></td>
             <td class="viz grp-start"><a href="NCT02701985/soa-tables/consolidated/NCT02701985_consolidated.html" class="link-table" title="Protocol-level SoA — all tables unified">View</a> <a href="NCT02701985/soa-tables/consolidated/NCT02701985_consolidated_viewer.html" class="link-json" title="Consolidated JSON data">json</a> <a href="NCT02701985/soa-tables/rdf/NCT02701985_facts.trig" class="link-rdf" title="Transcription facts as RDF (TriG)">RDF</a></td>
             <td class="stats"></td>
+            <td class="viz grp-start"></td>
         </tr><tr class="ready" id="NCT03739203">
             <td class="nct"><a href="https://clinicaltrials.gov/study/NCT03739203" target="_blank">NCT03739203</a></td>
             <td class="sponsor">Allergan</td>
             <td class="study-code">3111-302-001</td>
             <td class="acronym"></td>
             <td class="soa-pages">16-18,85-87</td>
-            <td class="sources"><a href="https://ClinicalTrials.gov/ProvidedDocs/03/NCT03739203/Prot_000.pdf" class="link-pdf" title="Full protocol at source" target="_blank" rel="noopener">Protocol</a> <a href="NCT03739203/NCT03739203_soa.pdf" class="link-soa" title="NCT03739203_soa.pdf">SoA PDF</a></td>
+            <td class="sources"><a href="https://ClinicalTrials.gov/ProvidedDocs/03/NCT03739203/Prot_000.pdf" class="link-pdf" title="Full protocol at source" target="_blank" rel="noopener">Protocol</a> <a href="NCT03739203/NCT03739203_soa.pdf" class="link-soa" title="NCT03739203_soa.pdf">SoA PDF</a><br><a href="../../../document_traits.csv" class="traits" title="image_only_pages (p. 1,15,85): 3 pages with no text layer (ct:ImagePage in the published structure graph)
+image_only_pages_soa: SoA table t02 printed as scanned images (SoA pages 16-18, 85-87 per soa-tables); SoA content from soa-tables">hard spots: 2</a></td>
             <td class="viz tables grp-start"><a href="NCT03739203/soa-tables/extracted/NCT03739203_Table_01_extraction_viewer.html" class="link-table" title="main_soa — Schedule of Visits and Procedures">T01 <span class="ttype">main</span></a> <a href="NCT03739203/soa-tables/extracted/NCT03739203_Table_02_extraction_viewer.html" class="link-table" title="track: COVID-19 Modified — COVID-19 Modified Schedule of Visits and Procedures (Applicable to Randomized Patients who have completed Visit 2)">T02 <span class="ttype">track</span></a></td>
             <td class="viz tables"><a href="NCT03739203/soa-tables/resolved/NCT03739203_Table_01_resolved_viewer.html" class="link-table" title="main_soa — Schedule of Visits and Procedures">T01 <span class="ttype">main</span></a> <a href="NCT03739203/soa-tables/resolved/NCT03739203_Table_02_resolved_viewer.html" class="link-table" title="track: COVID-19 Modified — COVID-19 Modified Schedule of Visits and Procedures (Applicable to Randomized Patients who have completed Visit 2)">T02 <span class="ttype">track</span></a></td>
             <td class="viz"><a href="NCT03739203/soa-tables/extracted/NCT03739203_review.html" class="link-review" title="Review page: the extraction against its source pages">review</a> <span class="decisions" title="Judgement calls raised by the extraction, and how many still await a reviewer">all 2 decided</span></td>
             <td class="viz"><a href="NCT03739203/soa-tables/extracted/NCT03739203_extraction_log.html" class="link-report" title="The extractor's own account of the run: what it decided and where it was unsure">extraction log</a></td>
             <td class="viz grp-start"><a href="NCT03739203/soa-tables/consolidated/NCT03739203_consolidated.html" class="link-table" title="Protocol-level SoA — all tables unified">View</a> <a href="NCT03739203/soa-tables/consolidated/NCT03739203_consolidated_viewer.html" class="link-json" title="Consolidated JSON data">json</a> <a href="NCT03739203/soa-tables/rdf/NCT03739203_facts.trig" class="link-rdf" title="Transcription facts as RDF (TriG)">RDF</a> <a href="NCT03739203/soa-tables/consolidated/NCT03739203_consolidated.html#matches" class="decisions" title="Matches across tables that consolidation made on name similarity or nearly made, and how many still await a reviewer">matches: all 3 decided</a></td>
             <td class="stats"></td>
+            <td class="viz grp-start"></td>
         </tr><tr class="ready" id="NCT04304508">
             <td class="nct"><a href="https://clinicaltrials.gov/study/NCT04304508" target="_blank">NCT04304508</a></td>
             <td class="sponsor">Bayer</td>
@@ -140,6 +146,7 @@
             <td class="viz"><a href="NCT04304508/soa-tables/extracted/NCT04304508_extraction_log.html" class="link-report" title="The extractor's own account of the run: what it decided and where it was unsure">extraction log</a></td>
             <td class="viz grp-start"><a href="NCT04304508/soa-tables/consolidated/NCT04304508_consolidated.html" class="link-table" title="Protocol-level SoA — all tables unified">View</a> <a href="NCT04304508/soa-tables/consolidated/NCT04304508_consolidated_viewer.html" class="link-json" title="Consolidated JSON data">json</a> <a href="NCT04304508/soa-tables/rdf/NCT04304508_facts.trig" class="link-rdf" title="Transcription facts as RDF (TriG)">RDF</a></td>
             <td class="stats"></td>
+            <td class="viz grp-start"></td>
         </tr><tr class="ready" id="NCT05051579">
             <td class="nct"><a href="https://clinicaltrials.gov/study/NCT05051579" target="_blank">NCT05051579</a></td>
             <td class="sponsor">Eli Lilly and Company</td>
@@ -153,6 +160,7 @@
             <td class="viz"><a href="NCT05051579/soa-tables/extracted/NCT05051579_extraction_log.html" class="link-report" title="The extractor's own account of the run: what it decided and where it was unsure">extraction log</a></td>
             <td class="viz grp-start"><a href="NCT05051579/soa-tables/consolidated/NCT05051579_consolidated.html" class="link-table" title="Protocol-level SoA — all tables unified">View</a> <a href="NCT05051579/soa-tables/consolidated/NCT05051579_consolidated_viewer.html" class="link-json" title="Consolidated JSON data">json</a> <a href="NCT05051579/soa-tables/rdf/NCT05051579_facts.trig" class="link-rdf" title="Transcription facts as RDF (TriG)">RDF</a></td>
             <td class="stats"></td>
+            <td class="viz grp-start"></td>
         </tr>
                 
                 
