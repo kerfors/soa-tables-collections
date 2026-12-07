@@ -43,8 +43,8 @@ collections/{collection}/
         ├── doc-transcript/               # where published (protocols passing checks C1–C4)
         │   ├── {protocol}_checks.json    # check report (C1–C7), line ids only, no protocol text
         │   └── rdf/{protocol}_structure.trig  # document structure graph {M}/csp-text-v1
-        └── aspects/                      # planned: one graph per aspect, e.g. {protocol}_lab.trig
-            └── rdf/                      # links to soa-tables Activity IRIs, page + quote-hash anchors, PROV
+        └── aspects/                      # planned: one graph per aspect, e.g. {protocol}_activity_details.trig
+            └── rdf/                      # links to soa-tables Activity IRIs, cited quotes, page + quote-hash anchors, PROV
 ```
 
 Full protocol PDFs are not stored here. `register.csv` names each file of record (the posted protocol document) by
@@ -58,8 +58,9 @@ and the link from the SoA table box to the soa-tables `SourceTable` (`dct:hasPar
 (paragraph and item text, anchors) is not published.
 
 The `aspects/` folder (planned) holds one graph per aspect and protocol. Each statement links to soa-tables Activity
-IRIs and is anchored to a page and a hash of the quote it rests on, so it can be checked against the document without
-publishing protocol text; who or what made it, and who reviewed it, is stated with PROV-O.
+IRIs and carries the short quote it rests on, with its page and a hash of the quote for the check against the
+transcript; who or what made it, and who reviewed it, is stated with PROV-O. Short cited excerpts are published; the
+full transcript text is not.
 
 ## Manifest
 
