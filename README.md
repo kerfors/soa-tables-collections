@@ -1,7 +1,17 @@
 # soa-tables-collections
 
-Schedule of Activities (SoA) transcriptions of clinical trial protocols, produced with the
-[soa-tables](https://github.com/kerfors/soa-tables) pipeline and organised as collections of studies.
+Semantic data created in a transparent way from clinical trial design documents, organised as collections of
+studies. Not the complete content, but aspects of it. For protocols the centre is the Activities consolidated from the
+Schedule of Activities (SoA) tables; the aspects are the parts related to them, such as eligibility, objectives and
+endpoints, and the laboratory appendix.
+
+Three layers per document, each traceable to a page of the file of record:
+
+| Layer | Question | Producer | Folder |
+|---|---|---|---|
+| Activities | What does the SoA schedule? | [soa-tables](https://github.com/kerfors/soa-tables): AI extraction, mechanical checks, review, programmatic consolidation | `soa-tables/` |
+| Evidence | Where is it printed? | [doc-transcript](https://github.com/kerfors/doc-transcript): layout rules only, sections, lists, tables, page anchors | `doc-transcript/` |
+| Aspects | What does the document say about the Activities? | AI reading per aspect, linked to Activity IRIs, aligned with the evidence by program, reviewed by exception; PROV on every statement | `aspects/` (planned) |
 
 **Browse:** [kerfors.github.io/soa-tables-collections](https://kerfors.github.io/soa-tables-collections/) — the root
 index links each collection index, and from there each protocol's review page, extraction log, consolidated view and
@@ -30,9 +40,11 @@ collections/{collection}/
         │   ├── resolved/                 # Layer 2
         │   ├── consolidated/             # Layer 3 + consolidation corrections sidecar
         │   └── rdf/{protocol}_facts.trig # transcription facts as RDF
-        └── doc-transcript/               # where published (protocols passing checks C1–C4)
-            ├── {protocol}_checks.json    # check report (C1–C7), line ids only, no protocol text
-            └── rdf/{protocol}_structure.trig  # document structure graph {M}/csp-text-v1
+        ├── doc-transcript/               # where published (protocols passing checks C1–C4)
+        │   ├── {protocol}_checks.json    # check report (C1–C7), line ids only, no protocol text
+        │   └── rdf/{protocol}_structure.trig  # document structure graph {M}/csp-text-v1
+        └── aspects/                      # planned: one graph per aspect, e.g. {protocol}_lab.trig
+            └── rdf/                      # links to soa-tables Activity IRIs, page + quote-hash anchors, PROV
 ```
 
 Full protocol PDFs are not stored here. `register.csv` names each file of record (the posted protocol document) by
@@ -44,6 +56,10 @@ The `doc-transcript/` folder holds the document structure graph from
 and the link from the SoA table box to the soa-tables `SourceTable` (`dct:hasPart`). Its own terms (`ct:`) are at
 [kerfors.github.io/doc-transcript/id/terms/](https://kerfors.github.io/doc-transcript/id/terms/). The text graph
 (paragraph and item text, anchors) is not published.
+
+The `aspects/` folder (planned) holds one graph per aspect and protocol. Each statement links to soa-tables Activity
+IRIs and is anchored to a page and a hash of the quote it rests on, so it can be checked against the document without
+publishing protocol text; who or what made it, and who reviewed it, is stated with PROV-O.
 
 ## Manifest
 
