@@ -848,7 +848,8 @@
     <https://kerfors.github.io/soa-tables/id/sha256/e9f6bfc9cbacdd9c89d8bae22e6462a11f77742f0deca376c76aab77eb9abfdf/activity-details-v1/instruments-01/activity/u-t01-r031> a ct:ActivityLink ;
         ct:activity <https://kerfors.github.io/soa-tables/id/sha256/e9f6bfc9cbacdd9c89d8bae22e6462a11f77742f0deca376c76aab77eb9abfdf/soa-tables-v1/u-t01-r031> ;
         ct:linkBy ct:LinkBy-nameMatch ;
-        ct:reviewStatus ct:ReviewStatus-toReview ;
+        ct:review <https://kerfors.github.io/soa-tables/id/sha256/e9f6bfc9cbacdd9c89d8bae22e6462a11f77742f0deca376c76aab77eb9abfdf/activity-details-v1/review/adec-002> ;
+        ct:reviewStatus ct:ReviewStatus-accepted ;
         ct:scope ct:Scope-whole .
 
     <https://kerfors.github.io/soa-tables/id/sha256/e9f6bfc9cbacdd9c89d8bae22e6462a11f77742f0deca376c76aab77eb9abfdf/activity-details-v1/instruments-01/quote/1> a ct:QuoteHashSelector ;
@@ -1244,7 +1245,8 @@
     <https://kerfors.github.io/soa-tables/id/sha256/e9f6bfc9cbacdd9c89d8bae22e6462a11f77742f0deca376c76aab77eb9abfdf/activity-details-v1/lab_and_purpose-06/activity/u-t01-r023> a ct:ActivityLink ;
         ct:activity <https://kerfors.github.io/soa-tables/id/sha256/e9f6bfc9cbacdd9c89d8bae22e6462a11f77742f0deca376c76aab77eb9abfdf/soa-tables-v1/u-t01-r023> ;
         ct:linkBy ct:LinkBy-nameMatch ;
-        ct:reviewStatus ct:ReviewStatus-toReview ;
+        ct:review <https://kerfors.github.io/soa-tables/id/sha256/e9f6bfc9cbacdd9c89d8bae22e6462a11f77742f0deca376c76aab77eb9abfdf/activity-details-v1/review/adec-001> ;
+        ct:reviewStatus ct:ReviewStatus-accepted ;
         ct:scope ct:Scope-whole .
 
     <https://kerfors.github.io/soa-tables/id/sha256/e9f6bfc9cbacdd9c89d8bae22e6462a11f77742f0deca376c76aab77eb9abfdf/activity-details-v1/lab_and_purpose-06/quote/1> a ct:QuoteHashSelector ;
@@ -2050,7 +2052,8 @@
     <https://kerfors.github.io/soa-tables/id/sha256/e9f6bfc9cbacdd9c89d8bae22e6462a11f77742f0deca376c76aab77eb9abfdf/activity-details-v1/panels-07/activity/u-t01-r023> a ct:ActivityLink ;
         ct:activity <https://kerfors.github.io/soa-tables/id/sha256/e9f6bfc9cbacdd9c89d8bae22e6462a11f77742f0deca376c76aab77eb9abfdf/soa-tables-v1/u-t01-r023> ;
         ct:linkBy ct:LinkBy-aiProposal ;
-        ct:reviewStatus ct:ReviewStatus-toReview ;
+        ct:review <https://kerfors.github.io/soa-tables/id/sha256/e9f6bfc9cbacdd9c89d8bae22e6462a11f77742f0deca376c76aab77eb9abfdf/activity-details-v1/review/adec-001> ;
+        ct:reviewStatus ct:ReviewStatus-accepted ;
         ct:scope ct:Scope-whole .
 
     <https://kerfors.github.io/soa-tables/id/sha256/e9f6bfc9cbacdd9c89d8bae22e6462a11f77742f0deca376c76aab77eb9abfdf/activity-details-v1/panels-07/item/1> a ct:DetailItem ;
@@ -2083,7 +2086,8 @@
     <https://kerfors.github.io/soa-tables/id/sha256/e9f6bfc9cbacdd9c89d8bae22e6462a11f77742f0deca376c76aab77eb9abfdf/activity-details-v1/panels-08/activity/u-t01-r023> a ct:ActivityLink ;
         ct:activity <https://kerfors.github.io/soa-tables/id/sha256/e9f6bfc9cbacdd9c89d8bae22e6462a11f77742f0deca376c76aab77eb9abfdf/soa-tables-v1/u-t01-r023> ;
         ct:linkBy ct:LinkBy-aiProposal ;
-        ct:reviewStatus ct:ReviewStatus-toReview ;
+        ct:review <https://kerfors.github.io/soa-tables/id/sha256/e9f6bfc9cbacdd9c89d8bae22e6462a11f77742f0deca376c76aab77eb9abfdf/activity-details-v1/review/adec-001> ;
+        ct:reviewStatus ct:ReviewStatus-accepted ;
         ct:scope ct:Scope-whole .
 
     <https://kerfors.github.io/soa-tables/id/sha256/e9f6bfc9cbacdd9c89d8bae22e6462a11f77742f0deca376c76aab77eb9abfdf/activity-details-v1/panels-08/item/1> a ct:DetailItem ;
@@ -2113,6 +2117,13 @@
         ct:quoteSha256 "04a44033f21cb48c645226a8a987abbc4d6c9850f8a313e920aef99c37a84075" ;
         ct:text "No samples in this study will be sent to a central laboratory for analysis." .
 
+    <https://kerfors.github.io/soa-tables/id/sha256/e9f6bfc9cbacdd9c89d8bae22e6462a11f77742f0deca376c76aab77eb9abfdf/activity-details-v1/review/adec-002> a prov:Activity,
+            ct:Review ;
+        prov:endedAtTime "2026-12-07T13:45:41+00:00"^^xsd:dateTime ;
+        prov:wasAssociatedWith <https://github.com/kerfors> ;
+        ct:reason "Bulk accept of all proposed lines (Kerstin, 2026-12-07)" ;
+        ct:reviewOp ct:ReviewOp-accept .
+
     <https://kerfors.github.io/soa-tables/id/sha256/e9f6bfc9cbacdd9c89d8bae22e6462a11f77742f0deca376c76aab77eb9abfdf/activity-details-v1/run> a prov:Activity ;
         prov:used <https://kerfors.github.io/soa-tables/id/sha256/e9f6bfc9cbacdd9c89d8bae22e6462a11f77742f0deca376c76aab77eb9abfdf/activity-details-v1/input/consolidated>,
             <https://kerfors.github.io/soa-tables/id/sha256/e9f6bfc9cbacdd9c89d8bae22e6462a11f77742f0deca376c76aab77eb9abfdf/activity-details-v1/input/facts>,
@@ -2131,6 +2142,13 @@
         ct:linkPromptSha256 "e586802f87813cedc06e092c3e015ef90c70586ad7d2cfc862b85fd009a87181" ;
         ct:linkRequestId "req_011Chn99diVXne3V8Zs8uoHV" ;
         ct:producerCommit "158c2a078d126ed8dacfa7a02a7a2d0305576f32" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/e9f6bfc9cbacdd9c89d8bae22e6462a11f77742f0deca376c76aab77eb9abfdf/activity-details-v1/review/adec-001> a prov:Activity,
+            ct:Review ;
+        prov:endedAtTime "2026-12-07T13:45:41+00:00"^^xsd:dateTime ;
+        prov:wasAssociatedWith <https://github.com/kerfors> ;
+        ct:reason "Bulk accept of all proposed lines (Kerstin, 2026-12-07)" ;
+        ct:reviewOp ct:ReviewOp-accept .
 
     <https://kerfors.github.io/soa-tables/id/sha256/e9f6bfc9cbacdd9c89d8bae22e6462a11f77742f0deca376c76aab77eb9abfdf/activity-details-v1> a ct:ActivityDetails ;
         prov:wasGeneratedBy <https://kerfors.github.io/soa-tables/id/sha256/e9f6bfc9cbacdd9c89d8bae22e6462a11f77742f0deca376c76aab77eb9abfdf/activity-details-v1/run> ;
