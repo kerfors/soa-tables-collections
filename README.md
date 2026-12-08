@@ -48,13 +48,8 @@ collections/{collection}/
             ├── {protocol}_activity_review.html            # review page: details per Activity, quotes on the cited pages
             ├── {protocol}_activity_review_decisions.json  # review decisions sidecar (drafted on the review page)
             ├── {protocol}_activity_review.json            # Activity details for pages (schema activity-details-view 1.1: + highlight boxes; join on rows[].iri)
-            ├── {protocol}_cdisc_links_review.html         # review page: lab, vital signs and ECG items linked to CDISC test terms
-            ├── {protocol}_cdisc_links_review_decisions.json  # review decisions sidecar (drafted on the review page)
-            ├── {protocol}_{lab,vs_eg}_cdisc_links.json    # CDISC links for pages (schema cdisc-links-view 1.0: test, specialization, specimen, unit at the cdisc-for-all pin; join on links[].activities)
             ├── context/{protocol}_*.json                  # protocol context the details are read from: soa2usdm (copied from soa2usdm-collections cdecda0) or, where it has none, doc-transcript context_read.py with its run record
             ├── pages/{protocol}_p{n}.png                  # images of the pages the quotes cite
-            ├── rdf/{protocol}_lab_cdisc_links.trig        # lab items -> SDTM CT LB / MB / IS test terms (NCIt concept), COSMoS Specializations; AI proposals and checks as data, PROV
-            ├── rdf/{protocol}_vs_eg_cdisc_links.trig      # measurement items -> SDTM CT VS / EG test terms, COSMoS Specializations, PROV
             └── rdf/{protocol}_activity_details.trig       # links to soa-tables Activity IRIs, cited quotes, page + quote-hash anchors, PROV
 ```
 
