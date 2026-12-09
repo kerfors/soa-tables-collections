@@ -26,15 +26,23 @@
   },
   "C7 verbatim, lines (pypdf text layer)": {
    "pass": false,
-   "detail": "776 lines outside table/figure boxes; not found 18"
+   "detail": "771 lines outside table/figure boxes; not found 16"
   },
   "C7b verbatim, anchors (lines joined per page)": {
    "pass": false,
-   "detail": "536 anchors; not found 14 (reading order differs between extractors)"
+   "detail": "542 anchors; not found 13 (reading order differs between extractors)"
   },
   "C8 tables T1-T4": {
    "pass": false,
-   "detail": "11 tables; all four checks pass on 10"
+   "detail": "12 tables; all four checks pass on 11"
+  },
+  "C9 IRI stability": {
+   "pass": true,
+   "detail": "724 old element IRIs, 3 not minted again: {'replaced': 2, 'no successor': 1}; reused retired []; unaccounted []"
+  },
+  "C10 context links resolve": {
+   "pass": true,
+   "detail": "R1 withinSection on box parts 249 (boxes without section 0); R2 listLead 8 of 8 list leads; R3 columnHeader 39 on 37 cells; R4 columnGroup 0 (header rows from overrides 1); unresolved []; list lead without list []"
   }
  },
  "c5_diffs": [
@@ -506,8 +514,6 @@
   "4:9",
   "4:11",
   "4:12",
-  "4:19",
-  "4:20",
   "4:24",
   "4:25",
   "4:26",
@@ -557,5 +563,12 @@
   "p6-table-4ed184c8": [
    "T1"
   ]
- }
+ },
+ "c9_no_successor": [
+  {
+   "iri": "p4-redaction-a4c083e5",
+   "page": 4,
+   "text_start": ""
+  }
+ ]
 }

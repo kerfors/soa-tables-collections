@@ -26,15 +26,23 @@
   },
   "C7 verbatim, lines (pypdf text layer)": {
    "pass": false,
-   "detail": "3401 lines outside table/figure boxes; not found 2"
+   "detail": "3366 lines outside table/figure boxes; not found 2"
   },
   "C7b verbatim, anchors (lines joined per page)": {
    "pass": false,
-   "detail": "1536 anchors; not found 14 (reading order differs between extractors)"
+   "detail": "1571 anchors; not found 14 (reading order differs between extractors)"
   },
   "C8 tables T1-T4": {
+   "pass": false,
+   "detail": "13 tables; all four checks pass on 12"
+  },
+  "C9 IRI stability": {
    "pass": true,
-   "detail": "13 tables; all four checks pass on 13"
+   "detail": "1747 old element IRIs, 35 not minted again: {'replaced': 35}; reused retired []; unaccounted []"
+  },
+  "C10 context links resolve": {
+   "pass": true,
+   "detail": "R1 withinSection on box parts 376 (boxes without section 0); R2 listLead 60 of 60 list leads; R3 columnHeader 67 on 61 cells; R4 columnGroup 0 (header rows from overrides 0); unresolved []; list lead without list []"
   }
  },
  "c5_diffs": [
@@ -1026,5 +1034,10 @@
    ]
   ]
  ],
- "table_check_fails": {}
+ "table_check_fails": {
+  "p23-table-9b287929": [
+   "T4"
+  ]
+ },
+ "c9_no_successor": []
 }
