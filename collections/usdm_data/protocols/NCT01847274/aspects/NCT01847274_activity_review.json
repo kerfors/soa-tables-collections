@@ -41,6 +41,47 @@
  "rows": [
   {
    "kind": "activity",
+   "xact_id": "xact-001",
+   "activity": "Informed Consent",
+   "iri": "https://kerfors.github.io/soa-tables/id/sha256/80c8a99910942530a7182d20ea55e3440c36aba682faaa4a4c31ebe2e357ea2e/soa-tables-v1/u-t01-r003",
+   "status": "auto-accepted",
+   "auto": true,
+   "why_review": [],
+   "links": [
+    {
+     "entry_id": "eligibility_criterion-001",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Consent is only named as a procedural step, not used as a measurement.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "eligibility_criterion-014",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Consent is named only as context for the psychiatric disorder.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    }
+   ],
+   "spot_check": false,
+   "section_status": "auto-accepted"
+  },
+  {
+   "kind": "activity",
    "xact_id": "xact-004",
    "activity": "Record local gBRCA mutation result, if done",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/80c8a99910942530a7182d20ea55e3440c36aba682faaa4a4c31ebe2e357ea2e/soa-tables-v1/u-t01-r006",
@@ -65,9 +106,12 @@
    "xact_id": "xact-005",
    "activity": "Blood sample for centralized gBRCA mutation testing",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/80c8a99910942530a7182d20ea55e3440c36aba682faaa4a4c31ebe2e357ea2e/soa-tables-v1/u-t01-r007",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from eligibility_criterion",
+    "AI link from objective_endpoint"
+   ],
    "links": [
     {
      "entry_id": "lab_and_purpose-02",
@@ -77,9 +121,38 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "eligibility_criterion-001",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "The required gBRCA status testing is done on the blood sample for centralized gBRCA mutation testing.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-002",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Concordance uses the centralized gBRCA mutation test results.",
+     "spot_check": false,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": true,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
@@ -136,12 +209,69 @@
   },
   {
    "kind": "activity",
-   "xact_id": "xact-009",
-   "activity": "Physical examination",
-   "iri": "https://kerfors.github.io/soa-tables/id/sha256/80c8a99910942530a7182d20ea55e3440c36aba682faaa4a4c31ebe2e357ea2e/soa-tables-v1/u-t01-r011",
+   "xact_id": "xact-008",
+   "activity": "Randomization",
+   "iri": "https://kerfors.github.io/soa-tables/id/sha256/80c8a99910942530a7182d20ea55e3440c36aba682faaa4a4c31ebe2e357ea2e/soa-tables-v1/u-t01-r010",
    "status": "auto-accepted",
    "auto": true,
    "why_review": [],
+   "links": [
+    {
+     "entry_id": "eligibility_criterion-001",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Randomization is used only as a time anchor.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "eligibility_criterion-013",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Randomization is used only as a time anchor.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-003",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Randomization is used only as a time anchor.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    }
+   ],
+   "spot_check": false,
+   "section_status": "auto-accepted"
+  },
+  {
+   "kind": "activity",
+   "xact_id": "xact-009",
+   "activity": "Physical examination",
+   "iri": "https://kerfors.github.io/soa-tables/id/sha256/80c8a99910942530a7182d20ea55e3440c36aba682faaa4a4c31ebe2e357ea2e/soa-tables-v1/u-t01-r011",
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from safety_passage"
+   ],
    "links": [
     {
      "entry_id": "measurements-02",
@@ -151,9 +281,80 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "safety_passage-013",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Physical exam findings are a source of AEs.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-014",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Physical exams used to detect AEs.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-015",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Procedure at discontinuation visit.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-029",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Procedure at discontinuation visit.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-038",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Procedure at discontinuation visit.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
@@ -181,18 +382,64 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "safety_passage-016",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Vital signs and weight measured.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-030",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Vital signs and weight measured.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-039",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Vital signs and weight measured.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "auto-accepted"
   },
   {
    "kind": "activity",
    "xact_id": "xact-011",
    "activity": "ECOG performance status",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/80c8a99910942530a7182d20ea55e3440c36aba682faaa4a4c31ebe2e357ea2e/soa-tables-v1/u-t01-r013",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from eligibility_criterion",
+    "AI link from safety_passage"
+   ],
    "links": [
     {
      "entry_id": "instruments-04",
@@ -202,18 +449,91 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "eligibility_criterion-006",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "The criterion uses the ECOG performance status score.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "eligibility_criterion-017",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "The criterion uses the ECOG performance status score.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-017",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Assessment at discontinuation visit.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-031",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "ECOG performance status assessment.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-040",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Assessment at discontinuation visit.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
    "xact_id": "xact-012",
    "activity": "Adverse event monitoring",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/80c8a99910942530a7182d20ea55e3440c36aba682faaa4a4c31ebe2e357ea2e/soa-tables-v1/u-t01-r014",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from safety_passage"
+   ],
    "links": [
     {
      "entry_id": "cross_references-01",
@@ -223,19 +543,146 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "safety_passage-013",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "AE documentation is the AE monitoring activity.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-018",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "AE monitoring at discontinuation visit.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-032",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "AE monitoring at discontinuation visit.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-041",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "AE monitoring at discontinuation visit.",
+     "spot_check": false,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "to review"
+  },
+  {
+   "kind": "activity",
+   "xact_id": "xact-013",
+   "activity": "Concomitant medications",
+   "iri": "https://kerfors.github.io/soa-tables/id/sha256/80c8a99910942530a7182d20ea55e3440c36aba682faaa4a4c31ebe2e357ea2e/soa-tables-v1/u-t01-r015",
+   "status": "auto-accepted",
+   "auto": true,
+   "why_review": [],
+   "links": [
+    {
+     "entry_id": "eligibility_criterion-016",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "The medications are named as an exclusion condition; the recording activity is not used as a measurement.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-019",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Recorded at discontinuation visit.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-033",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Recorded at discontinuation visit.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-042",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Recorded at discontinuation visit.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    }
+   ],
+   "spot_check": false,
+   "section_status": "auto-accepted"
   },
   {
    "kind": "activity",
    "xact_id": "xact-014",
    "activity": "Coagulation/serum chemistry",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/80c8a99910942530a7182d20ea55e3440c36aba682faaa4a4c31ebe2e357ea2e/soa-tables-v1/u-t01-r016",
-   "status": "accepted",
+   "status": "partly decided",
    "auto": false,
    "why_review": [
-    "AI link"
+    "AI link",
+    "AI link from safety_passage"
    ],
    "links": [
     {
@@ -264,18 +711,120 @@
      "basis_found": true,
      "program_check": null,
      "decision": "adec-001"
+    },
+    {
+     "entry_id": "eligibility_criterion-010",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "The criterion uses the serum creatinine value.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "eligibility_criterion-011",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "The criterion uses the serum total bilirubin value.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "eligibility_criterion-012",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "The criterion uses the AST and ALT values from serum chemistry.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-021",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Coagulation tests are part of Coagulation/serum chemistry.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-022",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Serum chemistry at discontinuation visit.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-035",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Serum chemistry name match; panel shared with this activity.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-044",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Serum chemistry at discontinuation visit.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
    "xact_id": "xact-015",
    "activity": "CBC",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/80c8a99910942530a7182d20ea55e3440c36aba682faaa4a4c31ebe2e357ea2e/soa-tables-v1/u-t01-r017",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from eligibility_criterion",
+    "AI link from safety_passage"
+   ],
    "links": [
     {
      "entry_id": "panels-01",
@@ -303,18 +852,245 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "eligibility_criterion-007",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "ANC comes from the differential white cell count of the CBC.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "eligibility_criterion-008",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "The criterion uses the platelet count.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "eligibility_criterion-009",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "The criterion uses the hemoglobin value.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-001",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Platelet count is a CBC detail item used as a discontinuation threshold.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-003",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Blood counts are produced by the CBC.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-004",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Platelet count from CBC drives dose interruption.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-005",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Weekly CBC monitoring is required.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-006",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "CBC monitoring and platelet thresholds.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-007",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "CBC monitoring and platelet thresholds.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-008",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Neutrophil count from CBC differential; CBC monitoring required.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-009",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Hemoglobin is a CBC item; CBC monitoring required.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-010",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Abbreviation definition only.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-011",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Platelet count threshold for transfusion.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-012",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Asks for CBC to be done.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-020",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "CBC at discontinuation visit.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-043",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "CBC at discontinuation visit.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": true,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
    "xact_id": "xact-016",
    "activity": "Serum CA-125",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/80c8a99910942530a7182d20ea55e3440c36aba682faaa4a4c31ebe2e357ea2e/soa-tables-v1/u-t01-r018",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from eligibility_criterion"
+   ],
    "links": [
     {
      "entry_id": "panels-05",
@@ -344,9 +1120,66 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "eligibility_criterion-002",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "The criterion uses the serum CA-125 value.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "eligibility_criterion-003",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "The criterion uses serum CA-125 values.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-023",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "CA-125 at discontinuation visit.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-045",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "CA-125 at discontinuation visit.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
@@ -383,9 +1216,12 @@
    "xact_id": "xact-018",
    "activity": "12-lead ECG",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/80c8a99910942530a7182d20ea55e3440c36aba682faaa4a4c31ebe2e357ea2e/soa-tables-v1/u-t01-r020",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from eligibility_criterion",
+    "AI link from safety_passage"
+   ],
    "links": [
     {
      "entry_id": "measurements-03",
@@ -413,18 +1249,91 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "eligibility_criterion-015",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "The QT interval is measured by the 12-lead ECG.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-013",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "ECG findings are a source of AEs.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-024",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "ECG at discontinuation visit.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-036",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "ECG at discontinuation visit.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-046",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "ECG at discontinuation visit.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": true,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
    "xact_id": "xact-019",
    "activity": "Triplicate ECGs (selected sites only)",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/80c8a99910942530a7182d20ea55e3440c36aba682faaa4a4c31ebe2e357ea2e/soa-tables-v1/u-t01-r021",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from objective_endpoint"
+   ],
    "links": [
     {
      "entry_id": "measurements-04",
@@ -434,18 +1343,35 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "objective_endpoint-004",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "QTc in a subset is evaluated by triplicate ECGs at selected sites.",
+     "spot_check": true,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": true,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
    "xact_id": "xact-020",
    "activity": "Tumor sample",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/80c8a99910942530a7182d20ea55e3440c36aba682faaa4a4c31ebe2e357ea2e/soa-tables-v1/u-t01-r022",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from eligibility_criterion"
+   ],
    "links": [
     {
      "entry_id": "lab_and_purpose-10",
@@ -455,18 +1381,35 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "eligibility_criterion-005",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Archival tumor tissue is required as the tumor sample.",
+     "spot_check": true,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": true,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
    "xact_id": "xact-021",
    "activity": "Blood sample for PK",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/80c8a99910942530a7182d20ea55e3440c36aba682faaa4a4c31ebe2e357ea2e/soa-tables-v1/u-t01-r023",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from objective_endpoint"
+   ],
    "links": [
     {
      "entry_id": "lab_and_purpose-11",
@@ -476,18 +1419,36 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "objective_endpoint-001",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "PK is assessed from the PK blood samples.",
+     "spot_check": true,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": true,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
    "xact_id": "xact-022",
    "activity": "Tumor Assessment (RECIST)",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/80c8a99910942530a7182d20ea55e3440c36aba682faaa4a4c31ebe2e357ea2e/soa-tables-v1/u-t01-r024",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from objective_endpoint",
+    "AI link from safety_passage"
+   ],
    "links": [
     {
      "entry_id": "cross_references-01",
@@ -497,18 +1458,78 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "objective_endpoint-005",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "PFS is determined from RECIST tumor assessments.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-002",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Progression is determined by RECIST tumor assessment.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-025",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Tumor assessment required.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-047",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Tumor assessment required.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": true,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
    "xact_id": "xact-024",
    "activity": "FOSI, EQ-5D-5L, neuropathy questionnaire",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/80c8a99910942530a7182d20ea55e3440c36aba682faaa4a4c31ebe2e357ea2e/soa-tables-v1/u-t01-r026",
-   "status": "accepted",
+   "status": "partly decided",
    "auto": false,
    "why_review": [
+    "AI link from eligibility_criterion",
+    "AI link from objective_endpoint",
+    "AI link from safety_passage",
     "quote not found"
    ],
    "links": [
@@ -547,18 +1568,105 @@
      "basis_found": true,
      "program_check": null,
      "decision": "adec-002"
+    },
+    {
+     "entry_id": "eligibility_criterion-004",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "The PRO questionnaires are the FOSI, EQ-5D-5L and neuropathy questionnaire activity.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-003",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "PROs are collected via the FOSI, EQ-5D-5L and neuropathy questionnaires.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-026",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Questionnaires administered.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-027",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Instruction on administering the PRO questionnaires.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-048",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Questionnaires administered.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-049",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Instruction on administering the PRO questionnaires.",
+     "spot_check": false,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": true,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
    "xact_id": "xact-025",
    "activity": "Study treatment dispensed/collected",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/80c8a99910942530a7182d20ea55e3440c36aba682faaa4a4c31ebe2e357ea2e/soa-tables-v1/u-t01-r027",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from safety_passage"
+   ],
    "links": [
     {
      "entry_id": "cross_references-01",
@@ -568,18 +1676,92 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "safety_passage-028",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Study treatment collection.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-037",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Study treatment collection.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-050",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Study treatment collection.",
+     "spot_check": false,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "to review"
+  },
+  {
+   "kind": "activity",
+   "xact_id": "xact-026",
+   "activity": "Anti-cancer therapies assessment",
+   "iri": "https://kerfors.github.io/soa-tables/id/sha256/80c8a99910942530a7182d20ea55e3440c36aba682faaa4a4c31ebe2e357ea2e/soa-tables-v1/u-t01-r028",
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from objective_endpoint"
+   ],
+   "links": [
+    {
+     "entry_id": "objective_endpoint-003",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Subsequent treatment endpoints are derived from the anti-cancer therapies assessment.",
+     "spot_check": true,
+     "status": "to review"
+    }
+   ],
+   "spot_check": true,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
    "xact_id": "xact-027",
    "activity": "Survival assessment",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/80c8a99910942530a7182d20ea55e3440c36aba682faaa4a4c31ebe2e357ea2e/soa-tables-v1/u-t01-r029",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from objective_endpoint"
+   ],
    "links": [
     {
      "entry_id": "cross_references-01",
@@ -589,9 +1771,24 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "objective_endpoint-003",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "OS is measured by survival assessment.",
+     "spot_check": true,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": true,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
@@ -625,13 +1822,59 @@
   },
   {
    "kind": "activity",
+   "xact_id": "xact-029",
+   "activity": "Consumption of high fat meal, as applicable",
+   "iri": "https://kerfors.github.io/soa-tables/id/sha256/80c8a99910942530a7182d20ea55e3440c36aba682faaa4a4c31ebe2e357ea2e/soa-tables-v1/u-t02-r010",
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from eligibility_criterion",
+    "AI link from objective_endpoint"
+   ],
+   "links": [
+    {
+     "entry_id": "eligibility_criterion-018",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "This refers to the high fat meal consumed in the food effect sub-study.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-001",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Food effect objective relies on the high fat meal administration procedure.",
+     "spot_check": false,
+     "status": "to review"
+    }
+   ],
+   "spot_check": false,
+   "section_status": "to review"
+  },
+  {
+   "kind": "activity",
    "xact_id": "xact-030",
    "activity": "Hematology/serum chemistry",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/80c8a99910942530a7182d20ea55e3440c36aba682faaa4a4c31ebe2e357ea2e/soa-tables-v1/u-t02-r014",
-   "status": "accepted",
+   "status": "partly decided",
    "auto": false,
    "why_review": [
-    "AI link"
+    "AI link",
+    "AI link from eligibility_criterion",
+    "AI link from safety_passage"
    ],
    "links": [
     {
@@ -660,18 +1903,231 @@
      "basis_found": true,
      "program_check": null,
      "decision": "adec-003"
+    },
+    {
+     "entry_id": "eligibility_criterion-007",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "ANC comes from the differential white cell count of the hematology panel.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "eligibility_criterion-008",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "The criterion uses the platelet count.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "eligibility_criterion-009",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "The criterion uses the hemoglobin value.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "eligibility_criterion-010",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "The criterion uses the serum creatinine value.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "eligibility_criterion-011",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "The criterion uses the serum total bilirubin value.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "eligibility_criterion-012",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "The criterion uses the AST and ALT values from serum chemistry.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-001",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Platelets are also a detail item of the hematology panel.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-004",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Platelets are a detail item of the hematology panel.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-006",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Platelets are a hematology panel item.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-007",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Platelets are a hematology panel item.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-008",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Neutrophils are part of the differential white cell count of the hematology panel.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-009",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Hemoglobin is a hematology panel item.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-011",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Platelets are a hematology panel item.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-034",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Hematology part of Hematology/serum chemistry.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-035",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "This section lists hematology plus serum chemistry, matching Hematology/serum chemistry.",
+     "spot_check": false,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": true,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
    "xact_id": "xact-031",
    "activity": "Anticancer therapies assessment",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/80c8a99910942530a7182d20ea55e3440c36aba682faaa4a4c31ebe2e357ea2e/soa-tables-v1/u-t03-r016",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from objective_endpoint"
+   ],
    "links": [
     {
      "entry_id": "cross_references-01",
@@ -681,9 +2137,24 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "objective_endpoint-003",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Duplicate anticancer therapies assessment row; same use for subsequent treatment endpoints.",
+     "spot_check": true,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": true,
+   "section_status": "to review"
   }
  ],
  "entries": {
@@ -1920,7 +3391,1654 @@
    ],
    "items": [],
    "ai_reason": ""
+  },
+  "eligibility_criterion-001": {
+   "kind": "eligibility_criterion",
+   "label": "4.1 Inclusion Criteria",
+   "pages": [
+    36
+   ],
+   "attrs": {},
+   "sections": [
+    "4.1 Inclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 36,
+     "quote": "a separate informed consent form [ICF] specific for genotyping will be available to be signed",
+     "status": "found"
+    },
+    {
+     "page": 36,
+     "quote": "Testing must be completed prior to randomization",
+     "status": "found"
+    },
+    {
+     "page": 36,
+     "quote": "Patient agrees to undergo analysis of their gBRCA status",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-002": {
+   "kind": "eligibility_criterion",
+   "label": "4.1 Inclusion Criteria",
+   "pages": [
+    36
+   ],
+   "attrs": {},
+   "sections": [
+    "4.1 Inclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 36,
+     "quote": "CA-125 in the normal range",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-003": {
+   "kind": "eligibility_criterion",
+   "label": "4.1 Inclusion Criteria",
+   "pages": [
+    36
+   ],
+   "attrs": {},
+   "sections": [
+    "4.1 Inclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 36,
+     "quote": "CA-125 decrease by more than 90% during their last platinum regimen",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-004": {
+   "kind": "eligibility_criterion",
+   "label": "4.1 Inclusion Criteria",
+   "pages": [
+    37
+   ],
+   "attrs": {},
+   "sections": [
+    "4.1 Inclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 37,
+     "quote": "The patient agrees to complete PROs during study treatment",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-005": {
+   "kind": "eligibility_criterion",
+   "label": "4.1 Inclusion Criteria",
+   "pages": [
+    37
+   ],
+   "attrs": {},
+   "sections": [
+    "4.1 Inclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 37,
+     "quote": "Formalin fixed, paraffin-embedded archival tumor available",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-006": {
+   "kind": "eligibility_criterion",
+   "label": "4.1 Inclusion Criteria",
+   "pages": [
+    37
+   ],
+   "attrs": {},
+   "sections": [
+    "4.1 Inclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 37,
+     "quote": "Eastern Cooperative Oncology Group (ECOG) performance status 0-1",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-007": {
+   "kind": "eligibility_criterion",
+   "label": "4.1 Inclusion Criteria",
+   "pages": [
+    37
+   ],
+   "attrs": {},
+   "sections": [
+    "4.1 Inclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 37,
+     "quote": "Absolute neutrophil count (ANC) ≥ 1,500/µL",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-008": {
+   "kind": "eligibility_criterion",
+   "label": "4.1 Inclusion Criteria",
+   "pages": [
+    37
+   ],
+   "attrs": {},
+   "sections": [
+    "4.1 Inclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 37,
+     "quote": "Platelets ≥ 100,000/µL",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-009": {
+   "kind": "eligibility_criterion",
+   "label": "4.1 Inclusion Criteria",
+   "pages": [
+    37
+   ],
+   "attrs": {},
+   "sections": [
+    "4.1 Inclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 37,
+     "quote": "Hemoglobin ≥ 9 g/dL",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-010": {
+   "kind": "eligibility_criterion",
+   "label": "4.1 Inclusion Criteria",
+   "pages": [
+    37
+   ],
+   "attrs": {},
+   "sections": [
+    "4.1 Inclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 37,
+     "quote": "Serum creatinine ≤ 1.5 x upper limit of normal (ULN)",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-011": {
+   "kind": "eligibility_criterion",
+   "label": "4.1 Inclusion Criteria",
+   "pages": [
+    37
+   ],
+   "attrs": {},
+   "sections": [
+    "4.1 Inclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 37,
+     "quote": "Total bilirubin ≤ 1.5 x ULN",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": [
+    {
+     "xact_id": "xact-017",
+     "candidate_by": "item",
+     "quote": "Total bilirubin ≤ 1.5 x ULN OR direct bilirubin ≤ 1 x ULN",
+     "reason": "These are serum bilirubin values, not urine bilirubin from urinalysis."
+    }
+   ]
+  },
+  "eligibility_criterion-012": {
+   "kind": "eligibility_criterion",
+   "label": "4.1 Inclusion Criteria",
+   "pages": [
+    37
+   ],
+   "attrs": {},
+   "sections": [
+    "4.1 Inclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 37,
+     "quote": "Aspartate aminotransferase (AST) and alanine aminotransferase (ALT) ≤ 2.5 x ULN",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-013": {
+   "kind": "eligibility_criterion",
+   "label": "4.2 Exclusion Criteria",
+   "pages": [
+    38
+   ],
+   "attrs": {},
+   "sections": [
+    "4.2 Exclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 38,
+     "quote": "≤ 2 years prior to randomization",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-014": {
+   "kind": "eligibility_criterion",
+   "label": "4.2 Exclusion Criteria",
+   "pages": [
+    38
+   ],
+   "attrs": {},
+   "sections": [
+    "4.2 Exclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 38,
+     "quote": "any psychiatric disorder that prohibits obtaining informed consent",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-015": {
+   "kind": "eligibility_criterion",
+   "label": "4.2 Exclusion Criteria",
+   "pages": [
+    38
+   ],
+   "attrs": {},
+   "sections": [
+    "4.2 Exclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 38,
+     "quote": "baseline QT prolongation > 470 milliseconds",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-016": {
+   "kind": "eligibility_criterion",
+   "label": "4.2 Exclusion Criteria",
+   "pages": [
+    38
+   ],
+   "attrs": {},
+   "sections": [
+    "4.2 Exclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 38,
+     "quote": "receiving concomitant medications that prolong QTc",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-017": {
+   "kind": "eligibility_criterion",
+   "label": "4.1.1 Additional Inclusion Criteria for Food Effect Sub-Study",
+   "pages": [
+    37
+   ],
+   "attrs": {},
+   "sections": [
+    "4.1.1 Additional Inclusion Criteria for Food Effect Sub-Study"
+   ],
+   "quotes": [
+    {
+     "page": 37,
+     "quote": "ECOG 0-2",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-018": {
+   "kind": "eligibility_criterion",
+   "label": "4.1.1 Additional Inclusion Criteria for Food Effect Sub-Study",
+   "pages": [
+    37
+   ],
+   "attrs": {},
+   "sections": [
+    "4.1.1 Additional Inclusion Criteria for Food Effect Sub-Study"
+   ],
+   "quotes": [
+    {
+     "page": 37,
+     "quote": "Must be able to eat a high fat meal and fast for 12 hours",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-001": {
+   "kind": "objective_endpoint",
+   "label": "2.3 Food Effect Sub-Study Objective",
+   "pages": [
+    29
+   ],
+   "attrs": {},
+   "sections": [
+    "2.3 Food Effect Sub-Study Objective"
+   ],
+   "quotes": [
+    {
+     "page": 29,
+     "quote": "the effect of a high fat meal on the PK",
+     "status": "found"
+    },
+    {
+     "page": 29,
+     "quote": "the effect of a high fat meal on the PK of a single 300 mg dose",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-002": {
+   "kind": "objective_endpoint",
+   "label": "2.2 Secondary Objectives",
+   "pages": [
+    29
+   ],
+   "attrs": {},
+   "sections": [
+    "2.2 Secondary Objectives"
+   ],
+   "quotes": [
+    {
+     "page": 29,
+     "quote": "compared to the centralized BRCA mutation test used in this study",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-003": {
+   "kind": "objective_endpoint",
+   "label": "2.2 Secondary Objectives",
+   "pages": [
+    29
+   ],
+   "attrs": {},
+   "sections": [
+    "2.2 Secondary Objectives"
+   ],
+   "quotes": [
+    {
+     "page": 29,
+     "quote": "time from treatment randomization",
+     "status": "found"
+    },
+    {
+     "page": 29,
+     "quote": "including PROs",
+     "status": "found"
+    },
+    {
+     "page": 29,
+     "quote": "time to first subsequent treatment (TFST), time to second subsequent treatment (TSST)",
+     "status": "found"
+    },
+    {
+     "page": 29,
+     "quote": "death by any cause (PFS2), chemotherapy-free interval (CFI) and OS",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-004": {
+   "kind": "objective_endpoint",
+   "label": "2.2 Secondary Objectives",
+   "pages": [
+    29
+   ],
+   "attrs": {},
+   "sections": [
+    "2.2 Secondary Objectives"
+   ],
+   "quotes": [
+    {
+     "page": 29,
+     "quote": "To evaluate QTc in a subset of niraparib-treated ovarian cancer patients",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-005": {
+   "kind": "objective_endpoint",
+   "label": "2.1 Primary Objective",
+   "pages": [
+    29
+   ],
+   "attrs": {},
+   "sections": [
+    "2.1 Primary Objective"
+   ],
+   "quotes": [
+    {
+     "page": 29,
+     "quote": "as assessed by the prolongation of PFS",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-001": {
+   "kind": "safety_passage",
+   "label": "4.4.1 Discontinuation from Treatment",
+   "pages": [
+    40
+   ],
+   "attrs": {},
+   "sections": [
+    "4.4.1 Discontinuation from Treatment"
+   ],
+   "quotes": [
+    {
+     "page": 40,
+     "quote": "If the platelet count has not reverted to > 100,000",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-002": {
+   "kind": "safety_passage",
+   "label": "4.4.1 Discontinuation from Treatment",
+   "pages": [
+    40
+   ],
+   "attrs": {},
+   "sections": [
+    "4.4.1 Discontinuation from Treatment"
+   ],
+   "quotes": [
+    {
+     "page": 40,
+     "quote": "Disease progression according to RECIST v.1.1 criteria",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-003": {
+   "kind": "safety_passage",
+   "label": "5.3 Dose Modification",
+   "pages": [
+    44
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3 Dose Modification"
+   ],
+   "quotes": [
+    {
+     "page": 44,
+     "quote": "criteria for hematologic parameters will be based on blood counts",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": [
+    {
+     "xact_id": "xact-017",
+     "candidate_by": "item",
+     "quote": "based on blood counts",
+     "reason": "Blood counts are a haematology test, not urinalysis blood."
+    }
+   ]
+  },
+  "safety_passage-004": {
+   "kind": "safety_passage",
+   "label": "5.3 Dose Modification",
+   "pages": [
+    44
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3 Dose Modification"
+   ],
+   "quotes": [
+    {
+     "page": 44,
+     "quote": "Platelet count 75,000-99,999/µL",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-005": {
+   "kind": "safety_passage",
+   "label": "5.3 Dose Modification",
+   "pages": [
+    45
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3 Dose Modification"
+   ],
+   "quotes": [
+    {
+     "page": 45,
+     "quote": "blood counts for CBC monitored until recovery",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": [
+    {
+     "xact_id": "xact-017",
+     "candidate_by": "item",
+     "quote": "blood counts for CBC",
+     "reason": "Blood counts are not the urinalysis blood item."
+    }
+   ]
+  },
+  "safety_passage-006": {
+   "kind": "safety_passage",
+   "label": "5.3 Dose Modification",
+   "pages": [
+    45
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3 Dose Modification"
+   ],
+   "quotes": [
+    {
+     "page": 45,
+     "quote": "weekly blood counts for CBC monitored until recovery",
+     "status": "found"
+    },
+    {
+     "page": 45,
+     "quote": "2nd occurrence of platelet count 75,000- 99,999/µL",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": [
+    {
+     "xact_id": "xact-017",
+     "candidate_by": "item",
+     "quote": "weekly blood counts for CBC",
+     "reason": "Not urinalysis."
+    }
+   ]
+  },
+  "safety_passage-007": {
+   "kind": "safety_passage",
+   "label": "5.3 Dose Modification",
+   "pages": [
+    45
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3 Dose Modification"
+   ],
+   "quotes": [
+    {
+     "page": 45,
+     "quote": "weekly blood counts for CBC monitored until recovery",
+     "status": "found"
+    },
+    {
+     "page": 45,
+     "quote": "Platelet count < 75,000/µL",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": [
+    {
+     "xact_id": "xact-017",
+     "candidate_by": "item",
+     "quote": "weekly blood counts for CBC",
+     "reason": "Not urinalysis."
+    }
+   ]
+  },
+  "safety_passage-008": {
+   "kind": "safety_passage",
+   "label": "5.3 Dose Modification",
+   "pages": [
+    45
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3 Dose Modification"
+   ],
+   "quotes": [
+    {
+     "page": 45,
+     "quote": "Neutrophil < 1,000/µL",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": [
+    {
+     "xact_id": "xact-017",
+     "candidate_by": "item",
+     "quote": "weekly blood counts for CBC",
+     "reason": "Not urinalysis."
+    }
+   ]
+  },
+  "safety_passage-009": {
+   "kind": "safety_passage",
+   "label": "5.3 Dose Modification",
+   "pages": [
+    45
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3 Dose Modification"
+   ],
+   "quotes": [
+    {
+     "page": 45,
+     "quote": "Hemoglobin < 8 g/dL",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": [
+    {
+     "xact_id": "xact-017",
+     "candidate_by": "item",
+     "quote": "weekly blood counts for CBC",
+     "reason": "Not urinalysis."
+    }
+   ]
+  },
+  "safety_passage-010": {
+   "kind": "safety_passage",
+   "label": "5.3 Dose Modification",
+   "pages": [
+    45
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3 Dose Modification"
+   ],
+   "quotes": [
+    {
+     "page": 45,
+     "quote": "CBC = complete blood cell count",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": [
+    {
+     "xact_id": "xact-017",
+     "candidate_by": "item",
+     "quote": "complete blood cell count",
+     "reason": "Not urinalysis."
+    }
+   ]
+  },
+  "safety_passage-011": {
+   "kind": "safety_passage",
+   "label": "5.3 Dose Modification",
+   "pages": [
+    45
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3 Dose Modification"
+   ],
+   "quotes": [
+    {
+     "page": 45,
+     "quote": "For patients with platelet count ≤ 10,000/μL",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-012": {
+   "kind": "safety_passage",
+   "label": "5.3 Dose Modification",
+   "pages": [
+    45
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3 Dose Modification"
+   ],
+   "quotes": [
+    {
+     "page": 45,
+     "quote": "weekly blood draws for complete blood cell count (CBC) will be required",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": [
+    {
+     "xact_id": "xact-017",
+     "candidate_by": "item",
+     "quote": "weekly blood draws",
+     "reason": "Blood draw is not urinalysis blood."
+    }
+   ]
+  },
+  "safety_passage-013": {
+   "kind": "safety_passage",
+   "label": "6.3.1 Adverse Events",
+   "pages": [
+    53
+   ],
+   "attrs": {},
+   "sections": [
+    "6.3.1 Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 53,
+     "quote": "physical examination, laboratory assessment, ECG",
+     "status": "found"
+    },
+    {
+     "page": 53,
+     "quote": "All AEs, regardless of the source of identification",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-014": {
+   "kind": "safety_passage",
+   "label": "6.3.1.3 Recording Adverse Events",
+   "pages": [
+    55
+   ],
+   "attrs": {},
+   "sections": [
+    "6.3.1.3 Recording Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 55,
+     "quote": "discovered by the study staff during physical examinations",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-015": {
+   "kind": "safety_passage",
+   "label": "7.2.8 Study Treatment Discontinuation (within 7 days of last dose)",
+   "pages": [
+    71
+   ],
+   "attrs": {},
+   "sections": [
+    "7.2.8 Study Treatment Discontinuation (within 7 days of last dose)"
+   ],
+   "quotes": [
+    {
+     "page": 71,
+     "quote": "Physical examination",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-016": {
+   "kind": "safety_passage",
+   "label": "7.2.8 Study Treatment Discontinuation (within 7 days of last dose)",
+   "pages": [
+    71
+   ],
+   "attrs": {},
+   "sections": [
+    "7.2.8 Study Treatment Discontinuation (within 7 days of last dose)"
+   ],
+   "quotes": [
+    {
+     "page": 71,
+     "quote": "Vital signs (BP, pulse, temperature) and weight",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-017": {
+   "kind": "safety_passage",
+   "label": "7.2.8 Study Treatment Discontinuation (within 7 days of last dose)",
+   "pages": [
+    71
+   ],
+   "attrs": {},
+   "sections": [
+    "7.2.8 Study Treatment Discontinuation (within 7 days of last dose)"
+   ],
+   "quotes": [
+    {
+     "page": 71,
+     "quote": "ECOG performance status",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-018": {
+   "kind": "safety_passage",
+   "label": "7.2.8 Study Treatment Discontinuation (within 7 days of last dose)",
+   "pages": [
+    71
+   ],
+   "attrs": {},
+   "sections": [
+    "7.2.8 Study Treatment Discontinuation (within 7 days of last dose)"
+   ],
+   "quotes": [
+    {
+     "page": 71,
+     "quote": "AEs (SAEs recorded 30 days post study treatment discontinuation)",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-019": {
+   "kind": "safety_passage",
+   "label": "7.2.8 Study Treatment Discontinuation (within 7 days of last dose)",
+   "pages": [
+    71
+   ],
+   "attrs": {},
+   "sections": [
+    "7.2.8 Study Treatment Discontinuation (within 7 days of last dose)"
+   ],
+   "quotes": [
+    {
+     "page": 71,
+     "quote": "Concomitant medications",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-020": {
+   "kind": "safety_passage",
+   "label": "7.2.8 Study Treatment Discontinuation (within 7 days of last dose)",
+   "pages": [
+    71
+   ],
+   "attrs": {},
+   "sections": [
+    "7.2.8 Study Treatment Discontinuation (within 7 days of last dose)"
+   ],
+   "quotes": [
+    {
+     "page": 71,
+     "quote": "CBC",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-021": {
+   "kind": "safety_passage",
+   "label": "7.2.8 Study Treatment Discontinuation (within 7 days of last dose)",
+   "pages": [
+    71
+   ],
+   "attrs": {},
+   "sections": [
+    "7.2.8 Study Treatment Discontinuation (within 7 days of last dose)"
+   ],
+   "quotes": [
+    {
+     "page": 71,
+     "quote": "Coagulation",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-022": {
+   "kind": "safety_passage",
+   "label": "7.2.8 Study Treatment Discontinuation (within 7 days of last dose)",
+   "pages": [
+    71
+   ],
+   "attrs": {},
+   "sections": [
+    "7.2.8 Study Treatment Discontinuation (within 7 days of last dose)"
+   ],
+   "quotes": [
+    {
+     "page": 71,
+     "quote": "Serum chemistry",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-023": {
+   "kind": "safety_passage",
+   "label": "7.2.8 Study Treatment Discontinuation (within 7 days of last dose)",
+   "pages": [
+    71
+   ],
+   "attrs": {},
+   "sections": [
+    "7.2.8 Study Treatment Discontinuation (within 7 days of last dose)"
+   ],
+   "quotes": [
+    {
+     "page": 71,
+     "quote": "Serum CA-125",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-024": {
+   "kind": "safety_passage",
+   "label": "7.2.8 Study Treatment Discontinuation (within 7 days of last dose)",
+   "pages": [
+    71
+   ],
+   "attrs": {},
+   "sections": [
+    "7.2.8 Study Treatment Discontinuation (within 7 days of last dose)"
+   ],
+   "quotes": [
+    {
+     "page": 71,
+     "quote": "12-lead ECG",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-025": {
+   "kind": "safety_passage",
+   "label": "7.2.8 Study Treatment Discontinuation (within 7 days of last dose)",
+   "pages": [
+    71
+   ],
+   "attrs": {},
+   "sections": [
+    "7.2.8 Study Treatment Discontinuation (within 7 days of last dose)"
+   ],
+   "quotes": [
+    {
+     "page": 71,
+     "quote": "RECIST (v.1.1) tumor assessment of the abdomen/pelvis",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-026": {
+   "kind": "safety_passage",
+   "label": "7.2.8 Study Treatment Discontinuation (within 7 days of last dose)",
+   "pages": [
+    72
+   ],
+   "attrs": {},
+   "sections": [
+    "7.2.8 Study Treatment Discontinuation (within 7 days of last dose)"
+   ],
+   "quotes": [
+    {
+     "page": 72,
+     "quote": "PROs (FOSI, EQ-5D-5L, neuropathy questionnaire)",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-027": {
+   "kind": "safety_passage",
+   "label": "7.2.8 Study Treatment Discontinuation (within 7 days of last dose)",
+   "pages": [
+    72
+   ],
+   "attrs": {},
+   "sections": [
+    "7.2.8 Study Treatment Discontinuation (within 7 days of last dose)"
+   ],
+   "quotes": [
+    {
+     "page": 72,
+     "quote": "PROs should be administered before conducting any other procedures",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-028": {
+   "kind": "safety_passage",
+   "label": "7.2.8 Study Treatment Discontinuation (within 7 days of last dose)",
+   "pages": [
+    72
+   ],
+   "attrs": {},
+   "sections": [
+    "7.2.8 Study Treatment Discontinuation (within 7 days of last dose)"
+   ],
+   "quotes": [
+    {
+     "page": 72,
+     "quote": "Study treatment capsules collected",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-029": {
+   "kind": "safety_passage",
+   "label": "7.3.8 Study Treatment Discontinuation (Within 7 Days of Last Dose)",
+   "pages": [
+    78
+   ],
+   "attrs": {},
+   "sections": [
+    "7.3.8 Study Treatment Discontinuation (Within 7 Days of Last Dose)"
+   ],
+   "quotes": [
+    {
+     "page": 78,
+     "quote": "Physical examination",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-030": {
+   "kind": "safety_passage",
+   "label": "7.3.8 Study Treatment Discontinuation (Within 7 Days of Last Dose)",
+   "pages": [
+    78
+   ],
+   "attrs": {},
+   "sections": [
+    "7.3.8 Study Treatment Discontinuation (Within 7 Days of Last Dose)"
+   ],
+   "quotes": [
+    {
+     "page": 78,
+     "quote": "Vital signs (BP, pulse, temperature) and weight",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-031": {
+   "kind": "safety_passage",
+   "label": "7.3.8 Study Treatment Discontinuation (Within 7 Days of Last Dose)",
+   "pages": [
+    78
+   ],
+   "attrs": {},
+   "sections": [
+    "7.3.8 Study Treatment Discontinuation (Within 7 Days of Last Dose)"
+   ],
+   "quotes": [
+    {
+     "page": 78,
+     "quote": "ECOG",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-032": {
+   "kind": "safety_passage",
+   "label": "7.3.8 Study Treatment Discontinuation (Within 7 Days of Last Dose)",
+   "pages": [
+    78
+   ],
+   "attrs": {},
+   "sections": [
+    "7.3.8 Study Treatment Discontinuation (Within 7 Days of Last Dose)"
+   ],
+   "quotes": [
+    {
+     "page": 78,
+     "quote": "AEs",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-033": {
+   "kind": "safety_passage",
+   "label": "7.3.8 Study Treatment Discontinuation (Within 7 Days of Last Dose)",
+   "pages": [
+    78
+   ],
+   "attrs": {},
+   "sections": [
+    "7.3.8 Study Treatment Discontinuation (Within 7 Days of Last Dose)"
+   ],
+   "quotes": [
+    {
+     "page": 78,
+     "quote": "Concomitant medications",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-034": {
+   "kind": "safety_passage",
+   "label": "7.3.8 Study Treatment Discontinuation (Within 7 Days of Last Dose)",
+   "pages": [
+    78
+   ],
+   "attrs": {},
+   "sections": [
+    "7.3.8 Study Treatment Discontinuation (Within 7 Days of Last Dose)"
+   ],
+   "quotes": [
+    {
+     "page": 78,
+     "quote": "Hematology",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-035": {
+   "kind": "safety_passage",
+   "label": "7.3.8 Study Treatment Discontinuation (Within 7 Days of Last Dose)",
+   "pages": [
+    78
+   ],
+   "attrs": {},
+   "sections": [
+    "7.3.8 Study Treatment Discontinuation (Within 7 Days of Last Dose)"
+   ],
+   "quotes": [
+    {
+     "page": 78,
+     "quote": "Serum chemistry",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-036": {
+   "kind": "safety_passage",
+   "label": "7.3.8 Study Treatment Discontinuation (Within 7 Days of Last Dose)",
+   "pages": [
+    78
+   ],
+   "attrs": {},
+   "sections": [
+    "7.3.8 Study Treatment Discontinuation (Within 7 Days of Last Dose)"
+   ],
+   "quotes": [
+    {
+     "page": 78,
+     "quote": "12-lead ECG",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-037": {
+   "kind": "safety_passage",
+   "label": "7.3.8 Study Treatment Discontinuation (Within 7 Days of Last Dose)",
+   "pages": [
+    78
+   ],
+   "attrs": {},
+   "sections": [
+    "7.3.8 Study Treatment Discontinuation (Within 7 Days of Last Dose)"
+   ],
+   "quotes": [
+    {
+     "page": 78,
+     "quote": "Study treatment capsules collected",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-038": {
+   "kind": "safety_passage",
+   "label": "7.4.3 Study Treatment Discontinuation (within 7 days of last dose)",
+   "pages": [
+    81
+   ],
+   "attrs": {},
+   "sections": [
+    "7.4.3 Study Treatment Discontinuation (within 7 days of last dose)"
+   ],
+   "quotes": [
+    {
+     "page": 81,
+     "quote": "Physical examination",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-039": {
+   "kind": "safety_passage",
+   "label": "7.4.3 Study Treatment Discontinuation (within 7 days of last dose)",
+   "pages": [
+    81
+   ],
+   "attrs": {},
+   "sections": [
+    "7.4.3 Study Treatment Discontinuation (within 7 days of last dose)"
+   ],
+   "quotes": [
+    {
+     "page": 81,
+     "quote": "Vital signs (BP, pulse, temperature) and weight",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-040": {
+   "kind": "safety_passage",
+   "label": "7.4.3 Study Treatment Discontinuation (within 7 days of last dose)",
+   "pages": [
+    81
+   ],
+   "attrs": {},
+   "sections": [
+    "7.4.3 Study Treatment Discontinuation (within 7 days of last dose)"
+   ],
+   "quotes": [
+    {
+     "page": 81,
+     "quote": "ECOG performance status",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-041": {
+   "kind": "safety_passage",
+   "label": "7.4.3 Study Treatment Discontinuation (within 7 days of last dose)",
+   "pages": [
+    81
+   ],
+   "attrs": {},
+   "sections": [
+    "7.4.3 Study Treatment Discontinuation (within 7 days of last dose)"
+   ],
+   "quotes": [
+    {
+     "page": 81,
+     "quote": "AEs (SAEs recorded 30 days post study treatment discontinuation)",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-042": {
+   "kind": "safety_passage",
+   "label": "7.4.3 Study Treatment Discontinuation (within 7 days of last dose)",
+   "pages": [
+    81
+   ],
+   "attrs": {},
+   "sections": [
+    "7.4.3 Study Treatment Discontinuation (within 7 days of last dose)"
+   ],
+   "quotes": [
+    {
+     "page": 81,
+     "quote": "Concomitant medications",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-043": {
+   "kind": "safety_passage",
+   "label": "7.4.3 Study Treatment Discontinuation (within 7 days of last dose)",
+   "pages": [
+    81
+   ],
+   "attrs": {},
+   "sections": [
+    "7.4.3 Study Treatment Discontinuation (within 7 days of last dose)"
+   ],
+   "quotes": [
+    {
+     "page": 81,
+     "quote": "CBC",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-044": {
+   "kind": "safety_passage",
+   "label": "7.4.3 Study Treatment Discontinuation (within 7 days of last dose)",
+   "pages": [
+    81
+   ],
+   "attrs": {},
+   "sections": [
+    "7.4.3 Study Treatment Discontinuation (within 7 days of last dose)"
+   ],
+   "quotes": [
+    {
+     "page": 81,
+     "quote": "Serum chemistry",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-045": {
+   "kind": "safety_passage",
+   "label": "7.4.3 Study Treatment Discontinuation (within 7 days of last dose)",
+   "pages": [
+    81
+   ],
+   "attrs": {},
+   "sections": [
+    "7.4.3 Study Treatment Discontinuation (within 7 days of last dose)"
+   ],
+   "quotes": [
+    {
+     "page": 81,
+     "quote": "Serum CA-125",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-046": {
+   "kind": "safety_passage",
+   "label": "7.4.3 Study Treatment Discontinuation (within 7 days of last dose)",
+   "pages": [
+    81
+   ],
+   "attrs": {},
+   "sections": [
+    "7.4.3 Study Treatment Discontinuation (within 7 days of last dose)"
+   ],
+   "quotes": [
+    {
+     "page": 81,
+     "quote": "12-lead ECG",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-047": {
+   "kind": "safety_passage",
+   "label": "7.4.3 Study Treatment Discontinuation (within 7 days of last dose)",
+   "pages": [
+    81
+   ],
+   "attrs": {},
+   "sections": [
+    "7.4.3 Study Treatment Discontinuation (within 7 days of last dose)"
+   ],
+   "quotes": [
+    {
+     "page": 81,
+     "quote": "RECIST (v.1.1) tumor assessment of the abdomen/pelvis",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-048": {
+   "kind": "safety_passage",
+   "label": "7.4.3 Study Treatment Discontinuation (within 7 days of last dose)",
+   "pages": [
+    81
+   ],
+   "attrs": {},
+   "sections": [
+    "7.4.3 Study Treatment Discontinuation (within 7 days of last dose)"
+   ],
+   "quotes": [
+    {
+     "page": 81,
+     "quote": "PROs (FOSI, EQ-5D-5L, neuropathy questionnaire)",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-049": {
+   "kind": "safety_passage",
+   "label": "7.4.3 Study Treatment Discontinuation (within 7 days of last dose)",
+   "pages": [
+    81
+   ],
+   "attrs": {},
+   "sections": [
+    "7.4.3 Study Treatment Discontinuation (within 7 days of last dose)"
+   ],
+   "quotes": [
+    {
+     "page": 81,
+     "quote": "PROs should be administered before conducting any other procedures",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-050": {
+   "kind": "safety_passage",
+   "label": "7.4.3 Study Treatment Discontinuation (within 7 days of last dose)",
+   "pages": [
+    81
+   ],
+   "attrs": {},
+   "sections": [
+    "7.4.3 Study Treatment Discontinuation (within 7 days of last dose)"
+   ],
+   "quotes": [
+    {
+     "page": 81,
+     "quote": "Study treatment capsules collected",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
   }
+ },
+ "section_links": {
+  "generated_at": "2026-12-09T18:06:29Z",
+  "producer_commit": "17be0ae404bec4d37e7b0519acf26b729249f899",
+  "rule_version": "section-candidates 0.1.0",
+  "model": "claude-opus-5-5"
  },
  "boxes": {
   "instruments-01/5": [
@@ -1975,6 +5093,96 @@
     0.09763797979797985,
     0.8362838630065359,
     0.11157737373737374
+   ]
+  ],
+  "objective_endpoint-001/0": [
+   [
+    0.19709803921568628,
+    0.670800505050505,
+    0.49700000000000005,
+    0.6859520202020202
+   ]
+  ],
+  "objective_endpoint-001/1": [
+   [
+    0.19709803921568628,
+    0.670800505050505,
+    0.6887450980392158,
+    0.6859520202020202
+   ]
+  ],
+  "objective_endpoint-002/0": [
+   [
+    0.7305424836601307,
+    0.3853207070707071,
+    0.8569150326797386,
+    0.4004722222222223
+   ],
+   [
+    0.1765032679738562,
+    0.4030479797979798,
+    0.5735816993464053,
+    0.41819949494949493
+   ]
+  ],
+  "objective_endpoint-003/0": [
+   [
+    0.774718954248366,
+    0.48880555555555555,
+    0.852562091503268,
+    0.5039570707070707
+   ],
+   [
+    0.1765032679738562,
+    0.5065328282828283,
+    0.3686013071895425,
+    0.5216843434343434
+   ]
+  ],
+  "objective_endpoint-003/1": [
+   [
+    0.58262091503268,
+    0.4710782828282829,
+    0.7122091503267977,
+    0.48622979797979804
+   ]
+  ],
+  "objective_endpoint-003/2": [
+   [
+    0.7171111111111114,
+    0.4710782828282829,
+    0.8086209150326801,
+    0.48622979797979804
+   ],
+   [
+    0.1765032679738562,
+    0.48880555555555555,
+    0.7698169934640523,
+    0.5039570707070707
+   ]
+  ],
+  "objective_endpoint-003/3": [
+   [
+    0.5247973856209152,
+    0.5241338383838384,
+    0.738640522875817,
+    0.5392853535353536
+   ]
+  ],
+  "objective_endpoint-004/0": [
+   [
+    0.1765032679738562,
+    0.6100429292929294,
+    0.743062091503268,
+    0.6251944444444445
+   ]
+  ],
+  "objective_endpoint-005/0": [
+   [
+    0.5317843137254904,
+    0.17558585858585854,
+    0.8415882352941179,
+    0.1907373737373737
    ]
   ],
   "instruments-01/3": [
@@ -2063,6 +5271,228 @@
     0.6703459595959596
    ]
   ],
+  "eligibility_criterion-001/0": [
+   [
+    0.28254248366013074,
+    0.2790707070707071,
+    0.8386993464052287,
+    0.2942222222222222
+   ],
+   [
+    0.1765032679738562,
+    0.2967979797979797,
+    0.34666013071895424,
+    0.3119494949494949
+   ]
+  ],
+  "eligibility_criterion-001/1": [
+   [
+    0.6326601307189543,
+    0.22604040404040404,
+    0.8508954248366014,
+    0.24119191919191918
+   ],
+   [
+    0.1765032679738562,
+    0.24376767676767672,
+    0.3578169934640523,
+    0.2589191919191919
+   ]
+  ],
+  "eligibility_criterion-001/2": [
+   [
+    0.1765032679738562,
+    0.22604040404040404,
+    0.6277581699346406,
+    0.24119191919191918
+   ]
+  ],
+  "eligibility_criterion-002/0": [
+   [
+    0.2941503267973856,
+    0.6761035353535353,
+    0.5150424836601306,
+    0.6912550505050504
+   ]
+  ],
+  "eligibility_criterion-003/0": [
+   [
+    0.2941503267973856,
+    0.6935277777777777,
+    0.8821405228758172,
+    0.7086792929292929
+   ]
+  ],
+  "eligibility_criterion-004/0": [
+   [
+    0.1765032679738562,
+    0.09452525252525243,
+    0.6498169934640523,
+    0.10967676767676758
+   ]
+  ],
+  "eligibility_criterion-005/0": [
+   [
+    0.1765032679738562,
+    0.1727070707070707,
+    0.6478856209150327,
+    0.18785858585858584
+   ]
+  ],
+  "eligibility_criterion-006/0": [
+   [
+    0.1765032679738562,
+    0.21573737373737364,
+    0.7291339869281046,
+    0.23088888888888878
+   ]
+  ],
+  "eligibility_criterion-007/0": [
+   [
+    0.20591503267973857,
+    0.26588888888888884,
+    0.5638071895424837,
+    0.281040404040404
+   ]
+  ],
+  "eligibility_criterion-008/0": [
+   [
+    0.20591503267973857,
+    0.28331313131313135,
+    0.38552287581699346,
+    0.2984646464646465
+   ]
+  ],
+  "eligibility_criterion-009/0": [
+   [
+    0.20591503267973857,
+    0.30077525252525245,
+    0.3763366013071895,
+    0.3159267676767676
+   ]
+  ],
+  "eligibility_criterion-010/0": [
+   [
+    0.20591503267973857,
+    0.31819949494949495,
+    0.6304346405228757,
+    0.3333510101010101
+   ]
+  ],
+  "eligibility_criterion-011/0": [
+   [
+    0.20591503267973857,
+    0.35304797979797986,
+    0.42461111111111116,
+    0.368199494949495
+   ]
+  ],
+  "eligibility_criterion-012/0": [
+   [
+    0.20591503267973857,
+    0.37047222222222226,
+    0.86959477124183,
+    0.38562373737373745
+   ]
+  ],
+  "eligibility_criterion-017/0": [
+   [
+    0.1765032679738562,
+    0.6176186868686869,
+    0.2608169934640523,
+    0.6327702020202021
+   ]
+  ],
+  "eligibility_criterion-018/0": [
+   [
+    0.1765032679738562,
+    0.6427702020202021,
+    0.6146209150326799,
+    0.6579217171717172
+   ]
+  ],
+  "eligibility_criterion-013/0": [
+   [
+    0.8083986928104575,
+    0.2233131313131312,
+    0.8644967320261437,
+    0.23846464646464635
+   ],
+   [
+    0.1765032679738562,
+    0.24088888888888887,
+    0.35291503267973856,
+    0.256040404040404
+   ]
+  ],
+  "eligibility_criterion-014/0": [
+   [
+    0.5455816993464052,
+    0.35456313131313133,
+    0.8433300653594771,
+    0.36971464646464647
+   ],
+   [
+    0.1765032679738562,
+    0.3722904040404041,
+    0.3970130718954249,
+    0.3874419191919192
+   ]
+  ],
+  "eligibility_criterion-015/0": [
+   [
+    0.2969346405228758,
+    0.6198914141414141,
+    0.6517679738562091,
+    0.6350429292929293
+   ]
+  ],
+  "eligibility_criterion-016/0": [
+   [
+    0.27215032679738566,
+    0.6450429292929293,
+    0.6863856209150329,
+    0.6601944444444445
+   ]
+  ],
+  "safety_passage-001/0": [
+   [
+    0.20591503267973857,
+    0.3115328282828282,
+    0.5938398692810458,
+    0.3266843434343433
+   ]
+  ],
+  "safety_passage-002/0": [
+   [
+    0.20591503267973857,
+    0.35456313131313133,
+    0.642483660130719,
+    0.36971464646464647
+   ]
+  ],
+  "safety_passage-003/0": [
+   [
+    0.4040000000000001,
+    0.7790202020202021,
+    0.8816862745098039,
+    0.7941717171717172
+   ],
+   [
+    0.11768627450980393,
+    0.7967474747474748,
+    0.16880392156862747,
+    0.8118989898989899
+   ]
+  ],
+  "safety_passage-004/0": [
+   [
+    0.12690196078431373,
+    0.8751581818181818,
+    0.3610397205228758,
+    0.8890975757575756
+   ]
+  ],
   "lab_and_purpose-07/1": [
    [
     0.5210424836601307,
@@ -2075,6 +5505,110 @@
     0.6520126262626262,
     0.4467058823529414,
     0.6671641414141414
+   ]
+  ],
+  "safety_passage-005/0": [
+   [
+    0.48831699346405233,
+    0.09445616161616169,
+    0.8305418661437909,
+    0.10839555555555558
+   ]
+  ],
+  "safety_passage-006/0": [
+   [
+    0.7787673743790849,
+    0.18248646464646462,
+    0.8306842551633987,
+    0.1964258585858585
+   ],
+   [
+    0.48831699346405233,
+    0.1985470707070707,
+    0.8305029299346405,
+    0.2124864646464646
+   ]
+  ],
+  "safety_passage-006/1": [
+   [
+    0.12690196078431373,
+    0.1651473737373738,
+    0.1470980392156863,
+    0.18051676767676772
+   ],
+   [
+    0.16337254901960782,
+    0.16657737373737383,
+    0.4707946405228758,
+    0.18051676767676772
+   ]
+  ],
+  "safety_passage-007/0": [
+   [
+    0.7787673743790849,
+    0.18248646464646462,
+    0.8306842551633987,
+    0.1964258585858585
+   ],
+   [
+    0.48831699346405233,
+    0.1985470707070707,
+    0.8305029299346405,
+    0.2124864646464646
+   ]
+  ],
+  "safety_passage-007/1": [
+   [
+    0.12690196078431373,
+    0.25460767676767676,
+    0.32905389228758175,
+    0.2685470707070706
+   ]
+  ],
+  "safety_passage-008/0": [
+   [
+    0.12690196078431373,
+    0.34267585858585853,
+    0.2908586274509804,
+    0.35661525252525245
+   ]
+  ],
+  "safety_passage-009/0": [
+   [
+    0.12690196078431373,
+    0.4308576767676768,
+    0.28359030875816993,
+    0.4447970707070707
+   ]
+  ],
+  "safety_passage-010/0": [
+   [
+    0.21238562091503266,
+    0.5150097474747475,
+    0.43162418326797397,
+    0.527585505050505
+   ]
+  ],
+  "safety_passage-011/0": [
+   [
+    0.11768627450980393,
+    0.5294036868686869,
+    0.41512346405228756,
+    0.5419794444444445
+   ]
+  ],
+  "safety_passage-012/0": [
+   [
+    0.44017647058823534,
+    0.5989823232323233,
+    0.8824901960784309,
+    0.6141338383838384
+   ],
+   [
+    0.11768627450980393,
+    0.616709595959596,
+    0.24311764705882355,
+    0.6318611111111111
    ]
   ],
   "lab_and_purpose-09/1": [
@@ -2164,6 +5698,42 @@
     0.5661035353535354,
     0.7164444444444446,
     0.5812550505050506
+   ]
+  ],
+  "safety_passage-013/0": [
+   [
+    0.6103137254901961,
+    0.45774494949494954,
+    0.8823333333333332,
+    0.47289646464646473
+   ],
+   [
+    0.11768627450980393,
+    0.47547222222222224,
+    0.25866666666666666,
+    0.4906237373737374
+   ]
+  ],
+  "safety_passage-013/1": [
+   [
+    0.11768627450980393,
+    0.45774494949494954,
+    0.5566470588235296,
+    0.47289646464646473
+   ]
+  ],
+  "safety_passage-014/0": [
+   [
+    0.5879411764705883,
+    0.483199494949495,
+    0.8818823529411765,
+    0.49835101010101013
+   ],
+   [
+    0.11768627450980393,
+    0.5007752525252526,
+    0.2930392156862745,
+    0.5159267676767677
    ]
   ],
   "panels-01/0": [
@@ -2908,6 +6478,118 @@
     0.825080808080808
    ]
   ],
+  "safety_passage-015/0": [
+   [
+    0.20591503267973857,
+    0.1195252525252525,
+    0.3740522875816994,
+    0.13467676767676767
+   ]
+  ],
+  "safety_passage-016/0": [
+   [
+    0.20591503267973857,
+    0.169979797979798,
+    0.581248366013072,
+    0.18513131313131317
+   ]
+  ],
+  "safety_passage-017/0": [
+   [
+    0.20591503267973857,
+    0.19528282828282828,
+    0.41269934640522876,
+    0.21043434343434342
+   ]
+  ],
+  "safety_passage-018/0": [
+   [
+    0.20591503267973857,
+    0.6604974747474748,
+    0.7306797385620917,
+    0.6756489898989899
+   ]
+  ],
+  "safety_passage-019/0": [
+   [
+    0.20591503267973857,
+    0.22058585858585852,
+    0.40681699346405226,
+    0.23573737373737366
+   ]
+  ],
+  "safety_passage-020/0": [
+   [
+    0.20591503267973857,
+    0.24573737373737375,
+    0.2450522875816993,
+    0.2608888888888889
+   ]
+  ],
+  "safety_passage-021/0": [
+   [
+    0.20591503267973857,
+    0.271040404040404,
+    0.3015424836601307,
+    0.28619191919191916
+   ]
+  ],
+  "safety_passage-022/0": [
+   [
+    0.20591503267973857,
+    0.2963434343434343,
+    0.3393856209150327,
+    0.31149494949494944
+   ]
+  ],
+  "safety_passage-023/0": [
+   [
+    0.20591503267973857,
+    0.3468358585858585,
+    0.32513071895424833,
+    0.3619873737373738
+   ]
+  ],
+  "safety_passage-024/0": [
+   [
+    0.20591503267973857,
+    0.812050505050505,
+    0.3086601307189542,
+    0.8272020202020202
+   ]
+  ],
+  "safety_passage-025/0": [
+   [
+    0.20591503267973857,
+    0.4150176767676768,
+    0.655748366013072,
+    0.43016919191919195
+   ]
+  ],
+  "safety_passage-026/0": [
+   [
+    0.20591503267973857,
+    0.09452525252525243,
+    0.6153366013071896,
+    0.10967676767676758
+   ]
+  ],
+  "safety_passage-027/0": [
+   [
+    0.31258169934640523,
+    0.12058585858585862,
+    0.8663366013071897,
+    0.13573737373737377
+   ]
+  ],
+  "safety_passage-028/0": [
+   [
+    0.20591503267973857,
+    0.14588888888888887,
+    0.4773660130718956,
+    0.161040404040404
+   ]
+  ],
   "measurements-04/2": [
    [
     0.09090909090909091,
@@ -2948,6 +6630,78 @@
     0.46562373737373736,
     0.30295424836601303,
     0.48077525252525255
+   ]
+  ],
+  "safety_passage-029/0": [
+   [
+    0.20591503267973857,
+    0.1195252525252525,
+    0.3740522875816994,
+    0.13467676767676767
+   ]
+  ],
+  "safety_passage-030/0": [
+   [
+    0.20591503267973857,
+    0.14482828282828278,
+    0.578091503267974,
+    0.15997979797979792
+   ]
+  ],
+  "safety_passage-031/0": [
+   [
+    0.20591503267973857,
+    0.169979797979798,
+    0.25928758169934635,
+    0.18513131313131317
+   ]
+  ],
+  "safety_passage-032/0": [
+   [
+    0.20591503267973857,
+    0.19528282828282828,
+    0.23962091503267974,
+    0.21043434343434342
+   ]
+  ],
+  "safety_passage-033/0": [
+   [
+    0.20591503267973857,
+    0.22058585858585852,
+    0.40681699346405226,
+    0.23573737373737366
+   ]
+  ],
+  "safety_passage-034/0": [
+   [
+    0.20591503267973857,
+    0.24573737373737375,
+    0.30295424836601303,
+    0.2608888888888889
+   ]
+  ],
+  "safety_passage-035/0": [
+   [
+    0.20591503267973857,
+    0.271040404040404,
+    0.3393856209150327,
+    0.28619191919191916
+   ]
+  ],
+  "safety_passage-036/0": [
+   [
+    0.20591503267973857,
+    0.2963434343434343,
+    0.3086601307189542,
+    0.31149494949494944
+   ]
+  ],
+  "safety_passage-037/0": [
+   [
+    0.20591503267973857,
+    0.32153282828282825,
+    0.4773660130718956,
+    0.33668434343434345
    ]
   ],
   "measurements-01/3": [
@@ -3016,6 +6770,110 @@
     0.6194368686868688,
     0.8826535947712418,
     0.6345883838383839
+   ]
+  ],
+  "safety_passage-038/0": [
+   [
+    0.20591503267973857,
+    0.1195252525252525,
+    0.3740522875816994,
+    0.13467676767676767
+   ]
+  ],
+  "safety_passage-039/0": [
+   [
+    0.20591503267973857,
+    0.14482828282828278,
+    0.578091503267974,
+    0.15997979797979792
+   ]
+  ],
+  "safety_passage-040/0": [
+   [
+    0.20591503267973857,
+    0.169979797979798,
+    0.41269934640522876,
+    0.18513131313131317
+   ]
+  ],
+  "safety_passage-041/0": [
+   [
+    0.20591503267973857,
+    0.19528282828282828,
+    0.7306797385620917,
+    0.21043434343434342
+   ]
+  ],
+  "safety_passage-042/0": [
+   [
+    0.20591503267973857,
+    0.22058585858585852,
+    0.40690522875817,
+    0.23573737373737366
+   ]
+  ],
+  "safety_passage-043/0": [
+   [
+    0.20591503267973857,
+    0.24573737373737375,
+    0.2450522875816993,
+    0.2608888888888889
+   ]
+  ],
+  "safety_passage-044/0": [
+   [
+    0.20591503267973857,
+    0.271040404040404,
+    0.3393856209150327,
+    0.28619191919191916
+   ]
+  ],
+  "safety_passage-045/0": [
+   [
+    0.20591503267973857,
+    0.2963434343434343,
+    0.32513071895424833,
+    0.31149494949494944
+   ]
+  ],
+  "safety_passage-046/0": [
+   [
+    0.20591503267973857,
+    0.32153282828282825,
+    0.3086601307189542,
+    0.33668434343434345
+   ]
+  ],
+  "safety_passage-047/0": [
+   [
+    0.20591503267973857,
+    0.3468358585858585,
+    0.6533660130718957,
+    0.3619873737373738
+   ]
+  ],
+  "safety_passage-048/0": [
+   [
+    0.20591503267973857,
+    0.42516919191919195,
+    0.6153366013071896,
+    0.44032070707070714
+   ]
+  ],
+  "safety_passage-049/0": [
+   [
+    0.31258169934640523,
+    0.45107828282828283,
+    0.8662483660130719,
+    0.466229797979798
+   ]
+  ],
+  "safety_passage-050/0": [
+   [
+    0.20591503267973857,
+    0.47638131313131316,
+    0.4773660130718956,
+    0.49153282828282835
    ]
   ]
  }

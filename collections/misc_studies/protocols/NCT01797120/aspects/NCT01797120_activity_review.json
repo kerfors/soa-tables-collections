@@ -10,6 +10,104 @@
  "rows": [
   {
    "kind": "activity",
+   "xact_id": "xact-002",
+   "activity": "Informed Consent",
+   "iri": "https://kerfors.github.io/soa-tables/id/sha256/ce891945ed16f875345d2781bd287c51e2a28a99008cc5dd46a2b949e7a3000c/soa-tables-v1/u-t01-r004",
+   "status": "auto-accepted",
+   "auto": true,
+   "why_review": [],
+   "links": [
+    {
+     "entry_id": "eligibility_criterion-011",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "The consent procedure is named as a requirement; nothing is measured.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "eligibility_criterion-015",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "The consent procedure is named as a requirement; nothing is measured.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-033",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Informed consent is used only as a time anchor.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    }
+   ],
+   "spot_check": false,
+   "section_status": "auto-accepted"
+  },
+  {
+   "kind": "activity",
+   "xact_id": "xact-003",
+   "activity": "Medical History & Assessment of Baseline Signs and Symptoms",
+   "iri": "https://kerfors.github.io/soa-tables/id/sha256/ce891945ed16f875345d2781bd287c51e2a28a99008cc5dd46a2b949e7a3000c/soa-tables-v1/u-t01-r005",
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from eligibility_criterion"
+   ],
+   "links": [
+    {
+     "entry_id": "eligibility_criterion-010",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "The text requires a medical history assessment at screening.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "eligibility_criterion-020",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "The text requires a medical history assessment.",
+     "spot_check": false,
+     "status": "to review"
+    }
+   ],
+   "spot_check": false,
+   "section_status": "to review"
+  },
+  {
+   "kind": "activity",
    "xact_id": "xact-004",
    "activity": "Physical Exam",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/ce891945ed16f875345d2781bd287c51e2a28a99008cc5dd46a2b949e7a3000c/soa-tables-v1/u-t01-r006",
@@ -43,9 +141,11 @@
    "xact_id": "xact-005",
    "activity": "Concomitant Meds",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/ce891945ed16f875345d2781bd287c51e2a28a99008cc5dd46a2b949e7a3000c/soa-tables-v1/u-t01-r007",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from safety_passage"
+   ],
    "links": [
     {
      "entry_id": "cross_references-03",
@@ -73,9 +173,38 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "safety_passage-026",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Describes the concomitant medication review.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-027",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Asks for the concomitant medication review.",
+     "spot_check": false,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": true,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
@@ -151,18 +280,49 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "eligibility_criterion-012",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "The criterion uses the ECOG score.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "eligibility_criterion-016",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "The criterion uses the ECOG score.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "auto-accepted"
   },
   {
    "kind": "activity",
    "xact_id": "xact-008",
    "activity": "Adverse Events Assessments",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/ce891945ed16f875345d2781bd287c51e2a28a99008cc5dd46a2b949e7a3000c/soa-tables-v1/u-t01-r010",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from safety_passage"
+   ],
    "links": [
     {
      "entry_id": "instruments-03",
@@ -190,18 +350,49 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "safety_passage-031",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Describes the adverse event assessment and recording.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-032",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Defines the period of adverse event assessment.",
+     "spot_check": false,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
    "xact_id": "xact-009",
    "activity": "Imaging Scans",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/ce891945ed16f875345d2781bd287c51e2a28a99008cc5dd46a2b949e7a3000c/soa-tables-v1/u-t01-r011",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from eligibility_criterion"
+   ],
    "links": [
     {
      "entry_id": "measurements-02",
@@ -220,18 +411,63 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "eligibility_criterion-009",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Measurable disease per RECIST is defined by tumour imaging measurements.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "eligibility_criterion-017",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "The disease stage is documented by imaging scans.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "eligibility_criterion-019",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Measurable disease per RECIST is defined by imaging measurements.",
+     "spot_check": true,
+     "status": "to review"
     }
    ],
-   "spot_check": true
+   "spot_check": true,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
    "xact_id": "xact-010",
    "activity": "PT with INR",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/ce891945ed16f875345d2781bd287c51e2a28a99008cc5dd46a2b949e7a3000c/soa-tables-v1/u-t01-r012",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from safety_passage"
+   ],
    "links": [
     {
      "entry_id": "lab_and_purpose-08",
@@ -241,18 +477,64 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "eligibility_criterion-008",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "The PT/INR threshold is the result of this activity.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "eligibility_criterion-018",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "The PT/INR threshold is the result of this activity.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-030",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Asks for an INR check.",
+     "spot_check": false,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
    "xact_id": "xact-012",
    "activity": "CBC with differentials, Platelets",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/ce891945ed16f875345d2781bd287c51e2a28a99008cc5dd46a2b949e7a3000c/soa-tables-v1/u-t01-r014",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from eligibility_criterion",
+    "AI link from safety_passage"
+   ],
    "links": [
     {
      "entry_id": "panels-04",
@@ -289,9 +571,122 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "eligibility_criterion-001",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "WBC, ANC and platelet count thresholds come from the CBC with differential and platelets.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "eligibility_criterion-002",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Hemoglobin is part of the complete blood count.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "eligibility_criterion-018",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "The WBC, ANC, platelet and hemoglobin thresholds come from the CBC.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-004",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "The rule uses the platelet count.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-005",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "The rule uses the platelet count.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-006",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "The rule uses the platelet count.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-007",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "The neutrophil count threshold comes from the CBC with differential.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-009",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Asks for CBC monitoring, including platelets.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": true,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
@@ -301,6 +696,7 @@
    "status": "to review",
    "auto": false,
    "why_review": [
+    "AI link from eligibility_criterion",
     "item not found"
    ],
    "links": [
@@ -348,18 +744,190 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "eligibility_criterion-003",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Total bilirubin is a detail item of the chemistry panel.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "eligibility_criterion-004",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "The AST and ALT thresholds use values from the chemistry panel.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "eligibility_criterion-005",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "The serum creatinine threshold uses a value from the chemistry panel.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "eligibility_criterion-006",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Albumin is a detail item of the chemistry panel.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "eligibility_criterion-018",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "The AST/ALT, bilirubin, creatinine and albumin thresholds use chemistry panel values.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-001",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "The dose rule uses AST/ALT values from the chemistry panel.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-002",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "The dose rule uses AST/ALT values from the chemistry panel.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-003",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "The dose rule uses AST/ALT values from the chemistry panel.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-008",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Asks for BUN and creatinine monitoring, both in the chemistry panel.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-010",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Asks for electrolyte monitoring, which is part of the chemistry panel.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-019",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "The flare definition uses ALT.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-020",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "The flare definition uses ALT.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": true,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
    "xact_id": "xact-014",
    "activity": "Fasting Glucose",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/ce891945ed16f875345d2781bd287c51e2a28a99008cc5dd46a2b949e7a3000c/soa-tables-v1/u-t01-r016",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from eligibility_criterion",
+    "AI link from safety_passage"
+   ],
    "links": [
     {
      "entry_id": "lab_and_purpose-06",
@@ -387,18 +955,63 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "eligibility_criterion-014",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "The criterion uses the fasting glucose value.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "eligibility_criterion-020",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "The criterion uses the fasting glucose value.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-022",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Asks for fasting glucose monitoring.",
+     "spot_check": false,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
    "xact_id": "xact-015",
    "activity": "Fasting serum Lipid Profile (triglycerides, total cholesterol, HDL and LDL)",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/ce891945ed16f875345d2781bd287c51e2a28a99008cc5dd46a2b949e7a3000c/soa-tables-v1/u-t01-r017",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from safety_passage"
+   ],
    "links": [
     {
      "entry_id": "panels-03",
@@ -435,18 +1048,64 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "eligibility_criterion-007",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "The thresholds use values from the fasting lipid profile.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "eligibility_criterion-018",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "The thresholds use values from the lipid profile.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-021",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "The treatment thresholds use cholesterol and triglyceride values from the lipid profile.",
+     "spot_check": true,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": true,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
    "xact_id": "xact-016",
    "activity": "HBV-DNA, HbsAg, HBsAb, HBcAb, HCV-RNA-PCR",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/ce891945ed16f875345d2781bd287c51e2a28a99008cc5dd46a2b949e7a3000c/soa-tables-v1/u-t01-r018",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from eligibility_criterion",
+    "AI link from safety_passage"
+   ],
    "links": [
     {
      "entry_id": "panels-05",
@@ -483,9 +1142,150 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "eligibility_criterion-010",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "HBV-DNA and HCV RNA-PCR are detail items of the screening hepatitis panel.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "eligibility_criterion-020",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "HBV-DNA and HCV RNA-PCR are detail items of the hepatitis panel.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-011",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "These are baseline hepatitis results, and HBV-DNA is a detail item of the baseline hepatitis panel.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-012",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Row of baseline HBsAg results.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-013",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Row of baseline HBsAb results.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-014",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Row of baseline HBcAb results.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-016",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "The baseline HCV RNA-PCR is part of the screening hepatitis panel.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-017",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Uses baseline HBsAg/HBV-DNA results.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-018",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Uses baseline hepatitis serology results.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-028",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Uses the pre-treatment hepatitis test results.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": true,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
@@ -542,18 +1342,133 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "eligibility_criterion-010",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "The text requires HBV DNA testing.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "eligibility_criterion-020",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "The text requires HBV DNA testing.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-011",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Table row of HBV-DNA test results.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-015",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Asks for HBV DNA monitoring.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-017",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "The reactivation definition uses HBV DNA monitoring.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-018",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "The reactivation definition uses HBV DNA monitoring.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-028",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Uses the HBV-DNA result.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-029",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Asks for HBV DNA testing.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "auto-accepted"
   },
   {
    "kind": "activity",
    "xact_id": "xact-018",
    "activity": "HCV RNA-PCR",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/ce891945ed16f875345d2781bd287c51e2a28a99008cc5dd46a2b949e7a3000c/soa-tables-v1/u-t01-r020",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from safety_passage"
+   ],
    "links": [
     {
      "entry_id": "panels-05",
@@ -601,9 +1516,80 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "eligibility_criterion-010",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "The text requires HCV RNA PCR testing.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "eligibility_criterion-020",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "The text requires HCV RNA PCR testing.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-016",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Uses the HCV RNA-PCR result.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-019",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "The flare definition uses the HCV RNA-PCR result.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-020",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "The flare definition uses the HCV RNA-PCR result.",
+     "spot_check": true,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": true,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
@@ -654,9 +1640,80 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "eligibility_criterion-013",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "The criterion uses the PFT DLCO result.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "eligibility_criterion-020",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "The criterion uses the PFT DLCO result.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-023",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Asks for PFTs with DLCO.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-024",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Asks for PFTs with DLCO.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-025",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Asks for PFTs with DLCO.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "auto-accepted"
   },
   {
    "kind": "no_activity",
@@ -1770,7 +2827,1198 @@
    ],
    "items": [],
    "ai_reason": ""
+  },
+  "eligibility_criterion-001": {
+   "kind": "eligibility_criterion",
+   "label": "3.1 Eligibility Criteria",
+   "pages": [
+    39
+   ],
+   "attrs": {},
+   "sections": [
+    "3.1 Eligibility Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 39,
+     "quote": "absolute neutrophil count (ANC) ≥ 1.5 x 109/L and platelet count ≥ 100 x 109/L",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-002": {
+   "kind": "eligibility_criterion",
+   "label": "3.1 Eligibility Criteria",
+   "pages": [
+    39
+   ],
+   "attrs": {},
+   "sections": [
+    "3.1 Eligibility Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 39,
+     "quote": "hemoglobin ≥ 9 g/dL",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-003": {
+   "kind": "eligibility_criterion",
+   "label": "3.1 Eligibility Criteria",
+   "pages": [
+    39
+   ],
+   "attrs": {},
+   "sections": [
+    "3.1 Eligibility Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 39,
+     "quote": "serum bilirubin ≤ 1.5 x ULN",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-004": {
+   "kind": "eligibility_criterion",
+   "label": "3.1 Eligibility Criteria",
+   "pages": [
+    39
+   ],
+   "attrs": {},
+   "sections": [
+    "3.1 Eligibility Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 39,
+     "quote": "AST or ALT ≤ 2.5 x ULN",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-005": {
+   "kind": "eligibility_criterion",
+   "label": "3.1 Eligibility Criteria",
+   "pages": [
+    39
+   ],
+   "attrs": {},
+   "sections": [
+    "3.1 Eligibility Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 39,
+     "quote": "serum creatinine ≤ 1.5 x ULN",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-006": {
+   "kind": "eligibility_criterion",
+   "label": "3.1 Eligibility Criteria",
+   "pages": [
+    39
+   ],
+   "attrs": {},
+   "sections": [
+    "3.1 Eligibility Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 39,
+     "quote": "serum albumin ≥ 3 g/dL",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-007": {
+   "kind": "eligibility_criterion",
+   "label": "3.1 Eligibility Criteria",
+   "pages": [
+    39
+   ],
+   "attrs": {},
+   "sections": [
+    "3.1 Eligibility Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 39,
+     "quote": "fasting serum cholesterol ≤ 300 mg/dL OR ≤ 7.75 mmol/L AND fasting triglycerides ≤ 2.5 x ULN",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-008": {
+   "kind": "eligibility_criterion",
+   "label": "3.1 Eligibility Criteria",
+   "pages": [
+    39
+   ],
+   "attrs": {},
+   "sections": [
+    "3.1 Eligibility Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 39,
+     "quote": "PT with INR ≤ 1.5",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-009": {
+   "kind": "eligibility_criterion",
+   "label": "3.1 Eligibility Criteria",
+   "pages": [
+    39
+   ],
+   "attrs": {},
+   "sections": [
+    "3.1 Eligibility Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 39,
+     "quote": "≥ 20 mm by chest x-ray, as ≥ 10 mm with CT scan",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-010": {
+   "kind": "eligibility_criterion",
+   "label": "3.1 Eligibility Criteria",
+   "pages": [
+    41
+   ],
+   "attrs": {},
+   "sections": [
+    "3.1 Eligibility Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 41,
+     "quote": "HBV DNA and HCV RNA PCR testing are required at screening",
+     "status": "found"
+    },
+    {
+     "page": 41,
+     "quote": "A detailed assessment of Hepatitis B/C medical history and risk factors must be done at screening",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-011": {
+   "kind": "eligibility_criterion",
+   "label": "3.1 Eligibility Criteria / Inclusion Criteria",
+   "pages": [
+    38
+   ],
+   "attrs": {},
+   "sections": [
+    "3.1 Eligibility Criteria / Inclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 38,
+     "quote": "Must be willing to sign a protocol-specific informed consent",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-012": {
+   "kind": "eligibility_criterion",
+   "label": "3.1 Eligibility Criteria / Inclusion Criteria",
+   "pages": [
+    38
+   ],
+   "attrs": {},
+   "sections": [
+    "3.1 Eligibility Criteria / Inclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 38,
+     "quote": "Patients must have an ECOG Performance Status 0 or 1",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-013": {
+   "kind": "eligibility_criterion",
+   "label": "3.1 Eligibility Criteria / Exclusion Criteria",
+   "pages": [
+    41
+   ],
+   "attrs": {},
+   "sections": [
+    "3.1 Eligibility Criteria / Exclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 41,
+     "quote": "PFTs performed within 8 weeks of treatment noted a DLCO greater than 50%",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-014": {
+   "kind": "eligibility_criterion",
+   "label": "3.1 Eligibility Criteria / Exclusion Criteria",
+   "pages": [
+    41
+   ],
+   "attrs": {},
+   "sections": [
+    "3.1 Eligibility Criteria / Exclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 41,
+     "quote": "fasting serum glucose >1.5 x ULN",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-015": {
+   "kind": "eligibility_criterion",
+   "label": "13 Appendix A: Eligibility Checklist",
+   "pages": [
+    98
+   ],
+   "attrs": {},
+   "sections": [
+    "13 Appendix A: Eligibility Checklist"
+   ],
+   "quotes": [
+    {
+     "page": 98,
+     "quote": "Must be willing to sign a protocol-specific informed consent",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-016": {
+   "kind": "eligibility_criterion",
+   "label": "13 Appendix A: Eligibility Checklist",
+   "pages": [
+    98
+   ],
+   "attrs": {},
+   "sections": [
+    "13 Appendix A: Eligibility Checklist"
+   ],
+   "quotes": [
+    {
+     "page": 98,
+     "quote": "ECOG Performance Status 0 or 1",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-017": {
+   "kind": "eligibility_criterion",
+   "label": "13 Appendix A: Eligibility Checklist",
+   "pages": [
+    98
+   ],
+   "attrs": {},
+   "sections": [
+    "13 Appendix A: Eligibility Checklist"
+   ],
+   "quotes": [
+    {
+     "page": 98,
+     "quote": "Documentation in patient record (via imaging scans as per RECIST Section 6.0)",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-018": {
+   "kind": "eligibility_criterion",
+   "label": "13 Appendix A: Eligibility Checklist",
+   "pages": [
+    99
+   ],
+   "attrs": {},
+   "sections": [
+    "13 Appendix A: Eligibility Checklist"
+   ],
+   "quotes": [
+    {
+     "page": 99,
+     "quote": "PT with INR ≤ 1.5",
+     "status": "found"
+    },
+    {
+     "page": 99,
+     "quote": "AST or ALT ≤ 2.5 x ULN",
+     "status": "found"
+    },
+    {
+     "page": 99,
+     "quote": "Fasting Serum Cholesterol ≤ 300 mg/dL OR ≤ 7.75 mmol/L AND Fasting Triglycerides ≤ 2.5 x ULN",
+     "status": "found"
+    },
+    {
+     "page": 99,
+     "quote": "absolute neutrophil count (ANC) ≥ 1.5 x 109/L and platelet count ≥ 100 x 109/L",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": [
+    {
+     "xact_id": "xact-006",
+     "candidate_by": "item",
+     "quote": "low molecular weight heparin",
+     "reason": "'Weight' here is part of a drug name, not body weight."
+    }
+   ]
+  },
+  "eligibility_criterion-019": {
+   "kind": "eligibility_criterion",
+   "label": "13 Appendix A: Eligibility Checklist",
+   "pages": [
+    100
+   ],
+   "attrs": {},
+   "sections": [
+    "13 Appendix A: Eligibility Checklist"
+   ],
+   "quotes": [
+    {
+     "page": 100,
+     "quote": "≥ 20 mm by chest x-ray, as ≥ 10 mm with CT scan",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-020": {
+   "kind": "eligibility_criterion",
+   "label": "13 Appendix A: Eligibility Checklist",
+   "pages": [
+    102
+   ],
+   "attrs": {},
+   "sections": [
+    "13 Appendix A: Eligibility Checklist"
+   ],
+   "quotes": [
+    {
+     "page": 102,
+     "quote": "HBV DNA and HCV RNA PCR testing are required at screening",
+     "status": "found"
+    },
+    {
+     "page": 102,
+     "quote": "PFTs performed within 8 weeks of treatment noted a DLCO greater than 50%",
+     "status": "found"
+    },
+    {
+     "page": 102,
+     "quote": "fasting serum glucose >1.5 x ULN",
+     "status": "found"
+    },
+    {
+     "page": 102,
+     "quote": "A detailed assessment of Hepatitis B/C medical history and risk factors must be done at screening",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-001": {
+   "kind": "safety_passage",
+   "label": "5.3.1 Dose Modifications General Guidelines for Everolimus/ Placebo",
+   "pages": [
+    47
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3.1 Dose Modifications General Guidelines for Everolimus/ Placebo"
+   ],
+   "quotes": [
+    {
+     "page": 47,
+     "quote": "AST or ALT elevation Grade 1 (>ULN - 3.0x ULN)",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-002": {
+   "kind": "safety_passage",
+   "label": "5.3.1 Dose Modifications General Guidelines for Everolimus/ Placebo",
+   "pages": [
+    47
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3.1 Dose Modifications General Guidelines for Everolimus/ Placebo"
+   ],
+   "quotes": [
+    {
+     "page": 47,
+     "quote": "AST or ALT elevation Grade 3 (>5.0 - 20.0 ULN)",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-003": {
+   "kind": "safety_passage",
+   "label": "5.3.1 Dose Modifications General Guidelines for Everolimus/ Placebo",
+   "pages": [
+    47
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3.1 Dose Modifications General Guidelines for Everolimus/ Placebo"
+   ],
+   "quotes": [
+    {
+     "page": 47,
+     "quote": "AST or ALT elevation Grade 4 (>20x ULN)",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-004": {
+   "kind": "safety_passage",
+   "label": "5.3.1 Dose Modifications General Guidelines for Everolimus/ Placebo",
+   "pages": [
+    48
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3.1 Dose Modifications General Guidelines for Everolimus/ Placebo"
+   ],
+   "quotes": [
+    {
+     "page": 48,
+     "quote": "Grade 2 thrombocytopenia (platelets <75, ≥ 50 x 109/L)",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-005": {
+   "kind": "safety_passage",
+   "label": "5.3.1 Dose Modifications General Guidelines for Everolimus/ Placebo",
+   "pages": [
+    48
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3.1 Dose Modifications General Guidelines for Everolimus/ Placebo"
+   ],
+   "quotes": [
+    {
+     "page": 48,
+     "quote": "Grade 3 thrombocytopenia (platelets <50, ≥ 25 x 109/L)",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-006": {
+   "kind": "safety_passage",
+   "label": "5.3.1 Dose Modifications General Guidelines for Everolimus/ Placebo",
+   "pages": [
+    48
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3.1 Dose Modifications General Guidelines for Everolimus/ Placebo"
+   ],
+   "quotes": [
+    {
+     "page": 48,
+     "quote": "Grade 4 thrombocytopenia (platelets <25 x 109/L)",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-007": {
+   "kind": "safety_passage",
+   "label": "5.3.1 Dose Modifications General Guidelines for Everolimus/ Placebo",
+   "pages": [
+    48
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3.1 Dose Modifications General Guidelines for Everolimus/ Placebo"
+   ],
+   "quotes": [
+    {
+     "page": 48,
+     "quote": "Grade 3 neutropenia or anemia (neutrophil <1, ≥ 0.5 x 109/L)",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-008": {
+   "kind": "safety_passage",
+   "label": "5.3.2 Common Adverse Events Associated with Everolimus",
+   "pages": [
+    50
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3.2 Common Adverse Events Associated with Everolimus"
+   ],
+   "quotes": [
+    {
+     "page": 50,
+     "quote": "measurement of blood urea nitrogen (BUN) or serum creatinine, is recommended",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-009": {
+   "kind": "safety_passage",
+   "label": "5.3.2 Common Adverse Events Associated with Everolimus",
+   "pages": [
+    50
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3.2 Common Adverse Events Associated with Everolimus"
+   ],
+   "quotes": [
+    {
+     "page": 50,
+     "quote": "Monitoring of complete blood count is recommended",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-010": {
+   "kind": "safety_passage",
+   "label": "5.3.2 Common Adverse Events Associated with Everolimus",
+   "pages": [
+    50
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3.2 Common Adverse Events Associated with Everolimus"
+   ],
+   "quotes": [
+    {
+     "page": 50,
+     "quote": "Electrolytes should be monitored in patients treated with everolimus.",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-011": {
+   "kind": "safety_passage",
+   "label": "5.3.2 Common Adverse Events Associated with Everolimus",
+   "pages": [
+    51
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3.2 Common Adverse Events Associated with Everolimus"
+   ],
+   "quotes": [
+    {
+     "page": 51,
+     "quote": "HBV-DNA | + | + or - | - | - | -",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-012": {
+   "kind": "safety_passage",
+   "label": "5.3.2 Common Adverse Events Associated with Everolimus",
+   "pages": [
+    51
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3.2 Common Adverse Events Associated with Everolimus"
+   ],
+   "quotes": [
+    {
+     "page": 51,
+     "quote": "HBsAg | + or - | + | - | - | -",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-013": {
+   "kind": "safety_passage",
+   "label": "5.3.2 Common Adverse Events Associated with Everolimus",
+   "pages": [
+    51
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3.2 Common Adverse Events Associated with Everolimus"
+   ],
+   "quotes": [
+    {
+     "page": 51,
+     "quote": "HBsAb | + or - | + or -",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-014": {
+   "kind": "safety_passage",
+   "label": "5.3.2 Common Adverse Events Associated with Everolimus",
+   "pages": [
+    51
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3.2 Common Adverse Events Associated with Everolimus"
+   ],
+   "quotes": [
+    {
+     "page": 51,
+     "quote": "HBcAb | + or - | + or -",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-015": {
+   "kind": "safety_passage",
+   "label": "5.3.2 Common Adverse Events Associated with Everolimus",
+   "pages": [
+    51
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3.2 Common Adverse Events Associated with Everolimus"
+   ],
+   "quotes": [
+    {
+     "page": 51,
+     "quote": "Monitor HBV-DNA approximately every 4-8 weeks",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-016": {
+   "kind": "safety_passage",
+   "label": "5.3.2 Common Adverse Events Associated with Everolimus",
+   "pages": [
+    52
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3.2 Common Adverse Events Associated with Everolimus"
+   ],
+   "quotes": [
+    {
+     "page": 52,
+     "quote": "Patients with detectable HCV RNA-PCR test at baseline.",
+     "status": "found"
+    },
+    {
+     "page": 52,
+     "quote": "detectable HCV RNA-PCR test at baseline",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-017": {
+   "kind": "safety_passage",
+   "label": "5.3.2 Common Adverse Events Associated with Everolimus",
+   "pages": [
+    52
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3.2 Common Adverse Events Associated with Everolimus"
+   ],
+   "quotes": [
+    {
+     "page": 52,
+     "quote": "For patients with baseline results: Positive HBV-DNA OR Positive HBsAg",
+     "status": "found"
+    },
+    {
+     "page": 52,
+     "quote": "Increase of 1 log in HBV- DNA relative to baseline HBV-DNA value",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-018": {
+   "kind": "safety_passage",
+   "label": "5.3.2 Common Adverse Events Associated with Everolimus",
+   "pages": [
+    52
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3.2 Common Adverse Events Associated with Everolimus"
+   ],
+   "quotes": [
+    {
+     "page": 52,
+     "quote": "Negative HBV-DNA and HBsAg AND Positive HBsAb (with no prior history of vaccination against HBV), OR positive HBcAb",
+     "status": "found"
+    },
+    {
+     "page": 52,
+     "quote": "Reactivation is defined as: New appearance of measurable HBV-DNA",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-019": {
+   "kind": "safety_passage",
+   "label": "5.3.2 Common Adverse Events Associated with Everolimus",
+   "pages": [
+    53
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3.2 Common Adverse Events Associated with Everolimus"
+   ],
+   "quotes": [
+    {
+     "page": 53,
+     "quote": "ALT elevation ˃5x ULN or 3x baseline level",
+     "status": "found"
+    },
+    {
+     "page": 53,
+     "quote": "˃2 log10 IU/mL increase in HCV-RNA",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-020": {
+   "kind": "safety_passage",
+   "label": "5.3.2 Common Adverse Events Associated with Everolimus",
+   "pages": [
+    53
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3.2 Common Adverse Events Associated with Everolimus"
+   ],
+   "quotes": [
+    {
+     "page": 53,
+     "quote": "ALT elevation ˃5x ULN or 3x baseline level",
+     "status": "found"
+    },
+    {
+     "page": 53,
+     "quote": "New appearance of detectable HCV-RNA",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-021": {
+   "kind": "safety_passage",
+   "label": "5.3.2 Common Adverse Events Associated with Everolimus",
+   "pages": [
+    55
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3.2 Common Adverse Events Associated with Everolimus"
+   ],
+   "quotes": [
+    {
+     "page": 55,
+     "quote": "Grade 2 or higher hypercholesterolemia (>300 mg/dL or 7.75 mmol/L) or grade 2 hypertriglyceridemia",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-022": {
+   "kind": "safety_passage",
+   "label": "5.3.2 Common Adverse Events Associated with Everolimus",
+   "pages": [
+    55
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3.2 Common Adverse Events Associated with Everolimus"
+   ],
+   "quotes": [
+    {
+     "page": 55,
+     "quote": "Monitoring of fasting serum glucose is recommended",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-023": {
+   "kind": "safety_passage",
+   "label": "5.3.2 Common Adverse Events Associated with Everolimus",
+   "pages": [
+    56
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3.2 Common Adverse Events Associated with Everolimus"
+   ],
+   "quotes": [
+    {
+     "page": 56,
+     "quote": "Consider pulmonary function testing includes: spirometry, DLCO, and room air O2 saturation at rest",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-024": {
+   "kind": "safety_passage",
+   "label": "5.3.2 Common Adverse Events Associated with Everolimus",
+   "pages": [
+    56
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3.2 Common Adverse Events Associated with Everolimus"
+   ],
+   "quotes": [
+    {
+     "page": 56,
+     "quote": "pulmonary function testing includes: spirometry, DLCO, and room air O2 saturation at rest",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-025": {
+   "kind": "safety_passage",
+   "label": "5.3.2 Common Adverse Events Associated with Everolimus",
+   "pages": [
+    56
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3.2 Common Adverse Events Associated with Everolimus"
+   ],
+   "quotes": [
+    {
+     "page": 56,
+     "quote": "required pulmonary function testing, if possible, includes: spirometry, DLCO",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-026": {
+   "kind": "safety_passage",
+   "label": "5.3 Dose Modifications and Toxicity Management",
+   "pages": [
+    56
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3 Dose Modifications and Toxicity Management"
+   ],
+   "quotes": [
+    {
+     "page": 56,
+     "quote": "At each visit, the investigator will ask the patient about any new medications",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-027": {
+   "kind": "safety_passage",
+   "label": "5.3 Dose Modifications and Toxicity Management",
+   "pages": [
+    57
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3 Dose Modifications and Toxicity Management"
+   ],
+   "quotes": [
+    {
+     "page": 57,
+     "quote": "Concomitant medications/significant non-drug therapies taken ≤ 28 days prior to start and after start of study drug",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-028": {
+   "kind": "safety_passage",
+   "label": "5.3 Dose Modifications and Toxicity Management",
+   "pages": [
+    57
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3 Dose Modifications and Toxicity Management"
+   ],
+   "quotes": [
+    {
+     "page": 57,
+     "quote": "patients with positive HBV-DNA or HBsAg are treated prophylactically",
+     "status": "found"
+    },
+    {
+     "page": 57,
+     "quote": "patients with positive HBV-DNA or HBsAg",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-029": {
+   "kind": "safety_passage",
+   "label": "5.3 Dose Modifications and Toxicity Management",
+   "pages": [
+    57
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3 Dose Modifications and Toxicity Management"
+   ],
+   "quotes": [
+    {
+     "page": 57,
+     "quote": "should be tested for HBV-DNA according to study visit schedule",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-030": {
+   "kind": "safety_passage",
+   "label": "5.3 Dose Modifications and Toxicity Management",
+   "pages": [
+    58
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3 Dose Modifications and Toxicity Management"
+   ],
+   "quotes": [
+    {
+     "page": 58,
+     "quote": "should be subject to verification of coagulation (INR)",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-031": {
+   "kind": "safety_passage",
+   "label": "10 Adverse Event Reporting",
+   "pages": [
+    86
+   ],
+   "attrs": {},
+   "sections": [
+    "10 Adverse Event Reporting"
+   ],
+   "quotes": [
+    {
+     "page": 86,
+     "quote": "All identified AEs must be recorded and described on the appropriate page of the Case Report Form",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-032": {
+   "kind": "safety_passage",
+   "label": "10 Adverse Event Reporting",
+   "pages": [
+    87
+   ],
+   "attrs": {},
+   "sections": [
+    "10 Adverse Event Reporting"
+   ],
+   "quotes": [
+    {
+     "page": 87,
+     "quote": "AEs related to fulvestrant and/or everolimus/placebo will be followed for 30 days after the last dose",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-033": {
+   "kind": "safety_passage",
+   "label": "10.2.1 SAE Definitions",
+   "pages": [
+    87
+   ],
+   "attrs": {},
+   "sections": [
+    "10.2.1 SAE Definitions"
+   ],
+   "quotes": [
+    {
+     "page": 87,
+     "quote": "occurring after informed consent is granted",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
   }
+ },
+ "section_links": {
+  "generated_at": "2026-12-09T18:06:29Z",
+  "producer_commit": "17be0ae404bec4d37e7b0519acf26b729249f899",
+  "rule_version": "section-candidates 0.1.0",
+  "model": "claude-opus-5-5"
  },
  "boxes": {
   "instruments-01/4": [
@@ -1785,6 +4033,22 @@
     0.5502799999999999,
     0.5132345098039215,
     0.5642193939393939
+   ]
+  ],
+  "eligibility_criterion-011/0": [
+   [
+    0.23528627450980388,
+    0.4858939393939394,
+    0.7090321568627451,
+    0.49983333333333335
+   ]
+  ],
+  "eligibility_criterion-012/0": [
+   [
+    0.23528627450980388,
+    0.5339151515151515,
+    0.7093749019607845,
+    0.5478545454545454
    ]
   ],
   "lab_and_purpose-08/0": [
@@ -1821,6 +4085,102 @@
     0.7190739393939393
    ]
   ],
+  "eligibility_criterion-001/0": [
+   [
+    0.7911866666666666,
+    0.4658939393939394,
+    0.858833725490196,
+    0.47983333333333333
+   ],
+   [
+    0.26471215686274513,
+    0.4822575757575757,
+    0.7637325490196079,
+    0.4961981818181818
+   ],
+   [
+    0.511398431372549,
+    0.47937121212121214,
+    0.8100368627450981,
+    0.4961981818181818
+   ]
+  ],
+  "eligibility_criterion-002/0": [
+   [
+    0.26471137254901966,
+    0.5025672727272728,
+    0.42767764705882355,
+    0.5165066666666667
+   ]
+  ],
+  "eligibility_criterion-003/0": [
+   [
+    0.26471137254901966,
+    0.5227236363636364,
+    0.48145254901960793,
+    0.5366630303030303
+   ]
+  ],
+  "eligibility_criterion-004/0": [
+   [
+    0.26472941176470594,
+    0.5434793939393939,
+    0.4585427450980393,
+    0.5574187878787878
+   ]
+  ],
+  "eligibility_criterion-005/0": [
+   [
+    0.2647654901960786,
+    0.5636357575757576,
+    0.4973811764705884,
+    0.5775751515151515
+   ]
+  ],
+  "eligibility_criterion-006/0": [
+   [
+    0.26476549019607853,
+    0.5837921212121212,
+    0.4526258823529413,
+    0.5977315151515151
+   ]
+  ],
+  "eligibility_criterion-007/0": [
+   [
+    0.2647654901960786,
+    0.6045478787878787,
+    0.8588690196078433,
+    0.6191981818181819
+   ],
+   [
+    0.2647474509803924,
+    0.6204527272727273,
+    0.4735874509803923,
+    0.6343921212121212
+   ]
+  ],
+  "eligibility_criterion-008/0": [
+   [
+    0.26474745098039243,
+    0.6731715151515152,
+    0.41983058823529446,
+    0.687110909090909
+   ]
+  ],
+  "eligibility_criterion-009/0": [
+   [
+    0.6386250980392157,
+    0.817869090909091,
+    0.8433160784313727,
+    0.8318084848484849
+   ],
+   [
+    0.23528627450980394,
+    0.8342339393939393,
+    0.4155701960784314,
+    0.8481733333333333
+   ]
+  ],
   "instruments-04/2": [
    [
     0.2646360784313725,
@@ -1853,6 +4213,112 @@
     0.5710460606060607,
     0.305747450980392,
     0.5849854545454547
+   ]
+  ],
+  "eligibility_criterion-010/0": [
+   [
+    0.59962431372549,
+    0.7327012121212122,
+    0.858811764705882,
+    0.7466406060606062
+   ],
+   [
+    0.23530431372549,
+    0.7490660606060607,
+    0.4950149019607839,
+    0.7630054545454547
+   ]
+  ],
+  "eligibility_criterion-010/1": [
+   [
+    0.28727529411764685,
+    0.7163363636363638,
+    0.8588298039215689,
+    0.7302757575757577
+   ],
+   [
+    0.23530431372549,
+    0.7327012121212122,
+    0.4598023529411762,
+    0.7466406060606062
+   ]
+  ],
+  "eligibility_criterion-013/0": [
+   [
+    0.264672156862745,
+    0.5545278787878789,
+    0.8588117647058822,
+    0.5684672727272728
+   ],
+   [
+    0.264672156862745,
+    0.5710460606060607,
+    0.305747450980392,
+    0.5849854545454547
+   ]
+  ],
+  "eligibility_criterion-014/0": [
+   [
+    0.5717898039215682,
+    0.5949800000000002,
+    0.8584149019607843,
+    0.6089193939393941
+   ]
+  ],
+  "safety_passage-001/0": [
+   [
+    0.17647058823529413,
+    0.28893560606060603,
+    0.33156666666666673,
+    0.30151136363636355
+   ]
+  ],
+  "safety_passage-002/0": [
+   [
+    0.17647058823529413,
+    0.28893560606060603,
+    0.33156666666666673,
+    0.30151136363636355
+   ]
+  ],
+  "safety_passage-003/0": [
+   [
+    0.17647058823529413,
+    0.28893560606060603,
+    0.33156666666666673,
+    0.30151136363636355
+   ]
+  ],
+  "safety_passage-004/0": [
+   [
+    0.17647058823529413,
+    0.5319657828282828,
+    0.3697629411764705,
+    0.5445415404040405
+   ]
+  ],
+  "safety_passage-005/0": [
+   [
+    0.17647058823529413,
+    0.5780265151515152,
+    0.3697629411764705,
+    0.5906022727272727
+   ]
+  ],
+  "safety_passage-006/0": [
+   [
+    0.17647058823529413,
+    0.6784810606060606,
+    0.3697629411764705,
+    0.6910568181818182
+   ]
+  ],
+  "safety_passage-007/0": [
+   [
+    0.17647058823529413,
+    0.7245416666666666,
+    0.40367901960784314,
+    0.7371174242424243
    ]
   ],
   "lab_and_purpose-04/1": [
@@ -1890,6 +4356,42 @@
    ]
   ],
   "lab_and_purpose-05/2": [
+   [
+    0.5603082352941178,
+    0.5984678787878788,
+    0.858875294117647,
+    0.6124072727272728
+   ],
+   [
+    0.17646980392156855,
+    0.6148327272727273,
+    0.4343764705882351,
+    0.6287721212121212
+   ]
+  ],
+  "safety_passage-008/0": [
+   [
+    0.48560784313725475,
+    0.4280169696969697,
+    0.858732784313726,
+    0.44195636363636365
+   ],
+   [
+    0.1764698039215686,
+    0.4443818181818182,
+    0.46975137254901944,
+    0.45832121212121213
+   ]
+  ],
+  "safety_passage-009/0": [
+   [
+    0.28445254901960787,
+    0.5011987878787879,
+    0.7052551372549023,
+    0.5151381818181818
+   ]
+  ],
+  "safety_passage-010/0": [
    [
     0.5603082352941178,
     0.5984678787878788,
@@ -1967,6 +4469,52 @@
     0.5348344191919192
    ]
   ],
+  "safety_passage-011/0": [
+   [
+    0.11647058823529412,
+    0.2641477272727272,
+    0.4531323529411765,
+    0.2755113636363635
+   ]
+  ],
+  "safety_passage-012/0": [
+   [
+    0.11647058823529412,
+    0.28975378787878775,
+    0.3209852941176471,
+    0.3011174242424241
+   ]
+  ],
+  "safety_passage-013/0": [
+   [
+    0.11647058823529412,
+    0.3144507575757575,
+    0.4531323529411765,
+    0.3258143939393939
+   ]
+  ],
+  "safety_passage-014/0": [
+   [
+    0.11647058823529412,
+    0.3836931818181818,
+    0.4531323529411766,
+    0.39505681818181815
+   ]
+  ],
+  "safety_passage-015/0": [
+   [
+    0.2749019607843137,
+    0.46142045454545455,
+    0.4899166666666666,
+    0.4727840909090909
+   ],
+   [
+    0.328828431372549,
+    0.47778409090909085,
+    0.4359901960784314,
+    0.48914772727272726
+   ]
+  ],
   "lab_and_purpose-03/1": [
    [
     0.17647058823529413,
@@ -2003,6 +4551,54 @@
     0.3477684848484848
    ]
   ],
+  "safety_passage-016/0": [
+   [
+    0.20569411764705894,
+    0.8857454545454545,
+    0.656169411764706,
+    0.8996848484848484
+   ]
+  ],
+  "safety_passage-016/1": [
+   [
+    0.31273882352941185,
+    0.8857454545454545,
+    0.656169411764706,
+    0.8996848484848484
+   ]
+  ],
+  "safety_passage-017/0": [
+   [
+    0.17647058823529413,
+    0.19881939393939382,
+    0.3832870588235294,
+    0.21139515151515145
+   ]
+  ],
+  "safety_passage-017/1": [
+   [
+    0.17647058823529413,
+    0.3586324494949495,
+    0.38325450980392156,
+    0.3712082070707071
+   ]
+  ],
+  "safety_passage-018/0": [
+   [
+    0.17647058823529413,
+    0.5057537878787878,
+    0.3833521568627451,
+    0.5183295454545455
+   ]
+  ],
+  "safety_passage-018/1": [
+   [
+    0.17647058823529413,
+    0.3351927272727272,
+    0.38237568627450985,
+    0.3477684848484848
+   ]
+  ],
   "cross_references-04/1": [
    [
     0.7789082352941175,
@@ -2031,6 +4627,31 @@
     0.3712222727272727
    ]
   ],
+  "safety_passage-019/0": [
+   [
+    0.17647058823529413,
+    0.40666287878787877,
+    0.5131250980392158,
+    0.4192386363636364
+   ]
+  ],
+  "safety_passage-019/1": [],
+  "safety_passage-020/0": [
+   [
+    0.17647058823529413,
+    0.40666287878787877,
+    0.5131250980392158,
+    0.4192386363636364
+   ]
+  ],
+  "safety_passage-020/1": [
+   [
+    0.17647058823529418,
+    0.5436438131313132,
+    0.4769305882352943,
+    0.5562195707070708
+   ]
+  ],
   "lab_and_purpose-06/0": [
    [
     0.622526274509804,
@@ -2051,6 +4672,34 @@
     0.483179393939394
    ]
   ],
+  "safety_passage-021/0": [
+   [
+    0.29549333333333333,
+    0.24059212121212117,
+    0.8587498039215681,
+    0.25453151515151506
+   ],
+   [
+    0.17647058823529413,
+    0.257110303030303,
+    0.42559215686274493,
+    0.2710496969696969
+   ]
+  ],
+  "safety_passage-022/0": [
+   [
+    0.622526274509804,
+    0.43635696969696974,
+    0.8586415686274507,
+    0.4502963636363637
+   ],
+   [
+    0.17647058823529413,
+    0.4527218181818182,
+    0.3844627450980392,
+    0.4666612121212122
+   ]
+  ],
   "measurements-03/0": [
    [
     0.2882352941176471,
@@ -2059,6 +4708,95 @@
     0.4391477272727273
    ]
   ],
+  "safety_passage-023/0": [
+   [
+    0.2882352941176471,
+    0.28172348484848486,
+    0.49857352941176464,
+    0.2930871212121212
+   ]
+  ],
+  "safety_passage-024/0": [
+   [
+    0.2882352941176471,
+    0.4277840909090909,
+    0.4985833333333333,
+    0.4391477272727273
+   ]
+  ],
+  "safety_passage-025/0": [
+   [
+    0.2882352941176471,
+    0.5697536616161617,
+    0.4985588235294118,
+    0.581117297979798
+   ]
+  ],
+  "safety_passage-026/0": [
+   [
+    0.3260517647058825,
+    0.8652903030303031,
+    0.8588941176470588,
+    0.879229696969697
+   ],
+   [
+    0.1764705882352943,
+    0.881808484848485,
+    0.27251137254901986,
+    0.8957478787878788
+   ]
+  ],
+  "safety_passage-027/0": [
+   [
+    0.17647058823529413,
+    0.1105442424242425,
+    0.8585874509803921,
+    0.1244836363636364
+   ],
+   [
+    0.17647058823529413,
+    0.12690909090909097,
+    0.5157701960784314,
+    0.14084848484848486
+   ]
+  ],
+  "safety_passage-028/0": [
+   [
+    0.46794823529411744,
+    0.5849781818181817,
+    0.8592007843137255,
+    0.5989175757575756
+   ],
+   [
+    0.20585647058823534,
+    0.6008830303030301,
+    0.38974823529411773,
+    0.6148224242424242
+   ]
+  ],
+  "safety_passage-028/1": [
+   [
+    0.46794823529411744,
+    0.5849781818181817,
+    0.8235192156862744,
+    0.5989175757575756
+   ]
+  ],
+  "safety_passage-029/0": [
+   [
+    0.7788541176470594,
+    0.6817872727272726,
+    0.85884,
+    0.6957266666666664
+   ],
+   [
+    0.2058564705882354,
+    0.6978454545454543,
+    0.6355145098039214,
+    0.7117848484848482
+   ]
+  ],
+  "safety_passage-030/0": [],
   "measurements-02/1": [
    [
     0.17648862745098037,
@@ -2523,6 +5261,174 @@
     0.5681618181818181,
     0.4807529411764705,
     0.5821012121212121
+   ]
+  ],
+  "safety_passage-031/0": [
+   [
+    0.16468784313725507,
+    0.3899933333333335,
+    0.8707788235294118,
+    0.4039327272727275
+   ],
+   [
+    0.16468784313725504,
+    0.406358181818182,
+    0.2669521568627452,
+    0.420297575757576
+   ]
+  ],
+  "safety_passage-032/0": [
+   [
+    0.16466980392156852,
+    0.2646303030303032,
+    0.8706164705882351,
+    0.27856969696969713
+   ],
+   [
+    0.16466980392156852,
+    0.2809951515151517,
+    0.3207450980392156,
+    0.2949345454545456
+   ]
+  ],
+  "safety_passage-033/0": [
+   [
+    0.5872745098039215,
+    0.4239242424242424,
+    0.8704721568627455,
+    0.4378636363636364
+   ],
+   [
+    0.16468784313725493,
+    0.44044242424242425,
+    0.22587686274509808,
+    0.4543818181818182
+   ]
+  ],
+  "eligibility_criterion-015/0": [
+   [
+    0.18823411764705883,
+    0.2392328787878788,
+    0.6185809803921569,
+    0.25180863636363626
+   ]
+  ],
+  "eligibility_criterion-016/0": [
+   [
+    0.18823411764705883,
+    0.33892984848484853,
+    0.43588333333333334,
+    0.351505606060606
+   ]
+  ],
+  "eligibility_criterion-017/0": [
+   [
+    0.21156686274509803,
+    0.4683295454545454,
+    0.7887911764705884,
+    0.48090530303030304
+   ]
+  ],
+  "eligibility_criterion-018/0": [
+   [
+    0.21156686274509803,
+    0.7715113636363636,
+    0.34396,
+    0.7840871212121212
+   ]
+  ],
+  "eligibility_criterion-018/1": [
+   [
+    0.21156686274509803,
+    0.5315113636363636,
+    0.3874292156862745,
+    0.5440871212121212
+   ]
+  ],
+  "eligibility_criterion-018/2": [
+   [
+    0.2117621568627451,
+    0.667875,
+    0.8898884313725491,
+    0.6810921212121213
+   ],
+   [
+    0.21627019607843143,
+    0.685455909090909,
+    0.24880294117647064,
+    0.6980316666666667
+   ]
+  ],
+  "eligibility_criterion-018/3": [
+   [
+    0.7011713725490196,
+    0.3319659090909091,
+    0.8895650980392156,
+    0.3445416666666666
+   ],
+   [
+    0.21627235294117636,
+    0.3496931818181818,
+    0.5532264705882354,
+    0.3622734848484849
+   ],
+   [
+    0.3195992156862744,
+    0.3462954545454545,
+    0.5955174509803922,
+    0.3622734848484849
+   ]
+  ],
+  "eligibility_criterion-019/0": [
+   [
+    0.20198725490196093,
+    0.23969772727272726,
+    0.5586105882352942,
+    0.2522734848484847
+   ]
+  ],
+  "eligibility_criterion-020/0": [
+   [
+    0.37701843137254865,
+    0.5437889393939395,
+    0.843624901960784,
+    0.556364696969697
+   ]
+  ],
+  "eligibility_criterion-020/1": [
+   [
+    0.7066570000000004,
+    0.399545,
+    0.8897615098039213,
+    0.4121207575757576
+   ],
+   [
+    0.24566686274509786,
+    0.41605696969696965,
+    0.6267361372549021,
+    0.4286327272727273
+   ]
+  ],
+  "eligibility_criterion-020/2": [
+   [
+    0.5185578431372545,
+    0.44000121212121207,
+    0.7733515686274512,
+    0.4525769696969697
+   ]
+  ],
+  "eligibility_criterion-020/3": [
+   [
+    0.23604862745097993,
+    0.5274278787878788,
+    0.8897794117647054,
+    0.5400036363636365
+   ],
+   [
+    0.18820156862745058,
+    0.5437889393939395,
+    0.25880039215686235,
+    0.556364696969697
    ]
   ],
   "instruments-01/0": [

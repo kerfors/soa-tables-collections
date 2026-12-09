@@ -31,6 +31,116 @@
  "rows": [
   {
    "kind": "activity",
+   "xact_id": "xact-001",
+   "activity": "Informed consent",
+   "iri": "https://kerfors.github.io/soa-tables/id/sha256/e9f6bfc9cbacdd9c89d8bae22e6462a11f77742f0deca376c76aab77eb9abfdf/soa-tables-v1/u-t01-r005",
+   "status": "auto-accepted",
+   "auto": true,
+   "why_review": [],
+   "links": [
+    {
+     "entry_id": "eligibility_criterion-001",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Consent is named as an entry requirement; nothing is measured.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "eligibility_criterion-002",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Consent signing is used only as a time anchor for age.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-028",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Consent used as a time anchor.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-058",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Consent used as a time anchor.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-061",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Consent form named as an instruction vehicle only.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    }
+   ],
+   "spot_check": false,
+   "section_status": "auto-accepted"
+  },
+  {
+   "kind": "activity",
+   "xact_id": "xact-003",
+   "activity": "Medical history and baseline conditions",
+   "iri": "https://kerfors.github.io/soa-tables/id/sha256/e9f6bfc9cbacdd9c89d8bae22e6462a11f77742f0deca376c76aab77eb9abfdf/soa-tables-v1/u-t01-r007",
+   "status": "auto-accepted",
+   "auto": true,
+   "why_review": [],
+   "links": [
+    {
+     "entry_id": "safety_passage-047",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Asks for recording in medical history.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    }
+   ],
+   "spot_check": false,
+   "section_status": "auto-accepted"
+  },
+  {
+   "kind": "activity",
    "xact_id": "xact-004",
    "activity": "Ann Arbor, FLIPI, and FLIPI2",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/e9f6bfc9cbacdd9c89d8bae22e6462a11f77742f0deca376c76aab77eb9abfdf/soa-tables-v1/u-t01-r008",
@@ -85,18 +195,35 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "eligibility_criterion-007",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "The criterion uses the ECOG score.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "auto-accepted"
   },
   {
    "kind": "activity",
    "xact_id": "xact-006",
    "activity": "Vital signs",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/e9f6bfc9cbacdd9c89d8bae22e6462a11f77742f0deca376c76aab77eb9abfdf/soa-tables-v1/u-t01-r010",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from safety_passage"
+   ],
    "links": [
     {
      "entry_id": "measurements-01",
@@ -106,9 +233,93 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "safety_passage-038",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Uses vital sign results for AE reporting.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-040",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Asks for review of vital sign results.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-044",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Uses the blood pressure result for AE recording.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-045",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Uses vital sign results for AE recording.",
+     "spot_check": false,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "to review"
+  },
+  {
+   "kind": "activity",
+   "xact_id": "xact-007",
+   "activity": "Weight",
+   "iri": "https://kerfors.github.io/soa-tables/id/sha256/e9f6bfc9cbacdd9c89d8bae22e6462a11f77742f0deca376c76aab77eb9abfdf/soa-tables-v1/u-t01-r011",
+   "status": "auto-accepted",
+   "auto": true,
+   "why_review": [],
+   "links": [
+    {
+     "entry_id": "eligibility_criterion-005",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "This is historical weight loss within the B symptom definition, not the study weight measurement.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    }
+   ],
+   "spot_check": false,
+   "section_status": "auto-accepted"
   },
   {
    "kind": "activity",
@@ -127,9 +338,24 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "safety_passage-017",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "ECG results are used to define an adverse event.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "auto-accepted"
   },
   {
    "kind": "activity",
@@ -148,9 +374,24 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "eligibility_criterion-018",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "The threshold uses the LVEF measurement.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "auto-accepted"
   },
   {
    "kind": "activity",
@@ -196,12 +437,42 @@
   },
   {
    "kind": "activity",
-   "xact_id": "xact-014",
-   "activity": "Hematology",
-   "iri": "https://kerfors.github.io/soa-tables/id/sha256/e9f6bfc9cbacdd9c89d8bae22e6462a11f77742f0deca376c76aab77eb9abfdf/soa-tables-v1/u-t01-r018",
+   "xact_id": "xact-013",
+   "activity": "B symptoms",
+   "iri": "https://kerfors.github.io/soa-tables/id/sha256/e9f6bfc9cbacdd9c89d8bae22e6462a11f77742f0deca376c76aab77eb9abfdf/soa-tables-v1/u-t01-r017",
    "status": "auto-accepted",
    "auto": true,
    "why_review": [],
+   "links": [
+    {
+     "entry_id": "eligibility_criterion-005",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "The criterion uses the B symptoms assessment.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    }
+   ],
+   "spot_check": false,
+   "section_status": "auto-accepted"
+  },
+  {
+   "kind": "activity",
+   "xact_id": "xact-014",
+   "activity": "Hematology",
+   "iri": "https://kerfors.github.io/soa-tables/id/sha256/e9f6bfc9cbacdd9c89d8bae22e6462a11f77742f0deca376c76aab77eb9abfdf/soa-tables-v1/u-t01-r018",
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from eligibility_criterion",
+    "AI link from safety_passage"
+   ],
    "links": [
     {
      "entry_id": "panels-01",
@@ -220,18 +491,119 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "eligibility_criterion-006",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Thresholds use hematology values.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "eligibility_criterion-008",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "The threshold uses the hematology hemoglobin value.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "eligibility_criterion-009",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "ANC comes from the hematology differential count.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "eligibility_criterion-010",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Platelet count is a hematology item.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-006",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "A platelet count threshold from the hematology panel drives the action.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-013",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Defines toxicity using a platelet count threshold.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-026",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "The neutrophil count threshold comes from the hematology differential count.",
+     "spot_check": true,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": true,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
    "xact_id": "xact-015",
    "activity": "Chemistry",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/e9f6bfc9cbacdd9c89d8bae22e6462a11f77742f0deca376c76aab77eb9abfdf/soa-tables-v1/u-t01-r019",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from eligibility_criterion"
+   ],
    "links": [
     {
      "entry_id": "panels-02",
@@ -259,9 +631,150 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "eligibility_criterion-019",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Creatinine is a chemistry item.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "eligibility_criterion-020",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "AST and ALT are chemistry items.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "eligibility_criterion-021",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Total bilirubin is a chemistry detail item.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-007",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Asks for the chemistry panel to be done.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-022",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Uses chemistry analytes to define an AESI.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-041",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Uses chemistry analyte values for AE recording.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-042",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Uses the chemistry potassium result for AE recording.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-054",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Uses chemistry liver analytes for Hy's law.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-055",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Uses chemistry liver analytes.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-056",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Uses chemistry liver analytes.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
@@ -289,9 +802,24 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "eligibility_criterion-024",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "The criterion requires the pregnancy test result.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "auto-accepted"
   },
   {
    "kind": "activity",
@@ -319,9 +847,38 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "eligibility_criterion-022",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "INR is part of the coagulation test.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "eligibility_criterion-023",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "aPTT/PTT is part of the coagulation test.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "auto-accepted"
   },
   {
    "kind": "activity",
@@ -358,10 +915,12 @@
    "xact_id": "xact-019",
    "activity": "HIV, HTLV-1, Hep B / C testing",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/e9f6bfc9cbacdd9c89d8bae22e6462a11f77742f0deca376c76aab77eb9abfdf/soa-tables-v1/u-t01-r023",
-   "status": "accepted",
+   "status": "partly decided",
    "auto": false,
    "why_review": [
-    "AI link"
+    "AI link",
+    "AI link from eligibility_criterion",
+    "AI link from safety_passage"
    ],
    "links": [
     {
@@ -390,9 +949,122 @@
      "basis_found": true,
      "program_check": null,
      "decision": "adec-001"
+    },
+    {
+     "entry_id": "eligibility_criterion-013",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "HBsAg serology is part of the hepatitis B testing activity.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "eligibility_criterion-014",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "HBV DNA PCR is a detail item of the hepatitis testing activity.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "eligibility_criterion-015",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "HCV serology is part of the Hep C testing activity.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "eligibility_criterion-016",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "HCV PCR is a detail item of the hepatitis testing activity.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "eligibility_criterion-017",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "The text asks for HIV testing.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "eligibility_criterion-025",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "HTLV-1 serology is a detail item of the viral testing activity.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "eligibility_criterion-026",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "The text asks for HTLV testing, which is part of this activity.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-011",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "The HBV DNA PCR result drives treatment holding and resumption.",
+     "spot_check": false,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": true,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
@@ -438,9 +1110,472 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "eligibility_criterion-004",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "The study drug is named only as planned treatment.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "eligibility_criterion-011",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "The drug is used only as a time anchor for contraception.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-002",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "The study drug is the subject of the objective, not a measurement.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-003",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "The study drug is the subject of the objective.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-004",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Drug administration is used to define the population.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-005",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Named as a study treatment component in the IRR definition.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-006",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "The endpoint measures the infusion duration recorded by the administration activity.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-007",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Drug administration is a context qualifier only.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-008",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "The study drug is the subject of the objective.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-009",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Drug administration is used to define the population.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-010",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Drug administration is used to define the population.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-011",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Named as a treatment component in the IRR definition.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-015",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "The study drug is named as treatment context.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-018",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "The drug is the subject being compared, not a measurement.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-019",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "The drug is the subject being compared.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-021",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "The study drug is the subject of the objective.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-001",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Study drug named as a discontinuation reference, not administered.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-003",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Study drug is the subject of management text.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-004",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Study drug is the subject of management text.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-005",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Study drug is the subject of management text.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-006",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Study drug is the subject of management text.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-007",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Study drug is the subject of management text.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-008",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Study drug is the subject of management text.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-009",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Study drug is the subject of management text.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-014",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Study drug is the subject of management text.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-015",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Study drug is the subject of management text.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-016",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Study drug is the subject of management text.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-025",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Infusion used as a time anchor.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-026",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Study drug used as a time anchor.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-030",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Study drug used as a time anchor.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-048",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Study drug named as context.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-050",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Study drug named as context.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-065",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Study drug defines the population only.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "auto-accepted"
   },
   {
    "kind": "activity",
@@ -459,18 +1594,177 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "eligibility_criterion-004",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Chemotherapy is named only as planned treatment.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "eligibility_criterion-011",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Chemotherapy is named only for the contraception duration.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-002",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Chemotherapy is named only as part of the treatment regimen.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-005",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Named as a study treatment component in the IRR definition.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-011",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Named as a treatment component in the IRR definition.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-006",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Chemotherapy is the subject of dose modification text.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-007",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Chemotherapy is the subject of management text.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-008",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Chemotherapy is the subject of management text.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-009",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Chemotherapy is the subject of management text.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-010",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Chemotherapy is the subject of dose modification text.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-012",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Chemotherapy is the subject of dose modification text.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "auto-accepted"
   },
   {
    "kind": "activity",
    "xact_id": "xact-023",
    "activity": "Tumor assessment",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/e9f6bfc9cbacdd9c89d8bae22e6462a11f77742f0deca376c76aab77eb9abfdf/soa-tables-v1/u-t01-r027",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from eligibility_criterion",
+    "AI link from objective_endpoint",
+    "AI link from safety_passage"
+   ],
    "links": [
     {
      "entry_id": "lab_and_purpose-07",
@@ -480,18 +1774,160 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "eligibility_criterion-012",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "The text requires tumor assessments to be done before steroids.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-012",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Response is determined by the tumor assessment.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-013",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "PR and CR status come from the tumor assessment.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-014",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Response rates are determined by the tumor assessment, including FDG-PET.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-022",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Response under the Lugano/Cheson criteria is determined by the tumor assessment.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-023",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Progression is determined by the tumor assessment.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-024",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "CR is determined by the tumor assessment.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-046",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Lugano criteria are the response criteria applied in the tumor assessment.",
+     "spot_check": true,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": true,
+   "section_status": "to review"
+  },
+  {
+   "kind": "activity",
+   "xact_id": "xact-024",
+   "activity": "Concomitant medications",
+   "iri": "https://kerfors.github.io/soa-tables/id/sha256/e9f6bfc9cbacdd9c89d8bae22e6462a11f77742f0deca376c76aab77eb9abfdf/soa-tables-v1/u-t01-r028",
+   "status": "auto-accepted",
+   "auto": true,
+   "why_review": [],
+   "links": [
+    {
+     "entry_id": "safety_passage-031",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Medications named as a causality factor only.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    }
+   ],
+   "spot_check": false,
+   "section_status": "auto-accepted"
   },
   {
    "kind": "activity",
    "xact_id": "xact-025",
    "activity": "Adverse events",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/e9f6bfc9cbacdd9c89d8bae22e6462a11f77742f0deca376c76aab77eb9abfdf/soa-tables-v1/u-t01-r029",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from objective_endpoint"
+   ],
    "links": [
     {
      "entry_id": "cross_references-07",
@@ -501,18 +1937,567 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "objective_endpoint-001",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "The endpoint is the AE data collected by the adverse event activity.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-004",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "IRR severity grading comes from the adverse event assessment.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-005",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "The endpoint is derived from the collected AE data.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-011",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "The endpoint is derived from the collected AE data.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-025",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "The endpoint is the AE data collected by the adverse event activity.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-002",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Uses collected adverse event data as grounds for termination.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-003",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Adverse events named as the topic of management guidelines.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-005",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Adverse events named as the topic of guidelines only.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-018",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Definitional text about what counts as an adverse event.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-019",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Definitional text about severity terms.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-020",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Asks for adverse event reporting.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-021",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Asks for adverse event reporting.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-023",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Definitional text about AE categories.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-024",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Introductory list heading only.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-027",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Asks for adverse event collection.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-028",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Specifies adverse event reporting.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-029",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Specifies the adverse event reporting period.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-032",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Specifies how adverse events are graded.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-033",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Only the name of the grading system is given.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-034",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Asks for adverse event reporting.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-035",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Instructions for recording adverse events.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-036",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Instructions for recording adverse events.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-037",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Instructions for recording adverse events.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-039",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "General note about AE qualification.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-043",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Instructions for recording adverse events.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-045",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Instructions for recording adverse events.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-046",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Instructions for recording adverse events.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-048",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Instructions for recording adverse events.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-049",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "States what AE data will not include.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-051",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Instructions for recording adverse events.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-052",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Instructions for recording adverse events.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-053",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Instructions for recording adverse events.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-057",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Specifies the AE reporting period.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-058",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Specifies adverse event reporting.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-059",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Cross-reference only.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-060",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Asks for AE reporting on the eCRF.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-062",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Asks for AE follow-up.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-063",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Describes AE follow-up data collection.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-064",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Asks for AE documentation.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
    "xact_id": "xact-026",
    "activity": "Provider-reported measures",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/e9f6bfc9cbacdd9c89d8bae22e6462a11f77742f0deca376c76aab77eb9abfdf/soa-tables-v1/u-t01-r030",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from objective_endpoint"
+   ],
    "links": [
     {
      "entry_id": "instruments-02",
@@ -522,18 +2507,78 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "objective_endpoint-017",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "The objective is measured by the provider-reported measures.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-018",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Provider experience is collected through the provider-reported measures.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-019",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Provider experience is collected through the provider-reported measures.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-020",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "These are the provider-reported questionnaires.",
+     "spot_check": false,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": true,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
    "xact_id": "xact-027",
    "activity": "Patient-reported measures",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/e9f6bfc9cbacdd9c89d8bae22e6462a11f77742f0deca376c76aab77eb9abfdf/soa-tables-v1/u-t01-r031",
-   "status": "accepted",
+   "status": "partly decided",
    "auto": false,
    "why_review": [
+    "AI link from eligibility_criterion",
+    "AI link from objective_endpoint",
+    "AI link from safety_passage",
     "image pages"
    ],
    "links": [
@@ -545,9 +2590,80 @@
      "basis_found": true,
      "program_check": null,
      "decision": "adec-002"
+    },
+    {
+     "entry_id": "eligibility_criterion-003",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "The criterion asks for willingness to complete patient-reported measures, not for their results.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-015",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "The objective is measured by the patient-reported measures.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-016",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "MDASI is the patient-reported questionnaire.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-020",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "These are the patient-reported questionnaires.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-049",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "mention",
+     "basis": "clinical knowledge",
+     "reason": "PRO data named but explicitly not used for safety.",
+     "spot_check": true,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": true,
+   "section_status": "to review"
   }
  ],
  "entries": {
@@ -2101,9 +4217,2887 @@
    ],
    "items": [],
    "ai_reason": ""
+  },
+  "eligibility_criterion-001": {
+   "kind": "eligibility_criterion",
+   "label": "4.1.1 Inclusion Criteria",
+   "pages": [
+    43
+   ],
+   "attrs": {},
+   "sections": [
+    "4.1.1 Inclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 43,
+     "quote": "Signed Informed Consent Form",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-002": {
+   "kind": "eligibility_criterion",
+   "label": "4.1.1 Inclusion Criteria",
+   "pages": [
+    43
+   ],
+   "attrs": {},
+   "sections": [
+    "4.1.1 Inclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 43,
+     "quote": "at time of signing Informed Consent Form",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-003": {
+   "kind": "eligibility_criterion",
+   "label": "4.1.1 Inclusion Criteria",
+   "pages": [
+    43
+   ],
+   "attrs": {},
+   "sections": [
+    "4.1.1 Inclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 43,
+     "quote": "completion of patient-reported outcome (PRO) endpoints",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-004": {
+   "kind": "eligibility_criterion",
+   "label": "4.1.1 Inclusion Criteria",
+   "pages": [
+    43
+   ],
+   "attrs": {},
+   "sections": [
+    "4.1.1 Inclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 43,
+     "quote": "scheduled to receive obinutuzumab and chemotherapy",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-005": {
+   "kind": "eligibility_criterion",
+   "label": "4.1.1 Inclusion Criteria",
+   "pages": [
+    43
+   ],
+   "attrs": {},
+   "sections": [
+    "4.1.1 Inclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 43,
+     "quote": "Presence of B symptoms",
+     "status": "found"
+    },
+    {
+     "page": 43,
+     "quote": "unintentional weight loss of > 10% of normal body weight over a period of 6 months",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-006": {
+   "kind": "eligibility_criterion",
+   "label": "4.1.1 Inclusion Criteria",
+   "pages": [
+    43
+   ],
+   "attrs": {},
+   "sections": [
+    "4.1.1 Inclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 43,
+     "quote": "absolute neutrophil count < 1.0 × 109/L, hemoglobin < 10 g/dL, and/or platelet count",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-007": {
+   "kind": "eligibility_criterion",
+   "label": "4.1.1 Inclusion Criteria",
+   "pages": [
+    43
+   ],
+   "attrs": {},
+   "sections": [
+    "4.1.1 Inclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 43,
+     "quote": "Eastern Cooperative Oncology Group (ECOG) performance status 0−2",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-008": {
+   "kind": "eligibility_criterion",
+   "label": "4.1.1 Inclusion Criteria",
+   "pages": [
+    43
+   ],
+   "attrs": {},
+   "sections": [
+    "4.1.1 Inclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 43,
+     "quote": "Hemoglobin ≥ 9.0 g/dL",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-009": {
+   "kind": "eligibility_criterion",
+   "label": "4.1.1 Inclusion Criteria",
+   "pages": [
+    44
+   ],
+   "attrs": {},
+   "sections": [
+    "4.1.1 Inclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 44,
+     "quote": "Absolute neutrophil count ≥ 1.5 × 109/L",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-010": {
+   "kind": "eligibility_criterion",
+   "label": "4.1.1 Inclusion Criteria",
+   "pages": [
+    44
+   ],
+   "attrs": {},
+   "sections": [
+    "4.1.1 Inclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 44,
+     "quote": "Platelet count ≥ 75 × 109/L",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-011": {
+   "kind": "eligibility_criterion",
+   "label": "4.1.1 Inclusion Criteria",
+   "pages": [
+    44
+   ],
+   "attrs": {},
+   "sections": [
+    "4.1.1 Inclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 44,
+     "quote": "after the last dose of obinutuzumab",
+     "status": "found"
+    },
+    {
+     "page": 44,
+     "quote": "institutional guidelines for CHOP or CVP chemotherapy",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-012": {
+   "kind": "eligibility_criterion",
+   "label": "4.1.2 Exclusion Criteria",
+   "pages": [
+    45
+   ],
+   "attrs": {},
+   "sections": [
+    "4.1.2 Exclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 45,
+     "quote": "all tumor assessments must be completed prior to the start of glucocorticoid treatment",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-013": {
+   "kind": "eligibility_criterion",
+   "label": "4.1.2 Exclusion Criteria",
+   "pages": [
+    45
+   ],
+   "attrs": {},
+   "sections": [
+    "4.1.2 Exclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 45,
+     "quote": "Positive test results for chronic HBV infection (defined as positive HBsAg serology)",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-014": {
+   "kind": "eligibility_criterion",
+   "label": "4.1.2 Exclusion Criteria",
+   "pages": [
+    45
+   ],
+   "attrs": {},
+   "sections": [
+    "4.1.2 Exclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 45,
+     "quote": "may be included if HBV DNA is undetectable",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-015": {
+   "kind": "eligibility_criterion",
+   "label": "4.1.2 Exclusion Criteria",
+   "pages": [
+    46
+   ],
+   "attrs": {},
+   "sections": [
+    "4.1.2 Exclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 46,
+     "quote": "hepatitis C virus [HCV] antibody serology testing",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-016": {
+   "kind": "eligibility_criterion",
+   "label": "4.1.2 Exclusion Criteria",
+   "pages": [
+    46
+   ],
+   "attrs": {},
+   "sections": [
+    "4.1.2 Exclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 46,
+     "quote": "PCR is negative for HCV RNA",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-017": {
+   "kind": "eligibility_criterion",
+   "label": "4.1.2 Exclusion Criteria",
+   "pages": [
+    46
+   ],
+   "attrs": {},
+   "sections": [
+    "4.1.2 Exclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 46,
+     "quote": "HIV testing will be performed at screening",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-018": {
+   "kind": "eligibility_criterion",
+   "label": "4.1.2 Exclusion Criteria",
+   "pages": [
+    46
+   ],
+   "attrs": {},
+   "sections": [
+    "4.1.2 Exclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 46,
+     "quote": "left ventricular ejection fraction (LVEF) < 50% by multigated acquisition (MUGA) scan or echocardiogram",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-019": {
+   "kind": "eligibility_criterion",
+   "label": "4.1.2 Exclusion Criteria",
+   "pages": [
+    46
+   ],
+   "attrs": {},
+   "sections": [
+    "4.1.2 Exclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 46,
+     "quote": "Creatinine > 1.5 × the upper limit of normal (ULN)",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-020": {
+   "kind": "eligibility_criterion",
+   "label": "4.1.2 Exclusion Criteria",
+   "pages": [
+    46
+   ],
+   "attrs": {},
+   "sections": [
+    "4.1.2 Exclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 46,
+     "quote": "AST or ALT > 2.5 × ULN",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-021": {
+   "kind": "eligibility_criterion",
+   "label": "4.1.2 Exclusion Criteria",
+   "pages": [
+    46
+   ],
+   "attrs": {},
+   "sections": [
+    "4.1.2 Exclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 46,
+     "quote": "Total bilirubin ≥ 1.5 × the ULN",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-022": {
+   "kind": "eligibility_criterion",
+   "label": "4.1.2 Exclusion Criteria",
+   "pages": [
+    46
+   ],
+   "attrs": {},
+   "sections": [
+    "4.1.2 Exclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 46,
+     "quote": "International normalized ratio (INR) > 1.5",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-023": {
+   "kind": "eligibility_criterion",
+   "label": "4.1.2 Exclusion Criteria",
+   "pages": [
+    46
+   ],
+   "attrs": {},
+   "sections": [
+    "4.1.2 Exclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 46,
+     "quote": "Partial thromboplastin time or activated partial thromboplastin time > 1.5 × ULN",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-024": {
+   "kind": "eligibility_criterion",
+   "label": "4.1.2 Exclusion Criteria",
+   "pages": [
+    47
+   ],
+   "attrs": {},
+   "sections": [
+    "4.1.2 Exclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 47,
+     "quote": "must have a negative serum pregnancy test result within 7 days prior to Day 1 of Cycle 1",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-025": {
+   "kind": "eligibility_criterion",
+   "label": "4.1.2 Exclusion Criteria",
+   "pages": [
+    47
+   ],
+   "attrs": {},
+   "sections": [
+    "4.1.2 Exclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 47,
+     "quote": "Positive test results for human T-lymphotropic virus 1 (HTLV-1)",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-026": {
+   "kind": "eligibility_criterion",
+   "label": "4.1.2 Exclusion Criteria",
+   "pages": [
+    47
+   ],
+   "attrs": {},
+   "sections": [
+    "4.1.2 Exclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 47,
+     "quote": "HTLV testing is required in patients from endemic countries",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-001": {
+   "kind": "objective_endpoint",
+   "label": " / Secondary safety endpoints",
+   "pages": [
+    13
+   ],
+   "attrs": {},
+   "sections": [
+    " / Secondary safety endpoints"
+   ],
+   "quotes": [
+    {
+     "page": 13,
+     "quote": "Incidence, nature, and severity of all AEs",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-002": {
+   "kind": "objective_endpoint",
+   "label": "2 OBJECTIVES AND ENDPOINTS",
+   "pages": [
+    34
+   ],
+   "attrs": {},
+   "sections": [
+    "2 OBJECTIVES AND ENDPOINTS"
+   ],
+   "quotes": [
+    {
+     "page": 34,
+     "quote": "safety of administering obinutuzumab as a short duration infusion (SDI)",
+     "status": "found"
+    },
+    {
+     "page": 34,
+     "quote": "in combination with chemotherapy",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-003": {
+   "kind": "objective_endpoint",
+   "label": "2.1 SAFETY OBJECTIVES",
+   "pages": [
+    34
+   ],
+   "attrs": {},
+   "sections": [
+    "2.1 SAFETY OBJECTIVES"
+   ],
+   "quotes": [
+    {
+     "page": 34,
+     "quote": "safety of obinutuzumab administered as an SDI",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-004": {
+   "kind": "objective_endpoint",
+   "label": "2.1 SAFETY OBJECTIVES",
+   "pages": [
+    35
+   ],
+   "attrs": {},
+   "sections": [
+    "2.1 SAFETY OBJECTIVES"
+   ],
+   "quotes": [
+    {
+     "page": 35,
+     "quote": "received obinutuzumab at the standard infusion rate during cycle 1",
+     "status": "found"
+    },
+    {
+     "page": 35,
+     "quote": "severity determined according to National Cancer Institute Common Terminology Criteria for Adverse Events",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-005": {
+   "kind": "objective_endpoint",
+   "label": "2.1 SAFETY OBJECTIVES",
+   "pages": [
+    35
+   ],
+   "attrs": {},
+   "sections": [
+    "2.1 SAFETY OBJECTIVES"
+   ],
+   "quotes": [
+    {
+     "page": 35,
+     "quote": "obinutuzumab and chemotherapy during induction",
+     "status": "found"
+    },
+    {
+     "page": 35,
+     "quote": "IRRs are defined as all adverse events (AEs) that occur during or within 24 hours",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-006": {
+   "kind": "objective_endpoint",
+   "label": "2.1 SAFETY OBJECTIVES",
+   "pages": [
+    35
+   ],
+   "attrs": {},
+   "sections": [
+    "2.1 SAFETY OBJECTIVES"
+   ],
+   "quotes": [
+    {
+     "page": 35,
+     "quote": "Duration (in minutes) of obinutuzumab administration by cycle",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-007": {
+   "kind": "objective_endpoint",
+   "label": "2.1 SAFETY OBJECTIVES",
+   "pages": [
+    35
+   ],
+   "attrs": {},
+   "sections": [
+    "2.1 SAFETY OBJECTIVES"
+   ],
+   "quotes": [
+    {
+     "page": 35,
+     "quote": "where obinutuzumab was administered as an SDI",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-008": {
+   "kind": "objective_endpoint",
+   "label": "2.3 EXPLORATORY OBJECTIVES",
+   "pages": [
+    35
+   ],
+   "attrs": {},
+   "sections": [
+    "2.3 EXPLORATORY OBJECTIVES"
+   ],
+   "quotes": [
+    {
+     "page": 35,
+     "quote": "safety of obinutuzumab administered",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-009": {
+   "kind": "objective_endpoint",
+   "label": "2.3 EXPLORATORY OBJECTIVES",
+   "pages": [
+    36
+   ],
+   "attrs": {},
+   "sections": [
+    "2.3 EXPLORATORY OBJECTIVES"
+   ],
+   "quotes": [
+    {
+     "page": 36,
+     "quote": "received obinutuzumab at the standard infusion rate",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-010": {
+   "kind": "objective_endpoint",
+   "label": "2.3 EXPLORATORY OBJECTIVES",
+   "pages": [
+    36
+   ],
+   "attrs": {},
+   "sections": [
+    "2.3 EXPLORATORY OBJECTIVES"
+   ],
+   "quotes": [
+    {
+     "page": 36,
+     "quote": "administered obinutuzumab at the standard infusion rate in cycle 1",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-011": {
+   "kind": "objective_endpoint",
+   "label": "2.3 EXPLORATORY OBJECTIVES",
+   "pages": [
+    36
+   ],
+   "attrs": {},
+   "sections": [
+    "2.3 EXPLORATORY OBJECTIVES"
+   ],
+   "quotes": [
+    {
+     "page": 36,
+     "quote": "obinutuzumab and chemotherapy during induction",
+     "status": "found"
+    },
+    {
+     "page": 36,
+     "quote": "IRRs are defined as all adverse events (AEs) that occur during or within 24 hours",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-012": {
+   "kind": "objective_endpoint",
+   "label": "2.3 EXPLORATORY OBJECTIVES",
+   "pages": [
+    36
+   ],
+   "attrs": {},
+   "sections": [
+    "2.3 EXPLORATORY OBJECTIVES"
+   ],
+   "quotes": [
+    {
+     "page": 36,
+     "quote": "compare the objective response and CR rate after the end of induction treatment",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-013": {
+   "kind": "objective_endpoint",
+   "label": "2.3 EXPLORATORY OBJECTIVES",
+   "pages": [
+    36
+   ],
+   "attrs": {},
+   "sections": [
+    "2.3 EXPLORATORY OBJECTIVES"
+   ],
+   "quotes": [
+    {
+     "page": 36,
+     "quote": "patients with a PR at the end of induction treatment who convert to CR",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-014": {
+   "kind": "objective_endpoint",
+   "label": "2.3 EXPLORATORY OBJECTIVES",
+   "pages": [
+    36
+   ],
+   "attrs": {},
+   "sections": [
+    "2.3 EXPLORATORY OBJECTIVES"
+   ],
+   "quotes": [
+    {
+     "page": 36,
+     "quote": "Objective response rate and CR rate after the end of induction treatment",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-015": {
+   "kind": "objective_endpoint",
+   "label": "2.3 EXPLORATORY OBJECTIVES",
+   "pages": [
+    36
+   ],
+   "attrs": {},
+   "sections": [
+    "2.3 EXPLORATORY OBJECTIVES"
+   ],
+   "quotes": [
+    {
+     "page": 36,
+     "quote": "treated with obinutuzumab administered as an SDI from cycle 2",
+     "status": "found"
+    },
+    {
+     "page": 36,
+     "quote": "exploratory patient-reported objective for this study is to evaluate the severity and interference",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-016": {
+   "kind": "objective_endpoint",
+   "label": "2.3 EXPLORATORY OBJECTIVES",
+   "pages": [
+    36
+   ],
+   "attrs": {},
+   "sections": [
+    "2.3 EXPLORATORY OBJECTIVES"
+   ],
+   "quotes": [
+    {
+     "page": 36,
+     "quote": "as assessed through use of the MD Anderson Symptom Inventory (MDASI",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-017": {
+   "kind": "objective_endpoint",
+   "label": "2.3 EXPLORATORY OBJECTIVES",
+   "pages": [
+    36
+   ],
+   "attrs": {},
+   "sections": [
+    "2.3 EXPLORATORY OBJECTIVES"
+   ],
+   "quotes": [
+    {
+     "page": 36,
+     "quote": "exploratory provider-reported objective is to evaluate the site experience with the SDI",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-018": {
+   "kind": "objective_endpoint",
+   "label": "2.3 EXPLORATORY OBJECTIVES",
+   "pages": [
+    36
+   ],
+   "attrs": {},
+   "sections": [
+    "2.3 EXPLORATORY OBJECTIVES"
+   ],
+   "quotes": [
+    {
+     "page": 36,
+     "quote": "obinutuzumab SDI compared with obinutuzumab at the regular infusion rate",
+     "status": "found"
+    },
+    {
+     "page": 36,
+     "quote": "Physician / nurse experience on time savings",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-019": {
+   "kind": "objective_endpoint",
+   "label": "2.3 EXPLORATORY OBJECTIVES",
+   "pages": [
+    37
+   ],
+   "attrs": {},
+   "sections": [
+    "2.3 EXPLORATORY OBJECTIVES"
+   ],
+   "quotes": [
+    {
+     "page": 37,
+     "quote": "obinutuzumab SDI compared with obinutuzumab at the regular infusion rate",
+     "status": "found"
+    },
+    {
+     "page": 37,
+     "quote": "Physician / nurse experience on the convenience of and preference",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-020": {
+   "kind": "objective_endpoint",
+   "label": "2.3 EXPLORATORY OBJECTIVES",
+   "pages": [
+    37
+   ],
+   "attrs": {},
+   "sections": [
+    "2.3 EXPLORATORY OBJECTIVES"
+   ],
+   "quotes": [
+    {
+     "page": 37,
+     "quote": "Questionnaires for provider and patient-reported outcomes (PROs)",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-021": {
+   "kind": "objective_endpoint",
+   "label": "2.2 SECONDARY EFFICACY OBJECTIVE",
+   "pages": [
+    35
+   ],
+   "attrs": {},
+   "sections": [
+    "2.2 SECONDARY EFFICACY OBJECTIVE"
+   ],
+   "quotes": [
+    {
+     "page": 35,
+     "quote": "efficacy of obinutuzumab administered as an SDI",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-022": {
+   "kind": "objective_endpoint",
+   "label": "2.2 SECONDARY EFFICACY OBJECTIVE",
+   "pages": [
+    35
+   ],
+   "attrs": {},
+   "sections": [
+    "2.2 SECONDARY EFFICACY OBJECTIVE"
+   ],
+   "quotes": [
+    {
+     "page": 35,
+     "quote": "Objective response rate at the end of induction therapy as determined by the investigator",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-023": {
+   "kind": "objective_endpoint",
+   "label": "2.2 SECONDARY EFFICACY OBJECTIVE",
+   "pages": [
+    35
+   ],
+   "attrs": {},
+   "sections": [
+    "2.2 SECONDARY EFFICACY OBJECTIVE"
+   ],
+   "quotes": [
+    {
+     "page": 35,
+     "quote": "Progression-free survival rate",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-024": {
+   "kind": "objective_endpoint",
+   "label": "2.2 SECONDARY EFFICACY OBJECTIVE",
+   "pages": [
+    35
+   ],
+   "attrs": {},
+   "sections": [
+    "2.2 SECONDARY EFFICACY OBJECTIVE"
+   ],
+   "quotes": [
+    {
+     "page": 35,
+     "quote": "Complete response (CR) rate at 30 months (CR30), as assessed by the investigator",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-025": {
+   "kind": "objective_endpoint",
+   "label": "2.1 SAFETY OBJECTIVES / Secondary safety endpoints",
+   "pages": [
+    35
+   ],
+   "attrs": {},
+   "sections": [
+    "2.1 SAFETY OBJECTIVES / Secondary safety endpoints"
+   ],
+   "quotes": [
+    {
+     "page": 35,
+     "quote": "Incidence, nature, and severity of all AEs",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-001": {
+   "kind": "safety_passage",
+   "label": "4.6.2 Patient Discontinuation from the Study",
+   "pages": [
+    59
+   ],
+   "attrs": {},
+   "sections": [
+    "4.6.2 Patient Discontinuation from the Study"
+   ],
+   "quotes": [
+    {
+     "page": 59,
+     "quote": "after discontinuing obinutuzumab",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-002": {
+   "kind": "safety_passage",
+   "label": "4.6.3 Study Discontinuation",
+   "pages": [
+    59
+   ],
+   "attrs": {},
+   "sections": [
+    "4.6.3 Study Discontinuation"
+   ],
+   "quotes": [
+    {
+     "page": 59,
+     "quote": "The incidence or severity of adverse events in this or other studies",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-003": {
+   "kind": "safety_passage",
+   "label": "5.1.5 Management of Patients Who Experience Adverse Events",
+   "pages": [
+    65
+   ],
+   "attrs": {},
+   "sections": [
+    "5.1.5 Management of Patients Who Experience Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 65,
+     "quote": "There will be no dose reductions of obinutuzumab",
+     "status": "found"
+    },
+    {
+     "page": 65,
+     "quote": "Guidelines for management of specific adverse events",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-004": {
+   "kind": "safety_passage",
+   "label": "5.1.5 Management of Patients Who Experience Adverse Events",
+   "pages": [
+    65
+   ],
+   "attrs": {},
+   "sections": [
+    "5.1.5 Management of Patients Who Experience Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 65,
+     "quote": "requiring delay of obinutuzumab treatment",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-005": {
+   "kind": "safety_passage",
+   "label": "5.1.5 Management of Patients Who Experience Adverse Events",
+   "pages": [
+    65
+   ],
+   "attrs": {},
+   "sections": [
+    "5.1.5 Management of Patients Who Experience Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 65,
+     "quote": "obinutuzumab dose must resume at full dose",
+     "status": "found"
+    },
+    {
+     "page": 65,
+     "quote": "management of patients who experience adverse events",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-006": {
+   "kind": "safety_passage",
+   "label": "5.1.5 Management of Patients Who Experience Adverse Events",
+   "pages": [
+    66
+   ],
+   "attrs": {},
+   "sections": [
+    "5.1.5 Management of Patients Who Experience Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 66,
+     "quote": "For patients who develop platelet countc of <20,000/µL while receiving LMWH, reduce the dose of LMWH",
+     "status": "found"
+    },
+    {
+     "page": 66,
+     "quote": "resume obinutuzumab at full dose",
+     "status": "found"
+    },
+    {
+     "page": 66,
+     "quote": "No more than two dose reductions of chemotherapy are allowed",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-007": {
+   "kind": "safety_passage",
+   "label": "5.1.5 Management of Patients Who Experience Adverse Events",
+   "pages": [
+    66
+   ],
+   "attrs": {},
+   "sections": [
+    "5.1.5 Management of Patients Who Experience Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 66,
+     "quote": "Perform chemistry panel on a regular basis during the first week",
+     "status": "found"
+    },
+    {
+     "page": 66,
+     "quote": "resume obinutuzumab at full dose",
+     "status": "found"
+    },
+    {
+     "page": 66,
+     "quote": "resume chemotherapy components at current dose",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-008": {
+   "kind": "safety_passage",
+   "label": "5.1.5 Management of Patients Who Experience Adverse Events",
+   "pages": [
+    67
+   ],
+   "attrs": {},
+   "sections": [
+    "5.1.5 Management of Patients Who Experience Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 67,
+     "quote": "resume obinutuzumab at full dose",
+     "status": "found"
+    },
+    {
+     "page": 67,
+     "quote": "resume chemotherapy components at current dose",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-009": {
+   "kind": "safety_passage",
+   "label": "5.1.5 Management of Patients Who Experience Adverse Events",
+   "pages": [
+    67
+   ],
+   "attrs": {},
+   "sections": [
+    "5.1.5 Management of Patients Who Experience Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 67,
+     "quote": "resume obinutuzumab at full dose",
+     "status": "found"
+    },
+    {
+     "page": 67,
+     "quote": "resume chemotherapy components at current dose",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-010": {
+   "kind": "safety_passage",
+   "label": "5.1.5 Management of Patients Who Experience Adverse Events",
+   "pages": [
+    67
+   ],
+   "attrs": {},
+   "sections": [
+    "5.1.5 Management of Patients Who Experience Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 67,
+     "quote": "No more than two dose reductions of chemotherapy are allowed",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-011": {
+   "kind": "safety_passage",
+   "label": "5.1.5 Management of Patients Who Experience Adverse Events",
+   "pages": [
+    68
+   ],
+   "attrs": {},
+   "sections": [
+    "5.1.5 Management of Patients Who Experience Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 68,
+     "quote": "HBV DNA level of > 100 IU/mL: • Hold study treatment.",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-012": {
+   "kind": "safety_passage",
+   "label": "5.1.5 Management of Patients Who Experience Adverse Events",
+   "pages": [
+    68
+   ],
+   "attrs": {},
+   "sections": [
+    "5.1.5 Management of Patients Who Experience Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 68,
+     "quote": "may decide not to reduce the chemotherapy doses",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-013": {
+   "kind": "safety_passage",
+   "label": "5.1.5 Management of Patients Who Experience Adverse Events",
+   "pages": [
+    68
+   ],
+   "attrs": {},
+   "sections": [
+    "5.1.5 Management of Patients Who Experience Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 68,
+     "quote": "Severe thrombocytopenia is defined as a platelet count <10,000/µL",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-014": {
+   "kind": "safety_passage",
+   "label": "5.1.5 Management of Patients Who Experience Adverse Events",
+   "pages": [
+    69
+   ],
+   "attrs": {},
+   "sections": [
+    "5.1.5 Management of Patients Who Experience Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 69,
+     "quote": "If improvement to Grade ≤2, resume obinutuzumab at full dose.",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-015": {
+   "kind": "safety_passage",
+   "label": "5.1.5 Management of Patients Who Experience Adverse Events",
+   "pages": [
+    69
+   ],
+   "attrs": {},
+   "sections": [
+    "5.1.5 Management of Patients Who Experience Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 69,
+     "quote": "resume obinutuzumab at full dose",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-016": {
+   "kind": "safety_passage",
+   "label": "5.1.5 Management of Patients Who Experience Adverse Events",
+   "pages": [
+    69
+   ],
+   "attrs": {},
+   "sections": [
+    "5.1.5 Management of Patients Who Experience Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 69,
+     "quote": "Dose reduction for obinutuzumab is not allowed during the study.",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-017": {
+   "kind": "safety_passage",
+   "label": "5.2.1 Adverse Events",
+   "pages": [
+    70
+   ],
+   "attrs": {},
+   "sections": [
+    "5.2.1 Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 70,
+     "quote": "Any deterioration in a laboratory value or other clinical test (e.g., ECG, X-ray)",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-018": {
+   "kind": "safety_passage",
+   "label": "5.2.1 Adverse Events",
+   "pages": [
+    70
+   ],
+   "attrs": {},
+   "sections": [
+    "5.2.1 Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 70,
+     "quote": "Adverse events that are related to a protocol-mandated intervention",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-019": {
+   "kind": "safety_passage",
+   "label": "5.2.2 Serious Adverse Events (Immediately Reportable to the Sponsor)",
+   "pages": [
+    70
+   ],
+   "attrs": {},
+   "sections": [
+    "5.2.2 Serious Adverse Events (Immediately Reportable to the Sponsor)"
+   ],
+   "quotes": [
+    {
+     "page": 70,
+     "quote": "Severity refers to the intensity of an adverse event",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-020": {
+   "kind": "safety_passage",
+   "label": "5.2.2 Serious Adverse Events (Immediately Reportable to the Sponsor)",
+   "pages": [
+    70
+   ],
+   "attrs": {},
+   "sections": [
+    "5.2.2 Serious Adverse Events (Immediately Reportable to the Sponsor)"
+   ],
+   "quotes": [
+    {
+     "page": 70,
+     "quote": "Serious adverse events are required to be reported by the investigator to the Sponsor immediately",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-021": {
+   "kind": "safety_passage",
+   "label": "5.2.3 Adverse Events of Special Interest (Immediately Reportable to the Sponsor)",
+   "pages": [
+    71
+   ],
+   "attrs": {},
+   "sections": [
+    "5.2.3 Adverse Events of Special Interest (Immediately Reportable to the Sponsor)"
+   ],
+   "quotes": [
+    {
+     "page": 71,
+     "quote": "Adverse events of special interest are required to be reported by the investigator",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-022": {
+   "kind": "safety_passage",
+   "label": "5.2.3 Adverse Events of Special Interest (Immediately Reportable to the Sponsor)",
+   "pages": [
+    71
+   ],
+   "attrs": {},
+   "sections": [
+    "5.2.3 Adverse Events of Special Interest (Immediately Reportable to the Sponsor)"
+   ],
+   "quotes": [
+    {
+     "page": 71,
+     "quote": "an elevated ALT or AST in combination with either an elevated bilirubin",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-023": {
+   "kind": "safety_passage",
+   "label": "5.2.4 Selected Adverse Events",
+   "pages": [
+    71
+   ],
+   "attrs": {},
+   "sections": [
+    "5.2.4 Selected Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 71,
+     "quote": "Selected adverse events in this study are defined as adverse events",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-024": {
+   "kind": "safety_passage",
+   "label": "5.2.4 Selected Adverse Events",
+   "pages": [
+    71
+   ],
+   "attrs": {},
+   "sections": [
+    "5.2.4 Selected Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 71,
+     "quote": "The following adverse events are considered selected adverse events",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-025": {
+   "kind": "safety_passage",
+   "label": "5.2.4 Selected Adverse Events",
+   "pages": [
+    71
+   ],
+   "attrs": {},
+   "sections": [
+    "5.2.4 Selected Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 71,
+     "quote": "within 24 hours following obinutuzumab infusion",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-026": {
+   "kind": "safety_passage",
+   "label": "5.2.4 Selected Adverse Events",
+   "pages": [
+    71
+   ],
+   "attrs": {},
+   "sections": [
+    "5.2.4 Selected Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 71,
+     "quote": "after 28 days without obinutuzumab treatment",
+     "status": "found"
+    },
+    {
+     "page": 71,
+     "quote": "neutropenia <1000 cells/µL",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-027": {
+   "kind": "safety_passage",
+   "label": "5.3.1 Adverse Event Reporting Period",
+   "pages": [
+    72
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3.1 Adverse Event Reporting Period"
+   ],
+   "quotes": [
+    {
+     "page": 72,
+     "quote": "Investigators will seek information on adverse events at each patient contact.",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-028": {
+   "kind": "safety_passage",
+   "label": "5.3.1 Adverse Event Reporting Period",
+   "pages": [
+    72
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3.1 Adverse Event Reporting Period"
+   ],
+   "quotes": [
+    {
+     "page": 72,
+     "quote": "After informed consent has been obtained",
+     "status": "found"
+    },
+    {
+     "page": 72,
+     "quote": "only serious adverse events caused by a protocol-mandated intervention",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-029": {
+   "kind": "safety_passage",
+   "label": "5.3.1 Adverse Event Reporting Period",
+   "pages": [
+    72
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3.1 Adverse Event Reporting Period"
+   ],
+   "quotes": [
+    {
+     "page": 72,
+     "quote": "all adverse events will be reported until 3 months",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-030": {
+   "kind": "safety_passage",
+   "label": "5.3.1 Adverse Event Reporting Period",
+   "pages": [
+    72
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3.1 Adverse Event Reporting Period"
+   ],
+   "quotes": [
+    {
+     "page": 72,
+     "quote": "2 years after the last dose of obinutuzumab",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-031": {
+   "kind": "safety_passage",
+   "label": "5.3.4 Assessment of Causality of Adverse Events",
+   "pages": [
+    74
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3.4 Assessment of Causality of Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 74,
+     "quote": "use of concomitant medications known to increase the occurrence of the event",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-032": {
+   "kind": "safety_passage",
+   "label": "5.3.3 Assessment of Severity of Adverse Events",
+   "pages": [
+    73
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3.3 Assessment of Severity of Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 73,
+     "quote": "will be used for assessing adverse event severity",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-033": {
+   "kind": "safety_passage",
+   "label": "5.3.3 Assessment of Severity of Adverse Events",
+   "pages": [
+    73
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3.3 Assessment of Severity of Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 73,
+     "quote": "Common Terminology Criteria for Adverse Events",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-034": {
+   "kind": "safety_passage",
+   "label": "5.3.3 Assessment of Severity of Adverse Events",
+   "pages": [
+    73
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3.3 Assessment of Severity of Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 73,
+     "quote": "Grade 4 and 5 events must be reported as serious adverse events",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-035": {
+   "kind": "safety_passage",
+   "label": "5.3.5 Procedures for Recording Adverse Events",
+   "pages": [
+    74
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3.5 Procedures for Recording Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 74,
+     "quote": "should be captured as a diagnosis (e.g. \"infusion-related reaction\") on the Adverse Event eCRF",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-036": {
+   "kind": "safety_passage",
+   "label": "5.3.5 Procedures for Recording Adverse Events",
+   "pages": [
+    74
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3.5 Procedures for Recording Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 74,
+     "quote": "when recording adverse events on the Adverse Event eCRF",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-037": {
+   "kind": "safety_passage",
+   "label": "5.3.5 Procedures for Recording Adverse Events",
+   "pages": [
+    74
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3.5 Procedures for Recording Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 74,
+     "quote": "A diagnosis (if known) should be recorded on the Adverse Event eCRF",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-038": {
+   "kind": "safety_passage",
+   "label": "5.3.5 Procedures for Recording Adverse Events",
+   "pages": [
+    76
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3.5 Procedures for Recording Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 76,
+     "quote": "A vital sign result must be reported as an adverse event",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-039": {
+   "kind": "safety_passage",
+   "label": "5.3.5 Procedures for Recording Adverse Events",
+   "pages": [
+    76
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3.5 Procedures for Recording Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 76,
+     "quote": "certain abnormal values may not qualify as adverse events",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-040": {
+   "kind": "safety_passage",
+   "label": "5.3.5 Procedures for Recording Adverse Events",
+   "pages": [
+    76
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3.5 Procedures for Recording Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 76,
+     "quote": "It is the investigator's responsibility to review all vital sign findings.",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-041": {
+   "kind": "safety_passage",
+   "label": "5.3.5 Procedures for Recording Adverse Events",
+   "pages": [
+    76
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3.5 Procedures for Recording Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 76,
+     "quote": "alkaline phosphatase and bilirubin 5× ULN associated with cholestasis",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-042": {
+   "kind": "safety_passage",
+   "label": "5.3.5 Procedures for Recording Adverse Events",
+   "pages": [
+    76
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3.5 Procedures for Recording Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 76,
+     "quote": "an elevated serum potassium level of 7.0 mEq/L should be recorded as \"hyperkalemia.\"",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-043": {
+   "kind": "safety_passage",
+   "label": "5.3.5 Procedures for Recording Adverse Events",
+   "pages": [
+    76
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3.5 Procedures for Recording Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 76,
+     "quote": "should only be recorded once on the Adverse Event eCRF",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-044": {
+   "kind": "safety_passage",
+   "label": "5.3.5 Procedures for Recording Adverse Events",
+   "pages": [
+    77
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3.5 Procedures for Recording Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 77,
+     "quote": "clinically significant vital sign abnormality is a sign of a disease or syndrome (e.g., high blood pressure)",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-045": {
+   "kind": "safety_passage",
+   "label": "5.3.5 Procedures for Recording Adverse Events",
+   "pages": [
+    77
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3.5 Procedures for Recording Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 77,
+     "quote": "should only be recorded once on the Adverse Event eCRF",
+     "status": "found"
+    },
+    {
+     "page": 77,
+     "quote": "Observations of the same clinically significant vital sign abnormality from visit to visit",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-046": {
+   "kind": "safety_passage",
+   "label": "5.3.5 Procedures for Recording Adverse Events",
+   "pages": [
+    78
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3.5 Procedures for Recording Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 78,
+     "quote": "it should be reported as an adverse event",
+     "status": "found"
+    },
+    {
+     "page": 78,
+     "quote": "the expected pattern of progression will be based on the Lugano 2014 criteria",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-047": {
+   "kind": "safety_passage",
+   "label": "5.3.5 Procedures for Recording Adverse Events",
+   "pages": [
+    78
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3.5 Procedures for Recording Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 78,
+     "quote": "Such conditions should be recorded on the General Medical History and Baseline Conditions eCRF.",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-048": {
+   "kind": "safety_passage",
+   "label": "5.3.5 Procedures for Recording Adverse Events",
+   "pages": [
+    79
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3.5 Procedures for Recording Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 79,
+     "quote": "For obinutuzumab, adverse events associated with special situations",
+     "status": "found"
+    },
+    {
+     "page": 79,
+     "quote": "Each adverse event associated with a special situation should be recorded separately on the Adverse Event eCRF",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-049": {
+   "kind": "safety_passage",
+   "label": "5.3.5 Procedures for Recording Adverse Events",
+   "pages": [
+    80
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3.5 Procedures for Recording Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 80,
+     "quote": "Adverse event reports will not be derived from PRO data",
+     "status": "found"
+    },
+    {
+     "page": 80,
+     "quote": "safety analyses will not be performed using PRO data",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-050": {
+   "kind": "safety_passage",
+   "label": "5.3.5 Procedures for Recording Adverse Events",
+   "pages": [
+    80
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3.5 Procedures for Recording Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 80,
+     "quote": "all special situations associated with obinutuzumab",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-051": {
+   "kind": "safety_passage",
+   "label": "5.3.5.4 Persistent or Recurrent Adverse Events",
+   "pages": [
+    75
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3.5.4 Persistent or Recurrent Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 75,
+     "quote": "Such events should only be recorded once on the Adverse Event eCRF.",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-052": {
+   "kind": "safety_passage",
+   "label": "5.3.5.3 Adverse Events That Are Secondary to Other Events",
+   "pages": [
+    75
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3.5.3 Adverse Events That Are Secondary to Other Events"
+   ],
+   "quotes": [
+    {
+     "page": 75,
+     "quote": "should be recorded as an independent event on the Adverse Event eCRF",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-053": {
+   "kind": "safety_passage",
+   "label": "5.3.5.3 Adverse Events That Are Secondary to Other Events",
+   "pages": [
+    75
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3.5.3 Adverse Events That Are Secondary to Other Events"
+   ],
+   "quotes": [
+    {
+     "page": 75,
+     "quote": "All adverse events should be recorded separately on the Adverse Event eCRF",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-054": {
+   "kind": "safety_passage",
+   "label": "5.3.5.7 Abnormal Liver Function Tests",
+   "pages": [
+    77
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3.5.7 Abnormal Liver Function Tests"
+   ],
+   "quotes": [
+    {
+     "page": 77,
+     "quote": "an elevated ALT or AST (> 3× ULN) in combination with either an elevated total bilirubin (> 2×ULN)",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-055": {
+   "kind": "safety_passage",
+   "label": "5.3.5.7 Abnormal Liver Function Tests",
+   "pages": [
+    77
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3.5.7 Abnormal Liver Function Tests"
+   ],
+   "quotes": [
+    {
+     "page": 77,
+     "quote": "ALT or AST >3× ULN in combination with total bilirubin > 2× ULN",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-056": {
+   "kind": "safety_passage",
+   "label": "5.3.5.7 Abnormal Liver Function Tests",
+   "pages": [
+    77
+   ],
+   "attrs": {},
+   "sections": [
+    "5.3.5.7 Abnormal Liver Function Tests"
+   ],
+   "quotes": [
+    {
+     "page": 77,
+     "quote": "Treatment-emergent ALT or AST > 3× ULN",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-057": {
+   "kind": "safety_passage",
+   "label": "5.4.2 Reporting Requirements for Serious Adverse Events and Adverse Events of Special Interest",
+   "pages": [
+    81
+   ],
+   "attrs": {},
+   "sections": [
+    "5.4.2 Reporting Requirements for Serious Adverse Events and Adverse Events of Special Interest"
+   ],
+   "quotes": [
+    {
+     "page": 81,
+     "quote": "serious adverse events and adverse events of special interest will be reported until 3 months",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-058": {
+   "kind": "safety_passage",
+   "label": "5.4.2 Reporting Requirements for Serious Adverse Events and Adverse Events of Special Interest",
+   "pages": [
+    81
+   ],
+   "attrs": {},
+   "sections": [
+    "5.4.2 Reporting Requirements for Serious Adverse Events and Adverse Events of Special Interest"
+   ],
+   "quotes": [
+    {
+     "page": 81,
+     "quote": "After informed consent has been obtained",
+     "status": "found"
+    },
+    {
+     "page": 81,
+     "quote": "only serious adverse events caused by a protocol-mandated intervention should be reported",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-059": {
+   "kind": "safety_passage",
+   "label": "5.4.2 Reporting Requirements for Serious Adverse Events and Adverse Events of Special Interest",
+   "pages": [
+    82
+   ],
+   "attrs": {},
+   "sections": [
+    "5.4.2 Reporting Requirements for Serious Adverse Events and Adverse Events of Special Interest"
+   ],
+   "quotes": [
+    {
+     "page": 82,
+     "quote": "Instructions for reporting post-study adverse events are provided in Section 5.6.",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-060": {
+   "kind": "safety_passage",
+   "label": "5.4.3.1 Pregnancies in Female Patients",
+   "pages": [
+    82
+   ],
+   "attrs": {},
+   "sections": [
+    "5.4.3.1 Pregnancies in Female Patients"
+   ],
+   "quotes": [
+    {
+     "page": 82,
+     "quote": "Any serious adverse events associated with the pregnancy",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-061": {
+   "kind": "safety_passage",
+   "label": "5.4.3.2 Pregnancies in Female Partners of Male Patients",
+   "pages": [
+    82
+   ],
+   "attrs": {},
+   "sections": [
+    "5.4.3.2 Pregnancies in Female Partners of Male Patients"
+   ],
+   "quotes": [
+    {
+     "page": 82,
+     "quote": "instructed through the Informed Consent Form",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-062": {
+   "kind": "safety_passage",
+   "label": "5.5 FOLLOW-UP OF PATIENTS AFTER ADVERSE EVENTS",
+   "pages": [
+    83
+   ],
+   "attrs": {},
+   "sections": [
+    "5.5 FOLLOW-UP OF PATIENTS AFTER ADVERSE EVENTS"
+   ],
+   "quotes": [
+    {
+     "page": 83,
+     "quote": "The investigator should follow each adverse event until the event has resolved",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-063": {
+   "kind": "safety_passage",
+   "label": "5.5 FOLLOW-UP OF PATIENTS AFTER ADVERSE EVENTS",
+   "pages": [
+    84
+   ],
+   "attrs": {},
+   "sections": [
+    "5.5 FOLLOW-UP OF PATIENTS AFTER ADVERSE EVENTS"
+   ],
+   "quotes": [
+    {
+     "page": 84,
+     "quote": "For serious adverse events, adverse events of special interest, and pregnancies, the Sponsor or a designee may follow up",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-064": {
+   "kind": "safety_passage",
+   "label": "5.5 FOLLOW-UP OF PATIENTS AFTER ADVERSE EVENTS",
+   "pages": [
+    84
+   ],
+   "attrs": {},
+   "sections": [
+    "5.5 FOLLOW-UP OF PATIENTS AFTER ADVERSE EVENTS"
+   ],
+   "quotes": [
+    {
+     "page": 84,
+     "quote": "resolution of adverse events (with dates) should be documented on the Adverse Event eCRF",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-065": {
+   "kind": "safety_passage",
+   "label": "5.6 ADVERSE EVENTS THAT OCCUR AFTER THE ADVERSE EVENT REPORTING PERIOD",
+   "pages": [
+    84
+   ],
+   "attrs": {},
+   "sections": [
+    "5.6 ADVERSE EVENTS THAT OCCUR AFTER THE ADVERSE EVENT REPORTING PERIOD"
+   ],
+   "quotes": [
+    {
+     "page": 84,
+     "quote": "for patients who received obinutuzumab",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
   }
  },
+ "section_links": {
+  "generated_at": "2026-12-09T18:09:31Z",
+  "producer_commit": "17be0ae404bec4d37e7b0519acf26b729249f899",
+  "rule_version": "section-candidates 0.1.0",
+  "model": "claude-opus-5-5"
+ },
  "boxes": {
+  "objective_endpoint-001/0": [
+   [
+    0.21177725490196073,
+    0.6723665151515152,
+    0.5077471176470587,
+    0.6849422727272729
+   ]
+  ],
+  "objective_endpoint-002/0": [
+   [
+    0.3964479999999999,
+    0.6968030303030303,
+    0.8479623529411762,
+    0.7107424242424243
+   ],
+   [
+    0.17647058823529413,
+    0.7157466666666666,
+    0.2854003921568628,
+    0.7296860606060606
+   ]
+  ],
+  "objective_endpoint-002/1": [
+   [
+    0.7301885490196085,
+    0.5385296969696973,
+    0.8458668235294119,
+    0.5524690909090914
+   ],
+   [
+    0.1765866666666668,
+    0.5574733333333337,
+    0.3275370196078433,
+    0.5714127272727277
+   ]
+  ],
+  "objective_endpoint-003/0": [
+   [
+    0.5952906666666667,
+    0.8269545454545454,
+    0.7809719215686275,
+    0.8408939393939394
+   ],
+   [
+    0.17647058823529413,
+    0.8458981818181819,
+    0.3634236078431372,
+    0.8598375757575757
+   ]
+  ],
+  "objective_endpoint-004/0": [
+   [
+    0.2117733333333333,
+    0.13832,
+    0.7415887058823529,
+    0.1522593939393939
+   ]
+  ],
+  "objective_endpoint-004/1": [
+   [
+    0.5176534901960783,
+    0.1572636363636364,
+    0.848113882352941,
+    0.17120303030303033
+   ],
+   [
+    0.2117733333333333,
+    0.17620727272727285,
+    0.7393752941176475,
+    0.19014666666666674
+   ]
+  ],
+  "objective_endpoint-005/0": [
+   [
+    0.2870721568627452,
+    0.25938954545454557,
+    0.6551511176470594,
+    0.27196530303030303
+   ]
+  ],
+  "objective_endpoint-005/1": [
+   [
+    0.1937378431372549,
+    0.22151136363636365,
+    0.7792051960784314,
+    0.23408712121212114
+   ]
+  ],
+  "objective_endpoint-006/0": [
+   [
+    0.21182745098039224,
+    0.43315757575757563,
+    0.7033293333333337,
+    0.4470969696969696
+   ]
+  ],
+  "objective_endpoint-007/0": [
+   [
+    0.649482274509804,
+    0.477401212121212,
+    0.8531666666666667,
+    0.491340606060606
+   ],
+   [
+    0.21184549019607862,
+    0.49634484848484833,
+    0.40372862745098054,
+    0.5102842424242423
+   ]
+  ],
+  "objective_endpoint-008/0": [
+   [
+    0.7618954509803927,
+    0.8201363636363637,
+    0.8300331764705884,
+    0.8340757575757576
+   ],
+   [
+    0.1764705882352941,
+    0.83908,
+    0.39741670588235284,
+    0.853019393939394
+   ]
+  ],
+  "objective_endpoint-021/0": [
+   [
+    0.6901643137254903,
+    0.5593787878787879,
+    0.771053960784314,
+    0.5733181818181818
+   ],
+   [
+    0.1764886274509804,
+    0.5783224242424243,
+    0.4814361568627449,
+    0.5922618181818182
+   ]
+  ],
+  "objective_endpoint-022/0": [
+   [
+    0.21180941176470594,
+    0.6321145454545455,
+    0.8213382745098043,
+    0.6460539393939394
+   ],
+   [
+    0.21180941176470594,
+    0.6510581818181818,
+    0.3038635294117648,
+    0.6649975757575758
+   ]
+  ],
+  "objective_endpoint-023/0": [
+   [
+    0.211809411764706,
+    0.6951484848484848,
+    0.4467323137254904,
+    0.7090878787878787
+   ]
+  ],
+  "objective_endpoint-024/0": [
+   [
+    0.21182745098039227,
+    0.7457484848484848,
+    0.8791214901960783,
+    0.7596878787878787
+   ]
+  ],
+  "objective_endpoint-025/0": [
+   [
+    0.21177333333333329,
+    0.33846727272727267,
+    0.5376860392156863,
+    0.35240666666666653
+   ]
+  ],
+  "objective_endpoint-009/0": [
+   [
+    0.4329341176470587,
+    0.13589454545454555,
+    0.8464145882352945,
+    0.14983393939393946
+   ]
+  ],
+  "objective_endpoint-010/0": [
+   [
+    0.7048716862745098,
+    0.17755939393939404,
+    0.8078196862745101,
+    0.19149878787878793
+   ],
+   [
+    0.2470760784313724,
+    0.19513696969696975,
+    0.6678245490196079,
+    0.20907636363636364
+   ]
+  ],
+  "objective_endpoint-011/0": [
+   [
+    0.28707215686274506,
+    0.3199956060606062,
+    0.6551429803921568,
+    0.33257136363636364
+   ]
+  ],
+  "objective_endpoint-011/1": [
+   [
+    0.1937378431372549,
+    0.28211742424242425,
+    0.7792068235294117,
+    0.2946931818181817
+   ]
+  ],
+  "objective_endpoint-012/0": [
+   [
+    0.5832260392156865,
+    0.41044787878787875,
+    0.8733435294117649,
+    0.4243872727272727
+   ],
+   [
+    0.17648862745098046,
+    0.4293915151515151,
+    0.5222300392156862,
+    0.44333090909090905
+   ]
+  ],
+  "objective_endpoint-013/0": [
+   [
+    0.3198138039215689,
+    0.483030303030303,
+    0.8802669803921569,
+    0.49696969696969695
+   ]
+  ],
+  "objective_endpoint-014/0": [
+   [
+    0.2117913725490199,
+    0.5462175757575757,
+    0.7926288627450981,
+    0.5601569696969696
+   ]
+  ],
+  "objective_endpoint-015/0": [
+   [
+    0.36652996078431405,
+    0.6738187878787878,
+    0.8761792941176476,
+    0.6877581818181817
+   ]
+  ],
+  "objective_endpoint-015/1": [
+   [
+    0.2126031372549022,
+    0.635931515151515,
+    0.8592783529411767,
+    0.6498709090909089
+   ],
+   [
+    0.17654274509803947,
+    0.6548751515151513,
+    0.27164549019607864,
+    0.6688145454545454
+   ]
+  ],
+  "objective_endpoint-016/0": [
+   [
+    0.5277031372549023,
+    0.7274575757575755,
+    0.8102892549019616,
+    0.7413969696969694
+   ],
+   [
+    0.21184549019607885,
+    0.7464012121212118,
+    0.5217592156862749,
+    0.7603406060606057
+   ]
+  ],
+  "objective_endpoint-017/0": [
+   [
+    0.21262117647058865,
+    0.7715478787878786,
+    0.8541317647058829,
+    0.7854872727272724
+   ],
+   [
+    0.1765427450980396,
+    0.790491515151515,
+    0.21156407843137293,
+    0.8044309090909089
+   ]
+  ],
+  "objective_endpoint-018/0": [
+   [
+    0.6135968627450984,
+    0.8253399999999999,
+    0.8465210196078435,
+    0.8392793939393937
+   ],
+   [
+    0.21184549019607885,
+    0.8442836363636361,
+    0.5757090980392161,
+    0.8582230303030299
+   ]
+  ],
+  "objective_endpoint-018/1": [
+   [
+    0.2118454901960788,
+    0.8253399999999999,
+    0.5716286274509808,
+    0.8392793939393937
+   ]
+  ],
   "cross_references-02/0": [
    [
     0.1764886274509806,
@@ -2116,6 +7110,30 @@
     0.6283418181818181,
     0.4964213333333335,
     0.6422812121212121
+   ]
+  ],
+  "objective_endpoint-019/0": [
+   [
+    0.2117733333333333,
+    0.11180727272727278,
+    0.8182174901960789,
+    0.12574666666666667
+   ]
+  ],
+  "objective_endpoint-019/1": [
+   [
+    0.2117733333333333,
+    0.09286363636363637,
+    0.7483750588235293,
+    0.10680303030303026
+   ]
+  ],
+  "objective_endpoint-020/0": [
+   [
+    0.17648862745098037,
+    0.14469030303030309,
+    0.7079455686274508,
+    0.15862969696969698
    ]
   ],
   "cross_references-04/0": [
@@ -2211,6 +7229,188 @@
     0.5972009090909092
    ]
   ],
+  "eligibility_criterion-001/0": [
+   [
+    0.2352784313725491,
+    0.3067987878787879,
+    0.48615882352941175,
+    0.3207381818181818
+   ]
+  ],
+  "eligibility_criterion-002/0": [
+   [
+    0.36113082352941184,
+    0.33059333333333335,
+    0.6918185098039217,
+    0.34453272727272727
+   ]
+  ],
+  "eligibility_criterion-003/0": [
+   [
+    0.7859128627450988,
+    0.3548339393939394,
+    0.872596705882353,
+    0.36877333333333334
+   ],
+   [
+    0.23524235294117643,
+    0.37241151515151516,
+    0.5952149019607843,
+    0.38635090909090913
+   ]
+  ],
+  "eligibility_criterion-004/0": [
+   [
+    0.2352243137254903,
+    0.43816363636363637,
+    0.6720691764705883,
+    0.45210303030303034
+   ]
+  ],
+  "eligibility_criterion-005/0": [
+   [
+    0.2705090196078431,
+    0.5631581818181818,
+    0.47049898039215676,
+    0.5770975757575758
+   ]
+  ],
+  "eligibility_criterion-005/1": [
+   [
+    0.27052705882352923,
+    0.5808890909090909,
+    0.8685000000000003,
+    0.5948284848484849
+   ],
+   [
+    0.27052705882352923,
+    0.5984666666666667,
+    0.32972454901960774,
+    0.6124060606060606
+   ]
+  ],
+  "eligibility_criterion-006/0": [
+   [
+    0.6363118431372546,
+    0.6642187878787879,
+    0.837138823529412,
+    0.6781581818181818
+   ],
+   [
+    0.2862031372549018,
+    0.6817963636363636,
+    0.7292646274509805,
+    0.6957424242424243
+   ],
+   [
+    0.331689019607843,
+    0.680280303030303,
+    0.3779563137254902,
+    0.6957424242424243
+   ]
+  ],
+  "eligibility_criterion-007/0": [
+   [
+    0.23525098039215697,
+    0.7954230303030303,
+    0.7992777254901963,
+    0.8093624242424242
+   ]
+  ],
+  "eligibility_criterion-008/0": [
+   [
+    0.2705356862745099,
+    0.8610218181818182,
+    0.4514888627450982,
+    0.8749612121212121
+   ]
+  ],
+  "eligibility_criterion-009/0": [
+   [
+    0.27058039215686275,
+    0.09149999999999996,
+    0.5183778823529411,
+    0.10543939393939385
+   ],
+   [
+    0.5389299607843137,
+    0.0899772727272728,
+    0.5804290196078431,
+    0.10543939393939385
+   ]
+  ],
+  "eligibility_criterion-010/0": [
+   [
+    0.27060549019607844,
+    0.11558727272727272,
+    0.4196112156862746,
+    0.12952666666666662
+   ],
+   [
+    0.4399738823529412,
+    0.1140681818181818,
+    0.4812109803921569,
+    0.129530303030303
+   ]
+  ],
+  "eligibility_criterion-011/0": [
+   [
+    0.5842708235294118,
+    0.23438242424242417,
+    0.8698334117647059,
+    0.24832181818181806
+   ]
+  ],
+  "eligibility_criterion-011/1": [
+   [
+    0.2352643137254902,
+    0.2695375757575756,
+    0.6810367843137257,
+    0.28347696969696945
+   ]
+  ],
+  "eligibility_criterion-012/0": [
+   [
+    0.7881611764705883,
+    0.3769509090909091,
+    0.8571034509803922,
+    0.39089030303030303
+   ],
+   [
+    0.27060705882352903,
+    0.3946818181818182,
+    0.7982396862745097,
+    0.40862121212121216
+   ],
+   [
+    0.27060705882352903,
+    0.412259393939394,
+    0.35168792156862705,
+    0.42619878787878795
+   ]
+  ],
+  "eligibility_criterion-013/0": [
+   [
+    0.2352321568627447,
+    0.7343569696969697,
+    0.8136271372549021,
+    0.7482963636363636
+   ],
+   [
+    0.2352321568627447,
+    0.7519345454545454,
+    0.3092524705882349,
+    0.7658739393939393
+   ]
+  ],
+  "eligibility_criterion-014/0": [
+   [
+    0.44248470588235256,
+    0.7935993939393939,
+    0.8031391372549015,
+    0.8075387878787877
+   ]
+  ],
   "lab_and_purpose-06/6": [
    [
     0.27055294117647044,
@@ -2223,6 +7423,138 @@
     0.2164927272727272,
     0.592437490196078,
     0.23043212121212112
+   ]
+  ],
+  "eligibility_criterion-015/0": [
+   [
+    0.5111437647058821,
+    0.09165151515151511,
+    0.8436480000000003,
+    0.105590909090909
+   ],
+   [
+    0.23528627450980388,
+    0.10922909090909082,
+    0.29441160784313725,
+    0.12316848484848471
+   ]
+  ],
+  "eligibility_criterion-016/0": [
+   [
+    0.6924505098039218,
+    0.1333163636363636,
+    0.8470808627450989,
+    0.14725575757575748
+   ],
+   [
+    0.27057098039215677,
+    0.1508939393939393,
+    0.3514949019607842,
+    0.1648333333333332
+   ]
+  ],
+  "eligibility_criterion-017/0": [
+   [
+    0.5773945882352938,
+    0.1989151515151515,
+    0.8270861960784317,
+    0.2128545454545454
+   ],
+   [
+    0.2705529411764704,
+    0.2164927272727272,
+    0.34859780392156847,
+    0.23043212121212112
+   ]
+  ],
+  "eligibility_criterion-018/0": [
+   [
+    0.5671591372549017,
+    0.6030042424242427,
+    0.8715835294117645,
+    0.6169436363636366
+   ],
+   [
+    0.25087215686274505,
+    0.6205818181818185,
+    0.757012862745098,
+    0.6345212121212124
+   ]
+  ],
+  "eligibility_criterion-019/0": [
+   [
+    0.27048078431372546,
+    0.6686030303030306,
+    0.664101882352941,
+    0.6825424242424245
+   ]
+  ],
+  "eligibility_criterion-020/0": [
+   [
+    0.27048078431372546,
+    0.710267878787879,
+    0.46650933333333333,
+    0.7242072727272729
+   ]
+  ],
+  "eligibility_criterion-021/0": [
+   [
+    0.27049882352941174,
+    0.7343551515151516,
+    0.5136999215686273,
+    0.7482945454545457
+   ]
+  ],
+  "eligibility_criterion-022/0": [
+   [
+    0.2704988235294118,
+    0.7760200000000002,
+    0.5959515294117645,
+    0.7899593939393942
+   ]
+  ],
+  "eligibility_criterion-023/0": [
+   [
+    0.2704988235294118,
+    0.8176848484848487,
+    0.8425999215686281,
+    0.8316242424242427
+   ],
+   [
+    0.2704988235294118,
+    0.8352624242424245,
+    0.3064581960784314,
+    0.8492018181818184
+   ]
+  ],
+  "eligibility_criterion-024/0": [
+   [
+    0.5324935686274509,
+    0.10938242424242416,
+    0.8809715294117652,
+    0.12332181818181805
+   ],
+   [
+    0.2705803921568628,
+    0.12695999999999988,
+    0.6213836078431373,
+    0.14089939393939377
+   ]
+  ],
+  "eligibility_criterion-025/0": [
+   [
+    0.23525960784313732,
+    0.17482787878787873,
+    0.7369301960784314,
+    0.18876727272727262
+   ]
+  ],
+  "eligibility_criterion-026/0": [
+   [
+    0.27052627450980393,
+    0.1989151515151515,
+    0.7422247058823532,
+    0.2128545454545454
    ]
   ],
   "cross_references-06/0": [
@@ -3155,6 +8487,820 @@
     0.4831751515151515
    ]
   ],
+  "safety_passage-001/0": [
+   [
+    0.4637450980392157,
+    0.22983878787878806,
+    0.7274279215686272,
+    0.24377818181818195
+   ]
+  ],
+  "safety_passage-002/0": [
+   [
+    0.2117733333333333,
+    0.5758951515151515,
+    0.7393608627450983,
+    0.5898345454545454
+   ]
+  ],
+  "safety_passage-003/0": [
+   [
+    0.17647058823529413,
+    0.13210606060606067,
+    0.5780812549019609,
+    0.14604545454545456
+   ]
+  ],
+  "safety_passage-003/1": [
+   [
+    0.3355043137254903,
+    0.22682424242424276,
+    0.7681712941176472,
+    0.24076363636363665
+   ]
+  ],
+  "safety_passage-004/0": [
+   [
+    0.4101960784313725,
+    0.516814393939394,
+    0.7207267450980392,
+    0.5293901515151516
+   ]
+  ],
+  "safety_passage-005/0": [
+   [
+    0.2495889411764707,
+    0.37518121212121264,
+    0.6072795294117649,
+    0.3891206060606066
+   ]
+  ],
+  "safety_passage-005/1": [
+   [
+    0.2917647058823529,
+    0.09099999999999986,
+    0.8279627450980399,
+    0.10615151515151501
+   ]
+  ],
+  "safety_passage-006/0": [
+   [
+    0.4102029411764704,
+    0.23826515151515154,
+    0.8460735490196081,
+    0.2516913636363635
+   ],
+   [
+    0.7223433333333333,
+    0.23776666666666665,
+    0.8043180392156862,
+    0.2516628787878788
+   ],
+   [
+    0.4101656862745098,
+    0.2542409090909092,
+    0.7332586470588234,
+    0.2668166666666667
+   ]
+  ],
+  "safety_passage-006/1": [
+   [
+    0.6579369607843137,
+    0.31743409090909097,
+    0.8630722745098045,
+    0.3300098484848485
+   ],
+   [
+    0.410149411764706,
+    0.3325878787878789,
+    0.44546672549019617,
+    0.34516363636363634
+   ]
+  ],
+  "safety_passage-006/2": [
+   [
+    0.41019647058823516,
+    0.5395490909090909,
+    0.8775466862745103,
+    0.5521248484848486
+   ]
+  ],
+  "safety_passage-007/0": [
+   [
+    0.410213725490196,
+    0.6893971212121213,
+    0.8722568235294118,
+    0.7019728787878788
+   ]
+  ],
+  "safety_passage-007/1": [
+   [
+    0.6579369607843137,
+    0.31743409090909097,
+    0.8630722745098045,
+    0.3300098484848485
+   ],
+   [
+    0.410149411764706,
+    0.3325878787878789,
+    0.44546672549019617,
+    0.34516363636363634
+   ]
+  ],
+  "safety_passage-007/2": [
+   [
+    0.48169703921568635,
+    0.3325878787878789,
+    0.8559472941176475,
+    0.34516363636363634
+   ]
+  ],
+  "safety_passage-008/0": [
+   [
+    0.5507994509803922,
+    0.17091500000000004,
+    0.796100254901961,
+    0.1834907575757575
+   ]
+  ],
+  "safety_passage-008/1": [
+   [
+    0.41022999999999993,
+    0.18606878787878792,
+    0.784273568627451,
+    0.19864454545454538
+   ]
+  ],
+  "safety_passage-009/0": [
+   [
+    0.5507994509803922,
+    0.17091500000000004,
+    0.796100254901961,
+    0.1834907575757575
+   ]
+  ],
+  "safety_passage-009/1": [
+   [
+    0.41022999999999993,
+    0.18606878787878792,
+    0.784273568627451,
+    0.19864454545454538
+   ]
+  ],
+  "safety_passage-010/0": [
+   [
+    0.4133278431372549,
+    0.5495468181818182,
+    0.8163986274509805,
+    0.5621225757575758
+   ],
+   [
+    0.41410901960784313,
+    0.5647006060606061,
+    0.47391784313725493,
+    0.5772763636363637
+   ]
+  ],
+  "safety_passage-011/0": [
+   [
+    0.4168374509803921,
+    0.4730384848484848,
+    0.6440589019607843,
+    0.48561424242424245
+   ],
+   [
+    0.41330588235294113,
+    0.49077030303030306,
+    0.568390568627451,
+    0.5033460606060607
+   ]
+  ],
+  "safety_passage-012/0": [
+   [
+    0.2666407450980393,
+    0.7648493939393939,
+    0.6381389803921573,
+    0.7774251515151516
+   ]
+  ],
+  "safety_passage-013/0": [
+   [
+    0.1868627450980392,
+    0.7802992424242424,
+    0.5846361764705885,
+    0.792875
+   ],
+   [
+    0.5891621176470592,
+    0.7789787878787878,
+    0.671192156862745,
+    0.792875
+   ]
+  ],
+  "safety_passage-014/0": [
+   [
+    0.41020294117647044,
+    0.21485651515151535,
+    0.8676159411764702,
+    0.22743227272727284
+   ],
+   [
+    0.5907865294117645,
+    0.2135360606060607,
+    0.6135578235294117,
+    0.22743227272727284
+   ]
+  ],
+  "safety_passage-015/0": [
+   [
+    0.6180512156862743,
+    0.21485651515151535,
+    0.8676159411764702,
+    0.22743227272727284
+   ]
+  ],
+  "safety_passage-016/0": [
+   [
+    0.4884207843137256,
+    0.37105909090909095,
+    0.8326933921568631,
+    0.3836348484848485
+   ],
+   [
+    0.17881450980392163,
+    0.3862128787878788,
+    0.2993923529411766,
+    0.39878863636363643
+   ]
+  ],
+  "safety_passage-017/0": [
+   [
+    0.2117733333333333,
+    0.13710727272727277,
+    0.8230700392156862,
+    0.15104666666666666
+   ]
+  ],
+  "safety_passage-018/0": [
+   [
+    0.21177333333333329,
+    0.2002945454545456,
+    0.7543947450980392,
+    0.2142339393939395
+   ]
+  ],
+  "safety_passage-019/0": [
+   [
+    0.61688,
+    0.6496818181818181,
+    0.8736213333333331,
+    0.6636212121212121
+   ],
+   [
+    0.17647058823529413,
+    0.6686212121212122,
+    0.314398431372549,
+    0.682560606060606
+   ]
+  ],
+  "safety_passage-020/0": [
+   [
+    0.17646509803921567,
+    0.8139309090909091,
+    0.8558273725490192,
+    0.827870303030303
+   ],
+   [
+    0.17646509803921567,
+    0.8328745454545454,
+    0.2725185098039216,
+    0.8468139393939392
+   ]
+  ],
+  "safety_passage-021/0": [
+   [
+    0.17647058823529413,
+    0.13210606060606067,
+    0.8148910588235295,
+    0.14604545454545456
+   ]
+  ],
+  "safety_passage-022/0": [
+   [
+    0.6534996078431372,
+    0.21408363636363656,
+    0.8643167058823534,
+    0.22802303030303048
+   ],
+   [
+    0.21177333333333342,
+    0.233027272727273,
+    0.5605489411764707,
+    0.2469666666666669
+   ]
+  ],
+  "safety_passage-023/0": [
+   [
+    0.6621692549019608,
+    0.49437878787878786,
+    0.8778551372549017,
+    0.5083181818181819
+   ],
+   [
+    0.17647058823529413,
+    0.5133224242424242,
+    0.49836956862745074,
+    0.5272618181818182
+   ]
+  ],
+  "safety_passage-024/0": [
+   [
+    0.17647058823529413,
+    0.5859048484848485,
+    0.7370554509803926,
+    0.5998442424242424
+   ]
+  ],
+  "safety_passage-025/0": [
+   [
+    0.2117733333333333,
+    0.6396969696969697,
+    0.5984673725490197,
+    0.6536363636363637
+   ]
+  ],
+  "safety_passage-026/0": [
+   [
+    0.30490439215686277,
+    0.7848339393939393,
+    0.6755741960784313,
+    0.7987733333333333
+   ]
+  ],
+  "safety_passage-026/1": [
+   [
+    0.5804804705882353,
+    0.765890303030303,
+    0.8033874509803921,
+    0.7798296969696968
+   ]
+  ],
+  "safety_passage-027/0": [
+   [
+    0.17647058823529413,
+    0.35240909090909084,
+    0.7880631372549021,
+    0.36634848484848487
+   ]
+  ],
+  "safety_passage-028/0": [
+   [
+    0.17647058823529413,
+    0.4249848484848485,
+    0.5103620392156861,
+    0.4389242424242425
+   ]
+  ],
+  "safety_passage-028/1": [
+   [
+    0.7912741176470589,
+    0.4249848484848485,
+    0.8242029019607842,
+    0.4389242424242425
+   ],
+   [
+    0.17647058823529413,
+    0.44392424242424244,
+    0.7160596078431373,
+    0.4578636363636364
+   ]
+  ],
+  "safety_passage-029/0": [
+   [
+    0.404495294117647,
+    0.5165,
+    0.7931069019607847,
+    0.530439393939394
+   ]
+  ],
+  "safety_passage-030/0": [
+   [
+    0.6991445490196083,
+    0.6269569696969697,
+    0.8619737254901957,
+    0.6408963636363636
+   ],
+   [
+    0.1764745098039216,
+    0.6459006060606061,
+    0.3584920000000001,
+    0.6598400000000001
+   ]
+  ],
+  "safety_passage-032/0": [
+   [
+    0.718036705882353,
+    0.19710606060606053,
+    0.8379451764705883,
+    0.21104545454545443
+   ],
+   [
+    0.17647058823529413,
+    0.21604969696969695,
+    0.4463390588235292,
+    0.22998909090909084
+   ]
+  ],
+  "safety_passage-033/0": [
+   [
+    0.4683994705882352,
+    0.505905303030303,
+    0.8335490196078431,
+    0.5184810606060606
+   ]
+  ],
+  "safety_passage-034/0": [
+   [
+    0.20117823529411766,
+    0.6851477272727272,
+    0.6803795490196083,
+    0.6977234848484848
+   ]
+  ],
+  "safety_passage-031/0": [
+   [
+    0.5337318431372549,
+    0.18755393939393944,
+    0.8623323921568626,
+    0.20149333333333333
+   ],
+   [
+    0.2118094117647059,
+    0.20649757575757585,
+    0.5026340392156862,
+    0.22043696969696974
+   ]
+  ],
+  "safety_passage-035/0": [
+   [
+    0.7351757647058826,
+    0.5025648484848485,
+    0.8130312156862742,
+    0.5165042424242424
+   ],
+   [
+    0.17647058823529413,
+    0.5215084848484849,
+    0.8567185882352941,
+    0.5354478787878788
+   ]
+  ],
+  "safety_passage-036/0": [
+   [
+    0.6771381960784316,
+    0.3586212121212122,
+    0.8688878431372544,
+    0.3725606060606061
+   ],
+   [
+    0.17647058823529413,
+    0.3775648484848485,
+    0.4634492549019606,
+    0.3915042424242425
+   ]
+  ],
+  "safety_passage-037/0": [
+   [
+    0.17647058823529413,
+    0.6875606060606061,
+    0.7401473725490203,
+    0.7014999999999999
+   ]
+  ],
+  "safety_passage-051/0": [
+   [
+    0.41451607843137256,
+    0.5304436363636363,
+    0.8801407058823532,
+    0.5443830303030304
+   ],
+   [
+    0.17647058823529416,
+    0.5493872727272727,
+    0.27951780392156866,
+    0.5633266666666666
+   ]
+  ],
+  "safety_passage-052/0": [
+   [
+    0.5632999215686276,
+    0.1674218181818183,
+    0.8698132549019604,
+    0.1813612121212122
+   ],
+   [
+    0.17648862745098046,
+    0.18636545454545472,
+    0.45441882352941165,
+    0.2003048484848486
+   ]
+  ],
+  "safety_passage-053/0": [
+   [
+    0.17656078431372565,
+    0.4401600000000003,
+    0.7988397647058829,
+    0.45409939393939425
+   ]
+  ],
+  "safety_passage-038/0": [
+   [
+    0.6743168627450981,
+    0.6396818181818181,
+    0.8792189019607842,
+    0.6536212121212122
+   ],
+   [
+    0.17647058823529413,
+    0.6586254545454545,
+    0.4102660392156862,
+    0.6725648484848485
+   ]
+  ],
+  "safety_passage-039/0": [
+   [
+    0.451967294117647,
+    0.20528484848484863,
+    0.8615188235294122,
+    0.21922424242424252
+   ],
+   [
+    0.24707607843137247,
+    0.22286242424242433,
+    0.3052092549019607,
+    0.23680181818181822
+   ]
+  ],
+  "safety_passage-040/0": [
+   [
+    0.17648862745098037,
+    0.8113454545454544,
+    0.6994563137254908,
+    0.8252848484848483
+   ]
+  ],
+  "safety_passage-041/0": [
+   [
+    0.22257882352941175,
+    0.34711818181818194,
+    0.49330776470588217,
+    0.36105757575757597
+   ]
+  ],
+  "safety_passage-042/0": [
+   [
+    0.7223852549019608,
+    0.4957696969696969,
+    0.8699586666666669,
+    0.5097090909090909
+   ],
+   [
+    0.17652941176470607,
+    0.5147133333333332,
+    0.7199084705882359,
+    0.5286527272727273
+   ]
+  ],
+  "safety_passage-043/0": [
+   [
+    0.17652941176470607,
+    0.5683521212121212,
+    0.6411745098039219,
+    0.5822915151515151
+   ]
+  ],
+  "safety_passage-044/0": [
+   [
+    0.20667545098039217,
+    0.09286363636363637,
+    0.8089868235294119,
+    0.10680303030303026
+   ],
+   [
+    0.17647058823529413,
+    0.11180727272727278,
+    0.3914475294117647,
+    0.12574666666666667
+   ]
+  ],
+  "safety_passage-045/0": [
+   [
+    0.1765066666666667,
+    0.18438969696969715,
+    0.6411517647058825,
+    0.19832909090909104
+   ]
+  ],
+  "safety_passage-045/1": [
+   [
+    0.1765066666666667,
+    0.16544606060606074,
+    0.8440009411764705,
+    0.17938545454545463
+   ]
+  ],
+  "safety_passage-054/0": [
+   [
+    0.2905722352941177,
+    0.2555909090909091,
+    0.4823687843137252,
+    0.26953030303030295
+   ]
+  ],
+  "safety_passage-055/0": [
+   [
+    0.38839890196078425,
+    0.2555909090909091,
+    0.4823687843137252,
+    0.26953030303030295
+   ]
+  ],
+  "safety_passage-056/0": [
+   [
+    0.21178666666666665,
+    0.3660563636363638,
+    0.4745603137254902,
+    0.37999575757575776
+   ]
+  ],
+  "safety_passage-046/0": [
+   [
+    0.1765168627450981,
+    0.516521212121212,
+    0.5124539607843136,
+    0.530460606060606
+   ]
+  ],
+  "safety_passage-046/1": [
+   [
+    0.3703759215686275,
+    0.4218030303030303,
+    0.881958431372549,
+    0.43574666666666667
+   ],
+   [
+    0.17646274509803933,
+    0.4407466666666666,
+    0.27549443137254914,
+    0.4546860606060606
+   ]
+  ],
+  "safety_passage-047/0": [
+   [
+    0.17647058823529413,
+    0.18317090909090913,
+    0.822655137254902,
+    0.19711030303030302
+   ],
+   [
+    0.17647058823529413,
+    0.20211454545454555,
+    0.31832196078431374,
+    0.21605393939393944
+   ]
+  ],
+  "safety_passage-048/0": [
+   [
+    0.7710070588235295,
+    0.6339454545454545,
+    0.7979937254901961,
+    0.6478848484848484
+   ],
+   [
+    0.17648862745098046,
+    0.6528890909090908,
+    0.6911348235294119,
+    0.6668284848484848
+   ]
+  ],
+  "safety_passage-048/1": [
+   [
+    0.2396078431372549,
+    0.5771145454545454,
+    0.8330421176470596,
+    0.5910539393939394
+   ],
+   [
+    0.1764705882352941,
+    0.5960581818181817,
+    0.4931959215686273,
+    0.6099975757575757
+   ]
+  ],
+  "safety_passage-049/0": [
+   [
+    0.17647058823529413,
+    0.5252878787878789,
+    0.6262531764705883,
+    0.5392272727272728
+   ]
+  ],
+  "safety_passage-049/1": [
+   [
+    0.7969835294117649,
+    0.5252878787878789,
+    0.8450165490196077,
+    0.5392272727272728
+   ],
+   [
+    0.17647058823529413,
+    0.5442315151515151,
+    0.5561347450980393,
+    0.5581709090909092
+   ]
+  ],
+  "safety_passage-050/0": [
+   [
+    0.2695836078431373,
+    0.09286363636363637,
+    0.6801074509803922,
+    0.10680303030303026
+   ]
+  ],
+  "safety_passage-057/0": [
+   [
+    0.4044736470588234,
+    0.7627121212121212,
+    0.8319741960784313,
+    0.7766515151515151
+   ],
+   [
+    0.1764886274509804,
+    0.7816557575757576,
+    0.47940854901960783,
+    0.7955951515151515
+   ]
+  ],
+  "safety_passage-058/0": [
+   [
+    0.17647058823529413,
+    0.5966515151515152,
+    0.5103620392156861,
+    0.6105909090909091
+   ]
+  ],
+  "safety_passage-058/1": [
+   [
+    0.7912741176470589,
+    0.5966515151515152,
+    0.8242029019607842,
+    0.6105909090909091
+   ],
+   [
+    0.17647058823529413,
+    0.6155951515151515,
+    0.8758852549019607,
+    0.6295345454545455
+   ]
+  ],
+  "safety_passage-059/0": [
+   [
+    0.17650666666666678,
+    0.33290000000000053,
+    0.8089615686274512,
+    0.34683939393939445
+   ]
+  ],
+  "safety_passage-060/0": [
+   [
+    0.7771403921568629,
+    0.627590909090909,
+    0.8710489411764708,
+    0.6415303030303029
+   ],
+   [
+    0.1765607843137257,
+    0.6465345454545453,
+    0.5452985882352944,
+    0.6604739393939393
+   ]
+  ],
+  "safety_passage-061/0": [
+   [
+    0.3435137254901961,
+    0.7746818181818181,
+    0.7121974117647063,
+    0.7886212121212121
+   ]
+  ],
+  "safety_passage-062/0": [
+   [
+    0.17647058823529413,
+    0.800590909090909,
+    0.7989534117647061,
+    0.8145303030303029
+   ]
+  ],
   "cross_references-07/0": [
    [
     0.17647058823529413,
@@ -3204,6 +9350,42 @@
    ],
    [
     0.17648862745098046,
+    0.6080369696969696,
+    0.6858763921568632,
+    0.6219763636363637
+   ]
+  ],
+  "safety_passage-063/0": [
+   [
+    0.17647058823529413,
+    0.2752878787878788,
+    0.8478018039215683,
+    0.2892272727272727
+   ],
+   [
+    0.17647058823529413,
+    0.29423151515151524,
+    0.4723858823529411,
+    0.3081709090909091
+   ]
+  ],
+  "safety_passage-064/0": [
+   [
+    0.37232054901960787,
+    0.14650242424242432,
+    0.8820763137254898,
+    0.1604418181818182
+   ],
+   [
+    0.17647058823529416,
+    0.16544606060606074,
+    0.4002145882352941,
+    0.17938545454545463
+   ]
+  ],
+  "safety_passage-065/0": [
+   [
+    0.3632955294117648,
     0.6080369696969696,
     0.6858763921568632,
     0.6219763636363637

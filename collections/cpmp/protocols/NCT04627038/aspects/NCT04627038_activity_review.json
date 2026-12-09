@@ -86,9 +86,38 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "safety_passage-004",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "QTcF threshold is an ECG measurement.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-005",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "PR interval is an ECG detail item.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "auto-accepted"
   },
   {
    "kind": "activity",
@@ -128,9 +157,52 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "safety_passage-001",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Study intervention is the subject of the discontinuation rule, not a measurement.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-002",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Study intervention is the subject of the discontinuation rule.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-013",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Study intervention is named only as the cause of an SAE, not as a procedure.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "auto-accepted"
   },
   {
    "kind": "activity",
@@ -149,9 +221,66 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "safety_passage-002",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "The rule uses the TSH result, a chemistry detail item.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-003",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "The rule uses the TSH result, a chemistry detail item.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-007",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "TSH is listed as a test in the thyroid safety follow-up; it is a chemistry detail item.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-012",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "mention",
+     "basis": "detail item",
+     "reason": "This is only an abbreviation definition, not a use of the result.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "auto-accepted"
   },
   {
    "kind": "activity",
@@ -232,9 +361,11 @@
    "xact_id": "xact-014",
    "activity": "Thyroid panel",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/soa-tables-v1/u-t01-r020",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from safety_passage"
+   ],
    "links": [
     {
      "entry_id": "panels-02",
@@ -253,9 +384,80 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "safety_passage-006",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "The thyroid kit samples are the thyroid function tests (FreeT3, T3, FreeT4, T4) of the thyroid panel.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-008",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Thyroid panel analyte listed in the follow-up tests.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-009",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Thyroid panel analyte listed in the follow-up tests.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-010",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Thyroid panel analyte listed in the follow-up tests.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-011",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Thyroid panel analyte listed in the follow-up tests.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": true,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
@@ -1166,7 +1368,291 @@
    ],
    "items": [],
    "ai_reason": ""
+  },
+  "safety_passage-001": {
+   "kind": "safety_passage",
+   "label": "7 Discontinuation of Study Intervention and Participant Discontinuation/Withdrawal",
+   "pages": [
+    25
+   ],
+   "attrs": {},
+   "sections": [
+    "7 Discontinuation of Study Intervention and Participant Discontinuation/Withdrawal"
+   ],
+   "quotes": [
+    {
+     "page": 25,
+     "quote": "permanently discontinued from study intervention",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-002": {
+   "kind": "safety_passage",
+   "label": "7 Discontinuation of Study Intervention and Participant Discontinuation/Withdrawal",
+   "pages": [
+    25
+   ],
+   "attrs": {},
+   "sections": [
+    "7 Discontinuation of Study Intervention and Participant Discontinuation/Withdrawal"
+   ],
+   "quotes": [
+    {
+     "page": 25,
+     "quote": "permanently discontinued from study intervention",
+     "status": "found"
+    },
+    {
+     "page": 25,
+     "quote": "thyroid-stimulating hormone (TSH) ≥10 at 2 consecutive visits",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-003": {
+   "kind": "safety_passage",
+   "label": "7 Discontinuation of Study Intervention and Participant Discontinuation/Withdrawal",
+   "pages": [
+    25
+   ],
+   "attrs": {},
+   "sections": [
+    "7 Discontinuation of Study Intervention and Participant Discontinuation/Withdrawal"
+   ],
+   "quotes": [
+    {
+     "page": 25,
+     "quote": "TSH ≥10 at 2 consecutive visits",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-004": {
+   "kind": "safety_passage",
+   "label": "7 Discontinuation of Study Intervention and Participant Discontinuation/Withdrawal",
+   "pages": [
+    25
+   ],
+   "attrs": {},
+   "sections": [
+    "7 Discontinuation of Study Intervention and Participant Discontinuation/Withdrawal"
+   ],
+   "quotes": [
+    {
+     "page": 25,
+     "quote": "QTcF >500 msec",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-005": {
+   "kind": "safety_passage",
+   "label": "7 Discontinuation of Study Intervention and Participant Discontinuation/Withdrawal",
+   "pages": [
+    25
+   ],
+   "attrs": {},
+   "sections": [
+    "7 Discontinuation of Study Intervention and Participant Discontinuation/Withdrawal"
+   ],
+   "quotes": [
+    {
+     "page": 25,
+     "quote": "PR interval prolongation >240 msec",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-006": {
+   "kind": "safety_passage",
+   "label": "7 Discontinuation of Study Intervention and Participant Discontinuation/Withdrawal",
+   "pages": [
+    25
+   ],
+   "attrs": {},
+   "sections": [
+    "7 Discontinuation of Study Intervention and Participant Discontinuation/Withdrawal"
+   ],
+   "quotes": [
+    {
+     "page": 25,
+     "quote": "collect thyroid kit samples",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-007": {
+   "kind": "safety_passage",
+   "label": "10 Supporting Documentation and Operational Considerations / Thyroid Safety Follow-Up",
+   "pages": [
+    30
+   ],
+   "attrs": {},
+   "sections": [
+    "10 Supporting Documentation and Operational Considerations / Thyroid Safety Follow-Up"
+   ],
+   "quotes": [
+    {
+     "page": 30,
+     "quote": "TSH",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-008": {
+   "kind": "safety_passage",
+   "label": "10 Supporting Documentation and Operational Considerations / Thyroid Safety Follow-Up",
+   "pages": [
+    30
+   ],
+   "attrs": {},
+   "sections": [
+    "10 Supporting Documentation and Operational Considerations / Thyroid Safety Follow-Up"
+   ],
+   "quotes": [
+    {
+     "page": 30,
+     "quote": "Free Triiodothyronine (FreeT3)",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-009": {
+   "kind": "safety_passage",
+   "label": "10 Supporting Documentation and Operational Considerations / Thyroid Safety Follow-Up",
+   "pages": [
+    30
+   ],
+   "attrs": {},
+   "sections": [
+    "10 Supporting Documentation and Operational Considerations / Thyroid Safety Follow-Up"
+   ],
+   "quotes": [
+    {
+     "page": 30,
+     "quote": "Total Triiodothyronine (T3)",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-010": {
+   "kind": "safety_passage",
+   "label": "10 Supporting Documentation and Operational Considerations / Thyroid Safety Follow-Up",
+   "pages": [
+    30
+   ],
+   "attrs": {},
+   "sections": [
+    "10 Supporting Documentation and Operational Considerations / Thyroid Safety Follow-Up"
+   ],
+   "quotes": [
+    {
+     "page": 30,
+     "quote": "Free Thyroxine (FreeT4)",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-011": {
+   "kind": "safety_passage",
+   "label": "10 Supporting Documentation and Operational Considerations / Thyroid Safety Follow-Up",
+   "pages": [
+    30
+   ],
+   "attrs": {},
+   "sections": [
+    "10 Supporting Documentation and Operational Considerations / Thyroid Safety Follow-Up"
+   ],
+   "quotes": [
+    {
+     "page": 30,
+     "quote": "Total Thyroxine (T4)",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-012": {
+   "kind": "safety_passage",
+   "label": "10 Supporting Documentation and Operational Considerations / Thyroid Safety Follow-Up",
+   "pages": [
+    30
+   ],
+   "attrs": {},
+   "sections": [
+    "10 Supporting Documentation and Operational Considerations / Thyroid Safety Follow-Up"
+   ],
+   "quotes": [
+    {
+     "page": 30,
+     "quote": "TSH = thyroid-stimulating hormone",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-013": {
+   "kind": "safety_passage",
+   "label": "10 Supporting Documentation and Operational Considerations / Female participants who become pregnant",
+   "pages": [
+    33
+   ],
+   "attrs": {},
+   "sections": [
+    "10 Supporting Documentation and Operational Considerations / Female participants who become pregnant"
+   ],
+   "quotes": [
+    {
+     "page": 33,
+     "quote": "reasonably related to the study intervention",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
   }
+ },
+ "section_links": {
+  "generated_at": "2026-12-09T18:13:11Z",
+  "producer_commit": "17be0ae404bec4d37e7b0519acf26b729249f899",
+  "rule_version": "section-candidates 0.1.0",
+  "model": "claude-opus-5-5"
  },
  "boxes": {
   "lab_and_purpose-06/1": [
@@ -1353,6 +1839,62 @@
    ]
   ],
   "panels-05/2": [
+   [
+    0.17647190637254898,
+    0.5279848484848485,
+    0.38363310637254894,
+    0.5431363636363636
+   ]
+  ],
+  "safety_passage-001/0": [
+   [
+    0.28714195196078435,
+    0.2864696969696968,
+    0.6797149049019608,
+    0.301621212121212
+   ]
+  ],
+  "safety_passage-002/0": [
+   [
+    0.28714195196078435,
+    0.2864696969696968,
+    0.6797149049019608,
+    0.301621212121212
+   ]
+  ],
+  "safety_passage-002/1": [
+   [
+    0.13529538872549013,
+    0.45859090909090905,
+    0.6339017887254901,
+    0.4737424242424242
+   ]
+  ],
+  "safety_passage-003/0": [
+   [
+    0.3661712490196078,
+    0.45859090909090905,
+    0.6339017887254901,
+    0.4737424242424242
+   ]
+  ],
+  "safety_passage-004/0": [
+   [
+    0.17646864460784306,
+    0.3310151515151514,
+    0.3126081799019607,
+    0.3461666666666665
+   ]
+  ],
+  "safety_passage-005/0": [
+   [
+    0.17646864460784306,
+    0.3498030303030301,
+    0.46067109607843126,
+    0.36495454545454536
+   ]
+  ],
+  "safety_passage-006/0": [
    [
     0.17647190637254898,
     0.5279848484848485,
@@ -1676,6 +2218,54 @@
     0.30633151515151513
    ]
   ],
+  "safety_passage-007/0": [
+   [
+    0.11764705882352941,
+    0.25966484848484844,
+    0.14873024129411766,
+    0.2723921212121212
+   ]
+  ],
+  "safety_passage-008/0": [
+   [
+    0.10980392156862745,
+    0.6020890909090909,
+    0.3169033437450981,
+    0.6148163636363636
+   ]
+  ],
+  "safety_passage-009/0": [
+   [
+    0.21999634264705883,
+    0.25966484848484844,
+    0.4035042687647059,
+    0.2723921212121212
+   ]
+  ],
+  "safety_passage-010/0": [
+   [
+    0.21999999999999997,
+    0.27663454545454547,
+    0.3834625554117646,
+    0.2893618181818182
+   ]
+  ],
+  "safety_passage-011/0": [
+   [
+    0.21999999999999997,
+    0.2936042424242424,
+    0.35997967611764703,
+    0.30633151515151513
+   ]
+  ],
+  "safety_passage-012/0": [
+   [
+    0.2165998670588235,
+    0.7557254545454546,
+    0.4574568578235294,
+    0.7684527272727273
+   ]
+  ],
   "lab_and_purpose-02/2": [
    [
     0.11764705882352931,
@@ -1704,6 +2294,7 @@
     0.17010606060606037
    ]
   ],
+  "safety_passage-013/0": [],
   "lab_and_purpose-01/5": [
    [
     0.11764705882352941,

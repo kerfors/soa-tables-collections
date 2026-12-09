@@ -10,6 +10,49 @@
  "rows": [
   {
    "kind": "activity",
+   "xact_id": "xact-002",
+   "activity": "Signed informed consent",
+   "iri": "https://kerfors.github.io/soa-tables/id/sha256/a3ead0a3d5aba97ddcc503b9effb4f100c905662818ebfec846e9b2361cfb816/soa-tables-v1/u-t01-r007",
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from eligibility_criterion"
+   ],
+   "links": [
+    {
+     "entry_id": "eligibility_criterion-001",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Informed consent signing is used only as a time anchor for age.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "eligibility_criterion-002",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "The criterion requires signed informed consent; the consent activity is named, with no measurement involved.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    }
+   ],
+   "spot_check": false,
+   "section_status": "to review"
+  },
+  {
+   "kind": "activity",
    "xact_id": "xact-005",
    "activity": "Inclusion and exclusion criteria",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/a3ead0a3d5aba97ddcc503b9effb4f100c905662818ebfec846e9b2361cfb816/soa-tables-v1/u-t01-r010",
@@ -52,12 +95,56 @@
   },
   {
    "kind": "activity",
-   "xact_id": "xact-010",
-   "activity": "mRS, NIHSS assessment",
-   "iri": "https://kerfors.github.io/soa-tables/id/sha256/a3ead0a3d5aba97ddcc503b9effb4f100c905662818ebfec846e9b2361cfb816/soa-tables-v1/u-t01-r015",
+   "xact_id": "xact-007",
+   "activity": "Medical history",
+   "iri": "https://kerfors.github.io/soa-tables/id/sha256/a3ead0a3d5aba97ddcc503b9effb4f100c905662818ebfec846e9b2361cfb816/soa-tables-v1/u-t01-r012",
    "status": "auto-accepted",
    "auto": true,
    "why_review": [],
+   "links": [
+    {
+     "entry_id": "safety_passage-014",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Pre-treatment occurrences are recorded as medical history.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-018",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Medical history used as documentation source.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    }
+   ],
+   "spot_check": false,
+   "section_status": "auto-accepted"
+  },
+  {
+   "kind": "activity",
+   "xact_id": "xact-010",
+   "activity": "mRS, NIHSS assessment",
+   "iri": "https://kerfors.github.io/soa-tables/id/sha256/a3ead0a3d5aba97ddcc503b9effb4f100c905662818ebfec846e9b2361cfb816/soa-tables-v1/u-t01-r015",
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from eligibility_criterion",
+    "AI link from objective_endpoint"
+   ],
    "links": [
     {
      "entry_id": "instruments-01",
@@ -94,18 +181,133 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "eligibility_criterion-003",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "The criterion uses an NIHSS score threshold.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "eligibility_criterion-004",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "The criterion uses an NIHSS score threshold.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-001",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Disabling stroke is defined by the mRS score, from the mRS/NIHSS assessment.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-005",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Defined by mRS score.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-006",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Defined by mRS score.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-012",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Defined by mRS score.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-016",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Uses NIHSS score from mRS/NIHSS assessment.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-020",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Defined by mRS score.",
+     "spot_check": false,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": true,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
    "xact_id": "xact-011",
    "activity": "12-lead ECG",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/a3ead0a3d5aba97ddcc503b9effb4f100c905662818ebfec846e9b2361cfb816/soa-tables-v1/u-t01-r016",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from safety_passage"
+   ],
    "links": [
     {
      "entry_id": "measurements-02",
@@ -115,18 +317,49 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "eligibility_criterion-006",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "An atrial fibrillation finding on 12-lead ECG is used for exclusion.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-016",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Abnormal ECG results may constitute AEs.",
+     "spot_check": false,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
    "xact_id": "xact-012",
    "activity": "Vital signs (BP and HR)",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/a3ead0a3d5aba97ddcc503b9effb4f100c905662818ebfec846e9b2361cfb816/soa-tables-v1/u-t01-r017",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from eligibility_criterion"
+   ],
    "links": [
     {
      "entry_id": "measurements-01",
@@ -136,9 +369,109 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "eligibility_criterion-008",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "The criterion uses blood pressure values from vital signs.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-016",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Abnormal vital sign results may constitute AEs.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "to review"
+  },
+  {
+   "kind": "activity",
+   "xact_id": "xact-013",
+   "activity": "Adverse events",
+   "iri": "https://kerfors.github.io/soa-tables/id/sha256/a3ead0a3d5aba97ddcc503b9effb4f100c905662818ebfec846e9b2361cfb816/soa-tables-v1/u-t01-r018",
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from safety_passage"
+   ],
+   "links": [
+    {
+     "entry_id": "safety_passage-009",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Cross-reference only.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-012",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Defines collection of serious adverse events.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-013",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Defines adverse event collection.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-015",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Defines AEs to be collected as AESI.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    }
+   ],
+   "spot_check": true,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
@@ -193,18 +526,162 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "objective_endpoint-014",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Primary efficacy outcome events are collected via the Outcome events activity.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-017",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Secondary endpoints are outcome events collected by this activity.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-023",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Exploratory endpoints analyse outcome events.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-029",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Secondary safety endpoints analyse outcome events.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-001",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Requires continued collection of outcome events after discontinuation.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-002",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Requires collection of outcome events.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-007",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Outcome events to be collected after discontinuation.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-010",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Cross-reference to description, not collection.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-011",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Concerns reporting/unblinding rules, outcome events only named.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-017",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Requires collection of outcome events.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "auto-accepted"
   },
   {
    "kind": "activity",
    "xact_id": "xact-015",
    "activity": "bMRI [Part A and/or B] (study day and allowed time window)",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/a3ead0a3d5aba97ddcc503b9effb4f100c905662818ebfec846e9b2361cfb816/soa-tables-v1/u-t01-r020",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from eligibility_criterion",
+    "AI link from objective_endpoint"
+   ],
    "links": [
     {
      "entry_id": "lab_and_purpose-11",
@@ -214,9 +691,206 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "eligibility_criterion-005",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "This refers to the study brain MRI being performed within its allowed window.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "eligibility_criterion-007",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Contraindication to the study brain MRI procedure is named; no MRI result is used.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-001",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Endpoint component measured by the brain MRI activity.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-002",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Estimand uses infarcts detected by brain MRI.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-003",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Endpoint component measured by brain MRI.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-004",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Endpoint measured by brain MRI.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-006",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Endpoint component measured by brain MRI.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-009",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Estimand uses brain MRI.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-010",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Endpoint component measured by brain MRI.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-011",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Endpoint measured by brain MRI.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-013",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Primary endpoint uses brain MRI.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-015",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Covert infarcts defined by serial brain MRI.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-018",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Endpoint component measured by brain MRI.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-019",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Endpoint measured by brain MRI.",
+     "spot_check": false,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": true,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
@@ -226,7 +900,8 @@
    "status": "to review",
    "auto": false,
    "why_review": [
-    "AI link"
+    "AI link",
+    "AI link from safety_passage"
    ],
    "links": [
     {
@@ -255,18 +930,358 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "eligibility_criterion-009",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "ALT and AST are analytes of the safety blood sample.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "eligibility_criterion-010",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "eGFR is a detail item of the safety blood sample.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-021",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Uses hemoglobin values, an analyte of the safety blood sample.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-022",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Uses hemoglobin drop.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-024",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Uses hemoglobin values.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-025",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Uses hemoglobin values.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-026",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Uses hemoglobin and hematocrit values.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-027",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Uses hemoglobin and hematocrit values.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-028",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Correction rule applied to hemoglobin drop values.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-003",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Discontinuation threshold uses ALT/AST from the safety blood sample.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-004",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Uses ALT/AST values.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-005",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Uses ALT/AST and bilirubin values.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-006",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Uses ALT/AST values; eosinophils also in the panel.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-015",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Uses ALT/AST values.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-016",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Hematology and chemistry are part of the safety blood sample.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-019",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Liver retesting uses ALT/AST/bilirubin/AP.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-020",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Liver monitoring based on ALT/AST.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-021",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Monitoring frequency based on ALT/AST.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-022",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Uses ALT/AST and bilirubin.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-023",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Liver function tests (ALT, AST, bilirubin) are in the safety blood sample.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-024",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Uses ALT/AST values.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-025",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Uses ALT/AST values.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-026",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Uses ALT/AST and bilirubin.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-027",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Uses ALT/AST values.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": true,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
    "xact_id": "xact-020",
    "activity": "Pharmacokinetic sample",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/a3ead0a3d5aba97ddcc503b9effb4f100c905662818ebfec846e9b2361cfb816/soa-tables-v1/u-t01-r030",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from objective_endpoint",
+    "AI link from safety_passage"
+   ],
    "links": [
     {
      "entry_id": "lab_and_purpose-02",
@@ -285,9 +1300,38 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "objective_endpoint-007",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "PK endpoint measured from pharmacokinetic samples.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-008",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Rule governs collection of PK samples.",
+     "spot_check": false,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": true,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
@@ -297,7 +1341,8 @@
    "status": "to review",
    "auto": false,
    "why_review": [
-    "AI link"
+    "AI link",
+    "AI link from safety_passage"
    ],
    "links": [
     {
@@ -326,18 +1371,63 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "objective_endpoint-007",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "aPTT and FXIa activity are pharmacodynamic sampling analytes used as exploratory endpoints.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-008",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "mention",
+     "basis": "detail item",
+     "reason": "Abbreviation definition only; names the analyte without using it.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-008",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Rule governs collection of PD samples.",
+     "spot_check": false,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
    "xact_id": "xact-022",
    "activity": "Pharmacogenetic sample",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/a3ead0a3d5aba97ddcc503b9effb4f100c905662818ebfec846e9b2361cfb816/soa-tables-v1/u-t01-r032",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from objective_endpoint"
+   ],
    "links": [
     {
      "entry_id": "lab_and_purpose-09",
@@ -347,9 +1437,24 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "objective_endpoint-007",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Genetic exploration relies on the pharmacogenetic sample.",
+     "spot_check": true,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": true,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
@@ -359,7 +1464,8 @@
    "status": "to review",
    "auto": false,
    "why_review": [
-    "AI link"
+    "AI link",
+    "AI link from objective_endpoint"
    ],
    "links": [
     {
@@ -388,9 +1494,24 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "objective_endpoint-007",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Biomarker exploration uses biomarker sampling.",
+     "spot_check": false,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
@@ -490,9 +1611,12 @@
    "xact_id": "xact-028",
    "activity": "PK",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/a3ead0a3d5aba97ddcc503b9effb4f100c905662818ebfec846e9b2361cfb816/soa-tables-v1/u-t02-r003",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from objective_endpoint",
+    "AI link from safety_passage"
+   ],
    "links": [
     {
      "entry_id": "lab_and_purpose-03",
@@ -511,9 +1635,38 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "objective_endpoint-007",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "PK endpoint.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-008",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Rule governs collection of PK samples.",
+     "spot_check": false,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
@@ -523,7 +1676,8 @@
    "status": "to review",
    "auto": false,
    "why_review": [
-    "AI link"
+    "AI link",
+    "AI link from safety_passage"
    ],
    "links": [
     {
@@ -552,18 +1706,63 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "objective_endpoint-007",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "aPTT and FXIa activity are PD analytes.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-008",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "mention",
+     "basis": "detail item",
+     "reason": "Abbreviation definition only.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-008",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Rule governs collection of PD samples.",
+     "spot_check": false,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
    "xact_id": "xact-030",
    "activity": "Biomarkers Plasma",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/a3ead0a3d5aba97ddcc503b9effb4f100c905662818ebfec846e9b2361cfb816/soa-tables-v1/u-t02-r005",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from objective_endpoint"
+   ],
    "links": [
     {
      "entry_id": "panels-04",
@@ -582,18 +1781,35 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "objective_endpoint-007",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Plasma biomarkers explored.",
+     "spot_check": false,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
    "xact_id": "xact-031",
    "activity": "Biomarkers Serum",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/a3ead0a3d5aba97ddcc503b9effb4f100c905662818ebfec846e9b2361cfb816/soa-tables-v1/u-t02-r006",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from objective_endpoint"
+   ],
    "links": [
     {
      "entry_id": "panels-04",
@@ -612,9 +1828,24 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "objective_endpoint-007",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Serum biomarkers explored.",
+     "spot_check": false,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
@@ -633,9 +1864,24 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "objective_endpoint-007",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Genetics explored as exploratory endpoint.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "auto-accepted"
   }
  ],
  "entries": {
@@ -2197,9 +3443,1515 @@
    ],
    "items": [],
    "ai_reason": ""
+  },
+  "eligibility_criterion-001": {
+   "kind": "eligibility_criterion",
+   "label": "5.1 Inclusion Criteria",
+   "pages": [
+    29
+   ],
+   "attrs": {},
+   "sections": [
+    "5.1 Inclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 29,
+     "quote": "at the time of signing the informed consent",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-002": {
+   "kind": "eligibility_criterion",
+   "label": "5.1 Inclusion Criteria",
+   "pages": [
+    30
+   ],
+   "attrs": {},
+   "sections": [
+    "5.1 Inclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 30,
+     "quote": "Written informed consent has to be signed before any study procedure.",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-003": {
+   "kind": "eligibility_criterion",
+   "label": "5.1 Inclusion Criteria",
+   "pages": [
+    30
+   ],
+   "attrs": {},
+   "sections": [
+    "5.1 Inclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 30,
+     "quote": "minor stroke (defined as NIHSS ≤ 7)",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-004": {
+   "kind": "eligibility_criterion",
+   "label": "5.1 Inclusion Criteria",
+   "pages": [
+    30
+   ],
+   "attrs": {},
+   "sections": [
+    "5.1 Inclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 30,
+     "quote": "minor or moderate stroke and NIHSS ≤ 15",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-005": {
+   "kind": "eligibility_criterion",
+   "label": "5.1 Inclusion Criteria",
+   "pages": [
+    30
+   ],
+   "attrs": {},
+   "sections": [
+    "5.1 Inclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 30,
+     "quote": "Ability to conduct an MRI either before randomization or within 72 hours after randomization",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-006": {
+   "kind": "eligibility_criterion",
+   "label": "5.2 Exclusion Criteria",
+   "pages": [
+    30
+   ],
+   "attrs": {},
+   "sections": [
+    "5.2 Exclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 30,
+     "quote": "*12-lead ECG or documented during cardiac rhythm monitoring",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-007": {
+   "kind": "eligibility_criterion",
+   "label": "5.2 Exclusion Criteria",
+   "pages": [
+    30
+   ],
+   "attrs": {},
+   "sections": [
+    "5.2 Exclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 30,
+     "quote": "Contraindication to perform brain MRI",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-008": {
+   "kind": "eligibility_criterion",
+   "label": "5.2 Exclusion Criteria",
+   "pages": [
+    30
+   ],
+   "attrs": {},
+   "sections": [
+    "5.2 Exclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 30,
+     "quote": "systolic blood pressure ≥ 160 mmHg or diastolic blood pressure ≥ 100 mmHg",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-009": {
+   "kind": "eligibility_criterion",
+   "label": "5.2 Exclusion Criteria",
+   "pages": [
+    31
+   ],
+   "attrs": {},
+   "sections": [
+    "5.2 Exclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 31,
+     "quote": "ALT or AST > 2.5 x the upper limit, measured between enrollment and randomization",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-010": {
+   "kind": "eligibility_criterion",
+   "label": "5.2 Exclusion Criteria",
+   "pages": [
+    31
+   ],
+   "attrs": {},
+   "sections": [
+    "5.2 Exclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 31,
+     "quote": "Estimated glomerular filtration rate (eGFR) < 30 mL/min/1.73 m2",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-001": {
+   "kind": "objective_endpoint",
+   "label": "1.1 Synopsis / Objectives and Endpoints",
+   "pages": [
+    8
+   ],
+   "attrs": {},
+   "sections": [
+    "1.1 Synopsis / Objectives and Endpoints"
+   ],
+   "quotes": [
+    {
+     "page": 8,
+     "quote": "covert brain infarcts detected by magnetic resonance imaging (MRI)",
+     "status": "found"
+    },
+    {
+     "page": 8,
+     "quote": "disabling stroke (mRS≥4)",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-002": {
+   "kind": "objective_endpoint",
+   "label": "1.1 Synopsis / Objectives and Endpoints",
+   "pages": [
+    9
+   ],
+   "attrs": {},
+   "sections": [
+    "1.1 Synopsis / Objectives and Endpoints"
+   ],
+   "quotes": [
+    {
+     "page": 9,
+     "quote": "covert brain infarcts detected by MRI",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-003": {
+   "kind": "objective_endpoint",
+   "label": "1.1 Synopsis / Objectives and Endpoints",
+   "pages": [
+    9
+   ],
+   "attrs": {},
+   "sections": [
+    "1.1 Synopsis / Objectives and Endpoints"
+   ],
+   "quotes": [
+    {
+     "page": 9,
+     "quote": "covert brain infarcts detected by MRI",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-004": {
+   "kind": "objective_endpoint",
+   "label": "1.1 Synopsis / Objectives and Endpoints",
+   "pages": [
+    9
+   ],
+   "attrs": {},
+   "sections": [
+    "1.1 Synopsis / Objectives and Endpoints"
+   ],
+   "quotes": [
+    {
+     "page": 9,
+     "quote": "covert brain infarcts detected by MRI",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-005": {
+   "kind": "objective_endpoint",
+   "label": "1.1 Synopsis / Objectives and Endpoints",
+   "pages": [
+    9
+   ],
+   "attrs": {},
+   "sections": [
+    "1.1 Synopsis / Objectives and Endpoints"
+   ],
+   "quotes": [
+    {
+     "page": 9,
+     "quote": "disabling stroke (mRS≥4)",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-006": {
+   "kind": "objective_endpoint",
+   "label": "3 Objectives and Endpoints",
+   "pages": [
+    23
+   ],
+   "attrs": {},
+   "sections": [
+    "3 Objectives and Endpoints"
+   ],
+   "quotes": [
+    {
+     "page": 23,
+     "quote": "covert brain infarcts detected by MRI",
+     "status": "found"
+    },
+    {
+     "page": 23,
+     "quote": "disabling stroke (mRS≥4)",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-007": {
+   "kind": "objective_endpoint",
+   "label": "3 Objectives and Endpoints",
+   "pages": [
+    24
+   ],
+   "attrs": {},
+   "sections": [
+    "3 Objectives and Endpoints"
+   ],
+   "quotes": [
+    {
+     "page": 24,
+     "quote": "FXIa inhibition, aPTT",
+     "status": "found"
+    },
+    {
+     "page": 24,
+     "quote": "Various biomarkers and genetics may be explored",
+     "status": "found"
+    },
+    {
+     "page": 24,
+     "quote": "Pharmacokinetics",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-008": {
+   "kind": "objective_endpoint",
+   "label": "3 Objectives and Endpoints",
+   "pages": [
+    24
+   ],
+   "attrs": {},
+   "sections": [
+    "3 Objectives and Endpoints"
+   ],
+   "quotes": [
+    {
+     "page": 24,
+     "quote": "aPTT = activated partial thromboplastin time",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-009": {
+   "kind": "objective_endpoint",
+   "label": "3 Objectives and Endpoints",
+   "pages": [
+    24
+   ],
+   "attrs": {},
+   "sections": [
+    "3 Objectives and Endpoints"
+   ],
+   "quotes": [
+    {
+     "page": 24,
+     "quote": "covert brain infarcts detected by MRI",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-010": {
+   "kind": "objective_endpoint",
+   "label": "3 Objectives and Endpoints",
+   "pages": [
+    24
+   ],
+   "attrs": {},
+   "sections": [
+    "3 Objectives and Endpoints"
+   ],
+   "quotes": [
+    {
+     "page": 24,
+     "quote": "covert brain infarcts detected by MRI",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-011": {
+   "kind": "objective_endpoint",
+   "label": "3 Objectives and Endpoints",
+   "pages": [
+    24
+   ],
+   "attrs": {},
+   "sections": [
+    "3 Objectives and Endpoints"
+   ],
+   "quotes": [
+    {
+     "page": 24,
+     "quote": "covert brain infarcts detected by MRI",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-012": {
+   "kind": "objective_endpoint",
+   "label": "3 Objectives and Endpoints",
+   "pages": [
+    24
+   ],
+   "attrs": {},
+   "sections": [
+    "3 Objectives and Endpoints"
+   ],
+   "quotes": [
+    {
+     "page": 24,
+     "quote": "disabling stroke (mRS≥4)",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-013": {
+   "kind": "objective_endpoint",
+   "label": "8.1.1 Primary efficacy endpoint",
+   "pages": [
+    41
+   ],
+   "attrs": {},
+   "sections": [
+    "8.1.1 Primary efficacy endpoint"
+   ],
+   "quotes": [
+    {
+     "page": 41,
+     "quote": "covert brain infarcts detected by MRI",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-014": {
+   "kind": "objective_endpoint",
+   "label": "8.1.1 Primary efficacy endpoint",
+   "pages": [
+    41
+   ],
+   "attrs": {},
+   "sections": [
+    "8.1.1 Primary efficacy endpoint"
+   ],
+   "quotes": [
+    {
+     "page": 41,
+     "quote": "Details on the time periods for collecting Outcome Events information",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-015": {
+   "kind": "objective_endpoint",
+   "label": "8.1.1 Primary efficacy endpoint",
+   "pages": [
+    42
+   ],
+   "attrs": {},
+   "sections": [
+    "8.1.1 Primary efficacy endpoint"
+   ],
+   "quotes": [
+    {
+     "page": 42,
+     "quote": "incident infarcts detected by serial MRI",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-016": {
+   "kind": "objective_endpoint",
+   "label": "8.1.1 Primary efficacy endpoint",
+   "pages": [
+    42
+   ],
+   "attrs": {},
+   "sections": [
+    "8.1.1 Primary efficacy endpoint"
+   ],
+   "quotes": [
+    {
+     "page": 42,
+     "quote": "worsening of NIHSS score of 4 or more",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-017": {
+   "kind": "objective_endpoint",
+   "label": "8.1.2 Secondary efficacy endpoints",
+   "pages": [
+    42
+   ],
+   "attrs": {},
+   "sections": [
+    "8.1.2 Secondary efficacy endpoints"
+   ],
+   "quotes": [
+    {
+     "page": 42,
+     "quote": "definition of the secondary efficacy outcome events",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-018": {
+   "kind": "objective_endpoint",
+   "label": "8.1.2 Secondary efficacy endpoints",
+   "pages": [
+    42
+   ],
+   "attrs": {},
+   "sections": [
+    "8.1.2 Secondary efficacy endpoints"
+   ],
+   "quotes": [
+    {
+     "page": 42,
+     "quote": "covert brain infarcts detected by MRI",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-019": {
+   "kind": "objective_endpoint",
+   "label": "8.1.2 Secondary efficacy endpoints",
+   "pages": [
+    42
+   ],
+   "attrs": {},
+   "sections": [
+    "8.1.2 Secondary efficacy endpoints"
+   ],
+   "quotes": [
+    {
+     "page": 42,
+     "quote": "covert brain infarcts detected by MRI",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-020": {
+   "kind": "objective_endpoint",
+   "label": "8.1.2 Secondary efficacy endpoints",
+   "pages": [
+    42
+   ],
+   "attrs": {},
+   "sections": [
+    "8.1.2 Secondary efficacy endpoints"
+   ],
+   "quotes": [
+    {
+     "page": 42,
+     "quote": "disabling stroke (mRS ≥4)",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-021": {
+   "kind": "objective_endpoint",
+   "label": "8.2.1 Primary safety endpoint",
+   "pages": [
+    43
+   ],
+   "attrs": {},
+   "sections": [
+    "8.2.1 Primary safety endpoint"
+   ],
+   "quotes": [
+    {
+     "page": 43,
+     "quote": "recent decrease in the hemoglobin level of ≥ 2 g/dL",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-022": {
+   "kind": "objective_endpoint",
+   "label": "8.2.1 Primary safety endpoint",
+   "pages": [
+    44
+   ],
+   "attrs": {},
+   "sections": [
+    "8.2.1 Primary safety endpoint"
+   ],
+   "quotes": [
+    {
+     "page": 44,
+     "quote": "the hemoglobin drop and/ or transfusion needs to be related to the bleeding",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-023": {
+   "kind": "objective_endpoint",
+   "label": "8.2.3 Exploratory safety endpoint",
+   "pages": [
+    44
+   ],
+   "attrs": {},
+   "sections": [
+    "8.2.3 Exploratory safety endpoint"
+   ],
+   "quotes": [
+    {
+     "page": 44,
+     "quote": "analysis of the following outcome events",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-024": {
+   "kind": "objective_endpoint",
+   "label": "8.2.3 Exploratory safety endpoint",
+   "pages": [
+    45
+   ],
+   "attrs": {},
+   "sections": [
+    "8.2.3 Exploratory safety endpoint"
+   ],
+   "quotes": [
+    {
+     "page": 45,
+     "quote": "hemoglobin drop of 3 to < 5 g/dL",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-025": {
+   "kind": "objective_endpoint",
+   "label": "8.2.3 Exploratory safety endpoint",
+   "pages": [
+    45
+   ],
+   "attrs": {},
+   "sections": [
+    "8.2.3 Exploratory safety endpoint"
+   ],
+   "quotes": [
+    {
+     "page": 45,
+     "quote": "hemoglobin drop ≥ 5 g/dL",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-026": {
+   "kind": "objective_endpoint",
+   "label": "8.2.3 Exploratory safety endpoint",
+   "pages": [
+    45
+   ],
+   "attrs": {},
+   "sections": [
+    "8.2.3 Exploratory safety endpoint"
+   ],
+   "quotes": [
+    {
+     "page": 45,
+     "quote": "drop in hemoglobin of ≥ 5 g/dL",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-027": {
+   "kind": "objective_endpoint",
+   "label": "8.2.3 Exploratory safety endpoint",
+   "pages": [
+    45
+   ],
+   "attrs": {},
+   "sections": [
+    "8.2.3 Exploratory safety endpoint"
+   ],
+   "quotes": [
+    {
+     "page": 45,
+     "quote": "fall in hemoglobin concentration of 3 to < 5 g/dL",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-028": {
+   "kind": "objective_endpoint",
+   "label": "8.2.3 Exploratory safety endpoint",
+   "pages": [
+    46
+   ],
+   "attrs": {},
+   "sections": [
+    "8.2.3 Exploratory safety endpoint"
+   ],
+   "quotes": [
+    {
+     "page": 46,
+     "quote": "1 U packed red blood cells or 1 U whole blood = 1g/dL hemoglobin",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-029": {
+   "kind": "objective_endpoint",
+   "label": "8.2.2 Secondary safety endpoints",
+   "pages": [
+    44
+   ],
+   "attrs": {},
+   "sections": [
+    "8.2.2 Secondary safety endpoints"
+   ],
+   "quotes": [
+    {
+     "page": 44,
+     "quote": "analysis of the following outcome events",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-001": {
+   "kind": "safety_passage",
+   "label": "7.1 Discontinuation of Study Intervention",
+   "pages": [
+    38
+   ],
+   "attrs": {},
+   "sections": [
+    "7.1 Discontinuation of Study Intervention"
+   ],
+   "quotes": [
+    {
+     "page": 38,
+     "quote": "evaluated for bleeding and efficacy outcome events until the planned regular end of treatment",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-002": {
+   "kind": "safety_passage",
+   "label": "7.1 Discontinuation of Study Intervention",
+   "pages": [
+    38
+   ],
+   "attrs": {},
+   "sections": [
+    "7.1 Discontinuation of Study Intervention"
+   ],
+   "quotes": [
+    {
+     "page": 38,
+     "quote": "outcome events and vital status data are crucial to the primary analysis and must be collected",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-003": {
+   "kind": "safety_passage",
+   "label": "7.1 Discontinuation of Study Intervention",
+   "pages": [
+    39
+   ],
+   "attrs": {},
+   "sections": [
+    "7.1 Discontinuation of Study Intervention"
+   ],
+   "quotes": [
+    {
+     "page": 39,
+     "quote": "ALT or AST > 8 x ULN",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-004": {
+   "kind": "safety_passage",
+   "label": "7.1 Discontinuation of Study Intervention",
+   "pages": [
+    39
+   ],
+   "attrs": {},
+   "sections": [
+    "7.1 Discontinuation of Study Intervention"
+   ],
+   "quotes": [
+    {
+     "page": 39,
+     "quote": "ALT or AST > 5 x ULN for more than 2 weeks",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-005": {
+   "kind": "safety_passage",
+   "label": "7.1 Discontinuation of Study Intervention",
+   "pages": [
+    39
+   ],
+   "attrs": {},
+   "sections": [
+    "7.1 Discontinuation of Study Intervention"
+   ],
+   "quotes": [
+    {
+     "page": 39,
+     "quote": "ALT or AST > 3 x ULN and (total bilirubin > 2 x ULN",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-006": {
+   "kind": "safety_passage",
+   "label": "7.1 Discontinuation of Study Intervention",
+   "pages": [
+    39
+   ],
+   "attrs": {},
+   "sections": [
+    "7.1 Discontinuation of Study Intervention"
+   ],
+   "quotes": [
+    {
+     "page": 39,
+     "quote": "ALT or AST > 3 x ULN",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-007": {
+   "kind": "safety_passage",
+   "label": "7.1 Discontinuation of Study Intervention",
+   "pages": [
+    39
+   ],
+   "attrs": {},
+   "sections": [
+    "7.1 Discontinuation of Study Intervention"
+   ],
+   "quotes": [
+    {
+     "page": 39,
+     "quote": "Outcome events (MI, stroke, systemic embolism, death, bleeding).",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-008": {
+   "kind": "safety_passage",
+   "label": "7.1.1 Temporary Discontinuation",
+   "pages": [
+    40
+   ],
+   "attrs": {},
+   "sections": [
+    "7.1.1 Temporary Discontinuation"
+   ],
+   "quotes": [
+    {
+     "page": 40,
+     "quote": "PK/PD blood samples should only be obtained if study interventions have been restarted",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-009": {
+   "kind": "safety_passage",
+   "label": "8.3 Adverse Events and Serious Adverse Events",
+   "pages": [
+    47
+   ],
+   "attrs": {},
+   "sections": [
+    "8.3 Adverse Events and Serious Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 47,
+     "quote": "Adverse Events of Special Interest (AESI) for the study are specified in Section 8.3.7",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-010": {
+   "kind": "safety_passage",
+   "label": "8.3 Adverse Events and Serious Adverse Events",
+   "pages": [
+    47
+   ],
+   "attrs": {},
+   "sections": [
+    "8.3 Adverse Events and Serious Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 47,
+     "quote": "AEs that are outcome events according to the study protocol are further described",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-011": {
+   "kind": "safety_passage",
+   "label": "8.3 Adverse Events and Serious Adverse Events",
+   "pages": [
+    49
+   ],
+   "attrs": {},
+   "sections": [
+    "8.3 Adverse Events and Serious Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 49,
+     "quote": "events indicative of those outcome events (e.g. TIA, cardiac chest pain)",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-012": {
+   "kind": "safety_passage",
+   "label": "8.3.1 Time Period and Frequency for Collecting AE and SAE Information",
+   "pages": [
+    47
+   ],
+   "attrs": {},
+   "sections": [
+    "8.3.1 Time Period and Frequency for Collecting AE and SAE Information"
+   ],
+   "quotes": [
+    {
+     "page": 47,
+     "quote": "All SAEs will be collected from the start of intervention",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-013": {
+   "kind": "safety_passage",
+   "label": "8.3.1 Time Period and Frequency for Collecting AE and SAE Information",
+   "pages": [
+    47
+   ],
+   "attrs": {},
+   "sections": [
+    "8.3.1 Time Period and Frequency for Collecting AE and SAE Information"
+   ],
+   "quotes": [
+    {
+     "page": 47,
+     "quote": "All AEs will be collected from the start of the intervention until the follow-up visit",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-014": {
+   "kind": "safety_passage",
+   "label": "8.3.1 Time Period and Frequency for Collecting AE and SAE Information",
+   "pages": [
+    47
+   ],
+   "attrs": {},
+   "sections": [
+    "8.3.1 Time Period and Frequency for Collecting AE and SAE Information"
+   ],
+   "quotes": [
+    {
+     "page": 47,
+     "quote": "recorded on the Medical History/Current Medical Conditions section of the case report form",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-015": {
+   "kind": "safety_passage",
+   "label": "8.3.7 Adverse Event of Special Interest",
+   "pages": [
+    49
+   ],
+   "attrs": {},
+   "sections": [
+    "8.3.7 Adverse Event of Special Interest"
+   ],
+   "quotes": [
+    {
+     "page": 49,
+     "quote": "Adverse events of special interest (AESIs) will be all AEs related to hepato-biliary dysfunction",
+     "status": "found"
+    },
+    {
+     "page": 49,
+     "quote": "ALT > 3 x ULN or AST > 3 x ULN, with confirmatory re-testing within 5 days",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": [
+    {
+     "xact_id": "xact-006",
+     "candidate_by": "item",
+     "quote": "weight loss and jaundice",
+     "reason": "Weight loss is a symptom, not the weight measurement."
+    }
+   ]
+  },
+  "safety_passage-016": {
+   "kind": "safety_passage",
+   "label": "10.3 Appendix 3: Adverse Events: Definitions and Procedures for Recording, Evaluating, Follow-up, and Reporting",
+   "pages": [
+    68
+   ],
+   "attrs": {},
+   "sections": [
+    "10.3 Appendix 3: Adverse Events: Definitions and Procedures for Recording, Evaluating, Follow-up, and Reporting"
+   ],
+   "quotes": [
+    {
+     "page": 68,
+     "quote": "vital signs measurements",
+     "status": "found"
+    },
+    {
+     "page": 68,
+     "quote": "other safety assessments (e.g., ECG",
+     "status": "found"
+    },
+    {
+     "page": 68,
+     "quote": "abnormal laboratory test results (hematology, clinical chemistry",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-017": {
+   "kind": "safety_passage",
+   "label": "10.3 Appendix 3: Adverse Events: Definitions and Procedures for Recording, Evaluating, Follow-up, and Reporting",
+   "pages": [
+    72
+   ],
+   "attrs": {},
+   "sections": [
+    "10.3 Appendix 3: Adverse Events: Definitions and Procedures for Recording, Evaluating, Follow-up, and Reporting"
+   ],
+   "quotes": [
+    {
+     "page": 72,
+     "quote": "potential outcome event (all bleeding, death, MI, stroke, TIA and systemic embolism [Section 8.3.6]), it must be collected",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-018": {
+   "kind": "safety_passage",
+   "label": "10.4 Appendix 4: Contraceptive Guidance and Collection of Pregnancy Information",
+   "pages": [
+    73
+   ],
+   "attrs": {},
+   "sections": [
+    "10.4 Appendix 4: Contraceptive Guidance and Collection of Pregnancy Information"
+   ],
+   "quotes": [
+    {
+     "page": 73,
+     "quote": "medical examination, or medical history interview",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-019": {
+   "kind": "safety_passage",
+   "label": "10.5 Appendix 5: Liver Safety: Suggested Actions and Follow-up Assessments",
+   "pages": [
+    74
+   ],
+   "attrs": {},
+   "sections": [
+    "10.5 Appendix 5: Liver Safety: Suggested Actions and Follow-up Assessments"
+   ],
+   "quotes": [
+    {
+     "page": 74,
+     "quote": "measurement of ALT, AST, total and direct bilirubin, AP",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-020": {
+   "kind": "safety_passage",
+   "label": "10.5 Appendix 5: Liver Safety: Suggested Actions and Follow-up Assessments",
+   "pages": [
+    74
+   ],
+   "attrs": {},
+   "sections": [
+    "10.5 Appendix 5: Liver Safety: Suggested Actions and Follow-up Assessments"
+   ],
+   "quotes": [
+    {
+     "page": 74,
+     "quote": "elevated ALT or AST >3 ULN",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-021": {
+   "kind": "safety_passage",
+   "label": "10.5 Appendix 5: Liver Safety: Suggested Actions and Follow-up Assessments",
+   "pages": [
+    75
+   ],
+   "attrs": {},
+   "sections": [
+    "10.5 Appendix 5: Liver Safety: Suggested Actions and Follow-up Assessments"
+   ],
+   "quotes": [
+    {
+     "page": 75,
+     "quote": "ALT or AST > 3 x ULN 2-3 times a week",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-022": {
+   "kind": "safety_passage",
+   "label": "10.5 Appendix 5: Liver Safety: Suggested Actions and Follow-up Assessments",
+   "pages": [
+    75
+   ],
+   "attrs": {},
+   "sections": [
+    "10.5 Appendix 5: Liver Safety: Suggested Actions and Follow-up Assessments"
+   ],
+   "quotes": [
+    {
+     "page": 75,
+     "quote": "ALT or AST > 3 x ULN concurrent with a total bilirubin > 2 x ULN",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-023": {
+   "kind": "safety_passage",
+   "label": "10.5 Appendix 5: Liver Safety: Suggested Actions and Follow-up Assessments",
+   "pages": [
+    75
+   ],
+   "attrs": {},
+   "sections": [
+    "10.5 Appendix 5: Liver Safety: Suggested Actions and Follow-up Assessments"
+   ],
+   "quotes": [
+    {
+     "page": 75,
+     "quote": "The frequency of liver function tests based on re-test values",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-024": {
+   "kind": "safety_passage",
+   "label": "10.5 Appendix 5: Liver Safety: Suggested Actions and Follow-up Assessments",
+   "pages": [
+    75
+   ],
+   "attrs": {},
+   "sections": [
+    "10.5 Appendix 5: Liver Safety: Suggested Actions and Follow-up Assessments"
+   ],
+   "quotes": [
+    {
+     "page": 75,
+     "quote": "ALT or AST > 8 x ULN",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-025": {
+   "kind": "safety_passage",
+   "label": "10.5 Appendix 5: Liver Safety: Suggested Actions and Follow-up Assessments",
+   "pages": [
+    75
+   ],
+   "attrs": {},
+   "sections": [
+    "10.5 Appendix 5: Liver Safety: Suggested Actions and Follow-up Assessments"
+   ],
+   "quotes": [
+    {
+     "page": 75,
+     "quote": "ALT or AST > 5 x ULN for more than 2 weeks",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-026": {
+   "kind": "safety_passage",
+   "label": "10.5 Appendix 5: Liver Safety: Suggested Actions and Follow-up Assessments",
+   "pages": [
+    75
+   ],
+   "attrs": {},
+   "sections": [
+    "10.5 Appendix 5: Liver Safety: Suggested Actions and Follow-up Assessments"
+   ],
+   "quotes": [
+    {
+     "page": 75,
+     "quote": "ALT or AST > 3 x ULN and (total bilirubin > 2 x ULN",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-027": {
+   "kind": "safety_passage",
+   "label": "10.5 Appendix 5: Liver Safety: Suggested Actions and Follow-up Assessments",
+   "pages": [
+    75
+   ],
+   "attrs": {},
+   "sections": [
+    "10.5 Appendix 5: Liver Safety: Suggested Actions and Follow-up Assessments"
+   ],
+   "quotes": [
+    {
+     "page": 75,
+     "quote": "ALT or AST > 3 x ULN",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
   }
  },
+ "section_links": {
+  "generated_at": "2026-12-09T18:10:26Z",
+  "producer_commit": "17be0ae404bec4d37e7b0519acf26b729249f899",
+  "rule_version": "section-candidates 0.1.0",
+  "model": "claude-opus-5-5"
+ },
  "boxes": {
+  "objective_endpoint-001/0": [
+   [
+    0.41809068907563035,
+    0.5382733491686461,
+    0.4637978823529413,
+    0.5501023277909739
+   ],
+   [
+    0.1576827226890756,
+    0.5519594774346794,
+    0.41827482352941175,
+    0.5637884560570072
+   ]
+  ],
+  "objective_endpoint-001/1": [
+   [
+    0.5356323025210088,
+    0.7070323990498814,
+    0.7241257210084039,
+    0.7188613776722093
+   ]
+  ],
+  "objective_endpoint-002/0": [
+   [
+    0.7914257142857142,
+    0.10913895486935865,
+    0.8418357983193276,
+    0.12339073634204273
+   ],
+   [
+    0.11835882352941175,
+    0.1255285035629453,
+    0.3662768067226891,
+    0.13978028503562936
+   ]
+  ],
+  "objective_endpoint-003/0": [
+   [
+    0.7914257142857142,
+    0.10913895486935865,
+    0.8418357983193276,
+    0.12339073634204273
+   ],
+   [
+    0.11835882352941175,
+    0.1255285035629453,
+    0.3662768067226891,
+    0.13978028503562936
+   ]
+  ],
+  "objective_endpoint-004/0": [
+   [
+    0.7914257142857142,
+    0.10913895486935865,
+    0.8418357983193276,
+    0.12339073634204273
+   ],
+   [
+    0.11835882352941175,
+    0.1255285035629453,
+    0.3662768067226891,
+    0.13978028503562936
+   ]
+  ],
+  "objective_endpoint-005/0": [
+   [
+    0.17886302521008388,
+    0.5329869358669826,
+    0.38706201680672253,
+    0.5472387173396668
+   ]
+  ],
   "measurements-01/0": [
    [
     0.10453325415676959,
@@ -2388,6 +5140,104 @@
     0.5720362470308789
    ]
   ],
+  "objective_endpoint-006/0": [
+   [
+    0.5683178420168067,
+    0.3759367220902612,
+    0.8417474621848743,
+    0.387765700712589
+   ]
+  ],
+  "objective_endpoint-006/1": [
+   [
+    0.5356155630252105,
+    0.5583868883610451,
+    0.7241257210084039,
+    0.5702158669833729
+   ]
+  ],
+  "objective_endpoint-007/0": [
+   [
+    0.5356323025210085,
+    0.14120489311163903,
+    0.6926655126050422,
+    0.15303387173396685
+   ]
+  ],
+  "objective_endpoint-007/1": [
+   [
+    0.5356361344537816,
+    0.172558812351544,
+    0.8399183193277311,
+    0.1843877909738718
+   ]
+  ],
+  "objective_endpoint-007/2": [
+   [
+    0.5356323025210085,
+    0.15560076009501192,
+    0.6682794151260506,
+    0.16742973871733974
+   ]
+  ],
+  "objective_endpoint-008/0": [
+   [
+    0.3914720672268909,
+    0.25536166270783855,
+    0.7254266823529413,
+    0.2671906413301664
+   ]
+  ],
+  "objective_endpoint-009/0": [
+   [
+    0.7859803361344538,
+    0.3405878859857482,
+    0.8363904201680673,
+    0.35483966745843226
+   ],
+   [
+    0.11835882352941185,
+    0.35697743467933485,
+    0.3662768067226892,
+    0.3712292161520189
+   ]
+  ],
+  "objective_endpoint-010/0": [
+   [
+    0.7859803361344538,
+    0.3405878859857482,
+    0.8363904201680673,
+    0.35483966745843226
+   ],
+   [
+    0.11835882352941185,
+    0.35697743467933485,
+    0.3662768067226892,
+    0.3712292161520189
+   ]
+  ],
+  "objective_endpoint-011/0": [
+   [
+    0.7859803361344538,
+    0.3405878859857482,
+    0.8363904201680673,
+    0.35483966745843226
+   ],
+   [
+    0.11835882352941185,
+    0.35697743467933485,
+    0.3662768067226892,
+    0.3712292161520189
+   ]
+  ],
+  "objective_endpoint-012/0": [
+   [
+    0.17886302521008401,
+    0.7644358669833728,
+    0.3870620168067227,
+    0.778687648456057
+   ]
+  ],
   "lab_and_purpose-11/0": [
    [
     0.11835882352941177,
@@ -2410,6 +5260,20 @@
     0.14092042755344414
    ]
   ],
+  "eligibility_criterion-001/0": [
+   [
+    0.5781988235294118,
+    0.7818230403800476,
+    0.8583615126050418,
+    0.7960748218527317
+   ],
+   [
+    0.2091151260504202,
+    0.7982125890736342,
+    0.270595462184874,
+    0.8124643705463184
+   ]
+  ],
   "instruments-02/5": [
    [
     0.17886302521008401,
@@ -2426,12 +5290,114 @@
     0.22073040380047496
    ]
   ],
+  "eligibility_criterion-002/0": [
+   [
+    0.4588542857142861,
+    0.43521971496437,
+    0.877525210084034,
+    0.4494714964370541
+   ],
+   [
+    0.20911512605042035,
+    0.45160926365795667,
+    0.4341907563025212,
+    0.4658610451306408
+   ]
+  ],
+  "eligibility_criterion-003/0": [
+   [
+    0.31257731092436986,
+    0.20647862232779085,
+    0.610461680672269,
+    0.22073040380047496
+   ]
+  ],
+  "eligibility_criterion-004/0": [
+   [
+    0.4517369747899161,
+    0.22999406175771955,
+    0.6560415126050421,
+    0.24424584323040363
+   ]
+  ],
+  "eligibility_criterion-005/0": [
+   [
+    0.20911512605042024,
+    0.3390201900237525,
+    0.8472489075630254,
+    0.3532719714964366
+   ],
+   [
+    0.20911512605042024,
+    0.3554097387173391,
+    0.32567445378151266,
+    0.3696615201900232
+   ]
+  ],
+  "eligibility_criterion-006/0": [
+   [
+    0.762744705882353,
+    0.5777375296912115,
+    0.8399581512605043,
+    0.5919893111638955
+   ],
+   [
+    0.148610924369748,
+    0.5941270783847982,
+    0.21073865546218495,
+    0.6083788598574823
+   ]
+  ],
+  "eligibility_criterion-007/0": [
+   [
+    0.14861092436974807,
+    0.6411579572446556,
+    0.46439848739495826,
+    0.6554097387173397
+   ]
+  ],
+  "eligibility_criterion-008/0": [
+   [
+    0.3692576470588239,
+    0.7373574821852733,
+    0.6731763025210088,
+    0.7516092636579574
+   ]
+  ],
   "instruments-07/0": [
    [
     0.1486109243697479,
     0.12666864608076006,
     0.7320731092436975,
     0.14092042755344414
+   ]
+  ],
+  "eligibility_criterion-009/0": [
+   [
+    0.7591991596638655,
+    0.12666864608076006,
+    0.8611346218487397,
+    0.14092042755344414
+   ],
+   [
+    0.1639467226890757,
+    0.1430581947743467,
+    0.2850478991596639,
+    0.1573099762470308
+   ]
+  ],
+  "eligibility_criterion-010/0": [
+   [
+    0.148610924369748,
+    0.1665736342042754,
+    0.6527803361344539,
+    0.18082541567695948
+   ],
+   [
+    0.6578546218487396,
+    0.16484517814726835,
+    0.6803420168067227,
+    0.18082541567695948
    ]
   ],
   "cross_references-05/0": [
@@ -2458,6 +5424,74 @@
     0.5339845605700712
    ]
   ],
+  "safety_passage-001/0": [
+   [
+    0.450984705882353,
+    0.6385926365795723,
+    0.8663682352941177,
+    0.6528444180522565
+   ],
+   [
+    0.11835882352941185,
+    0.6549821852731591,
+    0.45818268907563053,
+    0.6692339667458432
+   ]
+  ],
+  "safety_passage-002/0": [
+   [
+    0.22846436974789933,
+    0.8331294536817103,
+    0.8762546218487396,
+    0.8473812351543945
+   ],
+   [
+    0.11835882352941193,
+    0.849519002375297,
+    0.21526840336134473,
+    0.8637707838479811
+   ]
+  ],
+  "safety_passage-003/0": [
+   [
+    0.17886302521008401,
+    0.3585451306413296,
+    0.37506806722689073,
+    0.37279691211401367
+   ]
+  ],
+  "safety_passage-004/0": [
+   [
+    0.17886302521008404,
+    0.37963776722090203,
+    0.5604408403361345,
+    0.3938895486935861
+   ]
+  ],
+  "safety_passage-005/0": [
+   [
+    0.17886302521008404,
+    0.4005878859857476,
+    0.6236273949579832,
+    0.4148396674584317
+   ]
+  ],
+  "safety_passage-006/0": [
+   [
+    0.17886302521008404,
+    0.4005878859857476,
+    0.37513865546218483,
+    0.4148396674584317
+   ]
+  ],
+  "safety_passage-007/0": [
+   [
+    0.2393672268907563,
+    0.8257185273159141,
+    0.7758378151260503,
+    0.8399703087885981
+   ]
+  ],
   "cross_references-06/1": [
    [
     0.11835882352941177,
@@ -2474,7 +5508,103 @@
     0.34899643705463174
    ]
   ],
+  "safety_passage-008/0": [
+   [
+    0.5118902521008404,
+    0.3347446555819476,
+    0.8109584873949579,
+    0.34899643705463174
+   ],
+   [
+    0.11835882352941185,
+    0.35113420427553427,
+    0.5206915966386558,
+    0.36538598574821834
+   ]
+  ],
+  "objective_endpoint-013/0": [
+   [
+    0.8014915966386555,
+    0.8271437054631828,
+    0.8518411764705883,
+    0.8413954869358671
+   ],
+   [
+    0.11835882352941193,
+    0.8435332541567696,
+    0.37086302521008424,
+    0.8577850356294536
+   ]
+  ],
+  "objective_endpoint-014/0": [
+   [
+    0.5624798319327734,
+    0.883438242280285,
+    0.8710915966386558,
+    0.8976900237529691
+   ],
+   [
+    0.11835882352941203,
+    0.8998277909738717,
+    0.4370788235294122,
+    0.9140795724465558
+   ]
+  ],
   "instruments-01/5": [
+   [
+    0.1788630252100842,
+    0.8338420427553445,
+    0.39210403361344554,
+    0.8480938242280285
+   ]
+  ],
+  "objective_endpoint-015/0": [
+   [
+    0.4072805042016807,
+    0.5669061757719714,
+    0.6840287394957983,
+    0.5811579572446556
+   ]
+  ],
+  "objective_endpoint-016/0": [
+   [
+    0.6851742857142858,
+    0.4621555819477429,
+    0.8611326050420167,
+    0.476407363420427
+   ],
+   [
+    0.17886302521008413,
+    0.47854513064132964,
+    0.33335848739495805,
+    0.4927969121140137
+   ]
+  ],
+  "objective_endpoint-017/0": [
+   [
+    0.13797428571428572,
+    0.647998812351544,
+    0.5555541176470589,
+    0.662250593824228
+   ]
+  ],
+  "objective_endpoint-018/0": [
+   [
+    0.5631252100840339,
+    0.7125593824228029,
+    0.8710189915966386,
+    0.726811163895487
+   ]
+  ],
+  "objective_endpoint-019/0": [
+   [
+    0.5631252100840339,
+    0.7125593824228029,
+    0.8710189915966386,
+    0.726811163895487
+   ]
+  ],
+  "objective_endpoint-020/0": [
    [
     0.1788630252100842,
     0.8338420427553445,
@@ -2564,12 +5694,56 @@
     0.3032482185273158
    ]
   ],
+  "objective_endpoint-021/0": [
+   [
+    0.5371386554621849,
+    0.8255760095011876,
+    0.8789289075630247,
+    0.8398277909738717
+   ],
+   [
+    0.1949934453781513,
+    0.8418230403800475,
+    0.20507747899159667,
+    0.8560748218527316
+   ]
+  ],
   "instruments-04/1": [
    [
     0.11835882352941177,
     0.7920455581947744,
     0.45980581512605045,
     0.8074374821852731
+   ]
+  ],
+  "objective_endpoint-022/0": [
+   [
+    0.7221907563025207,
+    0.11027909738717342,
+    0.8482411764705878,
+    0.1245308788598575
+   ],
+   [
+    0.15425798319327733,
+    0.12666864608076006,
+    0.6281268907563025,
+    0.14092042755344414
+   ]
+  ],
+  "objective_endpoint-023/0": [
+   [
+    0.47230840336134455,
+    0.34628859857482175,
+    0.8087359663865549,
+    0.3605403800475059
+   ]
+  ],
+  "objective_endpoint-029/0": [
+   [
+    0.47230840336134455,
+    0.34628859857482175,
+    0.8087359663865549,
+    0.3605403800475059
    ]
   ],
   "instruments-05/1": [
@@ -2586,6 +5760,38 @@
     0.41925771971496434,
     0.7135003361344537,
     0.4335095011876484
+   ]
+  ],
+  "objective_endpoint-024/0": [
+   [
+    0.4336663865546215,
+    0.6859085510688837,
+    0.7133248739495796,
+    0.7001603325415678
+   ]
+  ],
+  "objective_endpoint-025/0": [
+   [
+    0.4336663865546215,
+    0.7714192399049882,
+    0.6554425210084032,
+    0.7856710213776723
+   ]
+  ],
+  "objective_endpoint-026/0": [
+   [
+    0.26760252100840337,
+    0.12766627078384785,
+    0.5217,
+    0.14191805225653192
+   ]
+  ],
+  "objective_endpoint-027/0": [
+   [
+    0.41043277310924375,
+    0.22343824228028475,
+    0.8057067226890756,
+    0.23769002375296883
    ]
   ],
   "measurements-01/1": [
@@ -2688,6 +5894,114 @@
     0.6543733491686461,
     0.5841627630252104,
     0.6697652731591449
+   ]
+  ],
+  "objective_endpoint-028/0": [
+   [
+    0.37628962689075623,
+    0.3355039904988124,
+    0.7527759529411765,
+    0.3473329691211401
+   ],
+   [
+    0.2044764705882353,
+    0.3491857007125891,
+    0.2899282487394958,
+    0.36101467933491677
+   ]
+  ],
+  "safety_passage-009/0": [
+   [
+    0.28248655462184885,
+    0.3276187648456056,
+    0.8599386554621845,
+    0.34187054631828967
+   ],
+   [
+    0.1183588235294118,
+    0.34400831353919226,
+    0.22928319327731095,
+    0.35826009501187633
+   ]
+  ],
+  "safety_passage-010/0": [
+   [
+    0.1183588235294118,
+    0.36752375296912093,
+    0.7770277310924366,
+    0.381775534441805
+   ]
+  ],
+  "safety_passage-012/0": [
+   [
+    0.11835882352941177,
+    0.5612054631828979,
+    0.5715352941176471,
+    0.5754572446555819
+   ]
+  ],
+  "safety_passage-013/0": [
+   [
+    0.11835882352941166,
+    0.6011104513064133,
+    0.48737394957983177,
+    0.6153622327790974
+   ]
+  ],
+  "safety_passage-014/0": [
+   [
+    0.32459747899159647,
+    0.6574049881235156,
+    0.8809134453781513,
+    0.6716567695961996
+   ],
+   [
+    0.11835882352941156,
+    0.6737945368171022,
+    0.3018680672268905,
+    0.6880463182897862
+   ]
+  ],
+  "safety_passage-011/0": [
+   [
+    0.6251420168067225,
+    0.4437707838479804,
+    0.83071512605042,
+    0.4580225653206645
+   ],
+   [
+    0.11835882352941166,
+    0.46016033254156713,
+    0.4903285714285712,
+    0.4744121140142512
+   ]
+  ],
+  "safety_passage-015/0": [
+   [
+    0.11835882352941177,
+    0.5250059382422803,
+    0.7851272268907562,
+    0.5392577197149644
+   ],
+   [
+    0.11835882352941166,
+    0.541395486935867,
+    0.21841462184873933,
+    0.555647268408551
+   ]
+  ],
+  "safety_passage-015/1": [
+   [
+    0.6674747899159663,
+    0.541395486935867,
+    0.8272865546218485,
+    0.555647268408551
+   ],
+   [
+    0.11835882352941156,
+    0.5577850356294537,
+    0.5985403361344536,
+    0.5720368171021378
    ]
   ],
   "panels-03/0": [
@@ -3186,6 +6500,86 @@
     0.5606619002375298
    ]
   ],
+  "safety_passage-016/0": [
+   [
+    0.782735294117647,
+    0.39046912114014265,
+    0.8651420168067223,
+    0.4047209026128266
+   ],
+   [
+    0.21718235294117647,
+    0.40685866983372926,
+    0.34408588235294124,
+    0.42111045130641334
+   ]
+  ],
+  "safety_passage-016/1": [
+   [
+    0.32906672268907566,
+    0.39046912114014265,
+    0.6224515966386555,
+    0.4047209026128266
+   ]
+  ],
+  "safety_passage-016/2": [
+   [
+    0.2567198319327731,
+    0.37422209026128267,
+    0.7776529411764707,
+    0.3884738717339668
+   ]
+  ],
+  "safety_passage-017/0": [
+   [
+    0.2902270588235294,
+    0.5049109263657957,
+    0.8159319327731095,
+    0.5191627078384798
+   ],
+   [
+    0.11835882352941177,
+    0.5213004750593824,
+    0.5721282352941176,
+    0.5355522565320665
+   ]
+  ],
+  "safety_passage-018/0": [
+   [
+    0.18783378151260524,
+    0.3692339667458427,
+    0.5993672268907565,
+    0.38348574821852677
+   ]
+  ],
+  "safety_passage-019/0": [
+   [
+    0.6294983193277311,
+    0.6957422802850357,
+    0.8563487394957982,
+    0.7099940617577197
+   ],
+   [
+    0.11835882352941185,
+    0.7121318289786224,
+    0.3496684033613447,
+    0.7263836104513064
+   ]
+  ],
+  "safety_passage-020/0": [
+   [
+    0.8079050420168061,
+    0.8573574821852733,
+    0.8751050420168064,
+    0.8716092636579573
+   ],
+   [
+    0.11835882352941166,
+    0.87374703087886,
+    0.29544252100840324,
+    0.887998812351544
+   ]
+  ],
   "instruments-07/1": [
    [
     0.11835882352941177,
@@ -3208,6 +6602,62 @@
     0.7883798574821852,
     0.8072959663865547,
     0.8002088361045131
+   ]
+  ],
+  "safety_passage-021/0": [
+   [
+    0.1274344537815126,
+    0.2603497862232779,
+    0.4566902924369748,
+    0.2721787648456057
+   ]
+  ],
+  "safety_passage-022/0": [
+   [
+    0.15139008403361348,
+    0.15018408551068874,
+    0.7067783193277315,
+    0.16443586698337284
+   ]
+  ],
+  "safety_passage-023/0": [
+   [
+    0.11835882352941185,
+    0.19008907363420408,
+    0.6003352941176472,
+    0.20434085510688815
+   ]
+  ],
+  "safety_passage-024/0": [
+   [
+    0.17886302521008404,
+    0.3544121140142517,
+    0.37506806722689073,
+    0.36866389548693584
+   ]
+  ],
+  "safety_passage-025/0": [
+   [
+    0.17886302521008404,
+    0.3753622327790973,
+    0.5604408403361345,
+    0.38961401425178144
+   ]
+  ],
+  "safety_passage-026/0": [
+   [
+    0.17886302521008404,
+    0.3963123515439429,
+    0.6270317647058823,
+    0.410564133016627
+   ]
+  ],
+  "safety_passage-027/0": [
+   [
+    0.15139008403361348,
+    0.15018408551068874,
+    0.34762537815126054,
+    0.16443586698337284
    ]
   ],
   "lab_and_purpose-11/2": [

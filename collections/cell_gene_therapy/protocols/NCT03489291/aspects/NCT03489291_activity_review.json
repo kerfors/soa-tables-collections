@@ -10,12 +10,122 @@
  "rows": [
   {
    "kind": "activity",
+   "xact_id": "xact-001",
+   "activity": "Informed consent",
+   "iri": "https://kerfors.github.io/soa-tables/id/sha256/9e72211c9936857a8ab037a41d60aec521e7cb256abe72b1cc0395ee3a53dc8e/soa-tables-v1/u-t01-r004",
+   "status": "auto-accepted",
+   "auto": true,
+   "why_review": [],
+   "links": [
+    {
+     "entry_id": "safety_passage-002",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Informed consent is used only as a time anchor for AE collection.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-003",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Informed consent is used only as a time anchor.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-004",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Informed consent is used only as a time anchor.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    }
+   ],
+   "spot_check": false,
+   "section_status": "auto-accepted"
+  },
+  {
+   "kind": "activity",
+   "xact_id": "xact-003",
+   "activity": "Medical history",
+   "iri": "https://kerfors.github.io/soa-tables/id/sha256/9e72211c9936857a8ab037a41d60aec521e7cb256abe72b1cc0395ee3a53dc8e/soa-tables-v1/u-t01-r006",
+   "status": "auto-accepted",
+   "auto": true,
+   "why_review": [],
+   "links": [
+    {
+     "entry_id": "safety_passage-005",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "The text asks for illnesses to be recorded in the medical history activity.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    }
+   ],
+   "spot_check": false,
+   "section_status": "auto-accepted"
+  },
+  {
+   "kind": "activity",
+   "xact_id": "xact-008",
+   "activity": "Concomitant medication",
+   "iri": "https://kerfors.github.io/soa-tables/id/sha256/9e72211c9936857a8ab037a41d60aec521e7cb256abe72b1cc0395ee3a53dc8e/soa-tables-v1/u-t01-r011",
+   "status": "auto-accepted",
+   "auto": true,
+   "why_review": [],
+   "links": [
+    {
+     "entry_id": "safety_passage-006",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "The medication is named only as a cause of AEs, not as recording of concomitant medication.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    }
+   ],
+   "spot_check": false,
+   "section_status": "auto-accepted"
+  },
+  {
+   "kind": "activity",
    "xact_id": "xact-013",
    "activity": "Blood & semen sampling",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/9e72211c9936857a8ab037a41d60aec521e7cb256abe72b1cc0395ee3a53dc8e/soa-tables-v1/u-t01-r016",
    "status": "to review",
    "auto": false,
    "why_review": [
+    "AI link from eligibility_criterion",
     "quote not found"
    ],
    "links": [
@@ -36,9 +146,153 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "eligibility_criterion-001",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Semen sample collection is the procedure that feeds the clearance evidence.",
+     "spot_check": false,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "to review"
+  },
+  {
+   "kind": "activity",
+   "xact_id": "xact-015",
+   "activity": "Recording of e-diary data by subject (bleeding episodes, factor IX replacement therapy)",
+   "iri": "https://kerfors.github.io/soa-tables/id/sha256/9e72211c9936857a8ab037a41d60aec521e7cb256abe72b1cc0395ee3a53dc8e/soa-tables-v1/u-t01-r018",
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from objective_endpoint"
+   ],
+   "links": [
+    {
+     "entry_id": "objective_endpoint-002",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Bleeding episodes and factor IX replacement use are recorded in the e-diary.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-004",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Bleeding events are recorded by subjects in the e-diary.",
+     "spot_check": true,
+     "status": "to review"
+    }
+   ],
+   "spot_check": true,
+   "section_status": "to review"
+  },
+  {
+   "kind": "activity",
+   "xact_id": "xact-026",
+   "activity": "Adverse events",
+   "iri": "https://kerfors.github.io/soa-tables/id/sha256/9e72211c9936857a8ab037a41d60aec521e7cb256abe72b1cc0395ee3a53dc8e/soa-tables-v1/u-t01-r032",
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from objective_endpoint",
+    "AI link from safety_passage"
+   ],
+   "links": [
+    {
+     "entry_id": "objective_endpoint-003",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Adverse event monitoring is a safety objective.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-002",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "This describes the collection of adverse events.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-003",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "This describes the procedure for AE assessment.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-007",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "This describes AE reporting and collection.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-008",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "This describes AE recording.",
+     "spot_check": false,
+     "status": "to review"
+    }
+   ],
+   "spot_check": true,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
@@ -57,9 +311,38 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "objective_endpoint-003",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Safety objective includes abdominal ultrasound.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-005",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Endpoint is derived from abdominal ultrasound findings.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "auto-accepted"
   },
   {
    "kind": "activity",
@@ -96,9 +379,11 @@
    "xact_id": "xact-037",
    "activity": "Factor IX inhibitors (Bethesda assay or Nijmegen modified Bethesda assay) for local monitoring and eligibility check",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/9e72211c9936857a8ab037a41d60aec521e7cb256abe72b1cc0395ee3a53dc8e/soa-tables-v1/u-t02-r007",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from eligibility_criterion"
+   ],
    "links": [
     {
      "entry_id": "lab_and_purpose-02",
@@ -117,9 +402,24 @@
      "basis_found": true,
      "program_check": "label in activity name",
      "decision": ""
+    },
+    {
+     "entry_id": "eligibility_criterion-002",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "The local factor IX inhibitor assay is used for the eligibility check.",
+     "spot_check": false,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
@@ -147,9 +447,66 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "eligibility_criterion-003",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "ALT is measured by the transaminase test. It is unclear whether the local or central test applies at screening.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "eligibility_criterion-004",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "AST is measured by the transaminase test. It is unclear whether the local or central test applies at screening.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-003",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "AST/ALT elevations are monitored via transaminase tests.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-001",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Weekly local transaminase (AST/ALT) monitoring is used to detect ALT increases that may trigger corticosteroids.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "auto-accepted"
   },
   {
    "kind": "activity",
@@ -159,6 +516,7 @@
    "status": "to review",
    "auto": false,
    "why_review": [
+    "AI link from objective_endpoint",
     "quote not found"
    ],
    "links": [
@@ -179,18 +537,63 @@
      "basis_found": true,
      "program_check": "label in activity name",
      "decision": ""
+    },
+    {
+     "entry_id": "objective_endpoint-001",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Primary objective measured by factor IX activity assay (central one-stage aPTT).",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-002",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Secondary objective uses factor IX activity measurement.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-006",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Primary endpoint measured by factor IX activity assay.",
+     "spot_check": true,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": true,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
    "xact_id": "xact-041",
    "activity": "Chromogenic assay for factor IX activity",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/9e72211c9936857a8ab037a41d60aec521e7cb256abe72b1cc0395ee3a53dc8e/soa-tables-v1/u-t02-r011",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from objective_endpoint"
+   ],
    "links": [
     {
      "entry_id": "lab_and_purpose-05",
@@ -209,9 +612,52 @@
      "basis_found": true,
      "program_check": "label in activity name",
      "decision": ""
+    },
+    {
+     "entry_id": "objective_endpoint-001",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Factor IX activity is also measured by the central chromogenic assay.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-002",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Factor IX activity also measured by chromogenic assay.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-006",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Factor IX activity also measured by chromogenic assay.",
+     "spot_check": true,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": true,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
@@ -269,9 +715,24 @@
      "basis_found": true,
      "program_check": "label in activity name",
      "decision": ""
+    },
+    {
+     "entry_id": "objective_endpoint-003",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Measured by anti-factor IX antibody assay.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "auto-accepted"
   },
   {
    "kind": "activity",
@@ -299,9 +760,24 @@
      "basis_found": true,
      "program_check": "label in activity name",
      "decision": ""
+    },
+    {
+     "entry_id": "objective_endpoint-003",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Measured by Nijmegen Bethesda assay.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "auto-accepted"
   },
   {
    "kind": "activity",
@@ -341,6 +817,7 @@
    "status": "to review",
    "auto": false,
    "why_review": [
+    "AI link from objective_endpoint",
     "quote not found"
    ],
    "links": [
@@ -361,18 +838,35 @@
      "basis_found": true,
      "program_check": "label in activity name",
      "decision": ""
+    },
+    {
+     "entry_id": "objective_endpoint-003",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Total anti-AAV5 antibodies measured.",
+     "spot_check": false,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
    "xact_id": "xact-047",
    "activity": "Neutralizing antibodies to AAV5",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/9e72211c9936857a8ab037a41d60aec521e7cb256abe72b1cc0395ee3a53dc8e/soa-tables-v1/u-t02-r017",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from objective_endpoint"
+   ],
    "links": [
     {
      "entry_id": "lab_and_purpose-11",
@@ -391,9 +885,24 @@
      "basis_found": true,
      "program_check": "label in activity name",
      "decision": ""
+    },
+    {
+     "entry_id": "objective_endpoint-003",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Neutralizing anti-AAV5 antibodies measured.",
+     "spot_check": false,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
@@ -403,6 +912,7 @@
    "status": "to review",
    "auto": false,
    "why_review": [
+    "AI link from objective_endpoint",
     "quote not found"
    ],
    "links": [
@@ -423,9 +933,24 @@
      "basis_found": true,
      "program_check": "label in activity name",
      "decision": ""
+    },
+    {
+     "entry_id": "objective_endpoint-003",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "AAV5 capsid-specific T cell assay.",
+     "spot_check": true,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": true,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
@@ -455,9 +980,24 @@
      "basis_found": true,
      "program_check": "activity name in detail",
      "decision": ""
+    },
+    {
+     "entry_id": "objective_endpoint-003",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Vector genome detection in blood.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "auto-accepted"
   },
   {
    "kind": "activity",
@@ -487,18 +1027,49 @@
      "basis_found": true,
      "program_check": "activity name in detail",
      "decision": ""
+    },
+    {
+     "entry_id": "eligibility_criterion-001",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "The criterion relies on the result of the semen vector genome analysis showing AAV5 clearance.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-003",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Vector genome detection in semen.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "auto-accepted"
   },
   {
    "kind": "activity",
    "xact_id": "xact-052",
    "activity": "Inflammatory markers IL-1β, IL-2, IL-6, IFNγ, MCP-1",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/9e72211c9936857a8ab037a41d60aec521e7cb256abe72b1cc0395ee3a53dc8e/soa-tables-v1/u-t02-r026",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from objective_endpoint"
+   ],
    "links": [
     {
      "entry_id": "panels-08",
@@ -517,9 +1088,24 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "objective_endpoint-003",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Inflammatory markers panel is a safety objective.",
+     "spot_check": false,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
@@ -547,18 +1133,36 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "objective_endpoint-003",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "AFP is a safety objective.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "auto-accepted"
   },
   {
    "kind": "activity",
    "xact_id": "xact-054",
    "activity": "Hematology and coagulation parameters",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/9e72211c9936857a8ab037a41d60aec521e7cb256abe72b1cc0395ee3a53dc8e/soa-tables-v1/u-t02-r028",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from eligibility_criterion",
+    "AI link from objective_endpoint"
+   ],
    "links": [
     {
      "entry_id": "panels-02",
@@ -595,9 +1199,52 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "eligibility_criterion-008",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "CD4+ count is a detail item of the hematology parameters.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "eligibility_criterion-010",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Platelet count is a hematology parameter.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-003",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Hematology parameters are a safety objective.",
+     "spot_check": true,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": true,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
@@ -627,18 +1274,119 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "eligibility_criterion-003",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "ALT is part of the serum chemistry panel used for the screening values.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "eligibility_criterion-004",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "AST is part of the serum chemistry panel.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "eligibility_criterion-005",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Total bilirubin is a serum chemistry analyte.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "eligibility_criterion-006",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "ALP is a serum chemistry analyte.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "eligibility_criterion-007",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Creatinine is a serum chemistry analyte.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-003",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Serum chemistry (including AST/ALT) is a safety objective.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-001",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "ALT is in the serum chemistry panel, and the rule uses the ALT result.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "auto-accepted"
   },
   {
    "kind": "activity",
    "xact_id": "xact-056",
    "activity": "HIV, viral load, CD4+",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/9e72211c9936857a8ab037a41d60aec521e7cb256abe72b1cc0395ee3a53dc8e/soa-tables-v1/u-t02-r030",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from eligibility_criterion"
+   ],
    "links": [
     {
      "entry_id": "panels-05",
@@ -659,9 +1407,24 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "eligibility_criterion-008",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "The criterion uses the HIV, viral load and CD4+ test results.",
+     "spot_check": false,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
@@ -694,9 +1457,24 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "eligibility_criterion-009",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "The criterion uses the hepatitis serology and viral load results.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "auto-accepted"
   },
   {
    "kind": "activity",
@@ -2756,7 +3534,602 @@
    ],
    "items": [],
    "ai_reason": "The activity name matches the test. The SoA note also gives its consent condition."
+  },
+  "eligibility_criterion-001": {
+   "kind": "eligibility_criterion",
+   "label": "4.1 Inclusion Criteria",
+   "pages": [
+    50
+   ],
+   "attrs": {},
+   "sections": [
+    "4.1 Inclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 50,
+     "quote": "negative analysis results for at least three consecutively collected semen samples",
+     "status": "found"
+    },
+    {
+     "page": 50,
+     "quote": "at least three consecutively collected semen samples",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-002": {
+   "kind": "eligibility_criterion",
+   "label": "4.2 Exclusion Criteria",
+   "pages": [
+    50
+   ],
+   "attrs": {},
+   "sections": [
+    "4.2 Exclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 50,
+     "quote": "Positive factor IX inhibitor test at screening",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-003": {
+   "kind": "eligibility_criterion",
+   "label": "4.2 Exclusion Criteria",
+   "pages": [
+    50
+   ],
+   "attrs": {},
+   "sections": [
+    "4.2 Exclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 50,
+     "quote": "ALT >2 times ULN",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-004": {
+   "kind": "eligibility_criterion",
+   "label": "4.2 Exclusion Criteria",
+   "pages": [
+    50
+   ],
+   "attrs": {},
+   "sections": [
+    "4.2 Exclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 50,
+     "quote": "AST >2 times ULN",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-005": {
+   "kind": "eligibility_criterion",
+   "label": "4.2 Exclusion Criteria",
+   "pages": [
+    51
+   ],
+   "attrs": {},
+   "sections": [
+    "4.2 Exclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 51,
+     "quote": "Total bilirubin >2 times ULN",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-006": {
+   "kind": "eligibility_criterion",
+   "label": "4.2 Exclusion Criteria",
+   "pages": [
+    51
+   ],
+   "attrs": {},
+   "sections": [
+    "4.2 Exclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 51,
+     "quote": "Alkaline phosphatase (ALP) >2 times ULN",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-007": {
+   "kind": "eligibility_criterion",
+   "label": "4.2 Exclusion Criteria",
+   "pages": [
+    51
+   ],
+   "attrs": {},
+   "sections": [
+    "4.2 Exclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 51,
+     "quote": "Creatinine >2 times ULN",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-008": {
+   "kind": "eligibility_criterion",
+   "label": "4.2 Exclusion Criteria",
+   "pages": [
+    51
+   ],
+   "attrs": {},
+   "sections": [
+    "4.2 Exclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 51,
+     "quote": "Positive HIV serological test at screening, not controlled with anti-viral therapy as shown by CD4+ counts ≤200/μL or by a viral load of >200 copies/mL",
+     "status": "found"
+    },
+    {
+     "page": 51,
+     "quote": "CD4+ counts ≤200/μL",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-009": {
+   "kind": "eligibility_criterion",
+   "label": "4.2 Exclusion Criteria",
+   "pages": [
+    51
+   ],
+   "attrs": {},
+   "sections": [
+    "4.2 Exclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 51,
+     "quote": "HBsAg), hepatitis B extracellular antigen (HBeAg), hepatitis B virus deoxyribonucleic acid (HBV DNA) or hepatitis C virus RNA (HCV RNA) positivity",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-010": {
+   "kind": "eligibility_criterion",
+   "label": "4.2 Exclusion Criteria",
+   "pages": [
+    51
+   ],
+   "attrs": {},
+   "sections": [
+    "4.2 Exclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 51,
+     "quote": "platelet count below 50 × 109/L, at screening",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-001": {
+   "kind": "objective_endpoint",
+   "label": "2.1 Primary Objective",
+   "pages": [
+    44
+   ],
+   "attrs": {},
+   "sections": [
+    "2.1 Primary Objective"
+   ],
+   "quotes": [
+    {
+     "page": 44,
+     "quote": "factor IX activity levels of ≥5% at six weeks after dosing",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-002": {
+   "kind": "objective_endpoint",
+   "label": "2 TRIAL OBJECTIVES",
+   "pages": [
+    44
+   ],
+   "attrs": {},
+   "sections": [
+    "2 TRIAL OBJECTIVES"
+   ],
+   "quotes": [
+    {
+     "page": 44,
+     "quote": "endogenous factor IX activity at 52 weeks",
+     "status": "found"
+    },
+    {
+     "page": 44,
+     "quote": "total usage of factor IX replacement therapy, the annualized bleeding rate",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-003": {
+   "kind": "objective_endpoint",
+   "label": "2.3 Safety Objectives",
+   "pages": [
+    45
+   ],
+   "attrs": {},
+   "sections": [
+    "2.3 Safety Objectives"
+   ],
+   "quotes": [
+    {
+     "page": 45,
+     "quote": "abdominal ultrasound",
+     "status": "found"
+    },
+    {
+     "page": 45,
+     "quote": "AST/ALT elevations",
+     "status": "found"
+    },
+    {
+     "page": 45,
+     "quote": "hematology and serum chemistry",
+     "status": "found"
+    },
+    {
+     "page": 45,
+     "quote": "formation of anti-factor IX antibodies",
+     "status": "found"
+    },
+    {
+     "page": 45,
+     "quote": "formation of factor IX inhibitors",
+     "status": "found"
+    },
+    {
+     "page": 45,
+     "quote": "shedding of vector DNA in blood and semen",
+     "status": "found"
+    },
+    {
+     "page": 45,
+     "quote": "alpha-fetoprotein (AFP)",
+     "status": "found"
+    },
+    {
+     "page": 45,
+     "quote": "formation of anti-AAV5 antibodies (total immunoglobulin M and immunoglobulin G [IgM and IgG]",
+     "status": "found"
+    },
+    {
+     "page": 45,
+     "quote": "neutralizing antibodies",
+     "status": "found"
+    },
+    {
+     "page": 45,
+     "quote": "AAV5 capsid-specific T cell response",
+     "status": "found"
+    },
+    {
+     "page": 45,
+     "quote": "inflammatory markers",
+     "status": "found"
+    },
+    {
+     "page": 45,
+     "quote": "monitoring of AEs",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-004": {
+   "kind": "objective_endpoint",
+   "label": "3.3.2 Secondary Endpoints",
+   "pages": [
+    48
+   ],
+   "attrs": {},
+   "sections": [
+    "3.3.2 Secondary Endpoints"
+   ],
+   "quotes": [
+    {
+     "page": 48,
+     "quote": "frequency and percentage of spontaneous, traumatic, and joint bleeding events",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-005": {
+   "kind": "objective_endpoint",
+   "label": "3.3.2 Secondary Endpoints",
+   "pages": [
+    49
+   ],
+   "attrs": {},
+   "sections": [
+    "3.3.2 Secondary Endpoints"
+   ],
+   "quotes": [
+    {
+     "page": 49,
+     "quote": "abnormal findings on the abdominal ultrasound",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-006": {
+   "kind": "objective_endpoint",
+   "label": "3.3.1 Primary Endpoint",
+   "pages": [
+    48
+   ],
+   "attrs": {},
+   "sections": [
+    "3.3.1 Primary Endpoint"
+   ],
+   "quotes": [
+    {
+     "page": 48,
+     "quote": "The primary efficacy parameter is factor IX activity level at six weeks after dosing",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-001": {
+   "kind": "safety_passage",
+   "label": "1.5.3 Risk of Immune Mediated Liver Toxicity",
+   "pages": [
+    40
+   ],
+   "attrs": {},
+   "sections": [
+    "1.5.3 Risk of Immune Mediated Liver Toxicity"
+   ],
+   "quotes": [
+    {
+     "page": 40,
+     "quote": "monitored weekly during the first 12 weeks after infusion of AMT-061 for the occurrence of transaminase increases",
+     "status": "found"
+    },
+    {
+     "page": 40,
+     "quote": "in the absence of an alternative etiology for the ALT increase, may warrant the initiation of a corticosteroid treatment",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-002": {
+   "kind": "safety_passage",
+   "label": "6.2.3.1 Adverse Events",
+   "pages": [
+    70
+   ],
+   "attrs": {},
+   "sections": [
+    "6.2.3.1 Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 70,
+     "quote": "from signing of the informed consent form",
+     "status": "found"
+    },
+    {
+     "page": 70,
+     "quote": "All AEs will be collected",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-003": {
+   "kind": "safety_passage",
+   "label": "6.2.3.1 Adverse Events",
+   "pages": [
+    70
+   ],
+   "attrs": {},
+   "sections": [
+    "6.2.3.1 Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 70,
+     "quote": "AEs are collected from the time informed consent is signed",
+     "status": "found"
+    },
+    {
+     "page": 70,
+     "quote": "subjects will be questioned in a general way to ascertain if AEs have occurred",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-004": {
+   "kind": "safety_passage",
+   "label": "7.1 Adverse Event Definitions",
+   "pages": [
+    77
+   ],
+   "attrs": {},
+   "sections": [
+    "7.1 Adverse Event Definitions"
+   ],
+   "quotes": [
+    {
+     "page": 77,
+     "quote": "after the subject has signed the informed consent form",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-005": {
+   "kind": "safety_passage",
+   "label": "7.1 Adverse Event Definitions",
+   "pages": [
+    78
+   ],
+   "attrs": {},
+   "sections": [
+    "7.1 Adverse Event Definitions"
+   ],
+   "quotes": [
+    {
+     "page": 78,
+     "quote": "Concomitant illness identified during the screening procedures will be recorded as medical history",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-006": {
+   "kind": "safety_passage",
+   "label": "7.2 Adverse Events Qualifying for Special Notification",
+   "pages": [
+    78
+   ],
+   "attrs": {},
+   "sections": [
+    "7.2 Adverse Events Qualifying for Special Notification"
+   ],
+   "quotes": [
+    {
+     "page": 78,
+     "quote": "AEs related to mandatory concomitant medication",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-007": {
+   "kind": "safety_passage",
+   "label": "7.4 Reporting of Adverse Events",
+   "pages": [
+    79
+   ],
+   "attrs": {},
+   "sections": [
+    "7.4 Reporting of Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 79,
+     "quote": "All events meeting the definition of an AE must be reported",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-008": {
+   "kind": "safety_passage",
+   "label": "7.4 Reporting of Adverse Events",
+   "pages": [
+    80
+   ],
+   "attrs": {},
+   "sections": [
+    "7.4 Reporting of Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 80,
+     "quote": "AEs must be reported in the source data and the eCRF",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
   }
+ },
+ "section_links": {
+  "generated_at": "2026-12-09T18:07:44Z",
+  "producer_commit": "17be0ae404bec4d37e7b0519acf26b729249f899",
+  "rule_version": "section-candidates 0.1.0",
+  "model": "claude-opus-5-5"
  },
  "boxes": {
   "lab_and_purpose-19/0": [
@@ -3144,6 +4517,70 @@
     0.44265656565656564
    ]
   ],
+  "safety_passage-001/0": [
+   [
+    0.7275228758169935,
+    0.7433510101010101,
+    0.8697222222222222,
+    0.7585025252525253
+   ],
+   [
+    0.11768627450980393,
+    0.76335101010101,
+    0.8039411764705883,
+    0.7785025252525252
+   ],
+   [
+    0.11768627450980393,
+    0.7833762626262626,
+    0.19400326797385622,
+    0.7985277777777777
+   ]
+  ],
+  "safety_passage-001/1": [
+   [
+    0.257297385620915,
+    0.7833762626262626,
+    0.8755130718954248,
+    0.7985277777777777
+   ],
+   [
+    0.11768627450980393,
+    0.8030732323232324,
+    0.4141568627450981,
+    0.8182247474747475
+   ]
+  ],
+  "objective_endpoint-001/0": [
+   [
+    0.673954248366013,
+    0.1619873737373737,
+    0.8807875816993465,
+    0.17713888888888887
+   ],
+   [
+    0.11768627450980393,
+    0.18168434343434345,
+    0.35301633986928105,
+    0.1968358585858586
+   ]
+  ],
+  "objective_endpoint-002/0": [
+   [
+    0.22670915032679737,
+    0.2665580808080807,
+    0.5623529411764706,
+    0.2817095959595959
+   ]
+  ],
+  "objective_endpoint-002/1": [
+   [
+    0.21994117647058822,
+    0.28655808080808076,
+    0.8015947712418303,
+    0.3017095959595959
+   ]
+  ],
   "immunogenicity-01/4": [
    [
     0.11768627450980393,
@@ -3188,6 +4625,126 @@
     0.43629292929292934
    ]
   ],
+  "objective_endpoint-003/0": [
+   [
+    0.5652941176470588,
+    0.46144444444444443,
+    0.7402549019607843,
+    0.4765959595959596
+   ]
+  ],
+  "objective_endpoint-003/1": [
+   [
+    0.3021960784313726,
+    0.4414444444444445,
+    0.47125490196078446,
+    0.4565959595959596
+   ]
+  ],
+  "objective_endpoint-003/2": [
+   [
+    0.2030392156862745,
+    0.4211414141414142,
+    0.46766666666666684,
+    0.43629292929292934
+   ]
+  ],
+  "objective_endpoint-003/3": [
+   [
+    0.3688856209150327,
+    0.40114141414141413,
+    0.6693333333333333,
+    0.4162929292929293
+   ]
+  ],
+  "objective_endpoint-003/4": [
+   [
+    0.6749803921568628,
+    0.40114141414141413,
+    0.8501535947712417,
+    0.4162929292929293
+   ],
+   [
+    0.11768627450980393,
+    0.4211414141414142,
+    0.1977843137254902,
+    0.43629292929292934
+   ]
+  ],
+  "objective_endpoint-003/5": [
+   [
+    0.47292156862745116,
+    0.4211414141414142,
+    0.8281176470588234,
+    0.43629292929292934
+   ]
+  ],
+  "objective_endpoint-003/6": [
+   [
+    0.7786895424836602,
+    0.46144444444444443,
+    0.827624183006536,
+    0.4765959595959596
+   ],
+   [
+    0.11768627450980393,
+    0.4811666666666667,
+    0.26223856209150326,
+    0.4963181818181818
+   ]
+  ],
+  "objective_endpoint-003/7": [
+   [
+    0.5159967320261438,
+    0.36114141414141415,
+    0.8400326797385621,
+    0.3762929292929293
+   ],
+   [
+    0.11768627450980393,
+    0.38114141414141417,
+    0.5833137254901962,
+    0.3962929292929293
+   ]
+  ],
+  "objective_endpoint-003/8": [
+   [
+    0.5885686274509805,
+    0.38114141414141417,
+    0.7783921568627451,
+    0.3962929292929293
+   ]
+  ],
+  "objective_endpoint-003/9": [
+   [
+    0.7836470588235294,
+    0.38114141414141417,
+    0.8354117647058823,
+    0.3962929292929293
+   ],
+   [
+    0.11768627450980393,
+    0.40114141414141413,
+    0.3632385620915033,
+    0.4162929292929293
+   ]
+  ],
+  "objective_endpoint-003/10": [
+   [
+    0.11768627450980393,
+    0.4414444444444445,
+    0.29694117647058826,
+    0.4565959595959596
+   ]
+  ],
+  "objective_endpoint-003/11": [
+   [
+    0.3597222222222222,
+    0.36114141414141415,
+    0.5107418300653594,
+    0.3762929292929293
+   ]
+  ],
   "immunogenicity-01/5": [
    [
     0.17616013071895426,
@@ -3202,6 +4759,34 @@
     0.5360151515151516,
     0.7845522875816994,
     0.5511666666666667
+   ]
+  ],
+  "objective_endpoint-004/0": [
+   [
+    0.32325163398692813,
+    0.6596767676767676,
+    0.8097647058823529,
+    0.6748282828282828
+   ],
+   [
+    0.17616013071895426,
+    0.6794116161616163,
+    0.30507516339869284,
+    0.6945631313131314
+   ]
+  ],
+  "objective_endpoint-006/0": [
+   [
+    0.4165947712418301,
+    0.4193232323232324,
+    0.8664150326797387,
+    0.4344747474747475
+   ],
+   [
+    0.11768627450980393,
+    0.43932323232323234,
+    0.3109640522875817,
+    0.4544747474747475
    ]
   ],
   "immunogenicity-03/2": [
@@ -3228,6 +4813,14 @@
     0.1522525252525252
    ]
   ],
+  "objective_endpoint-005/0": [
+   [
+    0.21768954248366013,
+    0.23107828282828283,
+    0.5945424836601307,
+    0.246229797979798
+   ]
+  ],
   "endpoint_assays-07/2": [
    [
     0.17655228758169933,
@@ -3252,6 +4845,132 @@
     0.5933131313131313,
     0.2394346405228758,
     0.6084646464646465
+   ]
+  ],
+  "eligibility_criterion-001/0": [
+   [
+    0.3050228758169935,
+    0.5730101010101011,
+    0.8707287581699348,
+    0.5881616161616162
+   ],
+   [
+    0.17655228758169933,
+    0.5933131313131313,
+    0.2394346405228758,
+    0.6084646464646465
+   ]
+  ],
+  "eligibility_criterion-001/1": [
+   [
+    0.5282973856209153,
+    0.5730101010101011,
+    0.8707287581699348,
+    0.5881616161616162
+   ],
+   [
+    0.17655228758169933,
+    0.5933131313131313,
+    0.2394346405228758,
+    0.6084646464646465
+   ]
+  ],
+  "eligibility_criterion-002/0": [
+   [
+    0.17655228758169933,
+    0.8230732323232324,
+    0.5191535947712419,
+    0.8382247474747475
+   ]
+  ],
+  "eligibility_criterion-003/0": [
+   [
+    0.2059640522875817,
+    0.8630732323232323,
+    0.36211437908496735,
+    0.8782247474747474
+   ]
+  ],
+  "eligibility_criterion-004/0": [
+   [
+    0.2059640522875817,
+    0.8842878787878787,
+    0.36093790849673196,
+    0.899439393939394
+   ]
+  ],
+  "eligibility_criterion-005/0": [
+   [
+    0.2059640522875817,
+    0.09376767676767678,
+    0.43784967320261436,
+    0.10891919191919193
+   ]
+  ],
+  "eligibility_criterion-006/0": [
+   [
+    0.2059640522875817,
+    0.11497979797979793,
+    0.5472941176470587,
+    0.1301313131313131
+   ]
+  ],
+  "eligibility_criterion-007/0": [
+   [
+    0.2059640522875817,
+    0.1361919191919191,
+    0.40564379084967317,
+    0.15134343434343425
+   ]
+  ],
+  "eligibility_criterion-008/0": [
+   [
+    0.17655228758169933,
+    0.15774494949494947,
+    0.8781601307189544,
+    0.1728964646464646
+   ],
+   [
+    0.17655228758169933,
+    0.17774494949494948,
+    0.6704542483660133,
+    0.19289646464646465
+   ]
+  ],
+  "eligibility_criterion-008/1": [
+   [
+    0.20084640522875816,
+    0.17774494949494948,
+    0.378218954248366,
+    0.19289646464646465
+   ]
+  ],
+  "eligibility_criterion-009/0": [
+   [
+    0.17655228758169933,
+    0.21774494949494944,
+    0.8650555555555556,
+    0.23289646464646457
+   ],
+   [
+    0.17655228758169933,
+    0.23774494949494948,
+    0.7057254901960784,
+    0.25289646464646465
+   ]
+  ],
+  "eligibility_criterion-010/0": [
+   [
+    0.43355228758169934,
+    0.3180732323232323,
+    0.785640522875817,
+    0.33322474747474745
+   ],
+   [
+    0.6383954248366016,
+    0.3158856565656565,
+    0.6870915032679739,
+    0.33322474747474745
    ]
   ],
   "lab_and_purpose-03/0": [
@@ -3640,6 +5359,44 @@
     0.1616843434343434,
     0.19476797385620914,
     0.17683585858585854
+   ]
+  ],
+  "safety_passage-002/0": [
+   [
+    0.3206274509803922,
+    0.5081363636363636,
+    0.655901960784314,
+    0.5232878787878789
+   ]
+  ],
+  "safety_passage-002/1": [
+   [
+    0.11768627450980393,
+    0.5081363636363636,
+    0.31554901960784315,
+    0.5232878787878789
+   ]
+  ],
+  "safety_passage-003/0": [
+   [
+    0.7383169934640523,
+    0.6208888888888889,
+    0.8762777777777778,
+    0.6360404040404041
+   ],
+   [
+    0.11768627450980393,
+    0.6405858585858587,
+    0.4442156862745098,
+    0.6557373737373738
+   ]
+  ],
+  "safety_passage-003/1": [
+   [
+    0.263140522875817,
+    0.5608636363636363,
+    0.8739640522875813,
+    0.5760151515151515
    ]
   ],
   "lab_and_purpose-23/0": [
@@ -4586,6 +6343,45 @@
     0.5608636363636363,
     0.7462745098039216,
     0.5760151515151515
+   ]
+  ],
+  "safety_passage-004/0": [],
+  "safety_passage-005/0": [
+   [
+    0.1470980392156863,
+    0.13407070707070703,
+    0.7925882352941175,
+    0.14922222222222217
+   ],
+   [
+    0.1470980392156863,
+    0.15410858585858583,
+    0.2730588235294117,
+    0.16926010101010097
+   ]
+  ],
+  "safety_passage-006/0": [
+   [
+    0.1470980392156863,
+    0.4717727272727273,
+    0.5412777777777781,
+    0.4869242424242424
+   ]
+  ],
+  "safety_passage-007/0": [
+   [
+    0.11768627450980393,
+    0.8294368686868687,
+    0.5877647058823531,
+    0.8445883838383839
+   ]
+  ],
+  "safety_passage-008/0": [
+   [
+    0.11768627450980393,
+    0.0940707070707071,
+    0.5473137254901961,
+    0.10922222222222225
    ]
   ],
   "endpoint_assays-01/3": [

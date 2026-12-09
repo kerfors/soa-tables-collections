@@ -141,12 +141,71 @@
  "rows": [
   {
    "kind": "activity",
+   "xact_id": "xact-001",
+   "activity": "Informed Consent/Assent",
+   "iri": "https://kerfors.github.io/soa-tables/id/sha256/a8d99ff6cc71428fd7004f62e218761e110852d1caf8b8b2b7c13606f48dacec/soa-tables-v1/u-t01-r005",
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from eligibility_criterion",
+    "AI link from safety_passage"
+   ],
+   "links": [
+    {
+     "entry_id": "eligibility_criterion-003",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Informed consent/assent is named as a requirement and is not a measurement.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-002",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Informed consent is used only as a time anchor.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-003",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Informed consent is used only as a time anchor.",
+     "spot_check": false,
+     "status": "to review"
+    }
+   ],
+   "spot_check": false,
+   "section_status": "to review"
+  },
+  {
+   "kind": "activity",
    "xact_id": "xact-003",
    "activity": "HAE Diagnostic Lab Test",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/a8d99ff6cc71428fd7004f62e218761e110852d1caf8b8b2b7c13606f48dacec/soa-tables-v1/u-t01-r007",
-   "status": "accepted",
+   "status": "partly decided",
    "auto": false,
    "why_review": [
+    "AI link from eligibility_criterion",
     "quote not found"
    ],
    "links": [
@@ -158,9 +217,65 @@
      "basis_found": true,
      "program_check": null,
      "decision": "adec-001"
+    },
+    {
+     "entry_id": "eligibility_criterion-002",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "This criterion uses HAE diagnostic lab testing results, which the HAE Diagnostic Lab Test activity produces.",
+     "spot_check": true,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": true,
+   "section_status": "to review"
+  },
+  {
+   "kind": "activity",
+   "xact_id": "xact-004",
+   "activity": "Medical History",
+   "iri": "https://kerfors.github.io/soa-tables/id/sha256/a8d99ff6cc71428fd7004f62e218761e110852d1caf8b8b2b7c13606f48dacec/soa-tables-v1/u-t01-r008",
+   "status": "auto-accepted",
+   "auto": true,
+   "why_review": [],
+   "links": [
+    {
+     "entry_id": "eligibility_criterion-001",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "The criterion relies on the documented medical history to confirm the HAE diagnosis.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-004",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Pre-dose events are captured through the medical history activity.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    }
+   ],
+   "spot_check": false,
+   "section_status": "auto-accepted"
   },
   {
    "kind": "activity",
@@ -225,9 +340,24 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "safety_passage-001",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Physical examination findings are used to detect and record AEs.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "auto-accepted"
   },
   {
    "kind": "activity",
@@ -257,9 +387,10 @@
    "xact_id": "xact-009",
    "activity": "Safety Laboratory",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/a8d99ff6cc71428fd7004f62e218761e110852d1caf8b8b2b7c13606f48dacec/soa-tables-v1/u-t01-r013",
-   "status": "accepted",
+   "status": "partly decided",
    "auto": false,
    "why_review": [
+    "AI link from eligibility_criterion",
     "quote not found"
    ],
    "links": [
@@ -352,9 +483,80 @@
      "basis_found": true,
      "program_check": null,
      "decision": "adec-005"
+    },
+    {
+     "entry_id": "eligibility_criterion-002",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "C1-INH functional level and C4 level are detail items of the Safety Laboratory (C1-Esterase Inhibitor Activity, Complement C4).",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "eligibility_criterion-004",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "ALT is a Safety Laboratory analyte, and the criterion uses its value.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "eligibility_criterion-005",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "AST is a Safety Laboratory analyte, and the criterion uses its value.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "eligibility_criterion-006",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Direct bilirubin is a Safety Laboratory analyte, and the criterion uses its value.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "eligibility_criterion-007",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "INR is a Safety Laboratory analyte, and the criterion uses its value.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
@@ -433,6 +635,61 @@
     }
    ],
    "spot_check": false
+  },
+  {
+   "kind": "activity",
+   "xact_id": "xact-015",
+   "activity": "Dose",
+   "iri": "https://kerfors.github.io/soa-tables/id/sha256/a8d99ff6cc71428fd7004f62e218761e110852d1caf8b8b2b7c13606f48dacec/soa-tables-v1/u-t01-r019",
+   "status": "auto-accepted",
+   "auto": true,
+   "why_review": [],
+   "links": [
+    {
+     "entry_id": "eligibility_criterion-008",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "The IMP dose is used only as a time anchor.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-002",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "The first dose is only a time anchor for the AE observation period.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-004",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "The first dose is only a time anchor.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    }
+   ],
+   "spot_check": false,
+   "section_status": "auto-accepted"
   },
   {
    "kind": "activity",
@@ -522,18 +779,34 @@
      "basis_found": true,
      "program_check": null,
      "decision": "adec-012"
+    },
+    {
+     "entry_id": "eligibility_criterion-008",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "The text asks for the GA-NRS assessment to be completed.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "auto-accepted"
   },
   {
    "kind": "activity",
    "xact_id": "xact-022",
    "activity": "Adverse Event Review",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/a8d99ff6cc71428fd7004f62e218761e110852d1caf8b8b2b7c13606f48dacec/soa-tables-v1/u-t01-r026",
-   "status": "accepted",
+   "status": "partly decided",
    "auto": false,
    "why_review": [
+    "AI link from safety_passage",
     "quote not found"
    ],
    "links": [
@@ -545,9 +818,66 @@
      "basis_found": true,
      "program_check": null,
      "decision": "adec-013"
+    },
+    {
+     "entry_id": "safety_passage-001",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Describes the collection and recording of AEs, which is the Adverse Event Review activity.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-002",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Defines the AE review and follow-up period.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-003",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Describes the recording of SAEs, which is part of the AE review.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-004",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Defines the AE recording done in the AE review.",
+     "spot_check": true,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": true,
+   "section_status": "to review"
   }
  ],
  "entries": {
@@ -1841,7 +2171,305 @@
    ],
    "items": [],
    "ai_reason": ""
+  },
+  "eligibility_criterion-001": {
+   "kind": "eligibility_criterion",
+   "label": "9.1 Inclusion Criteria",
+   "pages": [
+    31
+   ],
+   "attrs": {},
+   "sections": [
+    "9.1 Inclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 31,
+     "quote": "Confirmed diagnosis of HAE type I or II at any time in the medical history",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-002": {
+   "kind": "eligibility_criterion",
+   "label": "9.1 Inclusion Criteria",
+   "pages": [
+    31
+   ],
+   "attrs": {},
+   "sections": [
+    "9.1 Inclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 31,
+     "quote": "C1-INH functional level <40% of the normal level",
+     "status": "found"
+    },
+    {
+     "page": 31,
+     "quote": "Diagnostic testing results obtained prior to randomization that confirm HAE type I or II",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-003": {
+   "kind": "eligibility_criterion",
+   "label": "9.1 Inclusion Criteria",
+   "pages": [
+    32
+   ],
+   "attrs": {},
+   "sections": [
+    "9.1 Inclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 32,
+     "quote": "Patient provides signed informed consent or assent",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-004": {
+   "kind": "eligibility_criterion",
+   "label": "9.2 Exclusion Criteria",
+   "pages": [
+    33
+   ],
+   "attrs": {},
+   "sections": [
+    "9.2 Exclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 33,
+     "quote": "Alanine aminotransferase (ALT) >2x upper limit of normal (ULN)",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-005": {
+   "kind": "eligibility_criterion",
+   "label": "9.2 Exclusion Criteria",
+   "pages": [
+    33
+   ],
+   "attrs": {},
+   "sections": [
+    "9.2 Exclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 33,
+     "quote": "Aspartate aminotransferase (AST) >2x ULN",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-006": {
+   "kind": "eligibility_criterion",
+   "label": "9.2 Exclusion Criteria",
+   "pages": [
+    33
+   ],
+   "attrs": {},
+   "sections": [
+    "9.2 Exclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 33,
+     "quote": "Bilirubin direct >1.25x ULN",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-007": {
+   "kind": "eligibility_criterion",
+   "label": "9.2 Exclusion Criteria",
+   "pages": [
+    33
+   ],
+   "attrs": {},
+   "sections": [
+    "9.2 Exclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 33,
+     "quote": "International normalized ratio (INR) >1.2",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-008": {
+   "kind": "eligibility_criterion",
+   "label": "16.3.1 First, Second, and Third Eligible HAE Attack (Televisit)",
+   "pages": [
+    52
+   ],
+   "attrs": {},
+   "sections": [
+    "16.3.1 First, Second, and Third Eligible HAE Attack (Televisit)"
+   ],
+   "quotes": [
+    {
+     "page": 52,
+     "quote": "and GA-NRS through 48-hour period following first dose of IMP",
+     "status": "found"
+    },
+    {
+     "page": 52,
+     "quote": "following first dose of IMP",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-001": {
+   "kind": "safety_passage",
+   "label": "15 ADVERSE EVENTS AND SERIOUS ADVERSE EVENTS",
+   "pages": [
+    44
+   ],
+   "attrs": {},
+   "sections": [
+    "15 ADVERSE EVENTS AND SERIOUS ADVERSE EVENTS"
+   ],
+   "quotes": [
+    {
+     "page": 44,
+     "quote": "revealed by observation, physical examination, or other diagnostic procedures will be recorded",
+     "status": "found"
+    },
+    {
+     "page": 44,
+     "quote": "All AEs spontaneously reported by the patient",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-002": {
+   "kind": "safety_passage",
+   "label": "15 ADVERSE EVENTS AND SERIOUS ADVERSE EVENTS",
+   "pages": [
+    44
+   ],
+   "attrs": {},
+   "sections": [
+    "15 ADVERSE EVENTS AND SERIOUS ADVERSE EVENTS"
+   ],
+   "quotes": [
+    {
+     "page": 44,
+     "quote": "from the time of the patient’s first dose of IMP",
+     "status": "found"
+    },
+    {
+     "page": 44,
+     "quote": "The period of observation for AEs extends from the time of the patient’s first dose of IMP until the Final/ET Visit",
+     "status": "found"
+    },
+    {
+     "page": 44,
+     "quote": "from the time of signing the informed consent",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-003": {
+   "kind": "safety_passage",
+   "label": "15.2 Serious Adverse Events",
+   "pages": [
+    44
+   ],
+   "attrs": {},
+   "sections": [
+    "15.2 Serious Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 44,
+     "quote": "SAEs will be recorded",
+     "status": "found"
+    },
+    {
+     "page": 44,
+     "quote": "from the time of signing the informed consent",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-004": {
+   "kind": "safety_passage",
+   "label": "15.1 Adverse Events",
+   "pages": [
+    44
+   ],
+   "attrs": {},
+   "sections": [
+    "15.1 Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 44,
+     "quote": "Any non-serious AEs occurring prior to the first dose of IMP should be recorded as medical history",
+     "status": "found"
+    },
+    {
+     "page": 44,
+     "quote": "from the first dose of IMP",
+     "status": "found"
+    },
+    {
+     "page": 44,
+     "quote": "AEs will be recorded from the first dose of IMP up to and including the Final Visit/ET",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
   }
+ },
+ "section_links": {
+  "generated_at": "2026-12-09T18:15:59Z",
+  "producer_commit": "17be0ae404bec4d37e7b0519acf26b729249f899",
+  "rule_version": "section-candidates 0.1.0",
+  "model": "claude-opus-5-5"
  },
  "boxes": {
   "instruments-05/1": [
@@ -2161,6 +2789,70 @@
     0.46011719696969705,
     0.567397470588235,
     0.47398083333333335
+   ]
+  ],
+  "eligibility_criterion-001/0": [
+   [
+    0.1461494117647057,
+    0.3407928787878788,
+    0.7285917647058822,
+    0.3546565151515152
+   ]
+  ],
+  "eligibility_criterion-002/0": [
+   [
+    0.22727941176470556,
+    0.4122321969696971,
+    0.6174623235294117,
+    0.42609583333333345
+   ]
+  ],
+  "eligibility_criterion-002/1": [
+   [
+    0.22726147058823504,
+    0.3962474242424243,
+    0.9117747647058823,
+    0.41011106060606073
+   ]
+  ],
+  "eligibility_criterion-003/0": [
+   [
+    0.14621656862745105,
+    0.555928787878788,
+    0.5829478627450982,
+    0.5697924242424243
+   ]
+  ],
+  "eligibility_criterion-004/0": [
+   [
+    0.19246470588235295,
+    0.2465478787878787,
+    0.7014899705882354,
+    0.2604115151515151
+   ]
+  ],
+  "eligibility_criterion-005/0": [
+   [
+    0.19248264705882362,
+    0.2663174242424241,
+    0.5405809411764708,
+    0.2801810606060605
+   ]
+  ],
+  "eligibility_criterion-006/0": [
+   [
+    0.19246470588235304,
+    0.2860869696969695,
+    0.4056937941176471,
+    0.2999506060606059
+   ]
+  ],
+  "eligibility_criterion-007/0": [
+   [
+    0.19248264705882362,
+    0.30585651515151496,
+    0.5126501176470588,
+    0.3197201515151513
    ]
   ],
   "measurements-04/1": [
@@ -2764,6 +3456,104 @@
     0.6588087121212121
    ]
   ],
+  "safety_passage-001/0": [
+   [
+    0.10932155882352931,
+    0.8845108333333337,
+    0.8655690588235295,
+    0.8983744696969701
+   ]
+  ],
+  "safety_passage-001/1": [
+   [
+    0.08836088235294101,
+    0.868526060606061,
+    0.4460756470588235,
+    0.8823896969696974
+   ]
+  ],
+  "safety_passage-002/0": [
+   [
+    0.4221367352941175,
+    0.7659490151515155,
+    0.7748943529411764,
+    0.7798126515151518
+   ]
+  ],
+  "safety_passage-002/1": [
+   [
+    0.08834294117647037,
+    0.7659490151515155,
+    0.911830382352941,
+    0.7798126515151518
+   ],
+   [
+    0.08834294117647039,
+    0.7819337878787882,
+    0.12734885294117626,
+    0.7957974242424246
+   ]
+  ],
+  "safety_passage-002/2": [
+   [
+    0.2649648529411762,
+    0.7112569696969699,
+    0.6173618529411771,
+    0.7251206060606064
+   ]
+  ],
+  "safety_passage-003/0": [
+   [
+    0.08832499999999978,
+    0.7112569696969699,
+    0.2610267647058822,
+    0.7251206060606064
+   ]
+  ],
+  "safety_passage-003/1": [
+   [
+    0.2649648529411762,
+    0.7112569696969699,
+    0.6173618529411771,
+    0.7251206060606064
+   ]
+  ],
+  "safety_passage-004/0": [
+   [
+    0.666210294117647,
+    0.28988560606060615,
+    0.9117891176470587,
+    0.30374924242424256
+   ],
+   [
+    0.0882711764705881,
+    0.30587037878787887,
+    0.621696441176471,
+    0.3197340151515153
+   ]
+  ],
+  "safety_passage-004/1": [
+   [
+    0.16382685294117635,
+    0.28988560606060615,
+    0.3625504999999999,
+    0.30374924242424256
+   ]
+  ],
+  "safety_passage-004/2": [
+   [
+    0.8202352941176471,
+    0.2739008333333334,
+    0.911677882352941,
+    0.2877644696969698
+   ],
+   [
+    0.0882711764705881,
+    0.28988560606060615,
+    0.6616693823529411,
+    0.30374924242424256
+   ]
+  ],
   "instruments-06/0": [
    [
     0.08823529411764706,
@@ -2960,6 +3750,22 @@
     0.2766260606060605,
     0.5705874117647061,
     0.2904896969696969
+   ]
+  ],
+  "eligibility_criterion-008/0": [
+   [
+    0.14706441176470597,
+    0.17223287878787868,
+    0.6546202941176471,
+    0.1860965151515151
+   ]
+  ],
+  "eligibility_criterion-008/1": [
+   [
+    0.4449130588235295,
+    0.17223287878787868,
+    0.6546202941176471,
+    0.1860965151515151
    ]
   ],
   "instruments-02/2": [

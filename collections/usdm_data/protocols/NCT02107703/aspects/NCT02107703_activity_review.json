@@ -54,9 +54,12 @@
    "xact_id": "xact-002",
    "activity": "Informed Consent Form signed",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/soa-tables-v1/u-t01-r008",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from eligibility_criterion",
+    "AI link from safety_passage"
+   ],
    "links": [
     {
      "entry_id": "cross_references-03",
@@ -75,9 +78,52 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "eligibility_criterion-004",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Informed consent is named as a requirement; no measurement is involved.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-007",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Informed consent is used only as a time anchor.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-013",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Informed consent is used only as a time anchor.",
+     "spot_check": false,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
@@ -108,6 +154,33 @@
     }
    ],
    "spot_check": false
+  },
+  {
+   "kind": "activity",
+   "xact_id": "xact-005",
+   "activity": "Medical History",
+   "iri": "https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/soa-tables-v1/u-t01-r011",
+   "status": "auto-accepted",
+   "auto": true,
+   "why_review": [],
+   "links": [
+    {
+     "entry_id": "safety_passage-014",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "The recorded medical history is used to decide whether an event is an SAE.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    }
+   ],
+   "spot_check": false,
+   "section_status": "auto-accepted"
   },
   {
    "kind": "activity",
@@ -216,9 +289,11 @@
    "xact_id": "xact-011",
    "activity": "Vital Signs (Temp, BP, HR, RR)",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/soa-tables-v1/u-t01-r017",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from safety_passage"
+   ],
    "links": [
     {
      "entry_id": "measurements-01",
@@ -246,18 +321,35 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "safety_passage-006",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Vital sign findings are to be reported as AEs.",
+     "spot_check": false,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
    "xact_id": "xact-012",
    "activity": "ECOG performance status",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/soa-tables-v1/u-t01-r018",
-   "status": "accepted",
+   "status": "partly decided",
    "auto": false,
    "why_review": [
+    "AI link from eligibility_criterion",
+    "AI link from objective_endpoint",
     "quote not found"
    ],
    "links": [
@@ -305,9 +397,66 @@
      "basis_found": true,
      "program_check": null,
      "decision": "adec-001"
+    },
+    {
+     "entry_id": "eligibility_criterion-008",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Criterion uses the ECOG performance status score.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-007",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Endpoint uses ECOG performance status assessments.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-010",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Endpoint uses ECOG performance status values.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-015",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Endpoint defined by ECOG performance status evaluations.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
@@ -353,9 +502,13 @@
    "xact_id": "xact-015",
    "activity": "Radiologic imaging according to RECIST",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/soa-tables-v1/u-t01-r021",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from eligibility_criterion",
+    "AI link from objective_endpoint",
+    "AI link from safety_passage"
+   ],
    "links": [
     {
      "entry_id": "measurements-05",
@@ -392,9 +545,66 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "eligibility_criterion-003",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Measurable disease per RECIST is established by the RECIST radiologic imaging activity.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-010",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Response endpoints are assessed by RECIST radiologic imaging.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-001",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Progression by RECIST v1.1 is determined from the protocol's RECIST radiologic imaging.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-005",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "The text asks for continued tumour response assessment by the baseline radiologic method.",
+     "spot_check": true,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": true,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
@@ -497,9 +707,11 @@
    "xact_id": "xact-018",
    "activity": "Survival Information",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/soa-tables-v1/u-t01-r024",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from objective_endpoint"
+   ],
    "links": [
     {
      "entry_id": "cross_references-08",
@@ -518,18 +730,78 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "objective_endpoint-002",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "OS endpoint is derived from survival information collection.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-003",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "OS rate relies on survival information.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-010",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "OS derived from survival information.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-011",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "OS derived from survival information including last known alive date.",
+     "spot_check": false,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
    "xact_id": "xact-019",
    "activity": "Adverse Event Collection/CTCAE Grading",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/soa-tables-v1/u-t01-r025",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from objective_endpoint",
+    "AI link from safety_passage"
+   ],
    "links": [
     {
      "entry_id": "instruments-06",
@@ -557,9 +829,80 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "objective_endpoint-004",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Safety endpoint uses AE collection with CTCAE grading.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-007",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Describes the AE collection procedure.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-008",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Asks for the AE collection to be done.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-009",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Describes the CTCAE grading of AEs.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-010",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Describes the AE collection and CTCAE grading.",
+     "spot_check": false,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": true,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
@@ -626,9 +969,178 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "eligibility_criterion-005",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "ANC, platelets and hemoglobin thresholds use the hematology panel results.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-015",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Haematology analyte listed as a hepatic monitoring test.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-016",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Haematology analyte listed as a hepatic monitoring test.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-017",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Haematology analyte listed as a hepatic monitoring test.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-018",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Haematology analyte listed as a hepatic monitoring test.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-019",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Haematology analyte listed as a hepatic monitoring test.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-020",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Haematology analyte listed as a hepatic monitoring test.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-021",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Haematology analyte listed as a hepatic monitoring test.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-022",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Haematology analyte listed as a hepatic monitoring test.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-023",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Haematology analyte listed as a hepatic monitoring test.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-024",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Haematology analyte listed as a hepatic monitoring test.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-030",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "mention",
+     "basis": "detail item",
+     "reason": "Only an abbreviation definition, not a use of the test.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "auto-accepted"
   },
   {
    "kind": "activity",
@@ -667,19 +1179,133 @@
      "basis_found": true,
      "program_check": null,
      "decision": "adec-002"
+    },
+    {
+     "entry_id": "eligibility_criterion-006",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Bilirubin and ALT are analytes of the serum chemistry panel.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "eligibility_criterion-007",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Creatinine is an analyte of the serum chemistry panel.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-025",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Chemistry analyte listed as a hepatic monitoring test.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-026",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Chemistry analyte listed as a hepatic monitoring test.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-027",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Chemistry analyte listed as a hepatic monitoring test.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-028",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Chemistry analyte listed as a hepatic monitoring test.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-029",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Chemistry analyte listed as a hepatic monitoring test.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-030",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "mention",
+     "basis": "detail item",
+     "reason": "Only an abbreviation definition, not a use of the test.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "auto-accepted"
   },
   {
    "kind": "activity",
    "xact_id": "xact-024",
    "activity": "Local FSH and estradiol levels",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/soa-tables-v1/u-t01-r030",
-   "status": "accepted",
+   "status": "partly decided",
    "auto": false,
    "why_review": [
-    "AI link"
+    "AI link",
+    "AI link from eligibility_criterion"
    ],
    "links": [
     {
@@ -717,9 +1343,24 @@
      "basis_found": true,
      "program_check": null,
      "decision": "adec-003"
+    },
+    {
+     "entry_id": "eligibility_criterion-001",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Criterion uses FSH and estradiol levels, the detail items of this local lab activity.",
+     "spot_check": false,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
@@ -756,18 +1397,35 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "eligibility_criterion-002",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Criterion requires a negative serum pregnancy test result.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "auto-accepted"
   },
   {
    "kind": "activity",
    "xact_id": "xact-026",
    "activity": "Central pharmacokinetic (PK) sampling",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/soa-tables-v1/u-t01-r032",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from objective_endpoint"
+   ],
    "links": [
     {
      "entry_id": "lab_and_purpose-05",
@@ -795,9 +1453,24 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "objective_endpoint-006",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "PK objective measured by PK sampling.",
+     "spot_check": true,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": true,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
@@ -834,9 +1507,11 @@
    "xact_id": "xact-028",
    "activity": "Biomarker plasma sample",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/soa-tables-v1/u-t01-r034",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from objective_endpoint"
+   ],
    "links": [
     {
      "entry_id": "lab_and_purpose-07",
@@ -855,18 +1530,35 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "objective_endpoint-009",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Exploratory biomarker objective uses biomarker samples.",
+     "spot_check": false,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
    "xact_id": "xact-029",
    "activity": "Local ECG",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/soa-tables-v1/u-t01-r035",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from safety_passage"
+   ],
    "links": [
     {
      "entry_id": "measurements-03",
@@ -894,9 +1586,24 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "safety_passage-006",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "ECG findings are to be reported as AEs.",
+     "spot_check": false,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
@@ -933,9 +1640,12 @@
    "xact_id": "xact-032",
    "activity": "Fulvestrant Therapy",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/soa-tables-v1/u-t01-r038",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from objective_endpoint",
+    "AI link from safety_passage"
+   ],
    "links": [
     {
      "entry_id": "cross_references-03",
@@ -963,18 +1673,64 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "objective_endpoint-001",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Fulvestrant therapy named as treatment arm, not a measurement.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-002",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Study drug is named as the subject of management text.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-004",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Study drug is named as the subject of dose management.",
+     "spot_check": false,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
    "xact_id": "xact-033",
    "activity": "LY2835219 Therapy",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/soa-tables-v1/u-t01-r039",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from objective_endpoint",
+    "AI link from safety_passage"
+   ],
    "links": [
     {
      "entry_id": "cross_references-03",
@@ -1002,18 +1758,63 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "objective_endpoint-001",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Study drug named as treatment compared, not a measurement.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-002",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Study drug is named as the subject of management text.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-003",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Study drug is named as the subject of dose management.",
+     "spot_check": false,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
    "xact_id": "xact-035",
    "activity": "BPI, EORTC QLQ-C30, EORTC BR23, EQ-5D 5L",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/soa-tables-v1/u-t01-r041",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from objective_endpoint"
+   ],
    "links": [
     {
      "entry_id": "instruments-01",
@@ -1068,18 +1869,35 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "objective_endpoint-005",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Endpoint measured by the BPI, EORTC QLQ-C30, BR23 and EQ-5D 5L questionnaires.",
+     "spot_check": false,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
    "xact_id": "xact-036",
    "activity": "Skeletal-Related Events assessment",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/e6d23e99854c9432cf0596096e669a006b2602eb4ca2c8bf72e95d5264238852/soa-tables-v1/u-t01-r042",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from objective_endpoint"
+   ],
    "links": [
     {
      "entry_id": "cross_references-20",
@@ -1098,9 +1916,80 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "objective_endpoint-008",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Endpoint measured by the skeletal-related events assessment.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-010",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "SRE endpoint relies on SRE assessment.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-012",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Describes the skeletal-related events assessment.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-013",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Endpoint uses SRE assessments.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-014",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Requests collection of SRE assessment data.",
+     "spot_check": false,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
@@ -1128,9 +2017,66 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "objective_endpoint-012",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Hospitalization days are captured as data for SREs.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-011",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Hospitalization is named as an SAE outcome criterion, not as the health-outcomes collection.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-012",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Named only within the SAE definition.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-014",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Named only in SAE reporting rules.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "auto-accepted"
   },
   {
    "kind": "activity",
@@ -1158,9 +2104,24 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "eligibility_criterion-005",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Transfusion is named as a permitted intervention, not as the health outcome data collection itself.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "auto-accepted"
   },
   {
    "kind": "no_activity",
@@ -3617,7 +4578,1176 @@
    ],
    "items": [],
    "ai_reason": ""
+  },
+  "eligibility_criterion-001": {
+   "kind": "eligibility_criterion",
+   "label": "7.1 Inclusion Criteria",
+   "pages": [
+    24
+   ],
+   "attrs": {},
+   "sections": [
+    "7.1 Inclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 24,
+     "quote": "follicle-stimulating hormone (FSH) and estradiol levels in the postmenopausal range",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-002": {
+   "kind": "eligibility_criterion",
+   "label": "7.1 Inclusion Criteria",
+   "pages": [
+    24
+   ],
+   "attrs": {},
+   "sections": [
+    "7.1 Inclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 24,
+     "quote": "have a negative serum pregnancy test at baseline",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-003": {
+   "kind": "eligibility_criterion",
+   "label": "7.1 Inclusion Criteria",
+   "pages": [
+    24
+   ],
+   "attrs": {},
+   "sections": [
+    "7.1 Inclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 24,
+     "quote": "Measurable and nonmeasurable disease are defined according to the Response Evaluation Criteria in Solid Tumors",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-004": {
+   "kind": "eligibility_criterion",
+   "label": "7.1 Inclusion Criteria",
+   "pages": [
+    24
+   ],
+   "attrs": {},
+   "sections": [
+    "7.1 Inclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 24,
+     "quote": "have given written informed consent prior to any study-specific procedures",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-005": {
+   "kind": "eligibility_criterion",
+   "label": "7.1 Inclusion Criteria",
+   "pages": [
+    24
+   ],
+   "attrs": {},
+   "sections": [
+    "7.1 Inclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 24,
+     "quote": "absolute neutrophil count ≥1.5 × 109/L, platelets ≥100 × 109/L, and hemoglobin ≥8 g/dL",
+     "status": "found"
+    },
+    {
+     "page": 24,
+     "quote": "Patients may receive erythrocyte transfusions to achieve this hemoglobin level",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-006": {
+   "kind": "eligibility_criterion",
+   "label": "7.1 Inclusion Criteria",
+   "pages": [
+    24
+   ],
+   "attrs": {},
+   "sections": [
+    "7.1 Inclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 24,
+     "quote": "bilirubin ≤1.5 times upper limit of normal (ULN) and alanine aminotransferase (ALT) ≤3.0 times ULN",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-007": {
+   "kind": "eligibility_criterion",
+   "label": "7.1 Inclusion Criteria",
+   "pages": [
+    24
+   ],
+   "attrs": {},
+   "sections": [
+    "7.1 Inclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 24,
+     "quote": "serum creatinine ≤1.5 times ULN",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-008": {
+   "kind": "eligibility_criterion",
+   "label": "7.1 Inclusion Criteria",
+   "pages": [
+    24
+   ],
+   "attrs": {},
+   "sections": [
+    "7.1 Inclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 24,
+     "quote": "have a performance status ≤1 on the ECOG scale",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-001": {
+   "kind": "objective_endpoint",
+   "label": "6.1 Primary Objective",
+   "pages": [
+    22
+   ],
+   "attrs": {},
+   "sections": [
+    "6.1 Primary Objective"
+   ],
+   "quotes": [
+    {
+     "page": 22,
+     "quote": "compare LY2835219 plus fulvestrant versus placebo plus fulvestrant",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-002": {
+   "kind": "objective_endpoint",
+   "label": "6.2 Secondary Objectives",
+   "pages": [
+    22
+   ],
+   "attrs": {},
+   "sections": [
+    "6.2 Secondary Objectives"
+   ],
+   "quotes": [
+    {
+     "page": 22,
+     "quote": "overall survival (OS)",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-003": {
+   "kind": "objective_endpoint",
+   "label": "6.2 Secondary Objectives",
+   "pages": [
+    22
+   ],
+   "attrs": {},
+   "sections": [
+    "6.2 Secondary Objectives"
+   ],
+   "quotes": [
+    {
+     "page": 22,
+     "quote": "OS rate at 1, 2, and 3 years",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-004": {
+   "kind": "objective_endpoint",
+   "label": "6.2 Secondary Objectives",
+   "pages": [
+    22
+   ],
+   "attrs": {},
+   "sections": [
+    "6.2 Secondary Objectives"
+   ],
+   "quotes": [
+    {
+     "page": 22,
+     "quote": "Common Terminology Criteria for Adverse Events (CTCAE Version 4.03)",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-005": {
+   "kind": "objective_endpoint",
+   "label": "6.2 Secondary Objectives",
+   "pages": [
+    22
+   ],
+   "attrs": {},
+   "sections": [
+    "6.2 Secondary Objectives"
+   ],
+   "quotes": [
+    {
+     "page": 22,
+     "quote": "Brief Pain Inventory (BPI), the European Organization for Research and Treatment of Cancer Quality of Life Questionnaire-Core 30 (EORTC QLQ-C30)",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-006": {
+   "kind": "objective_endpoint",
+   "label": "6.2 Secondary Objectives",
+   "pages": [
+    22
+   ],
+   "attrs": {},
+   "sections": [
+    "6.2 Secondary Objectives"
+   ],
+   "quotes": [
+    {
+     "page": 22,
+     "quote": "pharmacokinetics (PK) of LY2835219, its metabolites, and fulvestrant",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-007": {
+   "kind": "objective_endpoint",
+   "label": "6.2 Secondary Objectives",
+   "pages": [
+    22
+   ],
+   "attrs": {},
+   "sections": [
+    "6.2 Secondary Objectives"
+   ],
+   "quotes": [
+    {
+     "page": 22,
+     "quote": "time to worsening of Eastern Cooperative Oncology Group (ECOG) performance status",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-008": {
+   "kind": "objective_endpoint",
+   "label": "6.2 Secondary Objectives",
+   "pages": [
+    22
+   ],
+   "attrs": {},
+   "sections": [
+    "6.2 Secondary Objectives"
+   ],
+   "quotes": [
+    {
+     "page": 22,
+     "quote": "time to first skeletal-related event (SRE",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-009": {
+   "kind": "objective_endpoint",
+   "label": "6.3 Exploratory Objectives",
+   "pages": [
+    22
+   ],
+   "attrs": {},
+   "sections": [
+    "6.3 Exploratory Objectives"
+   ],
+   "quotes": [
+    {
+     "page": 22,
+     "quote": "To explore potential biomarkers related to the retinoblastoma (Rb) pathway",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-010": {
+   "kind": "objective_endpoint",
+   "label": "10.1.4 Secondary Efficacy Measures / Endpoint Definition",
+   "pages": [
+    42
+   ],
+   "attrs": {},
+   "sections": [
+    "10.1.4 Secondary Efficacy Measures / Endpoint Definition"
+   ],
+   "quotes": [
+    {
+     "page": 42,
+     "quote": "The proportion of patients with CR or PR according to RECIST v1.1",
+     "status": "found"
+    },
+    {
+     "page": 42,
+     "quote": "Time to Worsening ECOG The time from the date of randomization to the date of first PS ≥2",
+     "status": "found"
+    },
+    {
+     "page": 42,
+     "quote": "Overall Survival (OS) The time from the date of randomization to the date of death from any cause",
+     "status": "found"
+    },
+    {
+     "page": 42,
+     "quote": "Time to First Skeletal- The time from the date of randomization to the date of first",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-011": {
+   "kind": "objective_endpoint",
+   "label": "10.1.4 Secondary Efficacy Measures / Endpoint Definition",
+   "pages": [
+    42
+   ],
+   "attrs": {},
+   "sections": [
+    "10.1.4 Secondary Efficacy Measures / Endpoint Definition"
+   ],
+   "quotes": [
+    {
+     "page": 42,
+     "quote": "OS duration is measured from the date of randomization of any study drug to the date of death",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-012": {
+   "kind": "objective_endpoint",
+   "label": "10.1.4 Secondary Efficacy Measures / Endpoint Definition",
+   "pages": [
+    43
+   ],
+   "attrs": {},
+   "sections": [
+    "10.1.4 Secondary Efficacy Measures / Endpoint Definition"
+   ],
+   "quotes": [
+    {
+     "page": 43,
+     "quote": "days of hospitalization",
+     "status": "found"
+    },
+    {
+     "page": 43,
+     "quote": "Patients will be monitored for development of SREs at each cycle",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-013": {
+   "kind": "objective_endpoint",
+   "label": "10.1.4 Secondary Efficacy Measures / Endpoint Definition",
+   "pages": [
+    43
+   ],
+   "attrs": {},
+   "sections": [
+    "10.1.4 Secondary Efficacy Measures / Endpoint Definition"
+   ],
+   "quotes": [
+    {
+     "page": 43,
+     "quote": "censored at the date of their last complete documented assessment for SRE",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-014": {
+   "kind": "objective_endpoint",
+   "label": "10.1.4 Secondary Efficacy Measures / Endpoint Definition",
+   "pages": [
+    43
+   ],
+   "attrs": {},
+   "sections": [
+    "10.1.4 Secondary Efficacy Measures / Endpoint Definition"
+   ],
+   "quotes": [
+    {
+     "page": 43,
+     "quote": "SRE-specific information should be collected until patient death",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-015": {
+   "kind": "objective_endpoint",
+   "label": "10.1.4 Secondary Efficacy Measures / Endpoint Definition",
+   "pages": [
+    43
+   ],
+   "attrs": {},
+   "sections": [
+    "10.1.4 Secondary Efficacy Measures / Endpoint Definition"
+   ],
+   "quotes": [
+    {
+     "page": 43,
+     "quote": "an ECOG performance status evaluation of 2 or worse",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-001": {
+   "kind": "safety_passage",
+   "label": "7.3.1 Discontinuation of Patients",
+   "pages": [
+    26
+   ],
+   "attrs": {},
+   "sections": [
+    "7.3.1 Discontinuation of Patients"
+   ],
+   "quotes": [
+    {
+     "page": 26,
+     "quote": "Progressive disease as defined by RECIST v1.1",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-002": {
+   "kind": "safety_passage",
+   "label": "9.4.1.1.1.1 LY2835219 / Dose Adjustment Oral Dose Frequency",
+   "pages": [
+    34
+   ],
+   "attrs": {},
+   "sections": [
+    "9.4.1.1.1.1 LY2835219 / Dose Adjustment Oral Dose Frequency"
+   ],
+   "quotes": [
+    {
+     "page": 34,
+     "quote": "In the event that LY2835219 or placebo must be discontinued",
+     "status": "found"
+    },
+    {
+     "page": 34,
+     "quote": "a patient may continue to receive fulvestrant",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-003": {
+   "kind": "safety_passage",
+   "label": "9.4.1.1.1 Dose Adjustments",
+   "pages": [
+    34
+   ],
+   "attrs": {},
+   "sections": [
+    "9.4.1.1.1 Dose Adjustments"
+   ],
+   "quotes": [
+    {
+     "page": 34,
+     "quote": "LY2835219 dose adjustments are allowed both within a cycle and between cycles",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-004": {
+   "kind": "safety_passage",
+   "label": "9.4.1.1.1 Dose Adjustments",
+   "pages": [
+    34
+   ],
+   "attrs": {},
+   "sections": [
+    "9.4.1.1.1 Dose Adjustments"
+   ],
+   "quotes": [
+    {
+     "page": 34,
+     "quote": "Dose adjustment for fulvestrant will be determined by the investigator in accordance with the label",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-005": {
+   "kind": "safety_passage",
+   "label": "10.1.2 Efficacy Assessments during the Study Period Postdiscontinuation Follow-Up",
+   "pages": [
+    41
+   ],
+   "attrs": {},
+   "sections": [
+    "10.1.2 Efficacy Assessments during the Study Period Postdiscontinuation Follow-Up"
+   ],
+   "quotes": [
+    {
+     "page": 41,
+     "quote": "periodically evaluate tumor response approximately every 8 weeks",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-006": {
+   "kind": "safety_passage",
+   "label": "10.3.1 Adverse Events",
+   "pages": [
+    47
+   ],
+   "attrs": {},
+   "sections": [
+    "10.3.1 Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 47,
+     "quote": "clinically significant findings from electrocardiograms (ECGs)",
+     "status": "found"
+    },
+    {
+     "page": 47,
+     "quote": "vital sign measurements",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-007": {
+   "kind": "safety_passage",
+   "label": "10.3.1 Adverse Events",
+   "pages": [
+    47
+   ],
+   "attrs": {},
+   "sections": [
+    "10.3.1 Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 47,
+     "quote": "site personnel will record the occurrence and nature of any AEs",
+     "status": "found"
+    },
+    {
+     "page": 47,
+     "quote": "After the ICF is signed",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-008": {
+   "kind": "safety_passage",
+   "label": "10.3.1 Adverse Events",
+   "pages": [
+    47
+   ],
+   "attrs": {},
+   "sections": [
+    "10.3.1 Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 47,
+     "quote": "Patients will be evaluated for AEs at each visit",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-009": {
+   "kind": "safety_passage",
+   "label": "10.3.1 Adverse Events",
+   "pages": [
+    47
+   ],
+   "attrs": {},
+   "sections": [
+    "10.3.1 Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 47,
+     "quote": "The NCI-CTCAE v 4.0 will serve as the reference document for choosing appropriate terminology for, and grading the severity of, all AEs",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-010": {
+   "kind": "safety_passage",
+   "label": "10.3.1 Adverse Events",
+   "pages": [
+    48
+   ],
+   "attrs": {},
+   "sections": [
+    "10.3.1 Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 48,
+     "quote": "collecting the AE verbatim and the CTCAE severity grade",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-011": {
+   "kind": "safety_passage",
+   "label": "10.3.1.1 Serious Adverse Events",
+   "pages": [
+    48
+   ],
+   "attrs": {},
+   "sections": [
+    "10.3.1.1 Serious Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 48,
+     "quote": "initial or prolonged inpatient hospitalization",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-012": {
+   "kind": "safety_passage",
+   "label": "10.3.1.1 Serious Adverse Events",
+   "pages": [
+    48
+   ],
+   "attrs": {},
+   "sections": [
+    "10.3.1.1 Serious Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 48,
+     "quote": "require hospitalization",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-013": {
+   "kind": "safety_passage",
+   "label": "10.3.1.1 Serious Adverse Events",
+   "pages": [
+    48
+   ],
+   "attrs": {},
+   "sections": [
+    "10.3.1.1 Serious Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 48,
+     "quote": "after the patient has signed informed consent",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-014": {
+   "kind": "safety_passage",
+   "label": "10.3.1.1 Serious Adverse Events",
+   "pages": [
+    48
+   ],
+   "attrs": {},
+   "sections": [
+    "10.3.1.1 Serious Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 48,
+     "quote": "already recorded in the patient’s medical history at the time of study enrollment",
+     "status": "found"
+    },
+    {
+     "page": 48,
+     "quote": "Hospitalization or prolongation of hospitalization without a precipitating clinical AE",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-015": {
+   "kind": "safety_passage",
+   "label": "14 References / Hepatic Monitoring Tests",
+   "pages": [
+    81
+   ],
+   "attrs": {},
+   "sections": [
+    "14 References / Hepatic Monitoring Tests"
+   ],
+   "quotes": [
+    {
+     "page": 81,
+     "quote": "Hemoglobin",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-016": {
+   "kind": "safety_passage",
+   "label": "14 References / Hepatic Monitoring Tests",
+   "pages": [
+    81
+   ],
+   "attrs": {},
+   "sections": [
+    "14 References / Hepatic Monitoring Tests"
+   ],
+   "quotes": [
+    {
+     "page": 81,
+     "quote": "Hematocrit",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-017": {
+   "kind": "safety_passage",
+   "label": "14 References / Hepatic Monitoring Tests",
+   "pages": [
+    81
+   ],
+   "attrs": {},
+   "sections": [
+    "14 References / Hepatic Monitoring Tests"
+   ],
+   "quotes": [
+    {
+     "page": 81,
+     "quote": "RBC",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-018": {
+   "kind": "safety_passage",
+   "label": "14 References / Hepatic Monitoring Tests",
+   "pages": [
+    81
+   ],
+   "attrs": {},
+   "sections": [
+    "14 References / Hepatic Monitoring Tests"
+   ],
+   "quotes": [
+    {
+     "page": 81,
+     "quote": "WBC",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-019": {
+   "kind": "safety_passage",
+   "label": "14 References / Hepatic Monitoring Tests",
+   "pages": [
+    81
+   ],
+   "attrs": {},
+   "sections": [
+    "14 References / Hepatic Monitoring Tests"
+   ],
+   "quotes": [
+    {
+     "page": 81,
+     "quote": "Neutrophils, segmented",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-020": {
+   "kind": "safety_passage",
+   "label": "14 References / Hepatic Monitoring Tests",
+   "pages": [
+    81
+   ],
+   "attrs": {},
+   "sections": [
+    "14 References / Hepatic Monitoring Tests"
+   ],
+   "quotes": [
+    {
+     "page": 81,
+     "quote": "Lymphocytes",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-021": {
+   "kind": "safety_passage",
+   "label": "14 References / Hepatic Monitoring Tests",
+   "pages": [
+    81
+   ],
+   "attrs": {},
+   "sections": [
+    "14 References / Hepatic Monitoring Tests"
+   ],
+   "quotes": [
+    {
+     "page": 81,
+     "quote": "Monocytes",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-022": {
+   "kind": "safety_passage",
+   "label": "14 References / Hepatic Monitoring Tests",
+   "pages": [
+    81
+   ],
+   "attrs": {},
+   "sections": [
+    "14 References / Hepatic Monitoring Tests"
+   ],
+   "quotes": [
+    {
+     "page": 81,
+     "quote": "Eosinophils",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-023": {
+   "kind": "safety_passage",
+   "label": "14 References / Hepatic Monitoring Tests",
+   "pages": [
+    81
+   ],
+   "attrs": {},
+   "sections": [
+    "14 References / Hepatic Monitoring Tests"
+   ],
+   "quotes": [
+    {
+     "page": 81,
+     "quote": "Basophils",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-024": {
+   "kind": "safety_passage",
+   "label": "14 References / Hepatic Monitoring Tests",
+   "pages": [
+    81
+   ],
+   "attrs": {},
+   "sections": [
+    "14 References / Hepatic Monitoring Tests"
+   ],
+   "quotes": [
+    {
+     "page": 81,
+     "quote": "Platelets",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-025": {
+   "kind": "safety_passage",
+   "label": "14 References / Hepatic Monitoring Tests",
+   "pages": [
+    81
+   ],
+   "attrs": {},
+   "sections": [
+    "14 References / Hepatic Monitoring Tests"
+   ],
+   "quotes": [
+    {
+     "page": 81,
+     "quote": "Total bilirubin",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-026": {
+   "kind": "safety_passage",
+   "label": "14 References / Hepatic Monitoring Tests",
+   "pages": [
+    81
+   ],
+   "attrs": {},
+   "sections": [
+    "14 References / Hepatic Monitoring Tests"
+   ],
+   "quotes": [
+    {
+     "page": 81,
+     "quote": "Direct bilirubin",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-027": {
+   "kind": "safety_passage",
+   "label": "14 References / Hepatic Monitoring Tests",
+   "pages": [
+    81
+   ],
+   "attrs": {},
+   "sections": [
+    "14 References / Hepatic Monitoring Tests"
+   ],
+   "quotes": [
+    {
+     "page": 81,
+     "quote": "Alkaline phosphatase",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-028": {
+   "kind": "safety_passage",
+   "label": "14 References / Hepatic Monitoring Tests",
+   "pages": [
+    81
+   ],
+   "attrs": {},
+   "sections": [
+    "14 References / Hepatic Monitoring Tests"
+   ],
+   "quotes": [
+    {
+     "page": 81,
+     "quote": "ALT",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-029": {
+   "kind": "safety_passage",
+   "label": "14 References / Hepatic Monitoring Tests",
+   "pages": [
+    81
+   ],
+   "attrs": {},
+   "sections": [
+    "14 References / Hepatic Monitoring Tests"
+   ],
+   "quotes": [
+    {
+     "page": 81,
+     "quote": "AST",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-030": {
+   "kind": "safety_passage",
+   "label": "14 References / Hepatic Monitoring Tests",
+   "pages": [
+    81
+   ],
+   "attrs": {},
+   "sections": [
+    "14 References / Hepatic Monitoring Tests"
+   ],
+   "quotes": [
+    {
+     "page": 81,
+     "quote": "RBC = red blood cells",
+     "status": "found"
+    },
+    {
+     "page": 81,
+     "quote": "ALT = alanine aminotransferase; AST = aspartate aminotransferase",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
   }
+ },
+ "section_links": {
+  "generated_at": "2026-12-09T18:06:29Z",
+  "producer_commit": "17be0ae404bec4d37e7b0519acf26b729249f899",
+  "rule_version": "section-candidates 0.1.0",
+  "model": "claude-opus-5-5"
  },
  "boxes": {
   "instruments-06/3": [
@@ -3676,6 +5806,102 @@
     0.4696363636363633,
     0.7178986928104576,
     0.48478787878787843
+   ]
+  ],
+  "objective_endpoint-001/0": [
+   [
+    0.4553333333333335,
+    0.1544848484848483,
+    0.8698137254901961,
+    0.16963636363636347
+   ],
+   [
+    0.11764705882352951,
+    0.1732727272727271,
+    0.23878758169934655,
+    0.18842424242424224
+   ]
+  ],
+  "objective_endpoint-002/0": [
+   [
+    0.20588235294117674,
+    0.2959999999999997,
+    0.37126797385620947,
+    0.3111515151515149
+   ]
+  ],
+  "objective_endpoint-003/0": [
+   [
+    0.20588235294117674,
+    0.32206060606060577,
+    0.4174411764705885,
+    0.3372121212121209
+   ]
+  ],
+  "objective_endpoint-004/0": [
+   [
+    0.7109934640522877,
+    0.45236363636363597,
+    0.7847058823529413,
+    0.46751515151515116
+   ],
+   [
+    0.20588235294117657,
+    0.4696363636363633,
+    0.7178986928104576,
+    0.48478787878787843
+   ]
+  ],
+  "objective_endpoint-005/0": [
+   [
+    0.4913006535947713,
+    0.4959999999999996,
+    0.8144934640522876,
+    0.5111515151515148
+   ],
+   [
+    0.20588235294117657,
+    0.5132727272727269,
+    0.73540522875817,
+    0.528424242424242
+   ]
+  ],
+  "objective_endpoint-006/0": [
+   [
+    0.20588235294117657,
+    0.5741818181818178,
+    0.7580261437908499,
+    0.5893333333333329
+   ]
+  ],
+  "objective_endpoint-007/0": [
+   [
+    0.20588235294117666,
+    0.605393939393939,
+    0.8452254901960786,
+    0.6205454545454542
+   ],
+   [
+    0.20588235294117666,
+    0.6226666666666664,
+    0.25076797385620936,
+    0.6378181818181815
+   ]
+  ],
+  "objective_endpoint-008/0": [
+   [
+    0.20588235294117663,
+    0.6541818181818179,
+    0.5217745098039218,
+    0.669333333333333
+   ]
+  ],
+  "objective_endpoint-009/0": [
+   [
+    0.20588235294117666,
+    0.7584242424242422,
+    0.7988316993464055,
+    0.7735757575757574
    ]
   ],
   "cross_references-04/0": [
@@ -3750,6 +5976,128 @@
     0.7863030303030304,
     0.41016339869281077,
     0.8014545454545455
+   ]
+  ],
+  "eligibility_criterion-001/0": [
+   [
+    0.23529411764705874,
+    0.26418181818181785,
+    0.7192745098039214,
+    0.279333333333333
+   ],
+   [
+    0.23529411764705874,
+    0.2817575757575754,
+    0.4098823529411764,
+    0.2969090909090905
+   ]
+  ],
+  "eligibility_criterion-002/0": [
+   [
+    0.20588235294117638,
+    0.30842424242424205,
+    0.5872189542483659,
+    0.3235757575757572
+   ]
+  ],
+  "eligibility_criterion-003/0": [
+   [
+    0.20588235294117646,
+    0.42327272727272724,
+    0.819235294117647,
+    0.4384242424242424
+   ],
+   [
+    0.20588235294117646,
+    0.4408484848484848,
+    0.48795424836601314,
+    0.45599999999999996
+   ]
+  ],
+  "eligibility_criterion-004/0": [
+   [
+    0.20588235294117646,
+    0.5647878787878788,
+    0.7958725490196079,
+    0.579939393939394
+   ]
+  ],
+  "eligibility_criterion-005/0": [
+   [
+    0.3475424836601308,
+    0.6184242424242424,
+    0.7281764705882355,
+    0.6336363636363637
+   ],
+   [
+    0.6082352941176472,
+    0.6179006060606062,
+    0.658107843137255,
+    0.6335757575757576
+   ],
+   [
+    0.2352941176470589,
+    0.636,
+    0.5505163398692812,
+    0.6512121212121212
+   ],
+   [
+    0.2964705882352942,
+    0.6354763636363637,
+    0.34656209150326805,
+    0.6511515151515151
+   ]
+  ],
+  "eligibility_criterion-005/1": [
+   [
+    0.560575163398693,
+    0.636,
+    0.8166895424836602,
+    0.6511515151515151
+   ],
+   [
+    0.2352941176470589,
+    0.6535757575757577,
+    0.5895980392156865,
+    0.6687272727272728
+   ]
+  ],
+  "eligibility_criterion-006/0": [
+   [
+    0.3071486928104578,
+    0.7156969696969698,
+    0.7879183006535949,
+    0.7309090909090911
+   ],
+   [
+    0.23529411764705915,
+    0.7332727272727274,
+    0.5577189542483663,
+    0.7484242424242425
+   ]
+  ],
+  "eligibility_criterion-007/0": [
+   [
+    0.28956209150326834,
+    0.759939393939394,
+    0.5521960784313727,
+    0.7751515151515153
+   ]
+  ],
+  "eligibility_criterion-008/0": [
+   [
+    0.20588235294117677,
+    0.7863030303030304,
+    0.41016339869281077,
+    0.8014545454545455
+   ]
+  ],
+  "safety_passage-001/0": [
+   [
+    0.17647058823529413,
+    0.6020606060606056,
+    0.5554901960784313,
+    0.6172121212121208
    ]
   ],
   "cross_references-03/0": [
@@ -3856,6 +6204,50 @@
     0.25812121212121214,
     0.8329411764705882,
     0.2732727272727273
+   ]
+  ],
+  "safety_passage-002/0": [
+   [
+    0.11764705882352941,
+    0.6399393939393939,
+    0.6075424836601312,
+    0.6550909090909091
+   ]
+  ],
+  "safety_passage-002/1": [
+   [
+    0.6124313725490199,
+    0.6399393939393939,
+    0.871967320261437,
+    0.6550909090909091
+   ],
+   [
+    0.11764705882352944,
+    0.6587272727272727,
+    0.20647058823529413,
+    0.6738787878787879
+   ]
+  ],
+  "safety_passage-003/0": [
+   [
+    0.1176470588235296,
+    0.3375151515151514,
+    0.7641209150326799,
+    0.3526666666666665
+   ]
+  ],
+  "safety_passage-004/0": [
+   [
+    0.11764705882352941,
+    0.7060000000000001,
+    0.849862745098039,
+    0.7211515151515152
+   ],
+   [
+    0.11764705882352931,
+    0.7250909090909091,
+    0.16019607843137243,
+    0.7402424242424243
    ]
   ],
   "cross_references-12/0": [
@@ -3972,9 +6364,63 @@
     0.2879684848484849
    ]
   ],
+  "safety_passage-005/0": [
+   [
+    0.6950898692810455,
+    0.3535757575757575,
+    0.8589591503267971,
+    0.3687272727272726
+   ],
+   [
+    0.11764705882352931,
+    0.3726666666666666,
+    0.4731176470588234,
+    0.38781818181818173
+   ]
+  ],
   "cross_references-10/1": [
    [
     0.11764705882352934,
+    0.7105454545454546,
+    0.6408039215686274,
+    0.7256969696969697
+   ]
+  ],
+  "objective_endpoint-010/0": [
+   [
+    0.32509803921568625,
+    0.4739612121212121,
+    0.7757027450980396,
+    0.4866884848484848
+   ]
+  ],
+  "objective_endpoint-010/1": [
+   [
+    0.11764705882352941,
+    0.5412339393939394,
+    0.7549050980392157,
+    0.5539612121212121
+   ]
+  ],
+  "objective_endpoint-010/2": [
+   [
+    0.11764705882352934,
+    0.7105454545454546,
+    0.30733333333333335,
+    0.7256969696969697
+   ]
+  ],
+  "objective_endpoint-010/3": [
+   [
+    0.11764705882352941,
+    0.5745672727272727,
+    0.49237117647058826,
+    0.5872945454545454
+   ]
+  ],
+  "objective_endpoint-011/0": [
+   [
+    0.31725490196078426,
     0.7105454545454546,
     0.6408039215686274,
     0.7256969696969697
@@ -4031,6 +6477,52 @@
    ],
    [
     0.11764705882352978,
+    0.5766060606060606,
+    0.6867614379084972,
+    0.5917575757575757
+   ]
+  ],
+  "objective_endpoint-012/0": [
+   [
+    0.11764705882352969,
+    0.3805454545454545,
+    0.30019117647058846,
+    0.3956969696969697
+   ]
+  ],
+  "objective_endpoint-012/1": [
+   [
+    0.5337254901960786,
+    0.3281212121212121,
+    0.8737271241830069,
+    0.34327272727272723
+   ],
+   [
+    0.11764705882352969,
+    0.3456969696969697,
+    0.2931372549019611,
+    0.3608484848484848
+   ]
+  ],
+  "objective_endpoint-013/0": [
+   [
+    0.2734820261437913,
+    0.48266666666666663,
+    0.8660915032679734,
+    0.4978181818181818
+   ]
+  ],
+  "objective_endpoint-014/0": [
+   [
+    0.11764705882352983,
+    0.5108484848484848,
+    0.6260784313725495,
+    0.526
+   ]
+  ],
+  "objective_endpoint-015/0": [
+   [
+    0.2560310457516343,
     0.5766060606060606,
     0.6867614379084972,
     0.5917575757575757
@@ -4296,6 +6788,126 @@
     0.7911515151515152,
     0.3574493464052292,
     0.8063030303030303
+   ]
+  ],
+  "safety_passage-006/0": [
+   [
+    0.1563529411764707,
+    0.18812121212121208,
+    0.6539215686274511,
+    0.20327272727272722
+   ]
+  ],
+  "safety_passage-006/1": [
+   [
+    0.7003039215686275,
+    0.18812121212121208,
+    0.7721437908496732,
+    0.20327272727272722
+   ],
+   [
+    0.11764705882352951,
+    0.20690909090909085,
+    0.23490196078431386,
+    0.22206060606060601
+   ]
+  ],
+  "safety_passage-007/0": [
+   [
+    0.30697222222222265,
+    0.38569696969696976,
+    0.8052303921568633,
+    0.4008484848484849
+   ]
+  ],
+  "safety_passage-007/1": [
+   [
+    0.11764705882352969,
+    0.38569696969696976,
+    0.30208660130718995,
+    0.4008484848484849
+   ]
+  ],
+  "safety_passage-008/0": [
+   [
+    0.11764705882352988,
+    0.772060606060606,
+    0.4834183006535953,
+    0.7872121212121211
+   ]
+  ],
+  "safety_passage-009/0": [
+   [
+    0.11764705882352988,
+    0.8190303030303031,
+    0.7908954248366017,
+    0.8341818181818182
+   ],
+   [
+    0.11764705882352978,
+    0.8381212121212122,
+    0.5286764705882356,
+    0.8532727272727273
+   ]
+  ],
+  "safety_passage-010/0": [
+   [
+    0.22797549019607846,
+    0.14115151515151506,
+    0.691171568627451,
+    0.1563030303030302
+   ]
+  ],
+  "safety_passage-011/0": [
+   [
+    0.1764705882352944,
+    0.374181818181818,
+    0.5215686274509806,
+    0.38933333333333314
+   ]
+  ],
+  "safety_passage-012/0": [
+   [
+    0.7205163398692814,
+    0.43993939393939374,
+    0.7760653594771244,
+    0.4550909090909089
+   ],
+   [
+    0.11764705882352978,
+    0.45903030303030284,
+    0.23266013071895464,
+    0.474181818181818
+   ]
+  ],
+  "safety_passage-013/0": [
+   [
+    0.43192156862745146,
+    0.5247878787878786,
+    0.7834183006535957,
+    0.5399393939393937
+   ]
+  ],
+  "safety_passage-014/0": [
+   [
+    0.6952549019607845,
+    0.8353939393939391,
+    0.8753986928104578,
+    0.8505454545454544
+   ],
+   [
+    0.11764705882352969,
+    0.8544848484848483,
+    0.5579035947712421,
+    0.8696363636363634
+   ]
+  ],
+  "safety_passage-014/1": [
+   [
+    0.11764705882352969,
+    0.8732727272727271,
+    0.7811307189542487,
+    0.8884242424242422
    ]
   ],
   "measurements-03/0": [
@@ -5566,6 +8178,148 @@
     0.6254763636363636,
     0.4543623529411765,
     0.6382036363636363
+   ]
+  ],
+  "safety_passage-015/0": [
+   [
+    0.1207843137254902,
+    0.2651733333333332,
+    0.20237254901960786,
+    0.277900606060606
+   ]
+  ],
+  "safety_passage-016/0": [
+   [
+    0.1207843137254902,
+    0.2815369696969696,
+    0.19440019607843134,
+    0.29426424242424243
+   ]
+  ],
+  "safety_passage-017/0": [
+   [
+    0.12078431372549013,
+    0.29790060606060603,
+    0.15333999999999995,
+    0.31062787878787884
+   ]
+  ],
+  "safety_passage-018/0": [
+   [
+    0.12078431372549013,
+    0.31426424242424245,
+    0.15765725490196073,
+    0.32699151515151526
+   ]
+  ],
+  "safety_passage-019/0": [
+   [
+    0.12078431372549013,
+    0.33062787878787886,
+    0.27610607843137247,
+    0.34335515151515167
+   ]
+  ],
+  "safety_passage-020/0": [
+   [
+    0.12078431372549013,
+    0.3469915151515153,
+    0.20954718954248358,
+    0.35971878787878797
+   ]
+  ],
+  "safety_passage-021/0": [
+   [
+    0.12078431372549013,
+    0.36335515151515163,
+    0.19309071895424829,
+    0.37608242424242433
+   ]
+  ],
+  "safety_passage-022/0": [
+   [
+    0.12078431372549013,
+    0.37971878787878793,
+    0.19857490196078423,
+    0.39244606060606063
+   ]
+  ],
+  "safety_passage-023/0": [
+   [
+    0.12078431372549013,
+    0.3960824242424243,
+    0.18563006535947704,
+    0.408809696969697
+   ]
+  ],
+  "safety_passage-024/0": [
+   [
+    0.12078431372549013,
+    0.41244606060606065,
+    0.17661620915032675,
+    0.42517333333333335
+   ]
+  ],
+  "safety_passage-025/0": [
+   [
+    0.12078431372549013,
+    0.4612339393939394,
+    0.2157262745098038,
+    0.4739612121212121
+   ]
+  ],
+  "safety_passage-026/0": [
+   [
+    0.12078431372549013,
+    0.4775975757575757,
+    0.22199431372549008,
+    0.4903248484848484
+   ]
+  ],
+  "safety_passage-027/0": [
+   [
+    0.12078431372549009,
+    0.4939612121212121,
+    0.26145189542483643,
+    0.5066884848484848
+   ]
+  ],
+  "safety_passage-028/0": [
+   [
+    0.12078431372549009,
+    0.5103248484848484,
+    0.15241751633986916,
+    0.5230521212121211
+   ]
+  ],
+  "safety_passage-029/0": [
+   [
+    0.12078431372549003,
+    0.5266884848484847,
+    0.15162928104575146,
+    0.5394157575757574
+   ]
+  ],
+  "safety_passage-030/0": [
+   [
+    0.7802463398692814,
+    0.5927490909090909,
+    0.8517159477124184,
+    0.6054763636363636
+   ],
+   [
+    0.13882352941176485,
+    0.6091127272727273,
+    0.21456555555555576,
+    0.62184
+   ]
+  ],
+  "safety_passage-030/1": [
+   [
+    0.22313483607843132,
+    0.5763854545454545,
+    0.6705003262745101,
+    0.5891127272727272
    ]
   ],
   "instruments-05/0": [

@@ -31,12 +31,154 @@
  "rows": [
   {
    "kind": "activity",
-   "xact_id": "xact-007",
-   "activity": "Vital signs",
-   "iri": "https://kerfors.github.io/soa-tables/id/sha256/1ab18db01952c3ed464ff5e4c19e0af30c2d90066edc02e05ff8d443dbf54a58/soa-tables-v1/u-t01-r014",
+   "xact_id": "xact-001",
+   "activity": "Informed consent",
+   "iri": "https://kerfors.github.io/soa-tables/id/sha256/1ab18db01952c3ed464ff5e4c19e0af30c2d90066edc02e05ff8d443dbf54a58/soa-tables-v1/u-t01-r008",
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from safety_passage"
+   ],
+   "links": [
+    {
+     "entry_id": "safety_passage-021",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Informed consent is used as a time anchor.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-022",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Informed consent is used as a time anchor.",
+     "spot_check": false,
+     "status": "to review"
+    }
+   ],
+   "spot_check": false,
+   "section_status": "to review"
+  },
+  {
+   "kind": "activity",
+   "xact_id": "xact-003",
+   "activity": "Medical history",
+   "iri": "https://kerfors.github.io/soa-tables/id/sha256/1ab18db01952c3ed464ff5e4c19e0af30c2d90066edc02e05ff8d443dbf54a58/soa-tables-v1/u-t01-r010",
    "status": "auto-accepted",
    "auto": true,
    "why_review": [],
+   "links": [
+    {
+     "entry_id": "safety_passage-014",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "A medical history is required as part of the liver evaluation.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-024",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "The medical history interview is used as the source for documenting sterility.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    }
+   ],
+   "spot_check": false,
+   "section_status": "auto-accepted"
+  },
+  {
+   "kind": "activity",
+   "xact_id": "xact-005",
+   "activity": "Concomitant medication",
+   "iri": "https://kerfors.github.io/soa-tables/id/sha256/1ab18db01952c3ed464ff5e4c19e0af30c2d90066edc02e05ff8d443dbf54a58/soa-tables-v1/u-t01-r012",
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from safety_passage"
+   ],
+   "links": [
+    {
+     "entry_id": "safety_passage-014",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Collection of concomitant medication history is required.",
+     "spot_check": false,
+     "status": "to review"
+    }
+   ],
+   "spot_check": false,
+   "section_status": "to review"
+  },
+  {
+   "kind": "activity",
+   "xact_id": "xact-006",
+   "activity": "Physical examination",
+   "iri": "https://kerfors.github.io/soa-tables/id/sha256/1ab18db01952c3ed464ff5e4c19e0af30c2d90066edc02e05ff8d443dbf54a58/soa-tables-v1/u-t01-r013",
+   "status": "auto-accepted",
+   "auto": true,
+   "why_review": [],
+   "links": [
+    {
+     "entry_id": "safety_passage-014",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "A physical examination is required.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    }
+   ],
+   "spot_check": false,
+   "section_status": "auto-accepted"
+  },
+  {
+   "kind": "activity",
+   "xact_id": "xact-007",
+   "activity": "Vital signs",
+   "iri": "https://kerfors.github.io/soa-tables/id/sha256/1ab18db01952c3ed464ff5e4c19e0af30c2d90066edc02e05ff8d443dbf54a58/soa-tables-v1/u-t01-r014",
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from safety_passage"
+   ],
    "links": [
     {
      "entry_id": "measurements-01",
@@ -46,19 +188,49 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "eligibility_criterion-001",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "The exclusion threshold uses blood pressure, which is measured under Vital signs.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-001",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Blood pressure monitoring is a detail item of the vital signs activity.",
+     "spot_check": false,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
    "xact_id": "xact-008",
    "activity": "AE collection",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/1ab18db01952c3ed464ff5e4c19e0af30c2d90066edc02e05ff8d443dbf54a58/soa-tables-v1/u-t01-r015",
-   "status": "accepted",
+   "status": "partly decided",
    "auto": false,
    "why_review": [
-    "AI link"
+    "AI link",
+    "AI link from safety_passage"
    ],
    "links": [
     {
@@ -105,9 +277,52 @@
      "basis_found": true,
      "program_check": null,
      "decision": "adec-001"
+    },
+    {
+     "entry_id": "safety_passage-021",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "This defines the SAE collection period.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-022",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "This defines the AE collection period.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-023",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "This describes AE recording.",
+     "spot_check": false,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
@@ -147,9 +362,24 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "safety_passage-009",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "The ECG/QTcF finding is used for a continuation decision.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "auto-accepted"
   },
   {
    "kind": "activity",
@@ -270,9 +500,24 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "safety_passage-014",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "PT/INR is a coagulation detail item and is requested.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "auto-accepted"
   },
   {
    "kind": "activity",
@@ -354,9 +599,164 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "safety_passage-008",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Chemistry liver analytes are used for discontinuation values.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-010",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Repeat of chemistry liver analytes is required.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-011",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Chemistry values set monitoring thresholds.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-012",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Chemistry values set monitoring thresholds.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-013",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "mention",
+     "basis": "detail item",
+     "reason": "This only defines the analyte abbreviations.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-015",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "A chemistry value defines the subgroup.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-016",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Chemistry values trigger data collection.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-017",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Chemistry values trigger data collection.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-018",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "A chemistry value defines the subgroup.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-019",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Chemistry values trigger data collection.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-020",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Chemistry values trigger data collection.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "auto-accepted"
   },
   {
    "kind": "activity",
@@ -402,9 +802,80 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "safety_passage-003",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Urinalysis urine protein is used as a dosing criterion.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-004",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "The urinalysis protein result defines the dose-modification row.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-005",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "The urinalysis protein result drives dosing.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-006",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "The urinalysis protein result defines the row.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-007",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "The urinalysis protein result triggers a treatment delay.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "auto-accepted"
   },
   {
    "kind": "activity",
@@ -585,9 +1056,24 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "eligibility_criterion-002",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Injection site assessments are named only as something that could be hindered. No assessment result is used.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "auto-accepted"
   },
   {
    "kind": "activity",
@@ -633,9 +1119,24 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "eligibility_criterion-002",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Injection site assessments are named only as something that could be hindered. No assessment result is used.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "auto-accepted"
   },
   {
    "kind": "activity",
@@ -684,9 +1185,11 @@
    "xact_id": "xact-022",
    "activity": "PK",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/1ab18db01952c3ed464ff5e4c19e0af30c2d90066edc02e05ff8d443dbf54a58/soa-tables-v1/u-t01-r029",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from safety_passage"
+   ],
    "links": [
     {
      "entry_id": "lab_and_purpose-08",
@@ -696,18 +1199,35 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "safety_passage-002",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Asks for a PK sample in the event of an HSR.",
+     "spot_check": false,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
    "xact_id": "xact-023",
    "activity": "IG",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/1ab18db01952c3ed464ff5e4c19e0af30c2d90066edc02e05ff8d443dbf54a58/soa-tables-v1/u-t01-r030",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from safety_passage"
+   ],
    "links": [
     {
      "entry_id": "lab_and_purpose-09",
@@ -717,9 +1237,24 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "safety_passage-002",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "IG is the abbreviation for immunogenicity, and the text asks for an immunogenicity sample.",
+     "spot_check": true,
+     "status": "to review"
     }
    ],
-   "spot_check": true
+   "spot_check": true,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
@@ -747,9 +1282,24 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "safety_passage-005",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "The study drug administration is the subject of the management text.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "auto-accepted"
   },
   {
    "kind": "activity",
@@ -798,9 +1348,24 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "safety_passage-002",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Asks for immunogenicity and PK samples, which are detail items of this activity; hypersensitivity tests are also part of it.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": true
+   "spot_check": true,
+   "section_status": "auto-accepted"
   },
   {
    "kind": "no_activity",
@@ -2555,7 +3120,727 @@
    ],
    "items": [],
    "ai_reason": ""
+  },
+  "eligibility_criterion-001": {
+   "kind": "eligibility_criterion",
+   "label": "5.2 Exclusion Criteria",
+   "pages": [
+    41
+   ],
+   "attrs": {},
+   "sections": [
+    "5.2 Exclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 41,
+     "quote": "systolic blood pressure (BP) >150 mmHg or diastolic BP >90 mmHg",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-002": {
+   "kind": "eligibility_criterion",
+   "label": "5.2 Exclusion Criteria / Other Exclusions",
+   "pages": [
+    42
+   ],
+   "attrs": {},
+   "sections": [
+    "5.2 Exclusion Criteria / Other Exclusions"
+   ],
+   "quotes": [
+    {
+     "page": 42,
+     "quote": "would interfere with injection site assessments",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-001": {
+   "kind": "safety_passage",
+   "label": "6.5.1.8 Supportive Care by Adverse Event of Special Interest",
+   "pages": [
+    51
+   ],
+   "attrs": {},
+   "sections": [
+    "6.5.1.8 Supportive Care by Adverse Event of Special Interest"
+   ],
+   "quotes": [
+    {
+     "page": 51,
+     "quote": "Monitoring of BP is recommended during therapy.",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-002": {
+   "kind": "safety_passage",
+   "label": "6.5.1.8 Supportive Care by Adverse Event of Special Interest",
+   "pages": [
+    51
+   ],
+   "attrs": {},
+   "sections": [
+    "6.5.1.8 Supportive Care by Adverse Event of Special Interest"
+   ],
+   "quotes": [
+    {
+     "page": 51,
+     "quote": "a blood sample should be collected for immunogenicity (anti-ramucirumab antibody) and PK (ramucirumab serum concentration)",
+     "status": "found"
+    },
+    {
+     "page": 51,
+     "quote": "PK (ramucirumab serum concentration)",
+     "status": "found"
+    },
+    {
+     "page": 51,
+     "quote": "immunogenicity (anti-ramucirumab antibody)",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": [
+    {
+     "xact_id": "xact-014",
+     "candidate_by": "item",
+     "quote": "a blood sample should be collected",
+     "reason": "A blood sample here is not the urinalysis analyte 'blood'."
+    }
+   ]
+  },
+  "safety_passage-003": {
+   "kind": "safety_passage",
+   "label": "6.5.1.8 Supportive Care by Adverse Event of Special Interest",
+   "pages": [
+    52
+   ],
+   "attrs": {},
+   "sections": [
+    "6.5.1.8 Supportive Care by Adverse Event of Special Interest"
+   ],
+   "quotes": [
+    {
+     "page": 52,
+     "quote": "urine protein must be ≤2+ on dipstick or routine urinalysis",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": [
+    {
+     "xact_id": "xact-008",
+     "candidate_by": "item",
+     "quote": "urine protein-to-creatinine ratio (UPCR)",
+     "reason": "Creatinine here is part of a urine ratio, not a serum analyte; AE collection is not a lab test."
+    },
+    {
+     "xact_id": "xact-013",
+     "candidate_by": "item",
+     "quote": "urine protein-to-creatinine ratio (UPCR)",
+     "reason": "Urine creatinine in the UPCR is not serum clinical chemistry creatinine."
+    }
+   ]
+  },
+  "safety_passage-004": {
+   "kind": "safety_passage",
+   "label": "6.6 Dose Modification / Treating physicians can modify or discontinue ramucirumab more conservatively than in the guidance below.",
+   "pages": [
+    57
+   ],
+   "attrs": {},
+   "sections": [
+    "6.6 Dose Modification / Treating physicians can modify or discontinue ramucirumab more conservatively than in the guidance below."
+   ],
+   "quotes": [
+    {
+     "page": 57,
+     "quote": "Proteinuria ≤2+ (dipstick or routine urinalysis)",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-005": {
+   "kind": "safety_passage",
+   "label": "6.6 Dose Modification / Treating physicians can modify or discontinue ramucirumab more conservatively than in the guidance below.",
+   "pages": [
+    57
+   ],
+   "attrs": {},
+   "sections": [
+    "6.6 Dose Modification / Treating physicians can modify or discontinue ramucirumab more conservatively than in the guidance below."
+   ],
+   "quotes": [
+    {
+     "page": 57,
+     "quote": "Proteinuria ≤2+ (dipstick or routine urinalysis)",
+     "status": "found"
+    },
+    {
+     "page": 57,
+     "quote": "Administer ramucirumab at the current dose if clinically indicated.",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-006": {
+   "kind": "safety_passage",
+   "label": "6.6 Dose Modification / Treating physicians can modify or discontinue ramucirumab more conservatively than in the guidance below.",
+   "pages": [
+    58
+   ],
+   "attrs": {},
+   "sections": [
+    "6.6 Dose Modification / Treating physicians can modify or discontinue ramucirumab more conservatively than in the guidance below."
+   ],
+   "quotes": [
+    {
+     "page": 58,
+     "quote": "Proteinuria >2+ (dipstick or routine urinalysis)",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-007": {
+   "kind": "safety_passage",
+   "label": "6.6 Dose Modification / Treating physicians can modify or discontinue ramucirumab more conservatively than in the guidance below.",
+   "pages": [
+    58
+   ],
+   "attrs": {},
+   "sections": [
+    "6.6 Dose Modification / Treating physicians can modify or discontinue ramucirumab more conservatively than in the guidance below."
+   ],
+   "quotes": [
+    {
+     "page": 58,
+     "quote": "Proteinuria >2+ (dipstick or routine urinalysis)",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-008": {
+   "kind": "safety_passage",
+   "label": "7.1 Discontinuation of Study Intervention",
+   "pages": [
+    61
+   ],
+   "attrs": {},
+   "sections": [
+    "7.1 Discontinuation of Study Intervention"
+   ],
+   "quotes": [
+    {
+     "page": 61,
+     "quote": "ALT <2x ULN, total bilirubin level (TBL) <1.5x ULN, alkaline phosphatase [ALP] <1.5x ULN",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": [
+    {
+     "xact_id": "xact-008",
+     "candidate_by": "item",
+     "quote": "ALT <2x ULN",
+     "reason": "AE collection records events; ALT is measured by clinical chemistry, and the item list appears duplicated."
+    },
+    {
+     "xact_id": "xact-014",
+     "candidate_by": "item",
+     "quote": "total bilirubin level (TBL)",
+     "reason": "This is serum bilirubin, not urine bilirubin."
+    }
+   ]
+  },
+  "safety_passage-009": {
+   "kind": "safety_passage",
+   "label": "7.1 Discontinuation of Study Intervention",
+   "pages": [
+    61
+   ],
+   "attrs": {},
+   "sections": [
+    "7.1 Discontinuation of Study Intervention"
+   ],
+   "quotes": [
+    {
+     "page": 61,
+     "quote": "This review of the electrocardiogram (ECG) printed at the time of collection must be documented.",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-010": {
+   "kind": "safety_passage",
+   "label": "8.2.4 Hepatic Safety Monitoring / Close hepatic monitoring and evaluation",
+   "pages": [
+    67
+   ],
+   "attrs": {},
+   "sections": [
+    "8.2.4 Hepatic Safety Monitoring / Close hepatic monitoring and evaluation"
+   ],
+   "quotes": [
+    {
+     "page": 67,
+     "quote": "Liver testing (Section 10.5), including ALT, AST, ALP, TBL",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": [
+    {
+     "xact_id": "xact-008",
+     "candidate_by": "item",
+     "quote": "ALT, AST, ALP, TBL",
+     "reason": "AE collection is not the lab test measuring ALT."
+    },
+    {
+     "xact_id": "xact-014",
+     "candidate_by": "item",
+     "quote": "direct bilirubin (D. Bil)",
+     "reason": "This is serum bilirubin, not urinalysis bilirubin."
+    }
+   ]
+  },
+  "safety_passage-011": {
+   "kind": "safety_passage",
+   "label": "8.2.4 Hepatic Safety Monitoring / Close hepatic monitoring and evaluation",
+   "pages": [
+    68
+   ],
+   "attrs": {},
+   "sections": [
+    "8.2.4 Hepatic Safety Monitoring / Close hepatic monitoring and evaluation"
+   ],
+   "quotes": [
+    {
+     "page": 68,
+     "quote": "ALT or AST ≥3x ULN concurrent with TBL ≥2x ULN",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": [
+    {
+     "xact_id": "xact-008",
+     "candidate_by": "item",
+     "quote": "ALT or AST ≥5x ULN",
+     "reason": "AE collection does not measure ALT."
+    }
+   ]
+  },
+  "safety_passage-012": {
+   "kind": "safety_passage",
+   "label": "8.2.4 Hepatic Safety Monitoring / Close hepatic monitoring and evaluation",
+   "pages": [
+    68
+   ],
+   "attrs": {},
+   "sections": [
+    "8.2.4 Hepatic Safety Monitoring / Close hepatic monitoring and evaluation"
+   ],
+   "quotes": [
+    {
+     "page": 68,
+     "quote": "ALT or AST ≥2x baseline concurrent with TBL ≥2x ULN",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": [
+    {
+     "xact_id": "xact-008",
+     "candidate_by": "item",
+     "quote": "ALT or AST ≥3x baseline",
+     "reason": "AE collection does not measure ALT."
+    }
+   ]
+  },
+  "safety_passage-013": {
+   "kind": "safety_passage",
+   "label": "8.2.4 Hepatic Safety Monitoring / Close hepatic monitoring and evaluation",
+   "pages": [
+    68
+   ],
+   "attrs": {},
+   "sections": [
+    "8.2.4 Hepatic Safety Monitoring / Close hepatic monitoring and evaluation"
+   ],
+   "quotes": [
+    {
+     "page": 68,
+     "quote": "ALT = alanine aminotransferase; AST = aspartate aminotransferase",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": [
+    {
+     "xact_id": "xact-008",
+     "candidate_by": "item",
+     "quote": "ALT = alanine aminotransferase",
+     "reason": "AE collection does not measure ALT."
+    },
+    {
+     "xact_id": "xact-014",
+     "candidate_by": "item",
+     "quote": "TBL = total bilirubin level",
+     "reason": "This is serum bilirubin, not urine bilirubin."
+    }
+   ]
+  },
+  "safety_passage-014": {
+   "kind": "safety_passage",
+   "label": "8.2.4 Hepatic Safety Monitoring / Close hepatic monitoring and evaluation",
+   "pages": [
+    68
+   ],
+   "attrs": {},
+   "sections": [
+    "8.2.4 Hepatic Safety Monitoring / Close hepatic monitoring and evaluation"
+   ],
+   "quotes": [
+    {
+     "page": 68,
+     "quote": "this evaluation should include physical examination and a thorough medical history",
+     "status": "found"
+    },
+    {
+     "page": 68,
+     "quote": "this evaluation should include physical examination",
+     "status": "found"
+    },
+    {
+     "page": 68,
+     "quote": "a blood test for prothrombin time, international normalized ratio (PT-INR)",
+     "status": "found"
+    },
+    {
+     "page": 68,
+     "quote": "history of concomitant medications (including over-the-counter, herbal and dietary supplements",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": [
+    {
+     "xact_id": "xact-014",
+     "candidate_by": "item",
+     "quote": "a blood test for prothrombin time",
+     "reason": "A blood test is not the urinalysis analyte 'blood'."
+    }
+   ]
+  },
+  "safety_passage-015": {
+   "kind": "safety_passage",
+   "label": "8.2.4 Hepatic Safety Monitoring / Additional Hepatic Safety Data Collection",
+   "pages": [
+    68
+   ],
+   "attrs": {},
+   "sections": [
+    "8.2.4 Hepatic Safety Monitoring / Additional Hepatic Safety Data Collection"
+   ],
+   "quotes": [
+    {
+     "page": 68,
+     "quote": "baseline ALT or AST <1.5 ULN",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": [
+    {
+     "xact_id": "xact-008",
+     "candidate_by": "item",
+     "quote": "baseline ALT or AST <1.5 ULN",
+     "reason": "AE collection does not measure ALT."
+    }
+   ]
+  },
+  "safety_passage-016": {
+   "kind": "safety_passage",
+   "label": "8.2.4 Hepatic Safety Monitoring / Additional Hepatic Safety Data Collection",
+   "pages": [
+    68
+   ],
+   "attrs": {},
+   "sections": [
+    "8.2.4 Hepatic Safety Monitoring / Additional Hepatic Safety Data Collection"
+   ],
+   "quotes": [
+    {
+     "page": 68,
+     "quote": "Elevation of serum ALT or AST to ≥5x ULN on 2 or more consecutive blood tests",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": [
+    {
+     "xact_id": "xact-008",
+     "candidate_by": "item",
+     "quote": "serum ALT or AST",
+     "reason": "AE collection does not measure ALT."
+    },
+    {
+     "xact_id": "xact-014",
+     "candidate_by": "item",
+     "quote": "consecutive blood tests",
+     "reason": "Blood tests are not the urinalysis analyte 'blood'."
+    }
+   ]
+  },
+  "safety_passage-017": {
+   "kind": "safety_passage",
+   "label": "8.2.4 Hepatic Safety Monitoring / Additional Hepatic Safety Data Collection",
+   "pages": [
+    68
+   ],
+   "attrs": {},
+   "sections": [
+    "8.2.4 Hepatic Safety Monitoring / Additional Hepatic Safety Data Collection"
+   ],
+   "quotes": [
+    {
+     "page": 68,
+     "quote": "elevated ALT or AST ≥3x ULN and elevated TBL ≥2x ULN",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": [
+    {
+     "xact_id": "xact-008",
+     "candidate_by": "item",
+     "quote": "elevated ALT or AST ≥3x ULN",
+     "reason": "AE collection does not measure ALT."
+    }
+   ]
+  },
+  "safety_passage-018": {
+   "kind": "safety_passage",
+   "label": "8.2.4 Hepatic Safety Monitoring / Additional Hepatic Safety Data Collection",
+   "pages": [
+    68
+   ],
+   "attrs": {},
+   "sections": [
+    "8.2.4 Hepatic Safety Monitoring / Additional Hepatic Safety Data Collection"
+   ],
+   "quotes": [
+    {
+     "page": 68,
+     "quote": "baseline ALT or AST ≥1.5x ULN",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": [
+    {
+     "xact_id": "xact-008",
+     "candidate_by": "item",
+     "quote": "baseline ALT or AST ≥1.5x ULN",
+     "reason": "AE collection does not measure ALT."
+    }
+   ]
+  },
+  "safety_passage-019": {
+   "kind": "safety_passage",
+   "label": "8.2.4 Hepatic Safety Monitoring / Additional Hepatic Safety Data Collection",
+   "pages": [
+    68
+   ],
+   "attrs": {},
+   "sections": [
+    "8.2.4 Hepatic Safety Monitoring / Additional Hepatic Safety Data Collection"
+   ],
+   "quotes": [
+    {
+     "page": 68,
+     "quote": "Elevated ALT or AST ≥3x baseline on 2 or more consecutive tests",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": [
+    {
+     "xact_id": "xact-008",
+     "candidate_by": "item",
+     "quote": "Elevated ALT or AST ≥3x baseline",
+     "reason": "AE collection does not measure ALT."
+    }
+   ]
+  },
+  "safety_passage-020": {
+   "kind": "safety_passage",
+   "label": "8.2.4 Hepatic Safety Monitoring / Additional Hepatic Safety Data Collection",
+   "pages": [
+    68
+   ],
+   "attrs": {},
+   "sections": [
+    "8.2.4 Hepatic Safety Monitoring / Additional Hepatic Safety Data Collection"
+   ],
+   "quotes": [
+    {
+     "page": 68,
+     "quote": "elevated ALT or AST ≥2x baseline and elevated TBL ≥2x ULN",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": [
+    {
+     "xact_id": "xact-008",
+     "candidate_by": "item",
+     "quote": "elevated ALT or AST ≥2x baseline",
+     "reason": "AE collection does not measure ALT."
+    }
+   ]
+  },
+  "safety_passage-021": {
+   "kind": "safety_passage",
+   "label": "8.3.1 Time Period and Frequency for Collecting AE and SAE Information",
+   "pages": [
+    70
+   ],
+   "attrs": {},
+   "sections": [
+    "8.3.1 Time Period and Frequency for Collecting AE and SAE Information"
+   ],
+   "quotes": [
+    {
+     "page": 70,
+     "quote": "All SAEs will be collected from the signing of the ICF.",
+     "status": "found"
+    },
+    {
+     "page": 70,
+     "quote": "from the signing of the ICF",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-022": {
+   "kind": "safety_passage",
+   "label": "8.3.1 Time Period and Frequency for Collecting AE and SAE Information",
+   "pages": [
+    70
+   ],
+   "attrs": {},
+   "sections": [
+    "8.3.1 Time Period and Frequency for Collecting AE and SAE Information"
+   ],
+   "quotes": [
+    {
+     "page": 70,
+     "quote": "All AEs will be collected from the signing of the ICF until the follow-up visit.",
+     "status": "found"
+    },
+    {
+     "page": 70,
+     "quote": "from the signing of the ICF",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-023": {
+   "kind": "safety_passage",
+   "label": "8.3.1 Time Period and Frequency for Collecting AE and SAE Information",
+   "pages": [
+    70
+   ],
+   "attrs": {},
+   "sections": [
+    "8.3.1 Time Period and Frequency for Collecting AE and SAE Information"
+   ],
+   "quotes": [
+    {
+     "page": 70,
+     "quote": "Adverse events that begin before the start of study intervention but after signing of the ICF will be recorded on the AE CRF.",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-024": {
+   "kind": "safety_passage",
+   "label": "10.4 Appendix 4: Contraceptive Guidance and Collection of Pregnancy Information",
+   "pages": [
+    93
+   ],
+   "attrs": {},
+   "sections": [
+    "10.4 Appendix 4: Contraceptive Guidance and Collection of Pregnancy Information"
+   ],
+   "quotes": [
+    {
+     "page": 93,
+     "quote": "medical examination, or medical history interview",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
   }
+ },
+ "section_links": {
+  "generated_at": "2026-12-09T18:12:26Z",
+  "producer_commit": "17be0ae404bec4d37e7b0519acf26b729249f899",
+  "rule_version": "section-candidates 0.1.0",
+  "model": "claude-opus-5-5"
  },
  "boxes": {
   "instruments-05/2": [
@@ -2661,6 +3946,28 @@
     0.2896363636363636,
     0.4421568627450981,
     0.3047878787878787
+   ]
+  ],
+  "eligibility_criterion-001/0": [
+   [
+    0.517792483660131,
+    0.5532727272727271,
+    0.8655326797385623,
+    0.5684242424242423
+   ],
+   [
+    0.1764705882352944,
+    0.5720606060606059,
+    0.3664983660130722,
+    0.5872121212121211
+   ]
+  ],
+  "eligibility_criterion-002/0": [
+   [
+    0.48723039215686303,
+    0.8084242424242425,
+    0.8570588235294121,
+    0.8235757575757576
    ]
   ],
   "cross_references-10/1": [],
@@ -2825,6 +4132,50 @@
     0.23872727272727245
    ]
   ],
+  "safety_passage-001/0": [
+   [
+    0.11764705882352923,
+    0.7917575757575757,
+    0.5150980392156861,
+    0.8069090909090908
+   ]
+  ],
+  "safety_passage-002/0": [
+   [
+    0.30739215686274485,
+    0.5887272727272724,
+    0.7439215686274506,
+    0.6038787878787876
+   ],
+   [
+    0.11764705882352913,
+    0.6066060606060604,
+    0.6943725490196075,
+    0.6217575757575755
+   ]
+  ],
+  "safety_passage-002/1": [
+   [
+    0.3826078431372546,
+    0.6066060606060604,
+    0.6943725490196075,
+    0.6217575757575755
+   ]
+  ],
+  "safety_passage-002/2": [
+   [
+    0.6156862745098036,
+    0.5887272727272724,
+    0.7439215686274506,
+    0.6038787878787876
+   ],
+   [
+    0.11764705882352913,
+    0.6066060606060604,
+    0.34417647058823503,
+    0.6217575757575755
+   ]
+  ],
   "lab_and_purpose-05/3": [
    [
     0.11764705882352941,
@@ -2857,6 +4208,88 @@
     0.2329696969696969,
     0.5935277777777777,
     0.24812121212121205
+   ]
+  ],
+  "safety_passage-003/0": [
+   [
+    0.6250196078431374,
+    0.19539393939393934,
+    0.8529150326797387,
+    0.21060606060606055
+   ],
+   [
+    0.11764705882352941,
+    0.2141818181818181,
+    0.3475800653594772,
+    0.22933333333333328
+   ]
+  ],
+  "safety_passage-004/0": [
+   [
+    0.16636363636363635,
+    0.7078713725490197,
+    0.40217444444444467,
+    0.7243419607843137
+   ]
+  ],
+  "safety_passage-005/0": [
+   [
+    0.16636363636363635,
+    0.7078713725490197,
+    0.40217444444444467,
+    0.7243419607843137
+   ]
+  ],
+  "safety_passage-005/1": [
+   [
+    0.5342424242424243,
+    0.7078713725490197,
+    0.871183333333334,
+    0.7243419607843137
+   ]
+  ],
+  "safety_passage-006/0": [
+   [
+    0.16636363636363635,
+    0.22944,
+    0.40247323232323245,
+    0.2459105882352941
+   ]
+  ],
+  "safety_passage-007/0": [
+   [
+    0.16636363636363635,
+    0.22944,
+    0.40247323232323245,
+    0.2459105882352941
+   ]
+  ],
+  "safety_passage-008/0": [
+   [
+    0.3802352941176477,
+    0.32569696969696943,
+    0.8208088235294123,
+    0.34084848484848457
+   ],
+   [
+    0.11764705882352988,
+    0.34327272727272706,
+    0.44238562091503314,
+    0.35842424242424215
+   ]
+  ],
+  "safety_passage-009/0": [
+   [
+    0.40000000000000013,
+    0.6590303030303033,
+    0.8557434640522876,
+    0.6741818181818184
+   ],
+   [
+    0.11764705882352951,
+    0.676606060606061,
+    0.4280392156862747,
+    0.6917575757575761
    ]
   ],
   "measurements-02/1": [
@@ -3009,6 +4442,142 @@
     0.5981212121212117,
     0.2715686274509801,
     0.6132727272727269
+   ]
+  ],
+  "safety_passage-010/0": [
+   [
+    0.11764705882352913,
+    0.7250909090909087,
+    0.6056813725490191,
+    0.7402424242424239
+   ]
+  ],
+  "safety_passage-011/0": [
+   [
+    0.39098039215686275,
+    0.12630303030303036,
+    0.7008627450980393,
+    0.1414545454545455
+   ]
+  ],
+  "safety_passage-012/0": [
+   [
+    0.39098039215686275,
+    0.21175757575757576,
+    0.7248039215686275,
+    0.2269090909090909
+   ]
+  ],
+  "safety_passage-013/0": [
+   [
+    0.22307764705882346,
+    0.2642642424242424,
+    0.43979372549019613,
+    0.2769915151515152
+   ]
+  ],
+  "safety_passage-014/0": [
+   [
+    0.5478627450980396,
+    0.3550909090909091,
+    0.8522124183006541,
+    0.37024242424242426
+   ],
+   [
+    0.11764705882352988,
+    0.3726666666666667,
+    0.468039215686275,
+    0.3878181818181819
+   ]
+  ],
+  "safety_passage-014/1": [
+   [
+    0.5478627450980396,
+    0.3550909090909091,
+    0.8522124183006541,
+    0.37024242424242426
+   ],
+   [
+    0.11764705882352988,
+    0.3726666666666667,
+    0.2145098039215691,
+    0.3878181818181819
+   ]
+  ],
+  "safety_passage-014/2": [
+   [
+    0.6404215686274516,
+    0.42569696969696985,
+    0.8608774509803928,
+    0.440848484848485
+   ],
+   [
+    0.11764705882353006,
+    0.44327272727272743,
+    0.48231372549019663,
+    0.45842424242424257
+   ]
+  ],
+  "safety_passage-014/3": [
+   [
+    0.5823235294117651,
+    0.39024242424242434,
+    0.8589117647058829,
+    0.4053939393939395
+   ],
+   [
+    0.11764705882352988,
+    0.4081212121212122,
+    0.5930196078431378,
+    0.42327272727272736
+   ]
+  ],
+  "safety_passage-015/0": [
+   [
+    0.3628627450980403,
+    0.7569090909090914,
+    0.6290490196078445,
+    0.7720606060606066
+   ]
+  ],
+  "safety_passage-016/0": [
+   [
+    0.2058823529411775,
+    0.7826666666666672,
+    0.8546862745098048,
+    0.7978181818181823
+   ]
+  ],
+  "safety_passage-017/0": [
+   [
+    0.36542647058823635,
+    0.8087272727272732,
+    0.8427843137254913,
+    0.8238787878787884
+   ]
+  ],
+  "safety_passage-018/0": [
+   [
+    0.362764705882354,
+    0.8341818181818187,
+    0.6380784313725499,
+    0.8493333333333338
+   ]
+  ],
+  "safety_passage-019/0": [
+   [
+    0.2058823529411775,
+    0.8602424242424247,
+    0.7284313725490207,
+    0.8753939393939398
+   ]
+  ],
+  "safety_passage-020/0": [
+   [
+    0.36542647058823635,
+    0.8863030303030307,
+    0.8668039215686284,
+    0.9014545454545458
    ]
   ],
   "measurements-03/0": [
@@ -3199,6 +4768,52 @@
     0.32175757575757574
    ]
   ],
+  "safety_passage-021/0": [
+   [
+    0.1176470588235296,
+    0.48539393939393943,
+    0.5511764705882354,
+    0.5005454545454546
+   ]
+  ],
+  "safety_passage-021/1": [
+   [
+    0.3314379084967322,
+    0.48539393939393943,
+    0.5511764705882354,
+    0.5005454545454546
+   ]
+  ],
+  "safety_passage-022/0": [
+   [
+    0.11764705882352951,
+    0.5108484848484849,
+    0.7308039215686274,
+    0.526
+   ]
+  ],
+  "safety_passage-022/1": [
+   [
+    0.3314379084967322,
+    0.48539393939393943,
+    0.5511764705882354,
+    0.5005454545454546
+   ]
+  ],
+  "safety_passage-023/0": [
+   [
+    0.11764705882352931,
+    0.536,
+    0.865173202614379,
+    0.5511515151515152
+   ],
+   [
+    0.11764705882352941,
+    0.5535757575757577,
+    0.3405882352941177,
+    0.5687272727272729
+   ]
+  ],
   "lab_and_purpose-08/0": [
    [
     0.17647058823529413,
@@ -3278,6 +4893,14 @@
   "instruments-05/3": [],
   "cross_references-01/0": [],
   "cross_references-11/0": [],
+  "safety_passage-024/0": [
+   [
+    0.2813545751633985,
+    0.49690909090909063,
+    0.6813692810457515,
+    0.5120606060606058
+   ]
+  ],
   "instruments-04/0": [
    [
     0.1262745098039217,

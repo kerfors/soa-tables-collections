@@ -34,9 +34,11 @@
    "xact_id": "xact-003",
    "activity": "ECG",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/2a35577a2ddcedd7a7c1a72601970570ee6ae942080417f9b08e7bb65124a748/soa-tables-v1/u-t01-r009",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from safety_passage"
+   ],
    "links": [
     {
      "entry_id": "measurements-02",
@@ -55,9 +57,80 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "eligibility_criterion-001",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "QRS interval threshold is an ECG measurement.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "eligibility_criterion-002",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "PR interval threshold is an ECG measurement.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "eligibility_criterion-003",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Heart rate is listed as an ECG detail item, and the criterion uses its value.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-004",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "QTcF interval is a detail item of the ECG and is used as a discontinuation threshold.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-005",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "PR interval is measured by the ECG and is used as a discontinuation threshold.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
@@ -99,9 +172,66 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "safety_passage-001",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Study intervention is named only as the subject of the discontinuation rule.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-002",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Study intervention is the subject of the discontinuation rule, not a measurement.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-007",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Study intervention is used only as a time anchor.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-009",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Study intervention is named only in the context of causality for SAE reporting.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "auto-accepted"
   },
   {
    "kind": "activity",
@@ -111,6 +241,7 @@
    "status": "to review",
    "auto": false,
    "why_review": [
+    "AI link from eligibility_criterion",
     "item not found",
     "quote not found"
    ],
@@ -123,9 +254,52 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "eligibility_criterion-004",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "eGFR by CKD-EPI is calculated from serum creatinine measured in the chemistry panel.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-002",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "TSH is a detail item of Chemistry, and its result drives discontinuation.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-003",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Uses the TSH result measured in the Chemistry panel.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": true,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
@@ -158,9 +332,24 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "safety_passage-008",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Requires the serum pregnancy test and uses its result.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "auto-accepted"
   },
   {
    "kind": "activity",
@@ -179,9 +368,24 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "safety_passage-008",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Requires the urine pregnancy test and uses its result.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "auto-accepted"
   },
   {
    "kind": "activity",
@@ -191,6 +395,7 @@
    "status": "to review",
    "auto": false,
    "why_review": [
+    "AI link from safety_passage",
     "item not found",
     "quote not found"
    ],
@@ -212,9 +417,24 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "safety_passage-006",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Thyroid kit samples correspond to the protocol's thyroid panel laboratory test.",
+     "spot_check": true,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": true,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
@@ -1023,7 +1243,296 @@
    ],
    "items": [],
    "ai_reason": ""
+  },
+  "eligibility_criterion-001": {
+   "kind": "eligibility_criterion",
+   "label": "5.2 Exclusion Criteria",
+   "pages": [
+    17
+   ],
+   "attrs": {},
+   "sections": [
+    "5.2 Exclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 17,
+     "quote": "have a QRS interval ≥120 msec at Visit 1 or Visit 2",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-002": {
+   "kind": "eligibility_criterion",
+   "label": "5.2 Exclusion Criteria",
+   "pages": [
+    17
+   ],
+   "attrs": {},
+   "sections": [
+    "5.2 Exclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 17,
+     "quote": "non-evaluable PR interval or a PR interval >200 msec",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-003": {
+   "kind": "eligibility_criterion",
+   "label": "5.2 Exclusion Criteria",
+   "pages": [
+    17
+   ],
+   "attrs": {},
+   "sections": [
+    "5.2 Exclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 17,
+     "quote": "have a heart rate <40 bpm at Visit 1 or Visit 2",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-004": {
+   "kind": "eligibility_criterion",
+   "label": "5.2 Exclusion Criteria",
+   "pages": [
+    17
+   ],
+   "attrs": {},
+   "sections": [
+    "5.2 Exclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 17,
+     "quote": "estimated glomerular filtration rate (eGFR) of less than 60 ml/min/1.73 m2",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-001": {
+   "kind": "safety_passage",
+   "label": "7.1 Discontinuation of Study Intervention",
+   "pages": [
+    22
+   ],
+   "attrs": {},
+   "sections": [
+    "7.1 Discontinuation of Study Intervention"
+   ],
+   "quotes": [
+    {
+     "page": 22,
+     "quote": "permanently discontinued from study intervention",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-002": {
+   "kind": "safety_passage",
+   "label": "7.1 Discontinuation of Study Intervention",
+   "pages": [
+    22
+   ],
+   "attrs": {},
+   "sections": [
+    "7.1 Discontinuation of Study Intervention"
+   ],
+   "quotes": [
+    {
+     "page": 22,
+     "quote": "permanently discontinued from study intervention",
+     "status": "found"
+    },
+    {
+     "page": 22,
+     "quote": "thyroid-stimulating hormone (TSH) ≥10 at 2 consecutive visits",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-003": {
+   "kind": "safety_passage",
+   "label": "7.1 Discontinuation of Study Intervention",
+   "pages": [
+    22
+   ],
+   "attrs": {},
+   "sections": [
+    "7.1 Discontinuation of Study Intervention"
+   ],
+   "quotes": [
+    {
+     "page": 22,
+     "quote": "TSH ≥10 at 2 consecutive visits",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-004": {
+   "kind": "safety_passage",
+   "label": "7.1 Discontinuation of Study Intervention",
+   "pages": [
+    22
+   ],
+   "attrs": {},
+   "sections": [
+    "7.1 Discontinuation of Study Intervention"
+   ],
+   "quotes": [
+    {
+     "page": 22,
+     "quote": "QTcF >500 msec",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-005": {
+   "kind": "safety_passage",
+   "label": "7.1 Discontinuation of Study Intervention",
+   "pages": [
+    22
+   ],
+   "attrs": {},
+   "sections": [
+    "7.1 Discontinuation of Study Intervention"
+   ],
+   "quotes": [
+    {
+     "page": 22,
+     "quote": "PR interval prolongation >240 msec",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-006": {
+   "kind": "safety_passage",
+   "label": "7.1 Discontinuation of Study Intervention",
+   "pages": [
+    22
+   ],
+   "attrs": {},
+   "sections": [
+    "7.1 Discontinuation of Study Intervention"
+   ],
+   "quotes": [
+    {
+     "page": 22,
+     "quote": "collect thyroid kit samples",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-007": {
+   "kind": "safety_passage",
+   "label": "10.2 Appendix 2: Definitions of Reproductive Requirements and Contraceptive Guidance",
+   "pages": [
+    28
+   ],
+   "attrs": {},
+   "sections": [
+    "10.2 Appendix 2: Definitions of Reproductive Requirements and Contraceptive Guidance"
+   ],
+   "quotes": [
+    {
+     "page": 28,
+     "quote": "before first dose of study intervention",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-008": {
+   "kind": "safety_passage",
+   "label": "10.2 Appendix 2: Definitions of Reproductive Requirements and Contraceptive Guidance",
+   "pages": [
+    29
+   ],
+   "attrs": {},
+   "sections": [
+    "10.2 Appendix 2: Definitions of Reproductive Requirements and Contraceptive Guidance"
+   ],
+   "quotes": [
+    {
+     "page": 29,
+     "quote": "a negative serum pregnancy test at the screening visit",
+     "status": "found"
+    },
+    {
+     "page": 29,
+     "quote": "a negative urine pregnancy test within 24 hours prior to exposure",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-009": {
+   "kind": "safety_passage",
+   "label": "10.2 Appendix 2: Definitions of Reproductive Requirements and Contraceptive Guidance / Female participants who become pregnant",
+   "pages": [
+    31
+   ],
+   "attrs": {},
+   "sections": [
+    "10.2 Appendix 2: Definitions of Reproductive Requirements and Contraceptive Guidance / Female participants who become pregnant"
+   ],
+   "quotes": [
+    {
+     "page": 31,
+     "quote": "reasonably related to the study intervention",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
   }
+ },
+ "section_links": {
+  "generated_at": "2026-12-09T18:14:06Z",
+  "producer_commit": "17be0ae404bec4d37e7b0519acf26b729249f899",
+  "rule_version": "section-candidates 0.1.0",
+  "model": "claude-opus-5-5"
  },
  "boxes": {
   "measurements-01/0": [
@@ -1188,6 +1697,50 @@
     0.38646969696969696
    ]
   ],
+  "eligibility_criterion-001/0": [
+   [
+    0.23529411764705882,
+    0.6798030303030301,
+    0.6396013071895426,
+    0.6949545454545453
+   ]
+  ],
+  "eligibility_criterion-002/0": [
+   [
+    0.2909803921568627,
+    0.7049545454545455,
+    0.7141993464052288,
+    0.7201060606060606
+   ]
+  ],
+  "eligibility_criterion-003/0": [
+   [
+    0.2352941176470589,
+    0.730409090909091,
+    0.5953562091503268,
+    0.7455606060606061
+   ]
+  ],
+  "eligibility_criterion-004/0": [
+   [
+    0.3003921568627452,
+    0.755560606060606,
+    0.7329901960784314,
+    0.7707121212121212
+   ],
+   [
+    0.23529411764705888,
+    0.7731363636363637,
+    0.3561045751633987,
+    0.7882878787878789
+   ],
+   [
+    0.36156862745098045,
+    0.770948787878788,
+    0.3825490196078432,
+    0.7882878787878789
+   ]
+  ],
   "cross_references-01/1": [
    [
     0.13254901960784324,
@@ -1241,6 +1794,62 @@
    ],
    [
     0.1470588235294119,
+    0.5113181818181818,
+    0.38360457516339885,
+    0.5264696969696969
+   ]
+  ],
+  "safety_passage-001/0": [
+   [
+    0.28720588235294114,
+    0.2637424242424241,
+    0.6807843137254903,
+    0.27889393939393925
+   ]
+  ],
+  "safety_passage-002/0": [
+   [
+    0.28720588235294114,
+    0.2637424242424241,
+    0.6807843137254903,
+    0.27889393939393925
+   ]
+  ],
+  "safety_passage-002/1": [
+   [
+    0.13567647058823545,
+    0.4416212121212121,
+    0.6345718954248368,
+    0.4567727272727272
+   ]
+  ],
+  "safety_passage-003/0": [
+   [
+    0.3668235294117649,
+    0.4416212121212121,
+    0.6345718954248368,
+    0.4567727272727272
+   ]
+  ],
+  "safety_passage-004/0": [
+   [
+    0.17647058823529427,
+    0.3082878787878786,
+    0.3126274509803923,
+    0.3234393939393938
+   ]
+  ],
+  "safety_passage-005/0": [
+   [
+    0.17647058823529424,
+    0.3270757575757574,
+    0.46034803921568657,
+    0.34222727272727255
+   ]
+  ],
+  "safety_passage-006/0": [
+   [
+    0.17647058823529427,
     0.5113181818181818,
     0.38360457516339885,
     0.5264696969696969
@@ -1492,6 +2101,14 @@
     0.3124242424242425
    ]
   ],
+  "safety_passage-007/0": [
+   [
+    0.20325163398692817,
+    0.2682878787878786,
+    0.5037777777777778,
+    0.2834393939393937
+   ]
+  ],
   "lab_and_purpose-02/2": [
    [
     0.11764705882352941,
@@ -1530,6 +2147,36 @@
     0.17253030303030276,
     0.5484117647058827,
     0.1876818181818179
+   ]
+  ],
+  "safety_passage-008/0": [
+   [
+    0.23943464052287589,
+    0.15495454545454523,
+    0.6580816993464051,
+    0.17010606060606037
+   ]
+  ],
+  "safety_passage-008/1": [
+   [
+    0.7620833333333334,
+    0.15495454545454523,
+    0.8422418300653597,
+    0.17010606060606037
+   ],
+   [
+    0.1176470588235296,
+    0.17253030303030276,
+    0.5484117647058827,
+    0.1876818181818179
+   ]
+  ],
+  "safety_passage-009/0": [
+   [
+    0.514578431372549,
+    0.1373787878787877,
+    0.8537254901960785,
+    0.15253030303030285
    ]
   ],
   "lab_and_purpose-01/3": [

@@ -61,6 +61,78 @@
  "rows": [
   {
    "kind": "activity",
+   "xact_id": "xact-002",
+   "activity": "Informed consent",
+   "iri": "https://kerfors.github.io/soa-tables/id/sha256/c01266c8e5209e6916340e647f6ba5738db114bec8412f024e44a47e9fdc64b7/soa-tables-v1/u-t01-r005",
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from eligibility_criterion",
+    "AI link from safety_passage"
+   ],
+   "links": [
+    {
+     "entry_id": "eligibility_criterion-001",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "mention",
+     "basis": "clinical knowledge",
+     "reason": "Signing the informed consent form is used only as a time anchor for age.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "eligibility_criterion-006",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "A heading that only names informed consent.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "eligibility_criterion-007",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Informed consent is named as a capability requirement, not a measurement.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-021",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Informed consent used only as a time anchor.",
+     "spot_check": false,
+     "status": "to review"
+    }
+   ],
+   "spot_check": true,
+   "section_status": "to review"
+  },
+  {
+   "kind": "activity",
    "xact_id": "xact-008",
    "activity": "Follicle-stimulating hormone (post-menopausal females only)",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/c01266c8e5209e6916340e647f6ba5738db114bec8412f024e44a47e9fdc64b7/soa-tables-v1/u-t01-r011",
@@ -76,18 +148,35 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "safety_passage-024",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "FSH result used to define postmenopausal status.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "auto-accepted"
   },
   {
    "kind": "activity",
    "xact_id": "xact-009",
    "activity": "Alcohol test",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/c01266c8e5209e6916340e647f6ba5738db114bec8412f024e44a47e9fdc64b7/soa-tables-v1/u-t01-r012",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from eligibility_criterion"
+   ],
    "links": [
     {
      "entry_id": "lab_and_purpose-02",
@@ -97,18 +186,35 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "eligibility_criterion-014",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "The criterion uses the alcohol test result.",
+     "spot_check": false,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
    "xact_id": "xact-010",
    "activity": "Urine drug screen",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/c01266c8e5209e6916340e647f6ba5738db114bec8412f024e44a47e9fdc64b7/soa-tables-v1/u-t01-r013",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from eligibility_criterion"
+   ],
    "links": [
     {
      "entry_id": "panels-04",
@@ -129,18 +235,35 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "eligibility_criterion-013",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "The criterion uses the urine drug screen result.",
+     "spot_check": false,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
    "xact_id": "xact-011",
    "activity": "HIV, hepatitis B and C screen",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/c01266c8e5209e6916340e647f6ba5738db114bec8412f024e44a47e9fdc64b7/soa-tables-v1/u-t01-r014",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from eligibility_criterion"
+   ],
    "links": [
     {
      "entry_id": "panels-04",
@@ -161,18 +284,36 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "eligibility_criterion-010",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "HBsAg, HCV antibody and HIV serology are the results of the HIV and hepatitis B/C screen.",
+     "spot_check": true,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": true,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
    "xact_id": "xact-016",
    "activity": "Physical examination",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/c01266c8e5209e6916340e647f6ba5738db114bec8412f024e44a47e9fdc64b7/soa-tables-v1/u-t01-r019",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from objective_endpoint",
+    "AI link from safety_passage"
+   ],
    "links": [
     {
      "entry_id": "measurements-03",
@@ -182,9 +323,52 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "objective_endpoint-007",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Physical examination is a safety endpoint.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-019",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Physical examination is a safety endpoint.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-014",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Neurological systems part of physical examination used to detect worsening.",
+     "spot_check": false,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
@@ -206,6 +390,430 @@
     }
    ],
    "spot_check": true
+  },
+  {
+   "kind": "activity",
+   "xact_id": "xact-020",
+   "activity": "Discontinue chelation therapy",
+   "iri": "https://kerfors.github.io/soa-tables/id/sha256/c01266c8e5209e6916340e647f6ba5738db114bec8412f024e44a47e9fdc64b7/soa-tables-v1/u-t01-r023",
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from eligibility_criterion"
+   ],
+   "links": [
+    {
+     "entry_id": "eligibility_criterion-004",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "The criterion asks for the procedure of discontinuing chelation therapy.",
+     "spot_check": false,
+     "status": "to review"
+    }
+   ],
+   "spot_check": false,
+   "section_status": "to review"
+  },
+  {
+   "kind": "activity",
+   "xact_id": "xact-023",
+   "activity": "ALXN1840 15 mg/day",
+   "iri": "https://kerfors.github.io/soa-tables/id/sha256/c01266c8e5209e6916340e647f6ba5738db114bec8412f024e44a47e9fdc64b7/soa-tables-v1/u-t01-r026",
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from safety_passage"
+   ],
+   "links": [
+    {
+     "entry_id": "objective_endpoint-002",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Study drug dose named as the treatment, not a measurement.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-003",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Study drug dose named as the treatment.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-005",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Study drug dose named as the treatment.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-007",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Study drug dose named as the treatment.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-008",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Study drug dose named as the treatment.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-010",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Study drug doses named for dose proportionality.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-014",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Study drug dose named as the treatment.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-015",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Study drug dose named as the treatment.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-017",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Study drug dose named as the treatment.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-019",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Study drug dose named as the treatment.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-020",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Study drug dose named as the treatment.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-022",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Study drug doses named for dose proportionality.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-001",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Study drug dosing named as subject of dose management text, not a measurement.",
+     "spot_check": false,
+     "status": "to review"
+    }
+   ],
+   "spot_check": false,
+   "section_status": "to review"
+  },
+  {
+   "kind": "activity",
+   "xact_id": "xact-024",
+   "activity": "ALXN1840 30 mg/day",
+   "iri": "https://kerfors.github.io/soa-tables/id/sha256/c01266c8e5209e6916340e647f6ba5738db114bec8412f024e44a47e9fdc64b7/soa-tables-v1/u-t01-r027",
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from objective_endpoint",
+    "AI link from safety_passage"
+   ],
+   "links": [
+    {
+     "entry_id": "objective_endpoint-002",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "The 30 mg/day dose is named as the treatment.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-003",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "The 30 mg/day dose is named as the treatment.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-005",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "The 30 mg/day dose is named as the treatment.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-007",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "The 30 mg/day dose is named as the treatment.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-008",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "The 30 mg/day dose is named as the treatment.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-010",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "The 30 mg/day dose is named.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-014",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "The 30 mg/day dose is named as the treatment.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-015",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "The 30 mg/day dose is named as the treatment.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-017",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "The 30 mg/day dose is named as the treatment.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-019",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "The 30 mg/day dose is named as the treatment.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-020",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "The 30 mg/day dose is named as the treatment.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-022",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "The 30 mg/day dose is named.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-001",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "Study drug dose level named as subject of dose management text.",
+     "spot_check": false,
+     "status": "to review"
+    }
+   ],
+   "spot_check": false,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
@@ -235,10 +843,11 @@
    "xact_id": "xact-027",
    "activity": "Blood sampling for PK: Plasma total Mo and PUF-Mo",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/c01266c8e5209e6916340e647f6ba5738db114bec8412f024e44a47e9fdc64b7/soa-tables-v1/u-t01-r030",
-   "status": "accepted",
+   "status": "partly decided",
    "auto": false,
    "why_review": [
     "AI link",
+    "AI link from objective_endpoint",
     "quote not found"
    ],
    "links": [
@@ -271,19 +880,133 @@
      "basis_found": true,
      "program_check": null,
      "decision": "adec-002"
+    },
+    {
+     "entry_id": "objective_endpoint-004",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Plasma total Mo is measured by PK blood sampling.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-006",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "PK of plasma total and PUF-Mo is the PK blood sampling activity.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-010",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "PK parameters come from the PK blood sampling.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-011",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Plasma total molybdenum is a detail item of the PK sampling.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-016",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Plasma total Mo is measured by PK blood sampling.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-018",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "PK of plasma total and PUF-Mo is the PK blood sampling activity.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-022",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "PK parameters come from the PK blood sampling.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-023",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Plasma total molybdenum is a detail item of the PK sampling.",
+     "spot_check": false,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": true,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
    "xact_id": "xact-028",
    "activity": "PD: Plasma total and PUF-Cu, LBC, ceruloplasmin, ceruloplasmin-bound Cu",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/c01266c8e5209e6916340e647f6ba5738db114bec8412f024e44a47e9fdc64b7/soa-tables-v1/u-t01-r031",
-   "status": "accepted",
+   "status": "partly decided",
    "auto": false,
    "why_review": [
     "AI link",
+    "AI link from objective_endpoint",
     "quote not found"
    ],
    "links": [
@@ -346,19 +1069,119 @@
      "basis_found": true,
      "program_check": null,
      "decision": "adec-003"
+    },
+    {
+     "entry_id": "eligibility_criterion-002",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "The diagnostic criterion uses a ceruloplasmin value, which is one of this activity's detail items.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-003",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Plasma total copper and LBC are PD detail items.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-009",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Ceruloplasmin, ceruloplasmin-bound Cu and LBC are PD detail items.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-011",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Plasma total copper is a detail item of the PD sampling.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-015",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Plasma total copper and LBC are PD detail items.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-021",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Ceruloplasmin, ceruloplasmin-bound Cu and LBC are PD detail items.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-023",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Plasma total copper is a detail item of the PD sampling.",
+     "spot_check": false,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
    "xact_id": "xact-030",
    "activity": "Chemistry, hematology, Coagulation",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/c01266c8e5209e6916340e647f6ba5738db114bec8412f024e44a47e9fdc64b7/soa-tables-v1/u-t01-r033",
-   "status": "accepted",
+   "status": "partly decided",
    "auto": false,
    "why_review": [
-    "AI link"
+    "AI link",
+    "AI link from safety_passage"
    ],
    "links": [
     {
@@ -387,9 +1210,262 @@
      "basis_found": true,
      "program_check": null,
      "decision": "adec-004"
+    },
+    {
+     "entry_id": "eligibility_criterion-008",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "The criterion uses the ALT value from the chemistry panel.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "eligibility_criterion-009",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "The criterion uses the hemoglobin value from the hematology panel.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "eligibility_criterion-011",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Creatinine clearance is derived from the serum creatinine measured in the chemistry panel.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-007",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Safety endpoint uses the chemistry, hematology and coagulation labs.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-019",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Safety endpoint uses the chemistry, hematology and coagulation labs.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-003",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "ALT is alanine aminotransferase in the chemistry panel; result drives dose interruption.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-004",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "ALT result from chemistry panel used as dose modification criterion.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-005",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "ALT result from chemistry panel used as dose modification criterion.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-006",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "ALT result from chemistry panel used as dose modification criterion.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-007",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Hemoglobin result from hematology panel drives dose interruption.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-008",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Platelet count from hematology panel drives dose interruption.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-009",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Platelet result used as dose modification condition.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-010",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Neutrophil count from hematology panel drives dose interruption.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-011",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Hematology results determine rechallenge.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-012",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Neutrophil result used as dose modification condition.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-013",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Total bilirubin and ALT are chemistry panel analytes used as dose modification criteria.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-016",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "mention",
+     "basis": "detail item",
+     "reason": "Abbreviation definition only; analyte named but not used.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-023",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Abnormal hematology/chemistry results can constitute AEs.",
+     "spot_check": false,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": true,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
@@ -417,18 +1493,63 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "objective_endpoint-007",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Safety endpoint uses urinalysis.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-019",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Safety endpoint uses urinalysis.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-023",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Abnormal urinalysis results can constitute AEs.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "auto-accepted"
   },
   {
    "kind": "activity",
    "xact_id": "xact-032",
    "activity": "Urine/serum pregnancy test",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/c01266c8e5209e6916340e647f6ba5738db114bec8412f024e44a47e9fdc64b7/soa-tables-v1/u-t01-r035",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from eligibility_criterion"
+   ],
    "links": [
     {
      "entry_id": "panels-04",
@@ -458,18 +1579,35 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "eligibility_criterion-012",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "The criterion uses the result of the serum pregnancy test.",
+     "spot_check": false,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
    "xact_id": "xact-033",
    "activity": "Retained serum sample (safety)",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/c01266c8e5209e6916340e647f6ba5738db114bec8412f024e44a47e9fdc64b7/soa-tables-v1/u-t01-r036",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from safety_passage"
+   ],
    "links": [
     {
      "entry_id": "lab_and_purpose-10",
@@ -479,18 +1617,35 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "safety_passage-019",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Describes collection of the retained serum sample.",
+     "spot_check": false,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
    "xact_id": "xact-034",
    "activity": "Vitals sign measurements",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/c01266c8e5209e6916340e647f6ba5738db114bec8412f024e44a47e9fdc64b7/soa-tables-v1/u-t01-r037",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from safety_passage"
+   ],
    "links": [
     {
      "entry_id": "measurements-01",
@@ -500,18 +1655,77 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "objective_endpoint-007",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Vital signs are a safety endpoint.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-019",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "Vital signs are a safety endpoint.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-002",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Vital sign abnormalities (results) trigger notification.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-023",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Abnormal vital sign results can constitute AEs.",
+     "spot_check": false,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": false,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
    "xact_id": "xact-035",
    "activity": "12-lead ECG (triplicate)",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/c01266c8e5209e6916340e647f6ba5738db114bec8412f024e44a47e9fdc64b7/soa-tables-v1/u-t01-r038",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from safety_passage"
+   ],
    "links": [
     {
      "entry_id": "measurements-02",
@@ -521,18 +1735,91 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "objective_endpoint-007",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "ECG intervals and findings are a safety endpoint.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-019",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "ECG intervals and findings are a safety endpoint.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-002",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "ECG result abnormality triggers notification.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-017",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "item match",
+     "decision": "",
+     "role": "measure",
+     "basis": "detail item",
+     "reason": "QTcF from ECG used to assess continuation; ECG review documented.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-023",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Abnormal ECG results can constitute AEs.",
+     "spot_check": false,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": true,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
    "xact_id": "xact-036",
    "activity": "Adverse events",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/c01266c8e5209e6916340e647f6ba5738db114bec8412f024e44a47e9fdc64b7/soa-tables-v1/u-t01-r039",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from safety_passage"
+   ],
    "links": [
     {
      "entry_id": "instruments-01",
@@ -542,18 +1829,162 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "objective_endpoint-007",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "AE collection is a safety endpoint.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "objective_endpoint-019",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "AE collection is a safety endpoint.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-002",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "AEs of clinical concern must be notified.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-014",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Requires recording neurologic worsening as adverse events.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-015",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Requires recording psychiatric worsening as adverse events.",
+     "spot_check": false,
+     "status": "auto-accepted"
+    },
+    {
+     "entry_id": "safety_passage-017",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Findings must be reported as adverse events.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-018",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Describes adverse event collection.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-020",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Describes the method of AE collection.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-021",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Defines AE collection period.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "safety_passage-022",
+     "by": "candidate confirmed",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": "name match",
+     "decision": "",
+     "role": "mention",
+     "basis": "activity name",
+     "reason": "AEs named only to state there are no AESIs; no collection procedure used.",
+     "spot_check": false,
+     "status": "auto-accepted"
     }
    ],
-   "spot_check": false
+   "spot_check": true,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
    "xact_id": "xact-038",
    "activity": "Cu/Mo-controlled meals",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/c01266c8e5209e6916340e647f6ba5738db114bec8412f024e44a47e9fdc64b7/soa-tables-v1/u-t01-r041",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from eligibility_criterion",
+    "AI link from objective_endpoint"
+   ],
    "links": [
     {
      "entry_id": "lab_and_purpose-13",
@@ -563,9 +1994,178 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "eligibility_criterion-005",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "The criterion refers to the Cu/Mo-controlled meals procedure.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "eligibility_criterion-015",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "The controlled menu refers to the Cu/Mo-controlled meals procedure.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-001",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Copper intake comes from the Cu/Mo-controlled meals.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-002",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Copper intake comes from the controlled meals.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-003",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Copper in food and drink comes from the controlled meals.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-004",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Molybdenum in food and drink comes from the controlled meals.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-005",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Mo intake from food comes from the controlled meals.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-013",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Copper intake comes from the controlled meals.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-014",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Copper intake comes from the controlled meals.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-015",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Copper in food and drink comes from the controlled meals.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-016",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Molybdenum in food and drink comes from the controlled meals.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-017",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Mo intake from food comes from the controlled meals.",
+     "spot_check": true,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": true,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
@@ -593,10 +2193,12 @@
    "xact_id": "xact-041",
    "activity": "24-hour urine for Cu and Mo",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/c01266c8e5209e6916340e647f6ba5738db114bec8412f024e44a47e9fdc64b7/soa-tables-v1/u-t01-r044",
-   "status": "accepted",
+   "status": "partly decided",
    "auto": false,
    "why_review": [
-    "AI link"
+    "AI link",
+    "AI link from eligibility_criterion",
+    "AI link from objective_endpoint"
    ],
    "links": [
     {
@@ -618,18 +2220,203 @@
      "basis_found": true,
      "program_check": null,
      "decision": "adec-005"
+    },
+    {
+     "entry_id": "eligibility_criterion-003",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Urinary copper is the analyte of the 24-hour urine Cu measurement. Here it is a historical diagnostic result.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-001",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Urine copper output is measured by the 24-hour urine collection.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-002",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Urine copper output comes from the 24-hour urine collection.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-003",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Urine copper comes from the 24-hour urine collection.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-004",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Urine Mo comes from the 24-hour urine collection.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-005",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Urine Mo output comes from the 24-hour urine collection.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-012",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Urine Cu and Mo come from the 24-hour urine collection.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-013",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Urine copper output comes from the 24-hour urine collection.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-014",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Urine copper output comes from the 24-hour urine collection.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-015",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Urine copper comes from the 24-hour urine collection.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-016",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Urine Mo comes from the 24-hour urine collection.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-017",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Urine Mo output comes from the 24-hour urine collection.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-024",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Urine Cu and Mo come from the 24-hour urine collection.",
+     "spot_check": false,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": true,
+   "section_status": "to review"
   },
   {
    "kind": "activity",
    "xact_id": "xact-042",
    "activity": "Feces for Cu and Mo",
    "iri": "https://kerfors.github.io/soa-tables/id/sha256/c01266c8e5209e6916340e647f6ba5738db114bec8412f024e44a47e9fdc64b7/soa-tables-v1/u-t01-r045",
-   "status": "auto-accepted",
-   "auto": true,
-   "why_review": [],
+   "status": "to review",
+   "auto": false,
+   "why_review": [
+    "AI link from objective_endpoint"
+   ],
    "links": [
     {
      "entry_id": "lab_and_purpose-12",
@@ -639,9 +2426,178 @@
      "basis_found": true,
      "program_check": null,
      "decision": ""
+    },
+    {
+     "entry_id": "objective_endpoint-001",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Fecal copper output is measured by the feces collection.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-002",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Fecal copper output comes from the feces collection.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-003",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Fecal copper comes from the feces collection.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-004",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Fecal Mo comes from the feces collection.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-005",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Fecal Mo output comes from the feces collection.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-012",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Fecal Cu and Mo come from the feces collection.",
+     "spot_check": false,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-013",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Fecal copper output comes from the feces collection.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-014",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Fecal copper output comes from the feces collection.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-015",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Fecal copper comes from the feces collection.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-016",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Fecal Mo comes from the feces collection.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-017",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "clinical knowledge",
+     "reason": "Fecal Mo output comes from the feces collection.",
+     "spot_check": true,
+     "status": "to review"
+    },
+    {
+     "entry_id": "objective_endpoint-024",
+     "by": "AI",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "",
+     "role": "measure",
+     "basis": "activity name",
+     "reason": "Fecal Cu and Mo come from the feces collection.",
+     "spot_check": false,
+     "status": "to review"
     }
    ],
-   "spot_check": false
+   "spot_check": true,
+   "section_status": "to review"
   }
  ],
  "entries": {
@@ -1954,9 +3910,1739 @@
    ],
    "items": [],
    "ai_reason": ""
+  },
+  "eligibility_criterion-001": {
+   "kind": "eligibility_criterion",
+   "label": "5.1 Inclusion Criteria",
+   "pages": [
+    31
+   ],
+   "attrs": {},
+   "sections": [
+    "5.1 Inclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 31,
+     "quote": "at the time of signing the ICF",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-002": {
+   "kind": "eligibility_criterion",
+   "label": "5.1 Inclusion Criteria",
+   "pages": [
+    31
+   ],
+   "attrs": {},
+   "sections": [
+    "5.1 Inclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 31,
+     "quote": "Serum ceruloplasmin below reference range",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-003": {
+   "kind": "eligibility_criterion",
+   "label": "5.1 Inclusion Criteria",
+   "pages": [
+    31
+   ],
+   "attrs": {},
+   "sections": [
+    "5.1 Inclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 31,
+     "quote": "Elevated liver or urinary copper",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-004": {
+   "kind": "eligibility_criterion",
+   "label": "5.1 Inclusion Criteria",
+   "pages": [
+    31
+   ],
+   "attrs": {},
+   "sections": [
+    "5.1 Inclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 31,
+     "quote": "willing to discontinue chelator therapy for approximately 4 days prior to initiation of ALXN1840",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-005": {
+   "kind": "eligibility_criterion",
+   "label": "5.1 Inclusion Criteria",
+   "pages": [
+    31
+   ],
+   "attrs": {},
+   "sections": [
+    "5.1 Inclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 31,
+     "quote": "adhere to copper/molybdenum-controlled diet during inpatient periods",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-006": {
+   "kind": "eligibility_criterion",
+   "label": "5.1 Inclusion Criteria",
+   "pages": [
+    32
+   ],
+   "attrs": {},
+   "sections": [
+    "5.1 Inclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 32,
+     "quote": "Informed Consent",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-007": {
+   "kind": "eligibility_criterion",
+   "label": "5.1 Inclusion Criteria",
+   "pages": [
+    32
+   ],
+   "attrs": {},
+   "sections": [
+    "5.1 Inclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 32,
+     "quote": "capable of giving signed informed consent",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-008": {
+   "kind": "eligibility_criterion",
+   "label": "5.2 Exclusion Criteria",
+   "pages": [
+    32
+   ],
+   "attrs": {},
+   "sections": [
+    "5.2 Exclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 32,
+     "quote": "Alanine aminotransferase (ALT) > 2 × upper limit of normal (ULN)",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-009": {
+   "kind": "eligibility_criterion",
+   "label": "5.2 Exclusion Criteria",
+   "pages": [
+    32
+   ],
+   "attrs": {},
+   "sections": [
+    "5.2 Exclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 32,
+     "quote": "Hemoglobin less than lower limit of the reference range",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-010": {
+   "kind": "eligibility_criterion",
+   "label": "5.2 Exclusion Criteria",
+   "pages": [
+    32
+   ],
+   "attrs": {},
+   "sections": [
+    "5.2 Exclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 32,
+     "quote": "positive hepatitis B surface antigen",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-011": {
+   "kind": "eligibility_criterion",
+   "label": "5.2 Exclusion Criteria",
+   "pages": [
+    33
+   ],
+   "attrs": {},
+   "sections": [
+    "5.2 Exclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 33,
+     "quote": "creatinine clearance < 30 mL/min",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-012": {
+   "kind": "eligibility_criterion",
+   "label": "5.2 Exclusion Criteria",
+   "pages": [
+    33
+   ],
+   "attrs": {},
+   "sections": [
+    "5.2 Exclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 33,
+     "quote": "must have a negative serum pregnancy test result at screening",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-013": {
+   "kind": "eligibility_criterion",
+   "label": "5.2 Exclusion Criteria",
+   "pages": [
+    33
+   ],
+   "attrs": {},
+   "sections": [
+    "5.2 Exclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 33,
+     "quote": "Positive urine drug toxicology screen at Screening or on Day -8",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-014": {
+   "kind": "eligibility_criterion",
+   "label": "5.2 Exclusion Criteria",
+   "pages": [
+    33
+   ],
+   "attrs": {},
+   "sections": [
+    "5.2 Exclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 33,
+     "quote": "positive alcohol breath test at screening or on Day -8",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "eligibility_criterion-015": {
+   "kind": "eligibility_criterion",
+   "label": "5.2 Exclusion Criteria",
+   "pages": [
+    33
+   ],
+   "attrs": {},
+   "sections": [
+    "5.2 Exclusion Criteria"
+   ],
+   "quotes": [
+    {
+     "page": 33,
+     "quote": "consistently complete every meal and tolerate a controlled, limited menu",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-001": {
+   "kind": "objective_endpoint",
+   "label": "1.1 Synopsis / Objectives and Endpoints",
+   "pages": [
+    10
+   ],
+   "attrs": {},
+   "sections": [
+    "1.1 Synopsis / Objectives and Endpoints"
+   ],
+   "quotes": [
+    {
+     "page": 10,
+     "quote": "copper intake (in food and drink)",
+     "status": "found"
+    },
+    {
+     "page": 10,
+     "quote": "copper output (in feces and urine)",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-002": {
+   "kind": "objective_endpoint",
+   "label": "1.1 Synopsis / Objectives and Endpoints",
+   "pages": [
+    10
+   ],
+   "attrs": {},
+   "sections": [
+    "1.1 Synopsis / Objectives and Endpoints"
+   ],
+   "quotes": [
+    {
+     "page": 10,
+     "quote": "ALXN1840 15 mg/day and 30 mg/day",
+     "status": "found"
+    },
+    {
+     "page": 10,
+     "quote": "copper intake (in food and drink)",
+     "status": "found"
+    },
+    {
+     "page": 10,
+     "quote": "copper output (in feces and urine)",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-003": {
+   "kind": "objective_endpoint",
+   "label": "1.1 Synopsis / Objectives and Endpoints",
+   "pages": [
+    10
+   ],
+   "attrs": {},
+   "sections": [
+    "1.1 Synopsis / Objectives and Endpoints"
+   ],
+   "quotes": [
+    {
+     "page": 10,
+     "quote": "ALXN1840 (15 mg/day and 30 mg/day)",
+     "status": "found"
+    },
+    {
+     "page": 10,
+     "quote": "plasma total and labile bound copper (LBC)",
+     "status": "found"
+    },
+    {
+     "page": 10,
+     "quote": "Copper quantified in food, drink, feces, and urine",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-004": {
+   "kind": "objective_endpoint",
+   "label": "1.1 Synopsis / Objectives and Endpoints",
+   "pages": [
+    10
+   ],
+   "attrs": {},
+   "sections": [
+    "1.1 Synopsis / Objectives and Endpoints"
+   ],
+   "quotes": [
+    {
+     "page": 10,
+     "quote": "plasma total molybdenum",
+     "status": "found"
+    },
+    {
+     "page": 10,
+     "quote": "Molybdenum quantified in food, drink, feces, and urine",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-005": {
+   "kind": "objective_endpoint",
+   "label": "1.1 Synopsis / Objectives and Endpoints",
+   "pages": [
+    10
+   ],
+   "attrs": {},
+   "sections": [
+    "1.1 Synopsis / Objectives and Endpoints"
+   ],
+   "quotes": [
+    {
+     "page": 10,
+     "quote": "ALXN1840 15 mg/day and 30 mg/day",
+     "status": "found"
+    },
+    {
+     "page": 10,
+     "quote": "molybdenum intake (in food, drink and ALXN1840)",
+     "status": "found"
+    },
+    {
+     "page": 10,
+     "quote": "molybdenum output (feces and urine)",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-006": {
+   "kind": "objective_endpoint",
+   "label": "1.1 Synopsis / Objectives and Endpoints",
+   "pages": [
+    10
+   ],
+   "attrs": {},
+   "sections": [
+    "1.1 Synopsis / Objectives and Endpoints"
+   ],
+   "quotes": [
+    {
+     "page": 10,
+     "quote": "PK parameters for plasma total and PUF-molybdenum",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-007": {
+   "kind": "objective_endpoint",
+   "label": "1.1 Synopsis / Objectives and Endpoints",
+   "pages": [
+    10
+   ],
+   "attrs": {},
+   "sections": [
+    "1.1 Synopsis / Objectives and Endpoints"
+   ],
+   "quotes": [
+    {
+     "page": 10,
+     "quote": "ALXN1840 15 mg/day and 30 mg/day",
+     "status": "found"
+    },
+    {
+     "page": 10,
+     "quote": "Clinical laboratory assessments (serum chemistry, hematology, coagulation, and urinalysis)",
+     "status": "found"
+    },
+    {
+     "page": 10,
+     "quote": "Vital sign assessments (blood pressure and heart rate)",
+     "status": "found"
+    },
+    {
+     "page": 10,
+     "quote": "triplicate 12-lead ECG",
+     "status": "found"
+    },
+    {
+     "page": 10,
+     "quote": "Treatment emergent adverse events (TEAEs)/serious adverse events (SAEs)",
+     "status": "found"
+    },
+    {
+     "page": 10,
+     "quote": "Physical examinations",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-008": {
+   "kind": "objective_endpoint",
+   "label": "1.1 Synopsis / Objectives and Endpoints",
+   "pages": [
+    10
+   ],
+   "attrs": {},
+   "sections": [
+    "1.1 Synopsis / Objectives and Endpoints"
+   ],
+   "quotes": [
+    {
+     "page": 10,
+     "quote": "ALXN1840 15 mg/day and 30 mg/day",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-009": {
+   "kind": "objective_endpoint",
+   "label": "1.1 Synopsis / Objectives and Endpoints",
+   "pages": [
+    10
+   ],
+   "attrs": {},
+   "sections": [
+    "1.1 Synopsis / Objectives and Endpoints"
+   ],
+   "quotes": [
+    {
+     "page": 10,
+     "quote": "Ceruloplasmin, ceruloplasmin-bound copper, and LBC: Change in ceruloplasmin",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-010": {
+   "kind": "objective_endpoint",
+   "label": "1.1 Synopsis / Objectives and Endpoints",
+   "pages": [
+    11
+   ],
+   "attrs": {},
+   "sections": [
+    "1.1 Synopsis / Objectives and Endpoints"
+   ],
+   "quotes": [
+    {
+     "page": 11,
+     "quote": "ALXN1840 15 mg/day and 30 mg/day",
+     "status": "found"
+    },
+    {
+     "page": 11,
+     "quote": "Based on PK parameters",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-011": {
+   "kind": "objective_endpoint",
+   "label": "1.1 Synopsis / Objectives and Endpoints",
+   "pages": [
+    11
+   ],
+   "attrs": {},
+   "sections": [
+    "1.1 Synopsis / Objectives and Endpoints"
+   ],
+   "quotes": [
+    {
+     "page": 11,
+     "quote": "Measure plasma copper:molybdenum ratios at steady state",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-012": {
+   "kind": "objective_endpoint",
+   "label": "1.1 Synopsis / Objectives and Endpoints",
+   "pages": [
+    11
+   ],
+   "attrs": {},
+   "sections": [
+    "1.1 Synopsis / Objectives and Endpoints"
+   ],
+   "quotes": [
+    {
+     "page": 11,
+     "quote": "Mean daily copper:molybdenum ratio in urine and feces",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-013": {
+   "kind": "objective_endpoint",
+   "label": "3 OBJECTIVES AND ENDPOINTS",
+   "pages": [
+    23
+   ],
+   "attrs": {},
+   "sections": [
+    "3 OBJECTIVES AND ENDPOINTS"
+   ],
+   "quotes": [
+    {
+     "page": 23,
+     "quote": "copper intake (in food and drink)",
+     "status": "found"
+    },
+    {
+     "page": 23,
+     "quote": "copper output (in feces and urine)",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-014": {
+   "kind": "objective_endpoint",
+   "label": "3 OBJECTIVES AND ENDPOINTS",
+   "pages": [
+    23
+   ],
+   "attrs": {},
+   "sections": [
+    "3 OBJECTIVES AND ENDPOINTS"
+   ],
+   "quotes": [
+    {
+     "page": 23,
+     "quote": "ALXN1840 15 mg/day and 30 mg/day",
+     "status": "found"
+    },
+    {
+     "page": 23,
+     "quote": "copper intake (in food and drink)",
+     "status": "found"
+    },
+    {
+     "page": 23,
+     "quote": "copper output (in feces and urine)",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-015": {
+   "kind": "objective_endpoint",
+   "label": "3 OBJECTIVES AND ENDPOINTS",
+   "pages": [
+    23
+   ],
+   "attrs": {},
+   "sections": [
+    "3 OBJECTIVES AND ENDPOINTS"
+   ],
+   "quotes": [
+    {
+     "page": 23,
+     "quote": "ALXN1840 (15 mg/day and 30 mg/day)",
+     "status": "found"
+    },
+    {
+     "page": 23,
+     "quote": "plasma total and labile bound copper (LBC)",
+     "status": "found"
+    },
+    {
+     "page": 23,
+     "quote": "Copper quantified in food, drink, feces, and urine",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-016": {
+   "kind": "objective_endpoint",
+   "label": "3 OBJECTIVES AND ENDPOINTS",
+   "pages": [
+    23
+   ],
+   "attrs": {},
+   "sections": [
+    "3 OBJECTIVES AND ENDPOINTS"
+   ],
+   "quotes": [
+    {
+     "page": 23,
+     "quote": "plasma total molybdenum",
+     "status": "found"
+    },
+    {
+     "page": 23,
+     "quote": "Molybdenum quantified in food, drink, feces, and urine",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-017": {
+   "kind": "objective_endpoint",
+   "label": "3 OBJECTIVES AND ENDPOINTS",
+   "pages": [
+    23
+   ],
+   "attrs": {},
+   "sections": [
+    "3 OBJECTIVES AND ENDPOINTS"
+   ],
+   "quotes": [
+    {
+     "page": 23,
+     "quote": "ALXN1840 15 mg/day and 30 mg/day",
+     "status": "found"
+    },
+    {
+     "page": 23,
+     "quote": "molybdenum intake (in food, drink, and ALXN1840)",
+     "status": "found"
+    },
+    {
+     "page": 23,
+     "quote": "molybdenum output (feces and urine)",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-018": {
+   "kind": "objective_endpoint",
+   "label": "3 OBJECTIVES AND ENDPOINTS",
+   "pages": [
+    23
+   ],
+   "attrs": {},
+   "sections": [
+    "3 OBJECTIVES AND ENDPOINTS"
+   ],
+   "quotes": [
+    {
+     "page": 23,
+     "quote": "PK parameters for plasma total and PUF-molybdenum",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-019": {
+   "kind": "objective_endpoint",
+   "label": "3 OBJECTIVES AND ENDPOINTS",
+   "pages": [
+    23
+   ],
+   "attrs": {},
+   "sections": [
+    "3 OBJECTIVES AND ENDPOINTS"
+   ],
+   "quotes": [
+    {
+     "page": 23,
+     "quote": "ALXN1840 15 mg/day and 30 mg/day",
+     "status": "found"
+    },
+    {
+     "page": 23,
+     "quote": "Clinical laboratory assessments (serum chemistry, hematology, coagulation, and urinalysis)",
+     "status": "found"
+    },
+    {
+     "page": 23,
+     "quote": "Vital sign assessments (blood pressure and heart rate)",
+     "status": "found"
+    },
+    {
+     "page": 23,
+     "quote": "triplicate 12-lead ECG",
+     "status": "found"
+    },
+    {
+     "page": 23,
+     "quote": "Treatment emergent adverse events (TEAEs)/serious adverse events (SAEs)",
+     "status": "found"
+    },
+    {
+     "page": 23,
+     "quote": "Physical examinations",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-020": {
+   "kind": "objective_endpoint",
+   "label": "3 OBJECTIVES AND ENDPOINTS",
+   "pages": [
+    23
+   ],
+   "attrs": {},
+   "sections": [
+    "3 OBJECTIVES AND ENDPOINTS"
+   ],
+   "quotes": [
+    {
+     "page": 23,
+     "quote": "ALXN1840 15 mg/day and 30 mg/day",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-021": {
+   "kind": "objective_endpoint",
+   "label": "3 OBJECTIVES AND ENDPOINTS",
+   "pages": [
+    23
+   ],
+   "attrs": {},
+   "sections": [
+    "3 OBJECTIVES AND ENDPOINTS"
+   ],
+   "quotes": [
+    {
+     "page": 23,
+     "quote": "Ceruloplasmin, ceruloplasmin-bound copper, and LBC: Change in ceruloplasmin",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-022": {
+   "kind": "objective_endpoint",
+   "label": "3 OBJECTIVES AND ENDPOINTS",
+   "pages": [
+    24
+   ],
+   "attrs": {},
+   "sections": [
+    "3 OBJECTIVES AND ENDPOINTS"
+   ],
+   "quotes": [
+    {
+     "page": 24,
+     "quote": "ALXN1840 15 mg/day and 30 mg/day",
+     "status": "found"
+    },
+    {
+     "page": 24,
+     "quote": "Based on PK parameters",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-023": {
+   "kind": "objective_endpoint",
+   "label": "3 OBJECTIVES AND ENDPOINTS",
+   "pages": [
+    24
+   ],
+   "attrs": {},
+   "sections": [
+    "3 OBJECTIVES AND ENDPOINTS"
+   ],
+   "quotes": [
+    {
+     "page": 24,
+     "quote": "Measure plasma copper:molybdenum ratios at steady state",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "objective_endpoint-024": {
+   "kind": "objective_endpoint",
+   "label": "3 OBJECTIVES AND ENDPOINTS",
+   "pages": [
+    24
+   ],
+   "attrs": {},
+   "sections": [
+    "3 OBJECTIVES AND ENDPOINTS"
+   ],
+   "quotes": [
+    {
+     "page": 24,
+     "quote": "Mean daily copper:molybdenum ratio in urine and feces",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-001": {
+   "kind": "safety_passage",
+   "label": "6.6 Dose Modification",
+   "pages": [
+    38
+   ],
+   "attrs": {},
+   "sections": [
+    "6.6 Dose Modification"
+   ],
+   "quotes": [
+    {
+     "page": 38,
+     "quote": "initiated on ALXN1840 at 15 mg once daily",
+     "status": "found"
+    },
+    {
+     "page": 38,
+     "quote": "increased to 30 mg once daily on Day 29",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-002": {
+   "kind": "safety_passage",
+   "label": "6.6 Dose Modification",
+   "pages": [
+    38
+   ],
+   "attrs": {},
+   "sections": [
+    "6.6 Dose Modification"
+   ],
+   "quotes": [
+    {
+     "page": 38,
+     "quote": "any laboratory, vital sign, electrocardiogram (ECG) abnormality",
+     "status": "found"
+    },
+    {
+     "page": 38,
+     "quote": "electrocardiogram (ECG) abnormality",
+     "status": "found"
+    },
+    {
+     "page": 38,
+     "quote": "or AE that are considered of clinical concern",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-003": {
+   "kind": "safety_passage",
+   "label": "6.6 Dose Modification",
+   "pages": [
+    39
+   ],
+   "attrs": {},
+   "sections": [
+    "6.6 Dose Modification"
+   ],
+   "quotes": [
+    {
+     "page": 39,
+     "quote": "ALT | > 5 × ↑ from baseline",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-004": {
+   "kind": "safety_passage",
+   "label": "6.6 Dose Modification",
+   "pages": [
+    39
+   ],
+   "attrs": {},
+   "sections": [
+    "6.6 Dose Modification"
+   ],
+   "quotes": [
+    {
+     "page": 39,
+     "quote": "ALT within reference range at baseline",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-005": {
+   "kind": "safety_passage",
+   "label": "6.6 Dose Modification",
+   "pages": [
+    39
+   ],
+   "attrs": {},
+   "sections": [
+    "6.6 Dose Modification"
+   ],
+   "quotes": [
+    {
+     "page": 39,
+     "quote": "ALT above reference range at baseline",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-006": {
+   "kind": "safety_passage",
+   "label": "6.6 Dose Modification",
+   "pages": [
+    39
+   ],
+   "attrs": {},
+   "sections": [
+    "6.6 Dose Modification"
+   ],
+   "quotes": [
+    {
+     "page": 39,
+     "quote": "ALT within reference range at baseline",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-007": {
+   "kind": "safety_passage",
+   "label": "6.6 Dose Modification",
+   "pages": [
+    39
+   ],
+   "attrs": {},
+   "sections": [
+    "6.6 Dose Modification"
+   ],
+   "quotes": [
+    {
+     "page": 39,
+     "quote": "Hemoglobin | < 8 g/dL in the absence of bleeding",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-008": {
+   "kind": "safety_passage",
+   "label": "6.6 Dose Modification",
+   "pages": [
+    39
+   ],
+   "attrs": {},
+   "sections": [
+    "6.6 Dose Modification"
+   ],
+   "quotes": [
+    {
+     "page": 39,
+     "quote": "Platelets | < 30,000 µL",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-009": {
+   "kind": "safety_passage",
+   "label": "6.6 Dose Modification",
+   "pages": [
+    39
+   ],
+   "attrs": {},
+   "sections": [
+    "6.6 Dose Modification"
+   ],
+   "quotes": [
+    {
+     "page": 39,
+     "quote": "Platelets below reference range at baseline",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-010": {
+   "kind": "safety_passage",
+   "label": "6.6 Dose Modification",
+   "pages": [
+    39
+   ],
+   "attrs": {},
+   "sections": [
+    "6.6 Dose Modification"
+   ],
+   "quotes": [
+    {
+     "page": 39,
+     "quote": "Neutrophils | < 1.0 × 3 10 /µL",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-011": {
+   "kind": "safety_passage",
+   "label": "6.6 Dose Modification",
+   "pages": [
+    40
+   ],
+   "attrs": {},
+   "sections": [
+    "6.6 Dose Modification"
+   ],
+   "quotes": [
+    {
+     "page": 40,
+     "quote": "(hemoglobin and platelets) are at baseline concentration.",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-012": {
+   "kind": "safety_passage",
+   "label": "6.6 Dose Modification",
+   "pages": [
+    40
+   ],
+   "attrs": {},
+   "sections": [
+    "6.6 Dose Modification"
+   ],
+   "quotes": [
+    {
+     "page": 40,
+     "quote": "Neutrophils below reference range at baseline",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-013": {
+   "kind": "safety_passage",
+   "label": "6.6 Dose Modification",
+   "pages": [
+    40
+   ],
+   "attrs": {},
+   "sections": [
+    "6.6 Dose Modification"
+   ],
+   "quotes": [
+    {
+     "page": 40,
+     "quote": "Bilirubin | > 2 × ULN | Accompanied by ALT > 3 × ULN",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": [
+    {
+     "xact_id": "xact-031",
+     "candidate_by": "item",
+     "quote": "Bilirubin | > 2 × ULN",
+     "reason": "Serum bilirubin relative to ULN for liver injury, not urine bilirubin from urinalysis."
+    }
+   ]
+  },
+  "safety_passage-014": {
+   "kind": "safety_passage",
+   "label": "6.6 Dose Modification",
+   "pages": [
+    40
+   ],
+   "attrs": {},
+   "sections": [
+    "6.6 Dose Modification"
+   ],
+   "quotes": [
+    {
+     "page": 40,
+     "quote": "by neurologic physical exam assessment",
+     "status": "found"
+    },
+    {
+     "page": 40,
+     "quote": "All neurologic worsening should be documented as AEs",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-015": {
+   "kind": "safety_passage",
+   "label": "6.6 Dose Modification",
+   "pages": [
+    40
+   ],
+   "attrs": {},
+   "sections": [
+    "6.6 Dose Modification"
+   ],
+   "quotes": [
+    {
+     "page": 40,
+     "quote": "Worsening psychiatric symptoms will be documented as adverse events in the eCRF",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-016": {
+   "kind": "safety_passage",
+   "label": "6.6 Dose Modification",
+   "pages": [
+    40
+   ],
+   "attrs": {},
+   "sections": [
+    "6.6 Dose Modification"
+   ],
+   "quotes": [
+    {
+     "page": 40,
+     "quote": "ALT = alanine aminotransferase",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-017": {
+   "kind": "safety_passage",
+   "label": "7.1 Discontinuation of Study Intervention",
+   "pages": [
+    42
+   ],
+   "attrs": {},
+   "sections": [
+    "7.1 Discontinuation of Study Intervention"
+   ],
+   "quotes": [
+    {
+     "page": 42,
+     "quote": "changes from baseline in QT interval corrected using Fridericia’s formula [QTcF]",
+     "status": "found"
+    },
+    {
+     "page": 42,
+     "quote": "Any new clinically relevant finding should be reported as an AE.",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-018": {
+   "kind": "safety_passage",
+   "label": "8.3 Adverse Events and Serious Adverse Events",
+   "pages": [
+    48
+   ],
+   "attrs": {},
+   "sections": [
+    "8.3 Adverse Events and Serious Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 48,
+     "quote": "All AEs will be reported to the Investigator or qualified designee by the participant",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-019": {
+   "kind": "safety_passage",
+   "label": "8.3 Adverse Events and Serious Adverse Events",
+   "pages": [
+    49
+   ],
+   "attrs": {},
+   "sections": [
+    "8.3 Adverse Events and Serious Adverse Events"
+   ],
+   "quotes": [
+    {
+     "page": 49,
+     "quote": "A single biobanked serum sample will be collected predose from each participant to serve as a retained sample",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-020": {
+   "kind": "safety_passage",
+   "label": "8.3.2 Method of Detecting AEs and SAEs",
+   "pages": [
+    48
+   ],
+   "attrs": {},
+   "sections": [
+    "8.3.2 Method of Detecting AEs and SAEs"
+   ],
+   "quotes": [
+    {
+     "page": 48,
+     "quote": "Open-ended and non-leading verbal questioning of the participant is the preferred method to inquire about AE occurrences.",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-021": {
+   "kind": "safety_passage",
+   "label": "8.3.1 Time Period and Frequency for Collecting AE and SAE Information",
+   "pages": [
+    48
+   ],
+   "attrs": {},
+   "sections": [
+    "8.3.1 Time Period and Frequency for Collecting AE and SAE Information"
+   ],
+   "quotes": [
+    {
+     "page": 48,
+     "quote": "All AEs and SAEs will be collected from the signing of the ICF until the EOS Visit.",
+     "status": "found"
+    },
+    {
+     "page": 48,
+     "quote": "from the signing of the ICF",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-022": {
+   "kind": "safety_passage",
+   "label": "8.3.5 Adverse Events of Special Interest",
+   "pages": [
+    49
+   ],
+   "attrs": {},
+   "sections": [
+    "8.3.5 Adverse Events of Special Interest"
+   ],
+   "quotes": [
+    {
+     "page": 49,
+     "quote": "There are no adverse events of special interest for this study.",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-023": {
+   "kind": "safety_passage",
+   "label": "10.3 Adverse Events: Definitions and Procedures for Recording, Evaluating, Follow-up, and Reporting",
+   "pages": [
+    61
+   ],
+   "attrs": {},
+   "sections": [
+    "10.3 Adverse Events: Definitions and Procedures for Recording, Evaluating, Follow-up, and Reporting"
+   ],
+   "quotes": [
+    {
+     "page": 61,
+     "quote": "Any abnormal laboratory test results (hematology, clinical chemistry, or urinalysis)",
+     "status": "found"
+    },
+    {
+     "page": 61,
+     "quote": "other safety assessments (eg, ECG, radiological scans, vital signs measurements)",
+     "status": "found"
+    },
+    {
+     "page": 61,
+     "quote": "vital signs measurements",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
+  },
+  "safety_passage-024": {
+   "kind": "safety_passage",
+   "label": "10.4.1 Definitions and Contraceptive Guidance",
+   "pages": [
+    65
+   ],
+   "attrs": {},
+   "sections": [
+    "10.4.1 Definitions and Contraceptive Guidance"
+   ],
+   "quotes": [
+    {
+     "page": 65,
+     "quote": "follicle stimulating hormone serum levels consistent with postmenopausal status",
+     "status": "found"
+    }
+   ],
+   "items": [],
+   "ai_reason": "",
+   "ai_rejected": []
   }
  },
+ "section_links": {
+  "generated_at": "2026-12-09T18:12:41Z",
+  "producer_commit": "17be0ae404bec4d37e7b0519acf26b729249f899",
+  "rule_version": "section-candidates 0.1.0",
+  "model": "claude-opus-5-5"
+ },
  "boxes": {
+  "objective_endpoint-001/0": [
+   [
+    0.6856862745098041,
+    0.2235732323232324,
+    0.8578431372549019,
+    0.23619949494949502
+   ]
+  ],
+  "objective_endpoint-001/1": [
+   [
+    0.5581699346405229,
+    0.23796717171717174,
+    0.7792973856209151,
+    0.2505934343434344
+   ]
+  ],
+  "objective_endpoint-002/0": [
+   [
+    0.1264705882352941,
+    0.23796717171717174,
+    0.37941176470588245,
+    0.2505934343434344
+   ]
+  ],
+  "objective_endpoint-002/1": [
+   [
+    0.6856862745098041,
+    0.2235732323232324,
+    0.8578431372549019,
+    0.23619949494949502
+   ]
+  ],
+  "objective_endpoint-002/2": [
+   [
+    0.5581699346405229,
+    0.23796717171717174,
+    0.7792973856209151,
+    0.2505934343434344
+   ]
+  ],
+  "objective_endpoint-003/0": [
+   [
+    0.1264705882352941,
+    0.23796717171717174,
+    0.37941176470588245,
+    0.2505934343434344
+   ]
+  ],
+  "objective_endpoint-003/1": [
+   [
+    0.5522875816993464,
+    0.3114520202020203,
+    0.8394281045751635,
+    0.32407828282828294
+   ]
+  ],
+  "objective_endpoint-003/2": [
+   [
+    0.4862745098039216,
+    0.29705808080808094,
+    0.813562091503268,
+    0.30968434343434353
+   ]
+  ],
+  "objective_endpoint-004/0": [
+   [
+    0.4862745098039216,
+    0.37054292929292926,
+    0.6561764705882354,
+    0.3831691919191919
+   ]
+  ],
+  "objective_endpoint-004/1": [
+   [
+    0.4862745098039216,
+    0.3561489898989899,
+    0.8534313725490196,
+    0.3687752525252525
+   ]
+  ],
+  "objective_endpoint-005/0": [
+   [
+    0.1264705882352941,
+    0.23796717171717174,
+    0.37941176470588245,
+    0.2505934343434344
+   ]
+  ],
+  "objective_endpoint-005/1": [
+   [
+    0.5954248366013073,
+    0.41498737373737377,
+    0.8519607843137257,
+    0.42761363636363636
+   ]
+  ],
+  "objective_endpoint-005/2": [
+   [
+    0.6058823529411765,
+    0.42963383838383845,
+    0.8515196078431373,
+    0.44226010101010105
+   ]
+  ],
+  "objective_endpoint-006/0": [
+   [
+    0.4862745098039216,
+    0.5041287878787879,
+    0.8431045751633988,
+    0.5167550505050504
+   ]
+  ],
+  "objective_endpoint-007/0": [
+   [
+    0.1264705882352941,
+    0.23796717171717174,
+    0.37941176470588245,
+    0.2505934343434344
+   ]
+  ],
+  "objective_endpoint-007/1": [
+   [
+    0.5133986928104575,
+    0.6281186868686869,
+    0.8413398692810458,
+    0.6407449494949494
+   ],
+   [
+    0.5133986928104575,
+    0.6425126262626262,
+    0.7799509803921569,
+    0.6551388888888887
+   ]
+  ],
+  "objective_endpoint-007/2": [
+   [
+    0.5133986928104575,
+    0.7255934343434343,
+    0.8642647058823528,
+    0.7382196969696969
+   ]
+  ],
+  "objective_endpoint-007/3": [
+   [
+    0.6869281045751634,
+    0.7076641414141415,
+    0.835,
+    0.7202904040404041
+   ]
+  ],
+  "objective_endpoint-007/4": [
+   [
+    0.5133986928104575,
+    0.5957954545454546,
+    0.858970588235294,
+    0.6084217171717172
+   ]
+  ],
+  "objective_endpoint-007/5": [
+   [
+    0.5133986928104575,
+    0.6606944444444445,
+    0.6599509803921568,
+    0.673320707070707
+   ]
+  ],
+  "objective_endpoint-008/0": [
+   [
+    0.1264705882352941,
+    0.23796717171717174,
+    0.37941176470588245,
+    0.2505934343434344
+   ]
+  ],
+  "objective_endpoint-009/0": [
+   [
+    0.4862745098039216,
+    0.8298863636363636,
+    0.8499673202614378,
+    0.8425126262626262
+   ]
+  ],
+  "objective_endpoint-010/0": [
+   [
+    0.14444444444444446,
+    0.12458333333333342,
+    0.39705882352941185,
+    0.13720959595959606
+   ]
+  ],
+  "objective_endpoint-010/1": [
+   [
+    0.4862745098039216,
+    0.11018939393939406,
+    0.6475310457516341,
+    0.12281565656565668
+   ]
+  ],
+  "objective_endpoint-011/0": [
+   [
+    0.4862745098039216,
+    0.15463383838383843,
+    0.8683660130718956,
+    0.16726010101010105
+   ]
+  ],
+  "objective_endpoint-012/0": [
+   [
+    0.4862745098039216,
+    0.1990782828282829,
+    0.8534150326797387,
+    0.21170454545454553
+   ]
+  ],
   "measurements-04/0": [
    [
     0.09292929292929292,
@@ -2333,6 +6019,272 @@
     0.6579166666666666
    ]
   ],
+  "objective_endpoint-013/0": [
+   [
+    0.6856862745098041,
+    0.2260984848484849,
+    0.8578431372549019,
+    0.23872474747474753
+   ]
+  ],
+  "objective_endpoint-013/1": [
+   [
+    0.5581699346405229,
+    0.2407449494949496,
+    0.7792973856209151,
+    0.2533712121212122
+   ]
+  ],
+  "objective_endpoint-014/0": [
+   [
+    0.1264705882352941,
+    0.2407449494949496,
+    0.37941176470588245,
+    0.2533712121212122
+   ]
+  ],
+  "objective_endpoint-014/1": [
+   [
+    0.6856862745098041,
+    0.2260984848484849,
+    0.8578431372549019,
+    0.23872474747474753
+   ]
+  ],
+  "objective_endpoint-014/2": [
+   [
+    0.5581699346405229,
+    0.2407449494949496,
+    0.7792973856209151,
+    0.2533712121212122
+   ]
+  ],
+  "objective_endpoint-015/0": [
+   [
+    0.1264705882352941,
+    0.2407449494949496,
+    0.37941176470588245,
+    0.2533712121212122
+   ]
+  ],
+  "objective_endpoint-015/1": [
+   [
+    0.5522875816993464,
+    0.314229797979798,
+    0.8394281045751635,
+    0.3268560606060606
+   ]
+  ],
+  "objective_endpoint-015/2": [
+   [
+    0.4862745098039216,
+    0.2995833333333335,
+    0.813562091503268,
+    0.3122095959595961
+   ]
+  ],
+  "objective_endpoint-016/0": [
+   [
+    0.4862745098039216,
+    0.3733207070707071,
+    0.6561764705882354,
+    0.38594696969696973
+   ]
+  ],
+  "objective_endpoint-016/1": [
+   [
+    0.4862745098039216,
+    0.3586742424242424,
+    0.8534313725490196,
+    0.37130050505050505
+   ]
+  ],
+  "objective_endpoint-017/0": [
+   [
+    0.1264705882352941,
+    0.2407449494949496,
+    0.37941176470588245,
+    0.2533712121212122
+   ]
+  ],
+  "objective_endpoint-017/1": [
+   [
+    0.5954248366013073,
+    0.41776515151515153,
+    0.8562091503267976,
+    0.43039141414141413
+   ]
+  ],
+  "objective_endpoint-017/2": [
+   [
+    0.6058823529411765,
+    0.4321590909090909,
+    0.8515196078431373,
+    0.44478535353535353
+   ]
+  ],
+  "objective_endpoint-018/0": [
+   [
+    0.4862745098039216,
+    0.5066540404040404,
+    0.8431045751633988,
+    0.519280303030303
+   ]
+  ],
+  "objective_endpoint-019/0": [
+   [
+    0.1264705882352941,
+    0.2407449494949496,
+    0.37941176470588245,
+    0.2533712121212122
+   ]
+  ],
+  "objective_endpoint-019/1": [
+   [
+    0.5133986928104575,
+    0.6308964646464646,
+    0.8413398692810458,
+    0.6435227272727273
+   ],
+   [
+    0.5133986928104575,
+    0.645290404040404,
+    0.7799509803921569,
+    0.6579166666666666
+   ]
+  ],
+  "objective_endpoint-019/2": [
+   [
+    0.5133986928104575,
+    0.7283712121212121,
+    0.8642647058823528,
+    0.7409974747474748
+   ]
+  ],
+  "objective_endpoint-019/3": [
+   [
+    0.6869281045751634,
+    0.710189393939394,
+    0.835,
+    0.7228156565656566
+   ]
+  ],
+  "objective_endpoint-019/4": [
+   [
+    0.5133986928104575,
+    0.5983207070707071,
+    0.858970588235294,
+    0.6109469696969697
+   ]
+  ],
+  "objective_endpoint-019/5": [
+   [
+    0.5133986928104575,
+    0.663219696969697,
+    0.6599509803921568,
+    0.6758459595959596
+   ]
+  ],
+  "objective_endpoint-020/0": [
+   [
+    0.1264705882352941,
+    0.2407449494949496,
+    0.37941176470588245,
+    0.2533712121212122
+   ]
+  ],
+  "objective_endpoint-021/0": [
+   [
+    0.4862745098039216,
+    0.8326641414141415,
+    0.8499673202614378,
+    0.8452904040404041
+   ]
+  ],
+  "objective_endpoint-022/0": [
+   [
+    0.14444444444444446,
+    0.12458333333333342,
+    0.3970588235294118,
+    0.13720959595959606
+   ]
+  ],
+  "objective_endpoint-022/1": [
+   [
+    0.4862745098039216,
+    0.11018939393939406,
+    0.6475310457516341,
+    0.12281565656565668
+   ]
+  ],
+  "objective_endpoint-023/0": [
+   [
+    0.4862745098039216,
+    0.15463383838383843,
+    0.8683660130718956,
+    0.16726010101010105
+   ]
+  ],
+  "objective_endpoint-024/0": [
+   [
+    0.4862745098039216,
+    0.1990782828282829,
+    0.8534150326797387,
+    0.21170454545454553
+   ]
+  ],
+  "eligibility_criterion-001/0": [
+   [
+    0.3219019607843137,
+    0.2263737373737374,
+    0.5575235294117649,
+    0.24152525252525253
+   ]
+  ],
+  "eligibility_criterion-002/0": [
+   [
+    0.18401960784313723,
+    0.38549494949494967,
+    0.5353274509803924,
+    0.4006464646464648
+   ]
+  ],
+  "eligibility_criterion-003/0": [
+   [
+    0.1840196078431373,
+    0.4223737373737375,
+    0.43954901960784337,
+    0.43752525252525265
+   ]
+  ],
+  "eligibility_criterion-004/0": [
+   [
+    0.2448235294117647,
+    0.5731616161616164,
+    0.8120980392156858,
+    0.5883131313131316
+   ],
+   [
+    0.17652941176470588,
+    0.5908434343434346,
+    0.3673882352941176,
+    0.6059949494949498
+   ]
+  ],
+  "eligibility_criterion-005/0": [
+   [
+    0.3549823529411764,
+    0.6792525252525257,
+    0.8439705882352937,
+    0.6944040404040408
+   ],
+   [
+    0.17654901960784306,
+    0.6969343434343437,
+    0.23449803921568618,
+    0.7120858585858588
+   ]
+  ],
   "lab_and_purpose-04/0": [
    [
     0.11766666666666677,
@@ -2357,6 +6309,46 @@
     0.8614696969696971,
     0.5114098039215688,
     0.8766212121212122
+   ]
+  ],
+  "eligibility_criterion-006/0": [
+   [
+    0.11765359477124158,
+    0.5759545454545458,
+    0.25872810457516315,
+    0.591106060606061
+   ]
+  ],
+  "eligibility_criterion-007/0": [
+   [
+    0.28170065359477103,
+    0.6012121212121216,
+    0.6205908496732023,
+    0.6163636363636368
+   ]
+  ],
+  "eligibility_criterion-008/0": [
+   [
+    0.14705882352941177,
+    0.7569242424242425,
+    0.6872156862745098,
+    0.7720757575757576
+   ]
+  ],
+  "eligibility_criterion-009/0": [
+   [
+    0.1470784313725491,
+    0.7917727272727273,
+    0.5861392156862745,
+    0.8069242424242425
+   ]
+  ],
+  "eligibility_criterion-010/0": [
+   [
+    0.4521921568627453,
+    0.8091969696969697,
+    0.7407372549019604,
+    0.8243484848484849
    ]
   ],
   "lab_and_purpose-02/0": [
@@ -2385,6 +6377,200 @@
     0.661489898989899,
     0.23398823529411777,
     0.6766414141414141
+   ]
+  ],
+  "eligibility_criterion-011/0": [
+   [
+    0.3852960784313726,
+    0.367292929292929,
+    0.6499960784313725,
+    0.3824444444444442
+   ]
+  ],
+  "eligibility_criterion-012/0": [
+   [
+    0.4434666666666669,
+    0.43497474747474724,
+    0.8476098039215687,
+    0.45012626262626243
+   ],
+   [
+    0.1764705882352942,
+    0.4523989898989897,
+    0.26338431372549026,
+    0.4675505050505048
+   ]
+  ],
+  "eligibility_criterion-013/0": [
+   [
+    0.14705882352941185,
+    0.6440656565656565,
+    0.6470176470588237,
+    0.6592171717171716
+   ]
+  ],
+  "eligibility_criterion-014/0": [
+   [
+    0.7993039215686267,
+    0.6789141414141413,
+    0.8612764705882346,
+    0.6940656565656564
+   ],
+   [
+    0.1764705882352942,
+    0.6963383838383839,
+    0.5287450980392158,
+    0.711489898989899
+   ]
+  ],
+  "eligibility_criterion-015/0": [
+   [
+    0.34510000000000013,
+    0.7137626262626262,
+    0.86731568627451,
+    0.7289141414141413
+   ],
+   [
+    0.1764705882352943,
+    0.7311868686868687,
+    0.22026078431372567,
+    0.7463383838383839
+   ]
+  ],
+  "safety_passage-001/0": [
+   [
+    0.27418431372549024,
+    0.6841969696969697,
+    0.6209156862745098,
+    0.6993484848484849
+   ]
+  ],
+  "safety_passage-001/1": [
+   [
+    0.6591509803921568,
+    0.6841969696969697,
+    0.8495549019607843,
+    0.6993484848484849
+   ],
+   [
+    0.11764705882352941,
+    0.7018787878787878,
+    0.2486921568627451,
+    0.7170303030303029
+   ]
+  ],
+  "safety_passage-002/0": [
+   [
+    0.48136078431372553,
+    0.7801818181818182,
+    0.8299372549019605,
+    0.7953333333333333
+   ],
+   [
+    0.11764705882352941,
+    0.7978636363636362,
+    0.27482352941176474,
+    0.8130151515151514
+   ]
+  ],
+  "safety_passage-002/1": [
+   [
+    0.6875568627450976,
+    0.7801818181818182,
+    0.8299372549019605,
+    0.7953333333333333
+   ],
+   [
+    0.11764705882352941,
+    0.7978636363636362,
+    0.27482352941176474,
+    0.8130151515151514
+   ]
+  ],
+  "safety_passage-002/2": [
+   [
+    0.27972549019607845,
+    0.7978636363636362,
+    0.6309999999999999,
+    0.8130151515151514
+   ]
+  ],
+  "safety_passage-003/0": [],
+  "safety_passage-004/0": [],
+  "safety_passage-005/0": [],
+  "safety_passage-006/0": [],
+  "safety_passage-007/0": [
+   [
+    0.09823232323232323,
+    0.48279411764705876,
+    0.23914141414141415,
+    0.4991339869281045
+   ]
+  ],
+  "safety_passage-008/0": [],
+  "safety_passage-009/0": [],
+  "safety_passage-010/0": [],
+  "safety_passage-011/0": [
+   [
+    0.734090909090909,
+    0.14455882352941182,
+    0.8989646464646464,
+    0.16089869281045757
+   ],
+   [
+    0.734090909090909,
+    0.16318627450980394,
+    0.8501262626262626,
+    0.1795261437908497
+   ]
+  ],
+  "safety_passage-012/0": [],
+  "safety_passage-013/0": [
+   [
+    0.09823232323232323,
+    0.27854575163398687,
+    0.32676767676767676,
+    0.2948856209150326
+   ]
+  ],
+  "safety_passage-014/0": [],
+  "safety_passage-014/1": [
+   [
+    0.5522727272727272,
+    0.37364379084967325,
+    0.7181818181818181,
+    0.389983660130719
+   ]
+  ],
+  "safety_passage-015/0": [],
+  "safety_passage-016/0": [
+   [
+    0.2803030303030305,
+    0.8158006535947712,
+    0.44719570707070716,
+    0.832140522875817
+   ]
+  ],
+  "safety_passage-017/0": [
+   [
+    0.7055607843137256,
+    0.3349949494949497,
+    0.8806058823529413,
+    0.3501464646464648
+   ],
+   [
+    0.11764705882352941,
+    0.35267676767676787,
+    0.5869372549019608,
+    0.3678282828282831
+   ]
+  ],
+  "safety_passage-017/1": [
+   [
+    0.24705882352941175,
+    0.4057222222222226,
+    0.7571725490196076,
+    0.42087373737373773
    ]
   ],
   "lab_and_purpose-13/0": [
@@ -2655,6 +6841,50 @@
     0.35469696969697
    ]
   ],
+  "safety_passage-018/0": [
+   [
+    0.11764705882352941,
+    0.09480303030303024,
+    0.7695058823529413,
+    0.10995454545454539
+   ]
+  ],
+  "safety_passage-020/0": [
+   [
+    0.703583660130719,
+    0.5488888888888892,
+    0.8326483660130718,
+    0.5640404040404043
+   ],
+   [
+    0.11762091503267971,
+    0.5665707070707074,
+    0.8479013071895426,
+    0.5817222222222226
+   ],
+   [
+    0.11762091503267971,
+    0.5842525252525256,
+    0.21631503267973853,
+    0.5994040404040408
+   ]
+  ],
+  "safety_passage-021/0": [
+   [
+    0.11764705882352941,
+    0.29156060606060613,
+    0.7784372549019608,
+    0.30671212121212127
+   ]
+  ],
+  "safety_passage-021/1": [
+   [
+    0.4039352941176472,
+    0.29156060606060613,
+    0.6189607843137255,
+    0.30671212121212127
+   ]
+  ],
   "lab_and_purpose-05/0": [
    [
     0.20588235294117646,
@@ -2693,6 +6923,28 @@
     0.36125757575757594,
     0.8232117647058825,
     0.3764090909090911
+   ]
+  ],
+  "safety_passage-019/0": [
+   [
+    0.11764705882352941,
+    0.32589393939393946,
+    0.8577313725490198,
+    0.3410454545454546
+   ],
+   [
+    0.11764705882352941,
+    0.3435757575757577,
+    0.2413862745098039,
+    0.3587272727272729
+   ]
+  ],
+  "safety_passage-022/0": [
+   [
+    0.11764705882352941,
+    0.26806060606060617,
+    0.5931098039215686,
+    0.2832121212121213
    ]
   ],
   "lab_and_purpose-05/1": [
@@ -3233,6 +7485,36 @@
     0.6336742424242424
    ]
   ],
+  "safety_passage-023/0": [
+   [
+    0.15620915032679739,
+    0.3069065656565657,
+    0.7015196078431367,
+    0.31953282828282836
+   ]
+  ],
+  "safety_passage-023/1": [
+   [
+    0.7235294117647052,
+    0.3069065656565657,
+    0.7999999999999995,
+    0.31953282828282836
+   ],
+   [
+    0.15620915032679739,
+    0.3245833333333334,
+    0.6083333333333331,
+    0.33720959595959604
+   ]
+  ],
+  "safety_passage-023/2": [
+   [
+    0.4349673202614382,
+    0.3245833333333334,
+    0.6083333333333331,
+    0.33720959595959604
+   ]
+  ],
   "instruments-01/0": [
    [
     0.12679738562091503,
@@ -3270,6 +7552,14 @@
     0.8333333333333331,
     0.615239898989899
    ],
+   [
+    0.22189542483660132,
+    0.6170075757575757,
+    0.7475343137254894,
+    0.6296338383838384
+   ]
+  ],
+  "safety_passage-024/0": [
    [
     0.22189542483660132,
     0.6170075757575757,
