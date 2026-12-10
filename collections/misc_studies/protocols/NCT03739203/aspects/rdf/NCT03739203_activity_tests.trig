@@ -404,12 +404,14 @@
         ct:reviewStatus ct:ReviewStatus-autoAccepted .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r012/q1> a ct:PrintedQualification ;
-        ct:autoAcceptedBy "quote of a linked entry" ;
+        ct:autoAcceptedBy "AI check" ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/el/p41-d329a02f> ;
         ct:qualificationKind ct:QualificationKind-preparation ;
         ct:qualifies <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r012> ;
         ct:quote "fast for at least 10 hours prior to any visit requiring clinical laboratory testing" ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted .
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:treeCheckReason "Patients are asked to fast at least 10 hours before visits with clinical laboratory testing. That is participant preparation for the activity." ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r012/q10> a ct:PrintedQualification ;
         ct:autoAcceptedBy "SoA footnote of this Activity" ;
@@ -436,20 +438,24 @@
         ct:reviewStatus ct:ReviewStatus-autoAccepted .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r012/q2> a ct:PrintedQualification ;
-        ct:autoAcceptedBy "quote of a linked entry" ;
+        ct:autoAcceptedBy "AI check" ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/el/p74-8c80cdca> ;
         ct:qualificationKind ct:QualificationKind-performed_by ;
         ct:qualifies <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r012> ;
         ct:quote "centralized clinical laboratory" ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted .
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:treeCheckReason "The blood and urine samples will be analyzed at a centralized clinical laboratory, which says who performs the tests." ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r012/q3> a ct:PrintedQualification ;
-        ct:autoAcceptedBy "quote of a linked entry" ;
+        ct:autoAcceptedBy "AI check" ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/el/p74-8c80cdca> ;
         ct:qualificationKind ct:QualificationKind-specimen ;
         ct:qualifies <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r012> ;
         ct:quote "blood and urine" ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted .
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:treeCheckReason "The passage states that blood and urine samples are taken for hematology, chemistry and urinalysis. That is the specimen." ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r012/q4> a ct:PrintedQualification ;
         ct:foundInSoaFootnote <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/soa-tables-v1/u-t01-n-d> ;
@@ -459,28 +465,31 @@
         ct:reviewStatus ct:ReviewStatus-toReview .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r012/q5> a ct:PrintedQualification ;
-        ct:autoAcceptedBy "quote of a linked entry" ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/el/p42-row-76e4644b-c02> ;
         ct:qualificationKind ct:QualificationKind-timing ;
         ct:qualifies <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r012/n1> ;
         ct:quote "1 and Visit 6/ET" ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted .
+        ct:reviewStatus ct:ReviewStatus-toReview ;
+        ct:treeCheckReason "The passage is only the fragment '1 and Visit 6/ET'. Nothing in it ties the fragment to the Hematology group, so the target cannot be verified. Needs review against the table." ;
+        ct:treeCheckVerdict "reject" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r012/q6> a ct:PrintedQualification ;
-        ct:autoAcceptedBy "quote of a linked entry" ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/el/p42-row-de0152f9-c02> ;
         ct:qualificationKind ct:QualificationKind-timing ;
         ct:qualifies <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r012/n9> ;
         ct:quote "1 and Visit 6/ET" ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted .
+        ct:reviewStatus ct:ReviewStatus-toReview ;
+        ct:treeCheckReason "The passage is only the fragment '1 and Visit 6/ET'. Nothing in it ties the fragment to the Chemistry group, so the target cannot be verified. Needs review against the table." ;
+        ct:treeCheckVerdict "reject" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r012/q7> a ct:PrintedQualification ;
-        ct:autoAcceptedBy "quote of a linked entry" ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/el/p42-row-6e1b1ada-c02> ;
         ct:qualificationKind ct:QualificationKind-timing ;
         ct:qualifies <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r012/n38> ;
         ct:quote "1 and Visit 6/ET" ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted .
+        ct:reviewStatus ct:ReviewStatus-toReview ;
+        ct:treeCheckReason "The passage is only the fragment '1 and Visit 6/ET'. Nothing in it ties the fragment to the Urinalysis group, so the target cannot be verified. Needs review against the table." ;
+        ct:treeCheckVerdict "reject" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r012/q8> a ct:PrintedQualification ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/el/p42-row-7334d81e-c02> ;
@@ -505,28 +514,32 @@
         ct:reviewStatus ct:ReviewStatus-autoAccepted .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r013/q2> a ct:PrintedQualification ;
-        ct:autoAcceptedBy "quote of a linked entry" ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/el/p42-row-39c4ebbd-c02> ;
         ct:qualificationKind ct:QualificationKind-timing ;
         ct:qualifies <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r013/n1> ;
         ct:quote "1, Visit 6/ET, and Visit 7 Safety Follow-up Visit" ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted .
+        ct:reviewStatus ct:ReviewStatus-toReview ;
+        ct:treeCheckReason "The passage is only a truncated visit fragment. Nothing in it links it to the serum β-hCG test, so it cannot be verified. Needs review against the table." ;
+        ct:treeCheckVerdict "reject" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r013/q3> a ct:PrintedQualification ;
-        ct:autoAcceptedBy "quote of a linked entry" ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/el/p26-07bf52d1> ;
         ct:qualificationKind ct:QualificationKind-method ;
         ct:qualifies <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r013> ;
         ct:quote "qualitative" ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted .
+        ct:reviewStatus ct:ReviewStatus-toReview ;
+        ct:treeCheckReason "'qualitative' comes from an inclusion criterion requiring a negative test. It is an eligibility requirement, not a statement of how the activity is performed." ;
+        ct:treeCheckVerdict "reject" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r013/q4> a ct:PrintedQualification ;
-        ct:autoAcceptedBy "quote of a linked entry" ;
+        ct:autoAcceptedBy "AI check" ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/el/p59-038430b3> ;
         ct:qualificationKind ct:QualificationKind-specimen ;
         ct:qualifies <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r013> ;
         ct:quote "blood samples" ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted .
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:treeCheckReason "'Collect blood samples for serum pregnancy test' states blood as the specimen." ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r013/q5> a ct:PrintedQualification ;
         ct:autoAcceptedBy "SoA footnote of this Activity" ;
@@ -545,12 +558,14 @@
         ct:reviewStatus ct:ReviewStatus-autoAccepted .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r013/q7> a ct:PrintedQualification ;
-        ct:autoAcceptedBy "SoA footnote of this Activity" ;
+        ct:autoAcceptedBy "AI check" ;
         ct:foundInSoaFootnote <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/soa-tables-v1/u-t02-n-a> ;
         ct:qualificationKind ct:QualificationKind-other ;
         ct:qualifies <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r013> ;
         ct:quote "For WOCBP, study sites may provide urine pregnancy test kits for at-home testing" ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted .
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:treeCheckReason "For WOCBP, sites may provide urine test kits for at-home testing as an alternative way of doing the pregnancy testing. This is another qualification of how the activity is done." ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r013/q8> a ct:PrintedQualification ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/el/p45-4750e4b6> ;
@@ -603,20 +618,23 @@
         ct:reviewStatus ct:ReviewStatus-autoAccepted .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r014/q3> a ct:PrintedQualification ;
-        ct:autoAcceptedBy "quote of a linked entry" ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/el/p42-row-9868ed9d-c02> ;
         ct:qualificationKind ct:QualificationKind-timing ;
         ct:qualifies <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r014> ;
         ct:quote "1" ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted .
+        ct:reviewStatus ct:ReviewStatus-toReview ;
+        ct:treeCheckReason "The passage is only '1'. Without its table context it does not state a timing for hepatitis serology. Needs review." ;
+        ct:treeCheckVerdict "reject" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r014/q4> a ct:PrintedQualification ;
-        ct:autoAcceptedBy "quote of a linked entry" ;
+        ct:autoAcceptedBy "AI check" ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/el/p59-2b494c48> ;
         ct:qualificationKind ct:QualificationKind-specimen ;
         ct:qualifies <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r014> ;
         ct:quote "blood samples" ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted .
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:treeCheckReason "'Collect blood samples for hepatitis serology' states blood as the specimen." ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r015/n1> a ct:PrintedTest ;
         ct:autoAcceptedBy "detail item" ;
@@ -628,20 +646,23 @@
         ct:reviewStatus ct:ReviewStatus-autoAccepted .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r015/q1> a ct:PrintedQualification ;
-        ct:autoAcceptedBy "quote of a linked entry" ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/el/p42-row-7dac4baa-c02> ;
         ct:qualificationKind ct:QualificationKind-timing ;
         ct:qualifies <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r015> ;
         ct:quote "1" ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted .
+        ct:reviewStatus ct:ReviewStatus-toReview ;
+        ct:treeCheckReason "The passage is only '1'. Without its table context it does not state a timing for HbA1c. Needs review." ;
+        ct:treeCheckVerdict "reject" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r015/q2> a ct:PrintedQualification ;
-        ct:autoAcceptedBy "quote of a linked entry" ;
+        ct:autoAcceptedBy "AI check" ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/el/p59-c66dd280> ;
         ct:qualificationKind ct:QualificationKind-specimen ;
         ct:qualifies <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r015> ;
         ct:quote "blood sample" ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted .
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:treeCheckReason "'Collect blood sample for hemoglobin A1c' states blood as the specimen." ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r016/n1> a ct:PrintedTest ;
         ct:autoAcceptedBy "detail item" ;
@@ -716,20 +737,23 @@
         ct:reviewStatus ct:ReviewStatus-autoAccepted .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r016/q1> a ct:PrintedQualification ;
-        ct:autoAcceptedBy "quote of a linked entry" ;
+        ct:autoAcceptedBy "AI check" ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/el/p42-row-50d09205-c01> ;
         ct:qualificationKind ct:QualificationKind-specimen ;
         ct:qualifies <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r016> ;
         ct:quote "Urine" ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted .
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:treeCheckReason "The printed name 'Urine drug screen' states urine as the specimen." ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r016/q2> a ct:PrintedQualification ;
-        ct:autoAcceptedBy "quote of a linked entry" ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/el/p42-row-50d09205-c02> ;
         ct:qualificationKind ct:QualificationKind-timing ;
         ct:qualifies <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r016> ;
         ct:quote "1" ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted .
+        ct:reviewStatus ct:ReviewStatus-toReview ;
+        ct:treeCheckReason "The passage is only '1'. Without its table context it does not state a timing for the urine drug screen. Needs review." ;
+        ct:treeCheckVerdict "reject" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r016/q3> a ct:PrintedQualification ;
         ct:autoAcceptedBy "SoA footnote of this Activity" ;
@@ -748,12 +772,13 @@
         ct:reviewStatus ct:ReviewStatus-autoAccepted .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r017/q2> a ct:PrintedQualification ;
-        ct:autoAcceptedBy "quote of a linked entry" ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/el/p42-row-800a7ba5-c02> ;
         ct:qualificationKind ct:QualificationKind-timing ;
         ct:qualifies <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r017> ;
         ct:quote "1" ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted .
+        ct:reviewStatus ct:ReviewStatus-toReview ;
+        ct:treeCheckReason "The passage is only '1'. Without its table context it does not state a timing for the breathalyzer test. Needs review." ;
+        ct:treeCheckVerdict "reject" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r017/q3> a ct:PrintedQualification ;
         ct:autoAcceptedBy "SoA footnote of this Activity" ;
@@ -772,44 +797,54 @@
         ct:reviewStatus ct:ReviewStatus-autoAccepted .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r018/q10> a ct:PrintedQualification ;
-        ct:autoAcceptedBy "quote of a linked entry" ;
+        ct:autoAcceptedBy "AI check" ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/el/p43-438c6e78> ;
         ct:qualificationKind ct:QualificationKind-preparation ;
         ct:qualifies <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r018/n2> ;
         ct:quote "in the supine position followed by the standing position" ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted .
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:treeCheckReason "BP is measured supine and then standing. That is participant positioning, a preparation." ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r018/q11> a ct:PrintedQualification ;
-        ct:autoAcceptedBy "quote of a linked entry" ;
+        ct:autoAcceptedBy "AI check" ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/el/p43-438c6e78> ;
         ct:qualificationKind ct:QualificationKind-preparation ;
         ct:qualifies <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r018/n1> ;
         ct:quote "in the supine position followed by the standing position" ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted .
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:treeCheckReason "The passage states that radial pulse rate is also measured supine and then standing." ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r018/q12> a ct:PrintedQualification ;
-        ct:autoAcceptedBy "quote of a linked entry" ;
+        ct:autoAcceptedBy "AI check" ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/el/p43-438c6e78> ;
         ct:qualificationKind ct:QualificationKind-timing ;
         ct:qualifies <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r018/n1> ;
         ct:quote "Radial pulse rate should be measured after BP measurements" ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted .
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:treeCheckReason "Pulse is to be measured after BP, which is a timing for the pulse rate test." ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r018/q13> a ct:PrintedQualification ;
-        ct:autoAcceptedBy "quote of a linked entry" ;
+        ct:autoAcceptedBy "AI check" ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/el/p43-438c6e78> ;
         ct:qualificationKind ct:QualificationKind-method ;
         ct:qualifies <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r018/n2> ;
         ct:quote "measured manually or by machine" ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted .
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:treeCheckReason "BP may be measured manually or by machine, which is the method." ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r018/q14> a ct:PrintedQualification ;
-        ct:autoAcceptedBy "quote of a linked entry" ;
+        ct:autoAcceptedBy "AI check" ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/el/p43-a756b664> ;
         ct:qualificationKind ct:QualificationKind-method ;
         ct:qualifies <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r018/n2> ;
         ct:quote "The same arm and BP cuff should be used for all BP measurements" ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted .
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:treeCheckReason "Using the same arm and cuff for all BP measurements is a method instruction for BP." ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r018/q15> a ct:PrintedQualification ;
         ct:autoAcceptedBy "SoA footnote of this Activity" ;
@@ -883,88 +918,108 @@
         ct:reviewStatus ct:ReviewStatus-toReview .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r019/n1> a ct:PrintedTest ;
-        ct:autoAcceptedBy "detail item" ;
+        ct:autoAcceptedBy "AI check" ;
         ct:detailItem <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-details-v1/measurements-02/item/1> ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/el/p43-527694e2> ;
         ct:label "PR interval" ;
         ct:position 1 ;
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r019> ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted .
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:treeCheckReason "PR interval is listed among the ECG parameters whose measurements are recorded." ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r019/n2> a ct:PrintedTest ;
-        ct:autoAcceptedBy "detail item" ;
+        ct:autoAcceptedBy "AI check" ;
         ct:detailItem <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-details-v1/measurements-02/item/2> ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/el/p43-527694e2> ;
         ct:label "QRS interval" ;
         ct:position 2 ;
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r019> ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted .
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:treeCheckReason "QRS interval is listed among the ECG parameters whose measurements are recorded." ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r019/n3> a ct:PrintedTest ;
-        ct:autoAcceptedBy "detail item" ;
+        ct:autoAcceptedBy "AI check" ;
         ct:detailItem <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-details-v1/measurements-02/item/3> ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/el/p43-527694e2> ;
         ct:label "RR interval (preceding the QT)" ;
         ct:position 3 ;
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r019> ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted .
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:treeCheckReason "RR interval (preceding the QT) is listed among the ECG parameters whose measurements are recorded." ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r019/n4> a ct:PrintedTest ;
-        ct:autoAcceptedBy "detail item" ;
+        ct:autoAcceptedBy "AI check" ;
         ct:detailItem <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-details-v1/measurements-02/item/4> ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/el/p43-527694e2> ;
         ct:label "uncorrected QT interval" ;
         ct:position 4 ;
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r019> ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted .
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:treeCheckReason "Uncorrected QT interval is listed among the ECG parameters whose measurements are recorded." ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r019/q1> a ct:PrintedQualification ;
-        ct:autoAcceptedBy "quote of a linked entry" ;
+        ct:autoAcceptedBy "AI check" ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/el/p43-527694e2> ;
         ct:qualificationKind ct:QualificationKind-method ;
         ct:qualifies <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r019> ;
         ct:quote "12-lead" ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted .
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:treeCheckReason "'12-lead' describes how the ECG is performed, a method." ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r019/q2> a ct:PrintedQualification ;
-        ct:autoAcceptedBy "quote of a linked entry" ;
+        ct:autoAcceptedBy "AI check" ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/el/p43-527694e2> ;
         ct:qualificationKind ct:QualificationKind-method ;
         ct:qualifies <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r019> ;
         ct:quote "standard paper speed of 25 mm/sec" ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted .
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:treeCheckReason "The ECG is recorded at a paper speed of 25 mm/sec, a method detail." ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r019/q3> a ct:PrintedQualification ;
-        ct:autoAcceptedBy "quote of a linked entry" ;
+        ct:autoAcceptedBy "AI check" ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/el/p43-527694e2> ;
         ct:qualificationKind ct:QualificationKind-method ;
         ct:qualifies <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r019> ;
         ct:quote "in lead II or lead III" ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted .
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:treeCheckReason "Measurements are taken in lead II or lead III, a method detail." ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r019/q4> a ct:PrintedQualification ;
-        ct:autoAcceptedBy "quote of a linked entry" ;
+        ct:autoAcceptedBy "AI check" ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/el/p43-527694e2> ;
         ct:qualificationKind ct:QualificationKind-timing ;
         ct:qualifies <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r019> ;
         ct:quote "at Visit 1 (Screening) and Visit 6 or ET" ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted .
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:treeCheckReason "The ECG is performed at Visit 1 and Visit 6/ET, which is the timing." ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r019/q5> a ct:PrintedQualification ;
-        ct:autoAcceptedBy "quote of a linked entry" ;
+        ct:autoAcceptedBy "AI check" ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/el/p43-527694e2> ;
         ct:qualificationKind ct:QualificationKind-performed_by ;
         ct:qualifies <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r019> ;
         ct:quote "ECG central reader" ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted .
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:treeCheckReason "The ECG parameters are measured and evaluated by the ECG central reader, which says who performs the analysis." ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r019/q6> a ct:PrintedQualification ;
-        ct:autoAcceptedBy "quote of a linked entry" ;
+        ct:autoAcceptedBy "AI check" ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/el/p43-527694e2> ;
         ct:qualificationKind ct:QualificationKind-other ;
         ct:qualifies <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r019> ;
         ct:quote "in msec" ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted .
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:treeCheckReason "Measurements are recorded in msec, which qualifies how the ECG results are recorded." ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r019/q7> a ct:PrintedQualification ;
         ct:autoAcceptedBy "SoA footnote of this Activity" ;
@@ -975,44 +1030,53 @@
         ct:reviewStatus ct:ReviewStatus-autoAccepted .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r045/q1> a ct:PrintedQualification ;
-        ct:autoAcceptedBy "quote of a linked entry" ;
+        ct:autoAcceptedBy "AI check" ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/el/p40-d4b56d66> ;
         ct:qualificationKind ct:QualificationKind-specimen ;
         ct:qualifies <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r045> ;
         ct:quote "a single blood sample" ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted .
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:treeCheckReason "A single blood sample will be collected, which states blood as the specimen." ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r045/q2> a ct:PrintedQualification ;
-        ct:autoAcceptedBy "quote of a linked entry" ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/el/p40-d4b56d66> ;
         ct:qualificationKind ct:QualificationKind-performed_by ;
         ct:qualifies <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r045> ;
         ct:quote "sent to the designated central laboratory and later shipped to a biorepository for storage" ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted .
+        ct:reviewStatus ct:ReviewStatus-toReview ;
+        ct:treeCheckReason "The quote describes shipping samples to a lab and then to a biorepository for storage. That is shipping and storage, not who performs the activity." ;
+        ct:treeCheckVerdict "reject" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r045/q3> a ct:PrintedQualification ;
-        ct:autoAcceptedBy "quote of a linked entry" ;
+        ct:autoAcceptedBy "AI check" ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/el/p40-d4b56d66> ;
         ct:qualificationKind ct:QualificationKind-optional ;
         ct:qualifies <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r045> ;
         ct:quote "Participation in the pharmacogenetic portion of the study is optional" ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted .
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:treeCheckReason "The passage states that participation in the pharmacogenetic portion is optional." ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r045/q4> a ct:PrintedQualification ;
-        ct:autoAcceptedBy "quote of a linked entry" ;
+        ct:autoAcceptedBy "AI check" ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/el/p40-d4b56d66> ;
         ct:qualificationKind ct:QualificationKind-condition ;
         ct:qualifies <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r045> ;
         ct:quote "only at study centers where the institutional review board (IRB)/independent ethics committee (IEC) has approved the pharmacogenetic portion of the study" ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted .
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:treeCheckReason "Sampling is restricted to centers where the IRB/IEC has approved it, which is a condition on where the activity applies." ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r045/q5> a ct:PrintedQualification ;
-        ct:autoAcceptedBy "quote of a linked entry" ;
+        ct:autoAcceptedBy "AI check" ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/el/p40-d4b56d66> ;
         ct:qualificationKind ct:QualificationKind-condition ;
         ct:qualifies <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r045> ;
         ct:quote "The pharmacogenetic ICF must be signed before the pharmacogenetic blood sample is taken" ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted .
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:treeCheckReason "A signed pharmacogenetic ICF is required before the sample is taken, which is a condition for doing the activity." ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r045/q6> a ct:PrintedQualification ;
         ct:autoAcceptedBy "SoA footnote of this Activity" ;
@@ -1023,12 +1087,14 @@
         ct:reviewStatus ct:ReviewStatus-autoAccepted .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r045/q7> a ct:PrintedQualification ;
-        ct:autoAcceptedBy "SoA footnote of this Activity" ;
+        ct:autoAcceptedBy "AI check" ;
         ct:foundInSoaFootnote <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/soa-tables-v1/u-t01-n-i> ;
         ct:qualificationKind ct:QualificationKind-other ;
         ct:qualifies <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r045> ;
         ct:quote "1 per patient for the entire study" ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted .
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:treeCheckReason "The footnote limits the activity to one sample per patient for the whole study, which is a qualification of how often it is done." ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r045/q8> a ct:PrintedQualification ;
         ct:autoAcceptedBy "SoA footnote of this Activity" ;
@@ -1068,28 +1134,34 @@
         ct:reviewStatus ct:ReviewStatus-toReview .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r046/q1> a ct:PrintedQualification ;
-        ct:autoAcceptedBy "quote of a linked entry" ;
+        ct:autoAcceptedBy "AI check" ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/el/p39-c7ebfebd> ;
         ct:qualificationKind ct:QualificationKind-specimen ;
         ct:qualifies <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r046> ;
         ct:quote "plasma" ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted .
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:treeCheckReason "The samples are for determining plasma concentrations, so plasma is the specimen." ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r046/q2> a ct:PrintedQualification ;
-        ct:autoAcceptedBy "quote of a linked entry" ;
+        ct:autoAcceptedBy "AI check" ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/el/p39-c7ebfebd> ;
         ct:qualificationKind ct:QualificationKind-timing ;
         ct:qualifies <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r046> ;
         ct:quote "Visit 4 (Week 2), Visit 5 (Week 4) and Visit 6 (Week 6)" ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted .
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:treeCheckReason "The samples are collected at Visits 4, 5 and 6, which states when the activity is done." ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r046/q3> a ct:PrintedQualification ;
-        ct:autoAcceptedBy "quote of a linked entry" ;
+        ct:autoAcceptedBy "AI check" ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/el/p39-c7ebfebd> ;
         ct:qualificationKind ct:QualificationKind-timing ;
         ct:qualifies <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r046> ;
         ct:quote "Samples may be collected at any time during the visit." ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted .
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:treeCheckReason "The passage states samples may be collected at any time during the visit, which is a timing qualification." ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r046/q4> a ct:PrintedQualification ;
         ct:autoAcceptedBy "SoA footnote of this Activity" ;
@@ -1100,28 +1172,33 @@
         ct:reviewStatus ct:ReviewStatus-autoAccepted .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r046/q5> a ct:PrintedQualification ;
-        ct:autoAcceptedBy "quote of a linked entry" ;
+        ct:autoAcceptedBy "AI check" ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/el/p39-c7ebfebd> ;
         ct:qualificationKind ct:QualificationKind-condition ;
         ct:qualifies <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r046> ;
         ct:quote "if for reasons of safety or patient refusal, blood sampling is not possible, the PK sample can be omitted" ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted .
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:treeCheckReason "The PK sample can be omitted for safety reasons or patient refusal, which is a condition on when the activity applies." ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r046/q6> a ct:PrintedQualification ;
-        ct:autoAcceptedBy "quote of a linked entry" ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/el/p39-f4338d33> ;
         ct:qualificationKind ct:QualificationKind-performed_by ;
         ct:qualifies <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r046> ;
         ct:quote "central laboratory" ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted .
+        ct:reviewStatus ct:ReviewStatus-toReview ;
+        ct:treeCheckReason "The central laboratory is named only as the source of instructions for collection, storage and shipment. The passage does not say it performs the activity." ;
+        ct:treeCheckVerdict "reject" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r046/q7> a ct:PrintedQualification ;
-        ct:autoAcceptedBy "quote of a linked entry" ;
+        ct:autoAcceptedBy "AI check" ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/el/p55-59f8b434> ;
         ct:qualificationKind ct:QualificationKind-method ;
         ct:qualifies <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r046> ;
         ct:quote "validated bioanalytical method" ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted .
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:treeCheckReason "The plasma samples are analyzed using a validated bioanalytical method, which states how the concentrations are measured." ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r046/q8> a ct:PrintedQualification ;
         ct:autoAcceptedBy "SoA footnote of this Activity" ;
@@ -1139,6 +1216,8 @@
         ct:quote "pharmacokinetic samples should not be collected during in-home visits" ;
         ct:reviewStatus ct:ReviewStatus-autoAccepted .
 
+    <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/input/check> ct:sha256 "82550c4feb6fff3ac1181dc4f7a91f3225034133d7fd9523ee31add4267b07a7" .
+
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/input/context> ct:sha256 "75a27f53c51be6b8ba8b181591ae8f0fc43424e10b29bd58338a15f11d218762" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/input/details> prov:wasDerivedFrom <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-details-v1> ;
@@ -1154,13 +1233,18 @@
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/run> a prov:Activity ;
         prov:startedAtTime "2026-12-10T08:54:52+00:00"^^xsd:dateTime ;
-        prov:used <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/input/context>,
+        prov:used <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/input/check>,
+            <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/input/context>,
             <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/input/details>,
             <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/input/facts>,
             <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/input/structure>,
             <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/input/text>,
             <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/input/view> ;
-        ct:producerCommit "75546c5fbed274c9e508691356013875625e1afe" ;
+        ct:producerCommit "e204cd30371bcf0445817ebb2de4253860d284df" ;
+        ct:treeCheckModel "claude-opus-5-5" ;
+        ct:treeCheckPromptSha256 "2dccbd84db8b6a91d0580691b871f43892a80bcfb441d3019afa86fdfa53876c" ;
+        ct:treeCheckRequestId "msg_011ChsvpmsEHkydq8aeXB54s",
+            "msg_011Chsvs1R7dFAgmang3duTE" ;
         ct:treeInputsRuleVersion "tree-inputs 0.1.0" ;
         ct:treeModel "claude-opus-5-5" ;
         ct:treePromptSha256 "bab02dfdcf15743fdaf974e60f352090ea9de2a3965c77991d39ea0e860e935b" ;
@@ -1195,22 +1279,26 @@
         ct:reviewStatus ct:ReviewStatus-autoAccepted .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r018/n4> a ct:PrintedTest ;
-        ct:autoAcceptedBy "detail item" ;
+        ct:autoAcceptedBy "AI check" ;
         ct:detailItem <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-details-v1/measurements-01/item/4> ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/el/p43-b1741d75> ;
         ct:label "waist circumference" ;
         ct:position 4 ;
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r018> ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted .
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:treeCheckReason "Waist circumference is listed among the vital sign assessments." ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r018/n5> a ct:PrintedTest ;
-        ct:autoAcceptedBy "detail item" ;
+        ct:autoAcceptedBy "AI check" ;
         ct:detailItem <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-details-v1/measurements-01/item/5> ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/el/p43-b1741d75> ;
         ct:label "temperature" ;
         ct:position 5 ;
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r018> ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted .
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:treeCheckReason "Temperature is listed among the vital sign assessments." ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r012/n48> a ct:PrintedTest ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/el/p42-row-7334d81e-c01> ;
@@ -1227,13 +1315,15 @@
         ct:reviewStatus ct:ReviewStatus-toReview .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r018/n6> a ct:PrintedTest ;
-        ct:autoAcceptedBy "detail item" ;
+        ct:autoAcceptedBy "AI check" ;
         ct:detailItem <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-details-v1/measurements-01/item/6> ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/el/p43-94bfa439> ;
         ct:label "Height" ;
         ct:position 6 ;
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r018> ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted .
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:treeCheckReason "The vital signs section states that height will be measured at Visit 1." ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r015> a ct:ActivityTestTree ;
         ct:activity <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/soa-tables-v1/u-t01-r015> ;
@@ -1244,31 +1334,37 @@
         ct:activityQualifiedKey "::Blood Alcohol Concentration (by Breathalyzer)" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r018/n1> a ct:PrintedTest ;
-        ct:autoAcceptedBy "detail item" ;
+        ct:autoAcceptedBy "AI check" ;
         ct:detailItem <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-details-v1/measurements-01/item/1> ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/el/p43-b1741d75> ;
         ct:label "radial pulse rate" ;
         ct:position 1 ;
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r018> ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted .
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:treeCheckReason "Radial pulse rate is listed among the vital sign assessments." ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r018/n3> a ct:PrintedTest ;
-        ct:autoAcceptedBy "detail item" ;
+        ct:autoAcceptedBy "AI check" ;
         ct:detailItem <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-details-v1/measurements-01/item/3> ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/el/p43-b1741d75> ;
         ct:label "body weight" ;
         ct:position 3 ;
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r018> ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted .
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:treeCheckReason "Body weight is listed among the vital sign assessments." ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r018/n2> a ct:PrintedTest ;
-        ct:autoAcceptedBy "detail item" ;
+        ct:autoAcceptedBy "AI check" ;
         ct:detailItem <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-details-v1/measurements-01/item/2> ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/el/p43-b1741d75> ;
         ct:label "systolic and diastolic BP" ;
         ct:position 2 ;
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r018> ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted .
+        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
+        ct:treeCheckReason "Systolic and diastolic BP are listed among the vital sign assessments." ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r013> a ct:ActivityTestTree ;
         ct:activity <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/soa-tables-v1/u-t01-r013> ;
