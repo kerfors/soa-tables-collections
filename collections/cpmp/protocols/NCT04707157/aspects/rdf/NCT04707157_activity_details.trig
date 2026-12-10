@@ -1135,11 +1135,15 @@
     <https://kerfors.github.io/soa-tables/id/sha256/93b6e80401ef0a9e945671d4e35dad3d3e92f544af1c089d99312163306f6720/activity-details-v1/panels-04/item/1> a ct:DetailItem ;
         ct:evidenceStatus ct:EvidenceStatus-notFound ;
         ct:position 1 ;
+        ct:review <https://kerfors.github.io/soa-tables/id/sha256/93b6e80401ef0a9e945671d4e35dad3d3e92f544af1c089d99312163306f6720/activity-details-v1/review/adec-001> ;
+        ct:reviewStatus ct:ReviewStatus-accepted ;
         ct:text "Amylase" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/93b6e80401ef0a9e945671d4e35dad3d3e92f544af1c089d99312163306f6720/activity-details-v1/panels-04/item/2> a ct:DetailItem ;
         ct:evidenceStatus ct:EvidenceStatus-notFound ;
         ct:position 2 ;
+        ct:review <https://kerfors.github.io/soa-tables/id/sha256/93b6e80401ef0a9e945671d4e35dad3d3e92f544af1c089d99312163306f6720/activity-details-v1/review/adec-001> ;
+        ct:reviewStatus ct:ReviewStatus-accepted ;
         ct:text "Lipase" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/93b6e80401ef0a9e945671d4e35dad3d3e92f544af1c089d99312163306f6720/activity-details-v1/panels-04/quote/1> a ct:QuoteHashSelector ;
@@ -1681,6 +1685,13 @@
         ct:evidenceStatus ct:EvidenceStatus-notFound ;
         ct:position 5 ;
         ct:text "HbA1c" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/93b6e80401ef0a9e945671d4e35dad3d3e92f544af1c089d99312163306f6720/activity-details-v1/review/adec-001> a prov:Activity,
+            ct:Review ;
+        prov:endedAtTime "2026-12-10T18:33:23+00:00"^^xsd:dateTime ;
+        prov:wasAssociatedWith <https://github.com/kerfors> ;
+        ct:reason "Amylase and Lipase are printed in the 'Other Tests' column, not under Chemistry; no SoA row names them." ;
+        ct:reviewOp ct:ReviewOp-accept .
 
     <https://kerfors.github.io/soa-tables/id/sha256/93b6e80401ef0a9e945671d4e35dad3d3e92f544af1c089d99312163306f6720/activity-details-v1/section-links-run> a prov:Activity ;
         prov:endedAtTime "2026-12-09T18:13:34+00:00"^^xsd:dateTime ;

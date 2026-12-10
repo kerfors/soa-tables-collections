@@ -6441,6 +6441,8 @@
         ct:evidenceStatus ct:EvidenceStatus-found ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/a4c3af49d70637b07bf31a9bc6ce51a9825a04611e59857c5ae7a7172f754f12/el/p65-row-dbf84cdd-c02> ;
         ct:position 2 ;
+        ct:review <https://kerfors.github.io/soa-tables/id/sha256/a4c3af49d70637b07bf31a9bc6ce51a9825a04611e59857c5ae7a7172f754f12/activity-details-v1/review/adec-001> ;
+        ct:reviewStatus ct:ReviewStatus-accepted ;
         ct:text "Tryptase (in case of severe hypersensitivity)" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/a4c3af49d70637b07bf31a9bc6ce51a9825a04611e59857c5ae7a7172f754f12/activity-details-v1/panels-06/quote/1> a ct:QuoteHashSelector ;
@@ -6464,6 +6466,13 @@
             <https://kerfors.github.io/soa-tables/id/sha256/a4c3af49d70637b07bf31a9bc6ce51a9825a04611e59857c5ae7a7172f754f12/activity-details-v1/input/el_text>,
             <https://kerfors.github.io/soa-tables/id/sha256/a4c3af49d70637b07bf31a9bc6ce51a9825a04611e59857c5ae7a7172f754f12/activity-details-v1/input/text> ;
         ct:producerCommit "a0e85f790236035e3d97df9cbd08938c8d7f2c33" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/a4c3af49d70637b07bf31a9bc6ce51a9825a04611e59857c5ae7a7172f754f12/activity-details-v1/review/adec-001> a prov:Activity,
+            ct:Review ;
+        prov:endedAtTime "2026-12-10T18:33:23+00:00"^^xsd:dateTime ;
+        prov:wasAssociatedWith <https://github.com/kerfors> ;
+        ct:reason "Tryptase only in case of severe hypersensitivity (Section 9.9); no SoA row." ;
+        ct:reviewOp ct:ReviewOp-accept .
 
     <https://kerfors.github.io/soa-tables/id/sha256/a4c3af49d70637b07bf31a9bc6ce51a9825a04611e59857c5ae7a7172f754f12/activity-details-v1/run> a prov:Activity ;
         prov:used <https://kerfors.github.io/soa-tables/id/sha256/a4c3af49d70637b07bf31a9bc6ce51a9825a04611e59857c5ae7a7172f754f12/activity-details-v1/input/consolidated>,

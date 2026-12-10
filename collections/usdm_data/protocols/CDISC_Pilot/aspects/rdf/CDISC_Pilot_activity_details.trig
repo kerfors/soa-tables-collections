@@ -702,6 +702,7 @@
         ct:attributesJson "{\"lab\": \"Central laboratory\"}" ;
         ct:contextPointer "/panels/3" ;
         ct:detailKind ct:DetailKind-panels ;
+        ct:forActivityLink <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/activity-details-v1/panels-04/activity/u-t01-r020> ;
         ct:hasItem <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/activity-details-v1/panels-04/item/1>,
             <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/activity-details-v1/panels-04/item/2>,
             <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/activity-details-v1/panels-04/item/3>,
@@ -709,11 +710,8 @@
         ct:inSection <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/el/s-3.4.2.2>,
             <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/el/s-3.9.3.3> ;
         ct:label "Thyroid Function Test (Visit 1 only)" ;
-        ct:noScheduledActivity ct:NoActivity-unsure ;
         ct:onPage <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/page/15>,
-            <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/page/32> ;
-        ct:review <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/activity-details-v1/review/adec-003> ;
-        ct:reviewStatus ct:ReviewStatus-accepted .
+            <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/page/32> .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/activity-details-v1/panels-05> a oa:Annotation,
             ct:ActivityDetailReading ;
@@ -730,7 +728,8 @@
         ct:attributesJson "{\"lab\": \"Central laboratory (stated for folate and Vitamin B12 only)\"}" ;
         ct:contextPointer "/panels/4" ;
         ct:detailKind ct:DetailKind-panels ;
-        ct:forActivityLink <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/activity-details-v1/panels-05/activity/u-t01-r023> ;
+        ct:forActivityLink <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/activity-details-v1/panels-05/activity/u-t01-r020>,
+            <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/activity-details-v1/panels-05/activity/u-t01-r023> ;
         ct:hasItem <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/activity-details-v1/panels-05/item/1>,
             <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/activity-details-v1/panels-05/item/2>,
             <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/activity-details-v1/panels-05/item/3>,
@@ -741,6 +740,12 @@
         ct:onPage <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/page/15>,
             <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/page/16>,
             <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/page/32> .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/activity-details-v1/review/adec-003> a prov:Activity,
+            ct:Review ;
+        prov:endedAtTime "2026-12-07T13:41:04+00:00"^^xsd:dateTime ;
+        prov:wasAssociatedWith <https://github.com/kerfors> ;
+        ct:reviewOp ct:ReviewOp-accept .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/activity-details-v1/safety_passage-001> a oa:Annotation,
             ct:ActivityDetailReading ;
@@ -2500,6 +2505,14 @@
         ct:quoteSha256 "ad74c4520c594c42f66287bae9683884dad0123e9973f1e1c3ab367d54390a41" ;
         ct:text "Urinalysis will also be performed at Visits 4, 9, and 12." .
 
+    <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/activity-details-v1/panels-04/activity/u-t01-r020> a ct:ActivityLink ;
+        ct:activity <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/soa-tables-v1/u-t01-r020> ;
+        ct:activityQualifiedKey "::Laboratory (Chem/Hemat):" ;
+        ct:linkBy ct:LinkBy-reviewer ;
+        ct:review <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/activity-details-v1/review/adec-004> ;
+        ct:reviewStatus ct:ReviewStatus-accepted ;
+        ct:scope ct:Scope-whole .
+
     <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/activity-details-v1/panels-04/item/1> a ct:DetailItem ;
         ct:evidenceStatus ct:EvidenceStatus-found ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/el/p32-row-27e3e666-c02> ;
@@ -2559,6 +2572,17 @@
         ct:quoteSha256 "12aa74aa5b0dac2841e933a7a65d225a2f330e179cd244be0fd30191178da5b1" ;
         ct:text "Central laboratory test values below reference range for folate, and Vitamin B12, and outside reference range for thyroid function tests." .
 
+    <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/activity-details-v1/panels-05/activity/u-t01-r020> a ct:ActivityLink ;
+        ct:activity <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/soa-tables-v1/u-t01-r020> ;
+        ct:activityQualifiedKey "::Laboratory (Chem/Hemat):" ;
+        ct:item <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/activity-details-v1/panels-05/item/1>,
+            <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/activity-details-v1/panels-05/item/2>,
+            <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/activity-details-v1/panels-05/item/3> ;
+        ct:linkBy ct:LinkBy-reviewer ;
+        ct:review <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/activity-details-v1/review/adec-005> ;
+        ct:reviewStatus ct:ReviewStatus-accepted ;
+        ct:scope ct:Scope-items .
+
     <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/activity-details-v1/panels-05/activity/u-t01-r023> a ct:ActivityLink ;
         ct:activity <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/soa-tables-v1/u-t01-r023> ;
         ct:activityQualifiedKey "::Hemoglobin A1C" ;
@@ -2567,30 +2591,6 @@
         ct:programCheck "items in activity name" ;
         ct:reviewStatus ct:ReviewStatus-autoAccepted ;
         ct:scope ct:Scope-items .
-
-    <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/activity-details-v1/panels-05/item/1> a ct:DetailItem ;
-        ct:evidenceStatus ct:EvidenceStatus-found ;
-        ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/el/p15-839f4201>,
-            <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/el/p16-a3ad6f1f>,
-            <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/el/p32-row-6f53d7a4-c02> ;
-        ct:position 1 ;
-        ct:text "Folate" .
-
-    <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/activity-details-v1/panels-05/item/2> a ct:DetailItem ;
-        ct:evidenceStatus ct:EvidenceStatus-found ;
-        ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/el/p15-839f4201>,
-            <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/el/p16-b28dc7d7>,
-            <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/el/p32-row-9345134d-c02> ;
-        ct:position 2 ;
-        ct:text "Vitamin B12" .
-
-    <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/activity-details-v1/panels-05/item/3> a ct:DetailItem ;
-        ct:evidenceStatus ct:EvidenceStatus-found ;
-        ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/el/p16-2ac0316c>,
-            <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/el/p16-53ba1974>,
-            <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/el/p32-row-2b0e2959-c02> ;
-        ct:position 3 ;
-        ct:text "Syphilis screening" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/activity-details-v1/panels-05/quote/1> a ct:QuoteHashSelector ;
         ct:evidenceStatus ct:EvidenceStatus-found ;
@@ -2654,11 +2654,19 @@
         prov:wasAssociatedWith <https://github.com/kerfors> ;
         ct:reviewOp ct:ReviewOp-accept .
 
-    <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/activity-details-v1/review/adec-003> a prov:Activity,
+    <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/activity-details-v1/review/adec-004> a prov:Activity,
             ct:Review ;
-        prov:endedAtTime "2026-12-07T13:41:04+00:00"^^xsd:dateTime ;
+        prov:endedAtTime "2026-12-10T18:33:23+00:00"^^xsd:dateTime ;
         prov:wasAssociatedWith <https://github.com/kerfors> ;
-        ct:reviewOp ct:ReviewOp-accept .
+        ct:reason "Thyroid tests at Visit 1: 'Laboratory (Chem/Hemat):' has an X at Visit 1 and the table is 'Laboratory Tests Performed at Admission (Visit 1)'." ;
+        ct:reviewOp ct:ReviewOp-link .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/activity-details-v1/review/adec-005> a prov:Activity,
+            ct:Review ;
+        prov:endedAtTime "2026-12-10T18:33:23+00:00"^^xsd:dateTime ;
+        prov:wasAssociatedWith <https://github.com/kerfors> ;
+        ct:reason "Folate, Vitamin B12, Syphilis screening at Visit 1: 'Laboratory (Chem/Hemat):' has an X at Visit 1 and the table is 'Laboratory Tests Performed at Admission (Visit 1)'." ;
+        ct:reviewOp ct:ReviewOp-link .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/activity-details-v1/run> a prov:Activity ;
         prov:used <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/activity-details-v1/input/consolidated>,
@@ -3110,6 +3118,30 @@
     <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/activity-details-v1/input/facts> ct:sha256 "ef4d7b89a288d732fb52db6891641dbad5b50a1cdbe4be3cac098172d8523e8f" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/activity-details-v1/input/text> ct:sha256 "5096901d5f2d2a680fbe7f9dfbed64c64520a4969c84598f6edb0a59794f808c" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/activity-details-v1/panels-05/item/1> a ct:DetailItem ;
+        ct:evidenceStatus ct:EvidenceStatus-found ;
+        ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/el/p15-839f4201>,
+            <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/el/p16-a3ad6f1f>,
+            <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/el/p32-row-6f53d7a4-c02> ;
+        ct:position 1 ;
+        ct:text "Folate" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/activity-details-v1/panels-05/item/2> a ct:DetailItem ;
+        ct:evidenceStatus ct:EvidenceStatus-found ;
+        ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/el/p15-839f4201>,
+            <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/el/p16-b28dc7d7>,
+            <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/el/p32-row-9345134d-c02> ;
+        ct:position 2 ;
+        ct:text "Vitamin B12" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/activity-details-v1/panels-05/item/3> a ct:DetailItem ;
+        ct:evidenceStatus ct:EvidenceStatus-found ;
+        ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/el/p16-2ac0316c>,
+            <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/el/p16-53ba1974>,
+            <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/el/p32-row-2b0e2959-c02> ;
+        ct:position 3 ;
+        ct:text "Syphilis screening" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dbadb3709bb5c41f1ede5ccf60412e9e2fa7ec18d3fdc996ec329cd80e61a040/activity-details-v1/panels-05/item/4> a ct:DetailItem ;
         ct:evidenceStatus ct:EvidenceStatus-found ;

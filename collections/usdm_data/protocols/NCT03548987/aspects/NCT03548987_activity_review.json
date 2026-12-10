@@ -6,7 +6,18 @@
  "graph": "https://kerfors.github.io/soa-tables/id/sha256/a4c3af49d70637b07bf31a9bc6ce51a9825a04611e59857c5ae7a7172f754f12/activity-details-v1",
  "producer_commit": "64455b176dcaa725b1ec92cc97cfc74144f42a79",
  "decisions_file": "NCT03548987_activity_review_decisions.json",
- "decisions": [],
+ "decisions": [
+  {
+   "id": "adec-001",
+   "target": {
+    "no_activity_section": "Appendix 2 Clinical laboratory tests (items not linked)"
+   },
+   "op": "accept",
+   "reason": "Tryptase only in case of severe hypersensitivity (Section 9.9); no SoA row.",
+   "by": "https://github.com/kerfors",
+   "at": "2026-12-10T18:33:23Z"
+  }
+ ],
  "rows": [
   {
    "kind": "activity",
@@ -4650,6 +4661,26 @@
     }
    ],
    "spot_check": false
+  },
+  {
+   "kind": "no_activity",
+   "section": "Appendix 2 Clinical laboratory tests (items not linked)",
+   "status": "accepted",
+   "kinds": [
+    "items not linked"
+   ],
+   "entry_ids": [
+    "panels-06"
+   ],
+   "items": {
+    "panels-06": [
+     2
+    ]
+   },
+   "ai_reasons": {
+    "panels-06": "Items linked to no Activity: Tryptase (in case of severe hypersensitivity). AI: eGFR is calculated from the creatinine value, so it comes from the Biochemistry sample (Appendix 2). Tryptase is done only in case of severe hypersensitivity, so it is conditional and not linked."
+   },
+   "decision": "adec-001"
   }
  ],
  "entries": {

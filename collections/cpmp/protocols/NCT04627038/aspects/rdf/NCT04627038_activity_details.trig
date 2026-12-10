@@ -1155,12 +1155,16 @@
         ct:evidenceStatus ct:EvidenceStatus-found ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/el/p30-row-c8c9fc96-c04> ;
         ct:position 1 ;
+        ct:review <https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/activity-details-v1/review/adec-004> ;
+        ct:reviewStatus ct:ReviewStatus-accepted ;
         ct:text "Amylase" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/activity-details-v1/panels-04/item/2> a ct:DetailItem ;
         ct:evidenceStatus ct:EvidenceStatus-found ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/el/p30-row-c4c2b52a-c04> ;
         ct:position 2 ;
+        ct:review <https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/activity-details-v1/review/adec-004> ;
+        ct:reviewStatus ct:ReviewStatus-accepted ;
         ct:text "Lipase" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/activity-details-v1/panels-04/quote/1> a ct:QuoteHashSelector ;
@@ -1629,6 +1633,13 @@
         prov:endedAtTime "2026-12-07T13:45:41+00:00"^^xsd:dateTime ;
         prov:wasAssociatedWith <https://github.com/kerfors> ;
         ct:reason "Bulk accept of all proposed lines (Kerstin, 2026-12-07)" ;
+        ct:reviewOp ct:ReviewOp-accept .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/activity-details-v1/review/adec-004> a prov:Activity,
+            ct:Review ;
+        prov:endedAtTime "2026-12-10T18:33:23+00:00"^^xsd:dateTime ;
+        prov:wasAssociatedWith <https://github.com/kerfors> ;
+        ct:reason "Amylase and Lipase are printed in the 'Other Tests' column, not under Chemistry; no SoA row names them." ;
         ct:reviewOp ct:ReviewOp-accept .
 
     <https://kerfors.github.io/soa-tables/id/sha256/c044ec61a5a65faff96559bb74384c3b3532929f03579d41dc5044937e8c8c9e/activity-details-v1/section-links-run> a prov:Activity ;

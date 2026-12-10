@@ -6,7 +6,32 @@
  "graph": "https://kerfors.github.io/soa-tables/id/sha256/742a7445824c605fae1e16f7069f12d44a3c2037414215782adcf90af931b7c9/activity-details-v1",
  "producer_commit": "64455b176dcaa725b1ec92cc97cfc74144f42a79",
  "decisions_file": "NCT03548935_activity_review_decisions.json",
- "decisions": [],
+ "decisions": [
+  {
+   "id": "adec-001",
+   "target": {
+    "xact_id": "xact-051",
+    "entry_id": "panels-07"
+   },
+   "op": "link",
+   "items": [
+    1
+   ],
+   "reason": "eGFR is calculated by the central laboratory from creatinine (CKD-EPI), so it comes from the Biochemistry sample.",
+   "by": "https://github.com/kerfors",
+   "at": "2026-12-10T18:33:23Z"
+  },
+  {
+   "id": "adec-002",
+   "target": {
+    "no_activity_section": "Appendix 2 Clinical laboratory tests (items not linked)"
+   },
+   "op": "accept",
+   "reason": "Tryptase only in case of severe hypersensitivity (Section 9.9); no SoA row.",
+   "by": "https://github.com/kerfors",
+   "at": "2026-12-10T18:33:23Z"
+  }
+ ],
  "rows": [
   {
    "kind": "activity",
@@ -4413,6 +4438,17 @@
      "reason": "Uses calcitonin value from biochemistry.",
      "spot_check": false,
      "status": "auto-accepted"
+    },
+    {
+     "entry_id": "panels-07",
+     "by": "reviewer",
+     "scope": "items",
+     "items": [
+      1
+     ],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "adec-001"
     }
    ],
    "spot_check": true,
@@ -5688,6 +5724,26 @@
     }
    ],
    "spot_check": false
+  },
+  {
+   "kind": "no_activity",
+   "section": "Appendix 2 Clinical laboratory tests (items not linked)",
+   "status": "accepted",
+   "kinds": [
+    "items not linked"
+   ],
+   "entry_ids": [
+    "panels-07"
+   ],
+   "items": {
+    "panels-07": [
+     2
+    ]
+   },
+   "ai_reasons": {
+    "panels-07": "Items linked to no Activity: Tryptase, in case of severe hypersensitivity. AI: Anti-semaglutide antibodies and semaglutide plasma concentration have their own SoA rows. Tryptase is conditional on severe hypersensitivity. eGFR has no named activity, so it is left unlinked."
+   },
+   "decision": "adec-002"
   }
  ],
  "entries": {

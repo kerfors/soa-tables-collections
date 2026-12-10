@@ -36,6 +36,34 @@
    "reason": "",
    "by": "https://github.com/kerfors",
    "at": "2026-12-07T13:41:04Z"
+  },
+  {
+   "id": "adec-004",
+   "target": {
+    "xact_id": "xact-018",
+    "entry_id": "panels-04"
+   },
+   "op": "link",
+   "items": [],
+   "reason": "Thyroid tests at Visit 1: 'Laboratory (Chem/Hemat):' has an X at Visit 1 and the table is 'Laboratory Tests Performed at Admission (Visit 1)'.",
+   "by": "https://github.com/kerfors",
+   "at": "2026-12-10T18:33:23Z"
+  },
+  {
+   "id": "adec-005",
+   "target": {
+    "xact_id": "xact-018",
+    "entry_id": "panels-05"
+   },
+   "op": "link",
+   "items": [
+    1,
+    2,
+    3
+   ],
+   "reason": "Folate, Vitamin B12, Syphilis screening at Visit 1: 'Laboratory (Chem/Hemat):' has an X at Visit 1 and the table is 'Laboratory Tests Performed at Admission (Visit 1)'.",
+   "by": "https://github.com/kerfors",
+   "at": "2026-12-10T18:33:23Z"
   }
  ],
  "rows": [
@@ -654,6 +682,28 @@
      "reason": "Chemistry and hematology labs collected at early termination.",
      "spot_check": false,
      "status": "to review"
+    },
+    {
+     "entry_id": "panels-04",
+     "by": "reviewer",
+     "scope": "whole",
+     "items": [],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "adec-004"
+    },
+    {
+     "entry_id": "panels-05",
+     "by": "reviewer",
+     "scope": "items",
+     "items": [
+      1,
+      2,
+      3
+     ],
+     "basis_found": true,
+     "program_check": null,
+     "decision": "adec-005"
     }
    ],
    "spot_check": false,
@@ -1188,21 +1238,6 @@
    ],
    "spot_check": false,
    "section_status": "to review"
-  },
-  {
-   "kind": "no_activity",
-   "section": "3.4.2.2 Exclusion Criteria",
-   "status": "accepted",
-   "kinds": [
-    "unsure"
-   ],
-   "entry_ids": [
-    "panels-04"
-   ],
-   "ai_reasons": {
-    "panels-04": "The thyroid tests are done at Visit 1 only. No SoA activity names them, and it is unclear whether the Chem/Hemat laboratory row includes them."
-   },
-   "decision": "adec-003"
   }
  ],
  "entries": {

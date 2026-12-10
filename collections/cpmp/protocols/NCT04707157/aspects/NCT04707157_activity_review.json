@@ -6,7 +6,18 @@
  "graph": "https://kerfors.github.io/soa-tables/id/sha256/93b6e80401ef0a9e945671d4e35dad3d3e92f544af1c089d99312163306f6720/activity-details-v1",
  "producer_commit": "64455b176dcaa725b1ec92cc97cfc74144f42a79",
  "decisions_file": "NCT04707157_activity_review_decisions.json",
- "decisions": [],
+ "decisions": [
+  {
+   "id": "adec-001",
+   "target": {
+    "no_activity_section": "(no section) (items not linked)"
+   },
+   "op": "accept",
+   "reason": "Amylase and Lipase are printed in the 'Other Tests' column, not under Chemistry; no SoA row names them.",
+   "by": "https://github.com/kerfors",
+   "at": "2026-12-10T18:33:23Z"
+  }
+ ],
  "rows": [
   {
    "kind": "activity",
@@ -713,6 +724,27 @@
     "panels-05": "These samples are collected only if a participant has TSH ≥10 at 2 consecutive visits, so this is conditional follow-up and not a scheduled activity."
    },
    "decision": ""
+  },
+  {
+   "kind": "no_activity",
+   "section": "(no section) (items not linked)",
+   "status": "accepted",
+   "kinds": [
+    "items not linked"
+   ],
+   "entry_ids": [
+    "panels-04"
+   ],
+   "items": {
+    "panels-04": [
+     1,
+     2
+    ]
+   },
+   "ai_reasons": {
+    "panels-04": "Items linked to no Activity: Amylase; Lipase. AI: Three items each match a single-test activity: the serum pregnancy test, HbA1c, and the study drug concentration (the PK sample). Amylase and lipase have no matching activity in the SoA."
+   },
+   "decision": "adec-001"
   }
  ],
  "entries": {
