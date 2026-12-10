@@ -204,7 +204,7 @@ const structures = (await Promise.all(register.flatMap((r) => DT_GRAPHS.map(asyn
   return res.text();
 })))).filter((s) => s !== null);
 // aspect graphs (doc-transcript), published under aspects/rdf/ where they exist (404: not published)
-const ASPECTS = ["activity_details"];
+const ASPECTS = ["activity_details", "activity_tests"];
 const aspects = (await Promise.all(register.flatMap((r) => ASPECTS.map(async (a) => {
   const path = `collections/${r.collection}/protocols/${r.protocol_key}/aspects/rdf/${r.protocol_key}_${a}.trig`;
   const res = await fetch(path);
