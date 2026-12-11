@@ -116,7 +116,8 @@
         ct:contextPointer "/cross_references/7" ;
         ct:detailKind ct:DetailKind-cross_references ;
         ct:label "Appendix 19" ;
-        ct:onPage <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/page/244> .
+        ct:onPage <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/page/244> ;
+        ct:reviewStatus ct:ReviewStatus-toReview .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/activity-details-v1/cross_references-09> a oa:Annotation,
             ct:ActivityDetailReading ;
@@ -5154,6 +5155,8 @@
         ct:quoteSha256 "b7a86cce62ff8352cc5506f89438100f9079cef8ad3396c40c0d230c7554263e" ;
         ct:text "biomarker analysis results from the patient’s archival primary tumour tissue" .
 
+    <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/activity-details-v1/input/activity_details_before_fill> ct:sha256 "0e53011d8f0d1009f60939b2531f55139e1f29bf8f16858dce3c37fb98d1f79a" .
+
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/activity-details-v1/input/consolidated> ct:sha256 "4fdf66c877f374e0179e48ee2c3ff500699b0a71a82142b207a9b5b7440d7a03" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/activity-details-v1/input/el_structure> ct:sha256 "92a18579c7b555e81ba28ec33cbd59e30d4b65bd31dfe23a378eb8eed5eb9b82" .
@@ -8084,6 +8087,11 @@
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/activity-details-v1/section-links-run/input/section_links> ct:sha256 "15251e1a51656ccbf11d73888991f8f5d77d4a405c8663041b1f0e56c3723def" .
 
+    <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/activity-details-v1/status-fill> a prov:Activity,
+            ct:ReviewStatusFill ;
+        prov:used <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/activity-details-v1/input/activity_details_before_fill> ;
+        ct:producerCommit "f12d13ed5f6575d41a0c89dc1cbf778446a71794" .
+
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/activity-details-v1/input/facts> ct:sha256 "dcfc003e8ef4cfc69141d47834980c2e0fb9182bdf61c1653109fddcf72b6303" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/activity-details-v1/input/text> ct:sha256 "65a2c61eecffc84f0d165e29a4d1f41499b1524236d8310cbf64c6e65217eba1" .
@@ -8133,7 +8141,8 @@
         prov:wasGeneratedBy <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/activity-details-v1/activity-keys>,
             <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/activity-details-v1/reiri>,
             <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/activity-details-v1/run>,
-            <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/activity-details-v1/section-links-run> ;
+            <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/activity-details-v1/section-links-run>,
+            <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/activity-details-v1/status-fill> ;
         ct:aboutFile <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6> .
 }
 

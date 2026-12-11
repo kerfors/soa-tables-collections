@@ -334,7 +334,8 @@
         ct:inSection <https://kerfors.github.io/soa-tables/id/sha256/9e72211c9936857a8ab037a41d60aec521e7cb256abe72b1cc0395ee3a53dc8e/el/s-6.2.4.2> ;
         ct:label "Liver Sample for Future Research" ;
         ct:noScheduledActivity ct:NoActivity-conditional ;
-        ct:onPage <https://kerfors.github.io/soa-tables/id/sha256/9e72211c9936857a8ab037a41d60aec521e7cb256abe72b1cc0395ee3a53dc8e/page/75> .
+        ct:onPage <https://kerfors.github.io/soa-tables/id/sha256/9e72211c9936857a8ab037a41d60aec521e7cb256abe72b1cc0395ee3a53dc8e/page/75> ;
+        ct:reviewStatus ct:ReviewStatus-toReview .
 
     <https://kerfors.github.io/soa-tables/id/sha256/9e72211c9936857a8ab037a41d60aec521e7cb256abe72b1cc0395ee3a53dc8e/activity-details-v1/genetic_testing-01> a oa:Annotation,
             ct:ActivityDetailReading ;
@@ -2128,6 +2129,8 @@
         ct:quoteSha256 "5bdb1072082ea2574e92650ba9533eede60faaea68d5b9539cf9c00975b161b1" ;
         ct:text "factor IX inhibitor assay for local monitoring of subjects and eligibility check (Section 6.2.3.6)" .
 
+    <https://kerfors.github.io/soa-tables/id/sha256/9e72211c9936857a8ab037a41d60aec521e7cb256abe72b1cc0395ee3a53dc8e/activity-details-v1/input/activity_details_before_fill> ct:sha256 "9ba3b6aa9e055192a232521cf4f611d4e07fda802ee33adcf066b1d3dc5f14c1" .
+
     <https://kerfors.github.io/soa-tables/id/sha256/9e72211c9936857a8ab037a41d60aec521e7cb256abe72b1cc0395ee3a53dc8e/activity-details-v1/input/consolidated> ct:sha256 "31e471a32208a1816ffaba3d49f73e33946392035ff158968a0ed3a0c41e3433" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/9e72211c9936857a8ab037a41d60aec521e7cb256abe72b1cc0395ee3a53dc8e/activity-details-v1/input/el_structure> ct:sha256 "2fef94fdb5114f4f44d55987b769cd4029ce2ab8e592ad577ecdb34d5316b7b3" .
@@ -3763,6 +3766,11 @@
 
     <https://kerfors.github.io/soa-tables/id/sha256/9e72211c9936857a8ab037a41d60aec521e7cb256abe72b1cc0395ee3a53dc8e/activity-details-v1/section-links-run/input/section_links> ct:sha256 "c49c48083f4b0b8b6656daa14a2a3c0e792065b2dfadf4c6967f9eac39631174" .
 
+    <https://kerfors.github.io/soa-tables/id/sha256/9e72211c9936857a8ab037a41d60aec521e7cb256abe72b1cc0395ee3a53dc8e/activity-details-v1/status-fill> a prov:Activity,
+            ct:ReviewStatusFill ;
+        prov:used <https://kerfors.github.io/soa-tables/id/sha256/9e72211c9936857a8ab037a41d60aec521e7cb256abe72b1cc0395ee3a53dc8e/activity-details-v1/input/activity_details_before_fill> ;
+        ct:producerCommit "f12d13ed5f6575d41a0c89dc1cbf778446a71794" .
+
     <https://kerfors.github.io/soa-tables/id/sha256/9e72211c9936857a8ab037a41d60aec521e7cb256abe72b1cc0395ee3a53dc8e/activity-details-v1/input/facts> ct:sha256 "6841bb398263617facd4ca38a0a8ccbb0ec8e538721e0ecc61999c88ddd134e9" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/9e72211c9936857a8ab037a41d60aec521e7cb256abe72b1cc0395ee3a53dc8e/activity-details-v1/input/text> ct:sha256 "c9d9d7443a2a4d8e54e329cd36528ec40394c60a3b1863fa51ec7ef4ecf5cd44" .
@@ -3819,7 +3827,8 @@
         prov:wasGeneratedBy <https://kerfors.github.io/soa-tables/id/sha256/9e72211c9936857a8ab037a41d60aec521e7cb256abe72b1cc0395ee3a53dc8e/activity-details-v1/activity-keys>,
             <https://kerfors.github.io/soa-tables/id/sha256/9e72211c9936857a8ab037a41d60aec521e7cb256abe72b1cc0395ee3a53dc8e/activity-details-v1/reiri>,
             <https://kerfors.github.io/soa-tables/id/sha256/9e72211c9936857a8ab037a41d60aec521e7cb256abe72b1cc0395ee3a53dc8e/activity-details-v1/run>,
-            <https://kerfors.github.io/soa-tables/id/sha256/9e72211c9936857a8ab037a41d60aec521e7cb256abe72b1cc0395ee3a53dc8e/activity-details-v1/section-links-run> ;
+            <https://kerfors.github.io/soa-tables/id/sha256/9e72211c9936857a8ab037a41d60aec521e7cb256abe72b1cc0395ee3a53dc8e/activity-details-v1/section-links-run>,
+            <https://kerfors.github.io/soa-tables/id/sha256/9e72211c9936857a8ab037a41d60aec521e7cb256abe72b1cc0395ee3a53dc8e/activity-details-v1/status-fill> ;
         ct:aboutFile <https://kerfors.github.io/soa-tables/id/sha256/9e72211c9936857a8ab037a41d60aec521e7cb256abe72b1cc0395ee3a53dc8e> .
 }
 

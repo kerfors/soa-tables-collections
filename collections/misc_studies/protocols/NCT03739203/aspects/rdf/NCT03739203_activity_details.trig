@@ -1047,7 +1047,8 @@
         ct:label "Urine myoglobin" ;
         ct:noScheduledActivity ct:NoActivity-conditional ;
         ct:onPage <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/page/17>,
-            <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/page/42> .
+            <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/page/42> ;
+        ct:reviewStatus ct:ReviewStatus-toReview .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-details-v1/panels-07> a oa:Annotation,
             ct:ActivityDetailReading ;
@@ -1824,6 +1825,8 @@
         ct:onPage <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/page/29> ;
         ct:quoteSha256 "5551a32e8fbbe77994a63b9de59a68e7474eab19ab13dea554887f05bd11d9d6" ;
         ct:text "Hemoglobin A1c > 8% at Visit 1 (Screening)" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-details-v1/input/activity_details_before_fill> ct:sha256 "c87d1c68c319591943cb844396cef4f1dda47447c89eb017b91f830256ce48b6" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-details-v1/input/consolidated> ct:sha256 "a524d3354ec0efd58cd7b91da0c034d91b3ca38d7bb918232721dcb0c86e8595" .
 
@@ -3988,6 +3991,11 @@
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-details-v1/section-links-run/input/section_links> ct:sha256 "953371f5ffc9b7f35f88f52c5a320feb05b4aa1e80f95be97646d3ed2ecc3603" .
 
+    <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-details-v1/status-fill> a prov:Activity,
+            ct:ReviewStatusFill ;
+        prov:used <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-details-v1/input/activity_details_before_fill> ;
+        ct:producerCommit "f12d13ed5f6575d41a0c89dc1cbf778446a71794" .
+
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-details-v1/input/facts> ct:sha256 "4f5e75d3d492117b35c4e76f4a5d8e0c31546c04ef76f3d52ce3c2808cba0938" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-details-v1/input/text> ct:sha256 "da310e6e62550fa433f0c797a7c0a961c5b1947ac7252c47cb648ac2becb88f0" .
@@ -4009,7 +4017,8 @@
         prov:wasGeneratedBy <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-details-v1/activity-keys>,
             <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-details-v1/reiri>,
             <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-details-v1/run>,
-            <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-details-v1/section-links-run> ;
+            <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-details-v1/section-links-run>,
+            <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-details-v1/status-fill> ;
         ct:aboutFile <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5> .
 }
 

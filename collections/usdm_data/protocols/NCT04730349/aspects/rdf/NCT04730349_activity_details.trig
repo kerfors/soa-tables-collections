@@ -393,7 +393,8 @@
         ct:detailKind ct:DetailKind-cross_references ;
         ct:inSection <https://kerfors.github.io/soa-tables/id/sha256/2ff447e30e89935998116db2c823385b803028dea19cf9bae339807d856d25dc/el/s-9.5.1> ;
         ct:label "Section 9.5.1" ;
-        ct:onPage <https://kerfors.github.io/soa-tables/id/sha256/2ff447e30e89935998116db2c823385b803028dea19cf9bae339807d856d25dc/page/131> .
+        ct:onPage <https://kerfors.github.io/soa-tables/id/sha256/2ff447e30e89935998116db2c823385b803028dea19cf9bae339807d856d25dc/page/131> ;
+        ct:reviewStatus ct:ReviewStatus-toReview .
 
     <https://kerfors.github.io/soa-tables/id/sha256/2ff447e30e89935998116db2c823385b803028dea19cf9bae339807d856d25dc/activity-details-v1/cross_references-28> a oa:Annotation,
             ct:ActivityDetailReading ;
@@ -410,7 +411,8 @@
             <https://kerfors.github.io/soa-tables/id/sha256/2ff447e30e89935998116db2c823385b803028dea19cf9bae339807d856d25dc/el/s-9.5.1> ;
         ct:label "Table 9.5.1-1" ;
         ct:onPage <https://kerfors.github.io/soa-tables/id/sha256/2ff447e30e89935998116db2c823385b803028dea19cf9bae339807d856d25dc/page/133>,
-            <https://kerfors.github.io/soa-tables/id/sha256/2ff447e30e89935998116db2c823385b803028dea19cf9bae339807d856d25dc/page/134> .
+            <https://kerfors.github.io/soa-tables/id/sha256/2ff447e30e89935998116db2c823385b803028dea19cf9bae339807d856d25dc/page/134> ;
+        ct:reviewStatus ct:ReviewStatus-toReview .
 
     <https://kerfors.github.io/soa-tables/id/sha256/2ff447e30e89935998116db2c823385b803028dea19cf9bae339807d856d25dc/activity-details-v1/cross_references-29> a oa:Annotation,
             ct:ActivityDetailReading ;
@@ -3462,6 +3464,8 @@
         ct:quoteSha256 "4497d4d6acf6fa61df60ff2be0c3da35e1457e7dc45ed4cd8961379d73ccfddd" ;
         ct:text "Neutrophils < 1000/μL" .
 
+    <https://kerfors.github.io/soa-tables/id/sha256/2ff447e30e89935998116db2c823385b803028dea19cf9bae339807d856d25dc/activity-details-v1/input/activity_details_before_fill> ct:sha256 "5f81503fa276ac031322e91466a3496a4b28b34f131c9491e3d904c729a31fc1" .
+
     <https://kerfors.github.io/soa-tables/id/sha256/2ff447e30e89935998116db2c823385b803028dea19cf9bae339807d856d25dc/activity-details-v1/input/consolidated> ct:sha256 "859e9d4cd50f40c96f583a60b2ad893307a65963be119df6072791c14dce417c" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/2ff447e30e89935998116db2c823385b803028dea19cf9bae339807d856d25dc/activity-details-v1/input/el_structure> ct:sha256 "9a8185bfefcfebdab9271a43b8831a294a353f53bf45525cf530b5bc69d0e60d" .
@@ -6100,6 +6104,11 @@
 
     <https://kerfors.github.io/soa-tables/id/sha256/2ff447e30e89935998116db2c823385b803028dea19cf9bae339807d856d25dc/activity-details-v1/section-links-run/input/section_links> ct:sha256 "3252463261797acd1c8f2e694d0e52d17643553afccb76a8262be50348b27cda" .
 
+    <https://kerfors.github.io/soa-tables/id/sha256/2ff447e30e89935998116db2c823385b803028dea19cf9bae339807d856d25dc/activity-details-v1/status-fill> a prov:Activity,
+            ct:ReviewStatusFill ;
+        prov:used <https://kerfors.github.io/soa-tables/id/sha256/2ff447e30e89935998116db2c823385b803028dea19cf9bae339807d856d25dc/activity-details-v1/input/activity_details_before_fill> ;
+        ct:producerCommit "f12d13ed5f6575d41a0c89dc1cbf778446a71794" .
+
     <https://kerfors.github.io/soa-tables/id/sha256/2ff447e30e89935998116db2c823385b803028dea19cf9bae339807d856d25dc/activity-details-v1/input/facts> ct:sha256 "2cfc47991353bca2c30ffef939601483c8d1e7f199b5d232d7a1148dfeec6298" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/2ff447e30e89935998116db2c823385b803028dea19cf9bae339807d856d25dc/activity-details-v1/input/text> ct:sha256 "8504cc6213f1140250e2db49ca601596591b5aa32ded38a03816404436ae95b5" .
@@ -6140,7 +6149,8 @@
         prov:wasGeneratedBy <https://kerfors.github.io/soa-tables/id/sha256/2ff447e30e89935998116db2c823385b803028dea19cf9bae339807d856d25dc/activity-details-v1/activity-keys>,
             <https://kerfors.github.io/soa-tables/id/sha256/2ff447e30e89935998116db2c823385b803028dea19cf9bae339807d856d25dc/activity-details-v1/reiri>,
             <https://kerfors.github.io/soa-tables/id/sha256/2ff447e30e89935998116db2c823385b803028dea19cf9bae339807d856d25dc/activity-details-v1/run>,
-            <https://kerfors.github.io/soa-tables/id/sha256/2ff447e30e89935998116db2c823385b803028dea19cf9bae339807d856d25dc/activity-details-v1/section-links-run> ;
+            <https://kerfors.github.io/soa-tables/id/sha256/2ff447e30e89935998116db2c823385b803028dea19cf9bae339807d856d25dc/activity-details-v1/section-links-run>,
+            <https://kerfors.github.io/soa-tables/id/sha256/2ff447e30e89935998116db2c823385b803028dea19cf9bae339807d856d25dc/activity-details-v1/status-fill> ;
         ct:aboutFile <https://kerfors.github.io/soa-tables/id/sha256/2ff447e30e89935998116db2c823385b803028dea19cf9bae339807d856d25dc> .
 }
 

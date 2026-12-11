@@ -320,7 +320,8 @@
         ct:label "Thyroid Safety Follow-Up" ;
         ct:noScheduledActivity ct:NoActivity-conditional ;
         ct:onPage <https://kerfors.github.io/soa-tables/id/sha256/2a35577a2ddcedd7a7c1a72601970570ee6ae942080417f9b08e7bb65124a748/page/22>,
-            <https://kerfors.github.io/soa-tables/id/sha256/2a35577a2ddcedd7a7c1a72601970570ee6ae942080417f9b08e7bb65124a748/page/27> .
+            <https://kerfors.github.io/soa-tables/id/sha256/2a35577a2ddcedd7a7c1a72601970570ee6ae942080417f9b08e7bb65124a748/page/27> ;
+        ct:reviewStatus ct:ReviewStatus-toReview .
 
     <https://kerfors.github.io/soa-tables/id/sha256/2a35577a2ddcedd7a7c1a72601970570ee6ae942080417f9b08e7bb65124a748/activity-details-v1/safety_passage-001> a oa:Annotation,
             ct:ActivityDetailReading ;
@@ -561,6 +562,8 @@
         ct:onPage <https://kerfors.github.io/soa-tables/id/sha256/2a35577a2ddcedd7a7c1a72601970570ee6ae942080417f9b08e7bb65124a748/page/17> ;
         ct:quoteSha256 "6ac7b769ed77198aa52f33e8e6ebf5f71ba2131813698a747e8137c65b8703ff" ;
         ct:text "estimated glomerular filtration rate (eGFR) of less than 60 ml/min/1.73 m2" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/2a35577a2ddcedd7a7c1a72601970570ee6ae942080417f9b08e7bb65124a748/activity-details-v1/input/activity_details_before_fill> ct:sha256 "0f00e83cb19518a279b91a5901f85759755d3074655793861990e6d1597141ae" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/2a35577a2ddcedd7a7c1a72601970570ee6ae942080417f9b08e7bb65124a748/activity-details-v1/input/consolidated> ct:sha256 "c9f1d964453a187ed501c4da8589ca167385792e89555a840d21d715cb497325" .
 
@@ -1395,6 +1398,11 @@
 
     <https://kerfors.github.io/soa-tables/id/sha256/2a35577a2ddcedd7a7c1a72601970570ee6ae942080417f9b08e7bb65124a748/activity-details-v1/section-links-run/input/section_links> ct:sha256 "80dcefaaaf30aa205cd2ff38fab67d1ba38d3f4d4e3cd8e452559cd5557bbb8a" .
 
+    <https://kerfors.github.io/soa-tables/id/sha256/2a35577a2ddcedd7a7c1a72601970570ee6ae942080417f9b08e7bb65124a748/activity-details-v1/status-fill> a prov:Activity,
+            ct:ReviewStatusFill ;
+        prov:used <https://kerfors.github.io/soa-tables/id/sha256/2a35577a2ddcedd7a7c1a72601970570ee6ae942080417f9b08e7bb65124a748/activity-details-v1/input/activity_details_before_fill> ;
+        ct:producerCommit "f12d13ed5f6575d41a0c89dc1cbf778446a71794" .
+
     <https://kerfors.github.io/soa-tables/id/sha256/2a35577a2ddcedd7a7c1a72601970570ee6ae942080417f9b08e7bb65124a748/activity-details-v1/input/facts> ct:sha256 "476a82f6d24f302fc50dfac6cfa9dc82a566a661ccbf1779019d01230746f84c" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/2a35577a2ddcedd7a7c1a72601970570ee6ae942080417f9b08e7bb65124a748/activity-details-v1/input/text> ct:sha256 "690e107671bb0aa9292e6b6aae3878a96ef53413b150b2fe89185e6917bcecf6" .
@@ -1437,7 +1445,8 @@
         prov:wasGeneratedBy <https://kerfors.github.io/soa-tables/id/sha256/2a35577a2ddcedd7a7c1a72601970570ee6ae942080417f9b08e7bb65124a748/activity-details-v1/activity-keys>,
             <https://kerfors.github.io/soa-tables/id/sha256/2a35577a2ddcedd7a7c1a72601970570ee6ae942080417f9b08e7bb65124a748/activity-details-v1/reiri>,
             <https://kerfors.github.io/soa-tables/id/sha256/2a35577a2ddcedd7a7c1a72601970570ee6ae942080417f9b08e7bb65124a748/activity-details-v1/run>,
-            <https://kerfors.github.io/soa-tables/id/sha256/2a35577a2ddcedd7a7c1a72601970570ee6ae942080417f9b08e7bb65124a748/activity-details-v1/section-links-run> ;
+            <https://kerfors.github.io/soa-tables/id/sha256/2a35577a2ddcedd7a7c1a72601970570ee6ae942080417f9b08e7bb65124a748/activity-details-v1/section-links-run>,
+            <https://kerfors.github.io/soa-tables/id/sha256/2a35577a2ddcedd7a7c1a72601970570ee6ae942080417f9b08e7bb65124a748/activity-details-v1/status-fill> ;
         ct:aboutFile <https://kerfors.github.io/soa-tables/id/sha256/2a35577a2ddcedd7a7c1a72601970570ee6ae942080417f9b08e7bb65124a748> .
 }
 

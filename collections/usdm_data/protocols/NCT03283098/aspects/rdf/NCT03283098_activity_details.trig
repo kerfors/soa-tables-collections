@@ -36,7 +36,8 @@
         ct:label "Table 1" ;
         ct:onPage <https://kerfors.github.io/soa-tables/id/sha256/c98d5c6e51cbaa2e283bd93a4485f47082a2c91aec33db9dc44dcb0363b0e4ce/page/32>,
             <https://kerfors.github.io/soa-tables/id/sha256/c98d5c6e51cbaa2e283bd93a4485f47082a2c91aec33db9dc44dcb0363b0e4ce/page/35>,
-            <https://kerfors.github.io/soa-tables/id/sha256/c98d5c6e51cbaa2e283bd93a4485f47082a2c91aec33db9dc44dcb0363b0e4ce/page/36> .
+            <https://kerfors.github.io/soa-tables/id/sha256/c98d5c6e51cbaa2e283bd93a4485f47082a2c91aec33db9dc44dcb0363b0e4ce/page/36> ;
+        ct:reviewStatus ct:ReviewStatus-toReview .
 
     <https://kerfors.github.io/soa-tables/id/sha256/c98d5c6e51cbaa2e283bd93a4485f47082a2c91aec33db9dc44dcb0363b0e4ce/activity-details-v1/eligibility_criterion-001> a oa:Annotation,
             ct:ActivityDetailReading ;
@@ -1325,6 +1326,8 @@
         ct:onPage <https://kerfors.github.io/soa-tables/id/sha256/c98d5c6e51cbaa2e283bd93a4485f47082a2c91aec33db9dc44dcb0363b0e4ce/page/24> ;
         ct:quoteSha256 "4fcf122c693770fda1e688f6225a86f3beb8fb4134f456b4e0f68b25b4178a2e" ;
         ct:text "12-lead electrocardiogram (ECG) at screening suggests unstable arrhythmia" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/c98d5c6e51cbaa2e283bd93a4485f47082a2c91aec33db9dc44dcb0363b0e4ce/activity-details-v1/input/activity_details_before_fill> ct:sha256 "acaac0baae5830031fff6b66182182bf56f042b7bb985477e7e5615eaf07290d" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/c98d5c6e51cbaa2e283bd93a4485f47082a2c91aec33db9dc44dcb0363b0e4ce/activity-details-v1/input/consolidated> ct:sha256 "48942da56c9e67340bebfb659313d6050f223dd8b712d5869fbaf8080aa54915" .
 
@@ -3060,6 +3063,11 @@
 
     <https://kerfors.github.io/soa-tables/id/sha256/c98d5c6e51cbaa2e283bd93a4485f47082a2c91aec33db9dc44dcb0363b0e4ce/activity-details-v1/section-links-run/input/section_links> ct:sha256 "717df4b157873972ba71cf19660807b85584152eb6cdcc9fc635245064e03562" .
 
+    <https://kerfors.github.io/soa-tables/id/sha256/c98d5c6e51cbaa2e283bd93a4485f47082a2c91aec33db9dc44dcb0363b0e4ce/activity-details-v1/status-fill> a prov:Activity,
+            ct:ReviewStatusFill ;
+        prov:used <https://kerfors.github.io/soa-tables/id/sha256/c98d5c6e51cbaa2e283bd93a4485f47082a2c91aec33db9dc44dcb0363b0e4ce/activity-details-v1/input/activity_details_before_fill> ;
+        ct:producerCommit "f12d13ed5f6575d41a0c89dc1cbf778446a71794" .
+
     <https://kerfors.github.io/soa-tables/id/sha256/c98d5c6e51cbaa2e283bd93a4485f47082a2c91aec33db9dc44dcb0363b0e4ce/activity-details-v1/input/facts> ct:sha256 "bbaf8c5c4724f55d2bb92118c50f61c3f7e09d3a1df058807e33cd242069f0f7" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/c98d5c6e51cbaa2e283bd93a4485f47082a2c91aec33db9dc44dcb0363b0e4ce/activity-details-v1/input/text> ct:sha256 "4d6d476585d0612e3fdfff8d9660cb6415592aa8cd88522225936195129bd99f" .
@@ -3237,7 +3245,8 @@
             <https://kerfors.github.io/soa-tables/id/sha256/c98d5c6e51cbaa2e283bd93a4485f47082a2c91aec33db9dc44dcb0363b0e4ce/activity-details-v1/crosswalk-repoint>,
             <https://kerfors.github.io/soa-tables/id/sha256/c98d5c6e51cbaa2e283bd93a4485f47082a2c91aec33db9dc44dcb0363b0e4ce/activity-details-v1/reiri>,
             <https://kerfors.github.io/soa-tables/id/sha256/c98d5c6e51cbaa2e283bd93a4485f47082a2c91aec33db9dc44dcb0363b0e4ce/activity-details-v1/run>,
-            <https://kerfors.github.io/soa-tables/id/sha256/c98d5c6e51cbaa2e283bd93a4485f47082a2c91aec33db9dc44dcb0363b0e4ce/activity-details-v1/section-links-run> ;
+            <https://kerfors.github.io/soa-tables/id/sha256/c98d5c6e51cbaa2e283bd93a4485f47082a2c91aec33db9dc44dcb0363b0e4ce/activity-details-v1/section-links-run>,
+            <https://kerfors.github.io/soa-tables/id/sha256/c98d5c6e51cbaa2e283bd93a4485f47082a2c91aec33db9dc44dcb0363b0e4ce/activity-details-v1/status-fill> ;
         ct:aboutFile <https://kerfors.github.io/soa-tables/id/sha256/c98d5c6e51cbaa2e283bd93a4485f47082a2c91aec33db9dc44dcb0363b0e4ce> .
 }
 

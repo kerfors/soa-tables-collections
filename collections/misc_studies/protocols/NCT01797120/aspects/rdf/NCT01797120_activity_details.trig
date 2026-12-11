@@ -133,7 +133,8 @@
         ct:label "Section 5.6" ;
         ct:onPage <https://kerfors.github.io/soa-tables/id/sha256/ce891945ed16f875345d2781bd287c51e2a28a99008cc5dd46a2b949e7a3000c/page/60>,
             <https://kerfors.github.io/soa-tables/id/sha256/ce891945ed16f875345d2781bd287c51e2a28a99008cc5dd46a2b949e7a3000c/page/69>,
-            <https://kerfors.github.io/soa-tables/id/sha256/ce891945ed16f875345d2781bd287c51e2a28a99008cc5dd46a2b949e7a3000c/page/76> .
+            <https://kerfors.github.io/soa-tables/id/sha256/ce891945ed16f875345d2781bd287c51e2a28a99008cc5dd46a2b949e7a3000c/page/76> ;
+        ct:reviewStatus ct:ReviewStatus-toReview .
 
     <https://kerfors.github.io/soa-tables/id/sha256/ce891945ed16f875345d2781bd287c51e2a28a99008cc5dd46a2b949e7a3000c/activity-details-v1/eligibility_criterion-001> a oa:Annotation,
             ct:ActivityDetailReading ;
@@ -484,7 +485,8 @@
         ct:label "New York Heart Association (NYHA) Cardiac Classification of Functional Capacity and Objective Assessment" ;
         ct:noScheduledActivity ct:NoActivity-eligibility_only ;
         ct:onPage <https://kerfors.github.io/soa-tables/id/sha256/ce891945ed16f875345d2781bd287c51e2a28a99008cc5dd46a2b949e7a3000c/page/106>,
-            <https://kerfors.github.io/soa-tables/id/sha256/ce891945ed16f875345d2781bd287c51e2a28a99008cc5dd46a2b949e7a3000c/page/41> .
+            <https://kerfors.github.io/soa-tables/id/sha256/ce891945ed16f875345d2781bd287c51e2a28a99008cc5dd46a2b949e7a3000c/page/41> ;
+        ct:reviewStatus ct:ReviewStatus-toReview .
 
     <https://kerfors.github.io/soa-tables/id/sha256/ce891945ed16f875345d2781bd287c51e2a28a99008cc5dd46a2b949e7a3000c/activity-details-v1/lab_and_purpose-01> a oa:Annotation,
             ct:ActivityDetailReading ;
@@ -2116,6 +2118,8 @@
         ct:quoteSha256 "20cf92e1e0f7bc5cfe18aef0168fc7bb6c5d46b19a6a9b0a56a5623b48660f15" ;
         ct:text "A detailed assessment of Hepatitis B/C medical history and risk factors must be done at screening" .
 
+    <https://kerfors.github.io/soa-tables/id/sha256/ce891945ed16f875345d2781bd287c51e2a28a99008cc5dd46a2b949e7a3000c/activity-details-v1/input/activity_details_before_fill> ct:sha256 "2178dba4dd4cc477f3cf43170d9ad124d85cb00e04f39252484cc885212fd2a5" .
+
     <https://kerfors.github.io/soa-tables/id/sha256/ce891945ed16f875345d2781bd287c51e2a28a99008cc5dd46a2b949e7a3000c/activity-details-v1/input/consolidated> ct:sha256 "798e7fa30cc3c31b88bbc1f6938d25ddd1b0bcc460470160924a5c11c4849547" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/ce891945ed16f875345d2781bd287c51e2a28a99008cc5dd46a2b949e7a3000c/activity-details-v1/input/crosswalk> ct:sha256 "288f63f35180d893d3004a3d6acdab021eed0e27a72ea0fee7f20b2791985e00" .
@@ -3641,6 +3645,11 @@
 
     <https://kerfors.github.io/soa-tables/id/sha256/ce891945ed16f875345d2781bd287c51e2a28a99008cc5dd46a2b949e7a3000c/activity-details-v1/section-links-run/input/section_links> ct:sha256 "f59b1dff0dfbdfc2534342c59c1b0b9a897cb793069b960c61e207a5d4a83e7c" .
 
+    <https://kerfors.github.io/soa-tables/id/sha256/ce891945ed16f875345d2781bd287c51e2a28a99008cc5dd46a2b949e7a3000c/activity-details-v1/status-fill> a prov:Activity,
+            ct:ReviewStatusFill ;
+        prov:used <https://kerfors.github.io/soa-tables/id/sha256/ce891945ed16f875345d2781bd287c51e2a28a99008cc5dd46a2b949e7a3000c/activity-details-v1/input/activity_details_before_fill> ;
+        ct:producerCommit "f12d13ed5f6575d41a0c89dc1cbf778446a71794" .
+
     <https://kerfors.github.io/soa-tables/id/sha256/ce891945ed16f875345d2781bd287c51e2a28a99008cc5dd46a2b949e7a3000c/activity-details-v1/input/facts> ct:sha256 "9702643db287874e187007676a881bd20f440e5b0247ad33bdeca34de1a8059f" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/ce891945ed16f875345d2781bd287c51e2a28a99008cc5dd46a2b949e7a3000c/activity-details-v1/input/text> ct:sha256 "0a7fa019f179271481436fef12f3eb1ab6a10ac6cd2703905c8026343d9bc7cb" .
@@ -3675,7 +3684,8 @@
             <https://kerfors.github.io/soa-tables/id/sha256/ce891945ed16f875345d2781bd287c51e2a28a99008cc5dd46a2b949e7a3000c/activity-details-v1/crosswalk-repoint>,
             <https://kerfors.github.io/soa-tables/id/sha256/ce891945ed16f875345d2781bd287c51e2a28a99008cc5dd46a2b949e7a3000c/activity-details-v1/reiri>,
             <https://kerfors.github.io/soa-tables/id/sha256/ce891945ed16f875345d2781bd287c51e2a28a99008cc5dd46a2b949e7a3000c/activity-details-v1/run>,
-            <https://kerfors.github.io/soa-tables/id/sha256/ce891945ed16f875345d2781bd287c51e2a28a99008cc5dd46a2b949e7a3000c/activity-details-v1/section-links-run> ;
+            <https://kerfors.github.io/soa-tables/id/sha256/ce891945ed16f875345d2781bd287c51e2a28a99008cc5dd46a2b949e7a3000c/activity-details-v1/section-links-run>,
+            <https://kerfors.github.io/soa-tables/id/sha256/ce891945ed16f875345d2781bd287c51e2a28a99008cc5dd46a2b949e7a3000c/activity-details-v1/status-fill> ;
         ct:aboutFile <https://kerfors.github.io/soa-tables/id/sha256/ce891945ed16f875345d2781bd287c51e2a28a99008cc5dd46a2b949e7a3000c> .
 }
 
