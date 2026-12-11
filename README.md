@@ -11,7 +11,7 @@ Three layers per document, each traceable to a page of the file of record:
 |---|---|---|---|
 | Activities | What does the SoA schedule? | [soa-tables](https://github.com/kerfors/soa-tables): AI extraction, mechanical checks, review, programmatic consolidation | `soa-tables/` |
 | Evidence | Where is it printed? | [doc-transcript](https://github.com/kerfors/doc-transcript): layout rules only, sections, lists, tables, page anchors | `doc-transcript/` |
-| Aspects | What does the document say about the Activities? | AI reading per aspect, linked to Activity IRIs, aligned with the evidence by program, reviewed by exception; PROV on every statement | `aspects/` (planned) |
+| Aspects | What does the document say about the Activities? | AI reading per aspect, linked to Activity IRIs, aligned with the evidence by program, reviewed by exception; PROV on every statement | `aspects/` |
 
 **Browse:** [kerfors.github.io/soa-tables-collections](https://kerfors.github.io/soa-tables-collections/) — the root
 index links each collection index, and from there each protocol's review page, extraction log, consolidated view and
@@ -42,15 +42,22 @@ collections/{collection}/
         │   ├── consolidated/             # Layer 3 + consolidation corrections sidecar
         │   └── rdf/{protocol}_facts.trig # transcription facts as RDF
         ├── doc-transcript/               # evidence layer for the aspects; failed checks in checks.json, shortfalls in document_traits.csv
-        │   ├── {protocol}_checks.json    # check report (C1–C7), line ids only, no protocol text
-        │   └── rdf/{protocol}_structure.trig  # document structure graph {M}/csp-text-v1
-        └── aspects/                      # one graph per aspect; first aspect: Activity details
+        │   ├── {protocol}_checks.json    # check report (C1–C11), line ids only, no protocol text
+        │   └── rdf/
+        │       ├── {protocol}_structure.trig  # document structure graph {M}/csp-text-v1
+        │       ├── {protocol}_context.trig    # printed context links: section, list lead, column header, column group
+        │       ├── {protocol}_notes.trig      # abbreviation entries, footnote marks, citation numbers
+        │       ├── {protocol}_crosswalk.trig  # element IRIs retired by a republish (only where some were)
+        │       └── {protocol}_overrides.trig  # reviewed corrections to the transcript (only where there are some)
+        └── aspects/                      # one graph per aspect: Activity details, Activity test trees
             ├── {protocol}_activity_review.html            # review page: details per Activity, quotes on the cited pages
             ├── {protocol}_activity_review_decisions.json  # review decisions sidecar (drafted on the review page)
             ├── {protocol}_activity_review.json            # Activity details for pages (schema activity-details-view 1.1: + highlight boxes; join on rows[].iri)
-            ├── context/{protocol}_*.json                  # protocol context the details are read from: soa2usdm (copied from soa2usdm-collections cdecda0) or, where it has none, doc-transcript context_read.py with its run record
+            ├── context/{protocol}_*.json                  # AI protocol context reading the details are read from (copied unchanged from an earlier project, or doc-transcript context_read.py with its run record)
             ├── pages/{protocol}_p{n}.png                  # images of the pages the quotes cite
-            └── rdf/{protocol}_activity_details.trig       # links to soa-tables Activity IRIs, cited quotes, page + quote-hash anchors, PROV
+            └── rdf/
+                ├── {protocol}_activity_details.trig       # details linked to soa-tables Activity IRIs (protocol context, eligibility, objectives/endpoints, safety text, reviewer links), cited quotes, quote hash + element anchors, PROV
+                └── {protocol}_activity_tests.trig         # per Activity: printed tests, groups above them, qualifications, verbatim, anchored, PROV
 ```
 
 Full protocol PDFs are not stored here. `register.csv` names each file of record (the posted protocol document) by
@@ -59,13 +66,15 @@ soa-tables [`documents/rdf-interface.md`](https://github.com/kerfors/soa-tables/
 
 The `doc-transcript/` folder holds the document structure graph from
 [doc-transcript](https://github.com/kerfors/doc-transcript): sections, headings, lists, labelled items, table and figure boxes, pages
-and the link from the SoA table box to the soa-tables `SourceTable` (`dct:hasPart`). Its own terms (`ct:`) are at
+and the link from the SoA table box to the soa-tables `SourceTable` (`dct:hasPart`), with the context, notes, crosswalk
+and override graphs beside it. Its own terms (`ct:`) are at
 [kerfors.github.io/doc-transcript/id/terms/](https://kerfors.github.io/doc-transcript/id/terms/). The text graph
-(paragraph and item text, anchors) is not published.
+(paragraph and item text, anchors) is not published. What each file promises: doc-transcript
+[`documents/promise.md`](https://github.com/kerfors/doc-transcript/blob/main/documents/promise.md).
 
 The `aspects/` folder holds one graph per aspect and protocol. Each statement links to soa-tables Activity
-IRIs and carries the short quote it rests on, with its page and a hash of the quote for the check against the
-transcript; who or what made it, and who reviewed it, is stated with PROV-O. Short cited excerpts and images of the
+IRIs and carries the short quote it rests on, with a hash of the quote and the transcript
+elements it is found in (`{file}/el/...`); who or what made it, and who reviewed it, is stated with PROV-O. Short cited excerpts and images of the
 cited pages are published; the full transcript text is not.
 
 ## Manifest
@@ -103,9 +112,11 @@ from rdflib import Dataset
 ds = Dataset()
 for f in sorted(Path("collections").glob("*/protocols/*/soa-tables/rdf/*_facts.trig")):
     ds.parse(f, format="trig")
-for f in sorted(Path("collections").glob("*/protocols/*/doc-transcript/rdf/*_structure.trig")):
-    ds.parse(f, format="trig")  # doc-transcript structure graphs, where published
-ds.serialize("soa-tables-facts.nq", format="nquads")  # optional: all protocols as one N-Quads file (about 69 MB)
+for f in sorted(Path("collections").glob("*/protocols/*/doc-transcript/rdf/*.trig")):
+    ds.parse(f, format="trig")  # doc-transcript graphs: structure, context, notes, crosswalk, overrides
+for f in sorted(Path("collections").glob("*/protocols/*/aspects/rdf/*.trig")):
+    ds.parse(f, format="trig")  # aspect graphs: Activity details, Activity test trees
+ds.serialize("soa-tables-facts.nq", format="nquads")  # optional: all protocols as one N-Quads file
 ```
 
 ## License
