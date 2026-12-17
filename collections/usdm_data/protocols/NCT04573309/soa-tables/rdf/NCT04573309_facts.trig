@@ -13,9 +13,10 @@
         prov:generatedAtTime "2026-12-03T18:47:43.762629+00:00"^^xsd:dateTime ;
         prov:hadPrimarySource <https://kerfors.github.io/soa-tables/id/sha256/c01266c8e5209e6916340e647f6ba5738db114bec8412f024e44a47e9fdc64b7> ;
         st:aboutStudy <https://kerfors.github.io/soa-tables/id/study/NCT04573309> ;
-        st:codeCommit "86c4d41facd2f796e0b88fbca9b278465dfc6ec6" ;
-        st:collectionsCommit "b66b72e8962b65a824809d95adef77be9d672d54" ;
+        st:codeCommit "0575419b7dc1a758e9d309851c0f2fd9a9831b27" ;
+        st:collectionsCommit "f56aa38c23575efdcb37c2b065cd2e16bb31d9da" ;
         st:consolidator "soa_tables.consolidate v1.2" ;
+        st:markCheckRun e:mark-check ;
         st:schemaVersion "1.10" .
 
     e:m-t01-r005-t01-c002 a st:ConsolidatedCell ;
@@ -1864,6 +1865,12 @@
         st:column e:u-t01-c013 ;
         st:value "X" .
 
+    e:mark-check a prov:Activity,
+            st:MarkCheckRun ;
+        prov:endedAtTime "2026-12-16T14:45:54+00:00"^^xsd:dateTime ;
+        prov:used <https://kerfors.github.io/soa-tables/id/sha256/c01266c8e5209e6916340e647f6ba5738db114bec8412f024e44a47e9fdc64b7> ;
+        st:codeCommit "624852c158463c15a58542d42b09b7497d8474f6" .
+
     e:t01-n-a a st:SourceAnnotation ;
         dct:isPartOf e:t01 ;
         st:marker "a" .
@@ -1974,98 +1981,161 @@
 
     e:t01-r005-c002 a st:SourceCell ;
         st:column e:t01-c002 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r005 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r006-c004 a st:SourceCell ;
         st:column e:t01-c004 ;
+        st:notComparedReason st:NotComparedReason-column_not_mapped ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r006 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r006-c014 a st:SourceCell ;
         st:column e:t01-c014 ;
+        st:notComparedReason st:NotComparedReason-column_not_mapped ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r006 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r007-c012 a st:SourceCell ;
         st:column e:t01-c012 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r007 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r007-c023 a st:SourceCell ;
         st:column e:t01-c023 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r007 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r008-c013 a st:SourceCell ;
         st:column e:t01-c013 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r008 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r009-c002 a st:SourceCell ;
         st:column e:t01-c002 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r009 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r009-c004 a st:SourceCell ;
         st:column e:t01-c004 ;
+        st:notComparedReason st:NotComparedReason-column_not_mapped ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r009 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r009-c008 a st:SourceCell ;
         st:column e:t01-c008 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r009 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r010-c002 a st:SourceCell ;
         st:column e:t01-c002 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r010 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r010-c004 a st:SourceCell ;
         st:column e:t01-c004 ;
+        st:notComparedReason st:NotComparedReason-column_not_mapped ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r010 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r010-c012 a st:SourceCell ;
         st:column e:t01-c012 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r010 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r010-c025 a st:SourceCell ;
         st:column e:t01-c025 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r010 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r011-c002 a st:SourceCell ;
         st:column e:t01-c002 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r011 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r012-c002 a st:SourceCell ;
         st:column e:t01-c002 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r012 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r012-c004 a st:SourceCell ;
         st:column e:t01-c004 ;
+        st:notComparedReason st:NotComparedReason-column_not_mapped ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r012 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r013-c002 a st:SourceCell ;
         st:column e:t01-c002 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r013 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r013-c004 a st:SourceCell ;
         st:column e:t01-c004 ;
+        st:notComparedReason st:NotComparedReason-column_not_mapped ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r013 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r014-c002 a st:SourceCell ;
         st:column e:t01-c002 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r014 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r015 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
@@ -2077,63 +2147,103 @@
 
     e:t01-r016-c002 a st:SourceCell ;
         st:column e:t01-c002 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r016 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r017-c002 a st:SourceCell ;
         st:column e:t01-c002 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r017 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r018-c002 a st:SourceCell ;
         st:column e:t01-c002 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r018 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r018-c008 a st:SourceCell ;
         st:column e:t01-c008 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r018 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r019-c002 a st:SourceCell ;
         st:column e:t01-c002 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r019 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r019-c004 a st:SourceCell ;
         st:column e:t01-c004 ;
+        st:notComparedReason st:NotComparedReason-column_not_mapped ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r019 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r019-c014 a st:SourceCell ;
         st:column e:t01-c014 ;
+        st:notComparedReason st:NotComparedReason-column_not_mapped ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r019 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r019-c025 a st:SourceCell ;
         st:column e:t01-c025 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r019 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r020-c002 a st:SourceCell ;
         st:column e:t01-c002 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r020 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r020-c004 a st:SourceCell ;
         st:column e:t01-c004 ;
+        st:notComparedReason st:NotComparedReason-column_not_mapped ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r020 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r020-c014 a st:SourceCell ;
         st:column e:t01-c014 ;
+        st:notComparedReason st:NotComparedReason-column_not_mapped ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r020 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r020-c023 a st:SourceCell ;
         st:column e:t01-c023 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r020 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r021 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
@@ -2145,218 +2255,387 @@
 
     e:t01-r022-c005 a st:SourceCell ;
         st:column e:t01-c005 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r022 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r023-c007 a st:SourceCell ;
         st:column e:t01-c007 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r023 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r023-c008 a st:SourceCell ;
         st:column e:t01-c008 ;
+        st:notComparedReason st:NotComparedReason-not_in_text_layer ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-raster_pixel_detection ;
         st:row e:t01-r023 ;
-        st:value "→" .
+        st:value "→" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r023-c009 a st:SourceCell ;
         st:column e:t01-c009 ;
+        st:notComparedReason st:NotComparedReason-column_not_mapped ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-raster_pixel_detection ;
         st:row e:t01-r023 ;
-        st:value "→" .
+        st:value "→" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r023-c010 a st:SourceCell ;
         st:column e:t01-c010 ;
+        st:notComparedReason st:NotComparedReason-not_in_text_layer ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-raster_pixel_detection ;
         st:row e:t01-r023 ;
-        st:value "→" .
+        st:value "→" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r023-c011 a st:SourceCell ;
         st:column e:t01-c011 ;
+        st:notComparedReason st:NotComparedReason-column_not_mapped ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-raster_pixel_detection ;
         st:row e:t01-r023 ;
-        st:value "→" .
+        st:value "→" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r023-c012 a st:SourceCell ;
         st:column e:t01-c012 ;
+        st:notComparedReason st:NotComparedReason-not_in_text_layer ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-raster_pixel_detection ;
         st:row e:t01-r023 ;
-        st:value "→" .
+        st:value "→" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r023-c013 a st:SourceCell ;
         st:column e:t01-c013 ;
+        st:notComparedReason st:NotComparedReason-not_in_text_layer ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-raster_pixel_detection ;
         st:row e:t01-r023 ;
-        st:value "→" .
+        st:value "→" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r023-c014 a st:SourceCell ;
         st:column e:t01-c014 ;
+        st:notComparedReason st:NotComparedReason-column_not_mapped ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-raster_pixel_detection ;
         st:row e:t01-r023 ;
-        st:value "→" .
+        st:value "→" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r023-c015 a st:SourceCell ;
         st:column e:t01-c015 ;
+        st:notComparedReason st:NotComparedReason-not_in_text_layer ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-raster_pixel_detection ;
         st:row e:t01-r023 ;
-        st:value "→" .
+        st:value "→" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r023-c016 a st:SourceCell ;
         st:column e:t01-c016 ;
+        st:notComparedReason st:NotComparedReason-not_in_text_layer ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-raster_pixel_detection ;
         st:row e:t01-r023 ;
-        st:value "→" .
+        st:value "→" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r023-c017 a st:SourceCell ;
         st:column e:t01-c017 ;
+        st:notComparedReason st:NotComparedReason-not_in_text_layer ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-raster_pixel_detection ;
         st:row e:t01-r023 ;
-        st:value "→" .
+        st:value "→" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r023-c018 a st:SourceCell ;
         st:column e:t01-c018 ;
+        st:notComparedReason st:NotComparedReason-not_in_text_layer ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-raster_pixel_detection ;
         st:row e:t01-r023 ;
-        st:value "→" .
+        st:value "→" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r023-c019 a st:SourceCell ;
         st:column e:t01-c019 ;
+        st:notComparedReason st:NotComparedReason-not_in_text_layer ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-raster_pixel_detection ;
         st:row e:t01-r023 ;
-        st:value "→" .
+        st:value "→" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r023-c020 a st:SourceCell ;
         st:column e:t01-c020 ;
+        st:notComparedReason st:NotComparedReason-not_in_text_layer ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-raster_pixel_detection ;
         st:row e:t01-r023 ;
-        st:value "→" .
+        st:value "→" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r023-c021 a st:SourceCell ;
         st:column e:t01-c021 ;
+        st:notComparedReason st:NotComparedReason-not_in_text_layer ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-raster_pixel_detection ;
         st:row e:t01-r023 ;
-        st:value "→" .
+        st:value "→" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r023-c022 a st:SourceCell ;
         st:column e:t01-c022 ;
+        st:notComparedReason st:NotComparedReason-not_in_text_layer ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-raster_pixel_detection ;
         st:row e:t01-r023 ;
-        st:value "→" .
+        st:value "→" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r023-c023 a st:SourceCell ;
         st:column e:t01-c023 ;
+        st:notComparedReason st:NotComparedReason-not_in_text_layer ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-raster_pixel_detection ;
         st:row e:t01-r023 ;
-        st:value "→" .
+        st:value "→" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r023-c024 a st:SourceCell ;
         st:column e:t01-c024 ;
+        st:notComparedReason st:NotComparedReason-column_not_mapped ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-raster_pixel_detection ;
         st:row e:t01-r023 ;
-        st:value "→" .
+        st:value "→" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r023-c025 a st:SourceCell ;
         st:column e:t01-c025 ;
+        st:notComparedReason st:NotComparedReason-not_in_text_layer ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-raster_pixel_detection ;
         st:row e:t01-r023 ;
-        st:value "→" .
+        st:value "→" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r024-c003 a st:SourceCell ;
         st:column e:t01-c003 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r024 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r024-c004 a st:SourceCell ;
         st:column e:t01-c004 ;
+        st:notComparedReason st:NotComparedReason-column_not_mapped ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-raster_pixel_detection ;
         st:row e:t01-r024 ;
-        st:value "→" .
+        st:value "→" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r024-c005 a st:SourceCell ;
         st:column e:t01-c005 ;
+        st:notComparedReason st:NotComparedReason-not_in_text_layer ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-raster_pixel_detection ;
         st:row e:t01-r024 ;
-        st:value "→" .
+        st:value "→" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r024-c006 a st:SourceCell ;
         st:column e:t01-c006 ;
+        st:notComparedReason st:NotComparedReason-not_in_text_layer ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-raster_pixel_detection ;
         st:row e:t01-r024 ;
-        st:value "→" .
+        st:value "→" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r024-c007 a st:SourceCell ;
         st:column e:t01-c007 ;
+        st:notComparedReason st:NotComparedReason-not_in_text_layer ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-raster_pixel_detection ;
         st:row e:t01-r024 ;
-        st:value "→" .
+        st:value "→" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r024-c008 a st:SourceCell ;
         st:column e:t01-c008 ;
+        st:notComparedReason st:NotComparedReason-not_in_text_layer ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-raster_pixel_detection ;
         st:row e:t01-r024 ;
-        st:value "→" .
+        st:value "→" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r024-c009 a st:SourceCell ;
         st:column e:t01-c009 ;
+        st:notComparedReason st:NotComparedReason-column_not_mapped ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-raster_pixel_detection ;
         st:row e:t01-r024 ;
-        st:value "→" .
+        st:value "→" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r024-c010 a st:SourceCell ;
         st:column e:t01-c010 ;
+        st:notComparedReason st:NotComparedReason-not_in_text_layer ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-raster_pixel_detection ;
         st:row e:t01-r024 ;
-        st:value "→" .
+        st:value "→" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r024-c011 a st:SourceCell ;
         st:column e:t01-c011 ;
+        st:notComparedReason st:NotComparedReason-column_not_mapped ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-raster_pixel_detection ;
         st:row e:t01-r024 ;
-        st:value "→" .
+        st:value "→" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r024-c012 a st:SourceCell ;
         st:column e:t01-c012 ;
+        st:notComparedReason st:NotComparedReason-not_in_text_layer ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-raster_pixel_detection ;
         st:row e:t01-r024 ;
-        st:value "→" .
+        st:value "→" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r024-c013 a st:SourceCell ;
         st:column e:t01-c013 ;
+        st:notComparedReason st:NotComparedReason-not_in_text_layer ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-raster_pixel_detection ;
         st:row e:t01-r024 ;
-        st:value "→" .
+        st:value "→" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r024-c014 a st:SourceCell ;
         st:column e:t01-c014 ;
+        st:notComparedReason st:NotComparedReason-column_not_mapped ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-raster_pixel_detection ;
         st:row e:t01-r024 ;
-        st:value "→" .
+        st:value "→" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r024-c015 a st:SourceCell ;
         st:column e:t01-c015 ;
+        st:notComparedReason st:NotComparedReason-not_in_text_layer ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-raster_pixel_detection ;
         st:row e:t01-r024 ;
-        st:value "→" .
+        st:value "→" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r024-c016 a st:SourceCell ;
         st:column e:t01-c016 ;
+        st:notComparedReason st:NotComparedReason-not_in_text_layer ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-raster_pixel_detection ;
         st:row e:t01-r024 ;
-        st:value "→" .
+        st:value "→" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r024-c017 a st:SourceCell ;
         st:column e:t01-c017 ;
+        st:notComparedReason st:NotComparedReason-not_in_text_layer ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-raster_pixel_detection ;
         st:row e:t01-r024 ;
-        st:value "→" .
+        st:value "→" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r024-c018 a st:SourceCell ;
         st:column e:t01-c018 ;
+        st:notComparedReason st:NotComparedReason-not_in_text_layer ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-raster_pixel_detection ;
         st:row e:t01-r024 ;
-        st:value "→" .
+        st:value "→" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r024-c019 a st:SourceCell ;
         st:column e:t01-c019 ;
+        st:notComparedReason st:NotComparedReason-not_in_text_layer ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-raster_pixel_detection ;
         st:row e:t01-r024 ;
-        st:value "→" .
+        st:value "→" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r024-c020 a st:SourceCell ;
         st:column e:t01-c020 ;
+        st:notComparedReason st:NotComparedReason-not_in_text_layer ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-raster_pixel_detection ;
         st:row e:t01-r024 ;
-        st:value "→" .
+        st:value "→" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r024-c021 a st:SourceCell ;
         st:column e:t01-c021 ;
+        st:notComparedReason st:NotComparedReason-not_in_text_layer ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-raster_pixel_detection ;
         st:row e:t01-r024 ;
-        st:value "→" .
+        st:value "→" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r024-c022 a st:SourceCell ;
         st:column e:t01-c022 ;
+        st:notComparedReason st:NotComparedReason-not_in_text_layer ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-raster_pixel_detection ;
         st:row e:t01-r024 ;
-        st:value "→" .
+        st:value "→" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r024-c023 a st:SourceCell ;
         st:column e:t01-c023 ;
+        st:notComparedReason st:NotComparedReason-not_in_text_layer ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-raster_pixel_detection ;
         st:row e:t01-r024 ;
-        st:value "→" .
+        st:value "→" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r024-c024 a st:SourceCell ;
         st:column e:t01-c024 ;
+        st:notComparedReason st:NotComparedReason-column_not_mapped ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-raster_pixel_detection ;
         st:row e:t01-r024 ;
-        st:value "→" .
+        st:value "→" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r024-c025 a st:SourceCell ;
         st:column e:t01-c025 ;
+        st:notComparedReason st:NotComparedReason-not_in_text_layer ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-raster_pixel_detection ;
         st:row e:t01-r024 ;
-        st:value "→" .
+        st:value "→" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r025 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
@@ -2368,88 +2647,143 @@
 
     e:t01-r026-c008 a st:SourceCell ;
         st:column e:t01-c008 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r026 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r026-c009 a st:SourceCell ;
         st:column e:t01-c009 ;
+        st:notComparedReason st:NotComparedReason-column_not_mapped ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r026 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r026-c010 a st:SourceCell ;
         st:column e:t01-c010 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r026 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r026-c011 a st:SourceCell ;
         st:column e:t01-c011 ;
+        st:notComparedReason st:NotComparedReason-column_not_mapped ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r026 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r026-c012 a st:SourceCell ;
         st:column e:t01-c012 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r026 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r026-c013 a st:SourceCell ;
         st:column e:t01-c013 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r026 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r026-c014 a st:SourceCell ;
         st:column e:t01-c014 ;
+        st:notComparedReason st:NotComparedReason-column_not_mapped ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r026 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r026-c015 a st:SourceCell ;
         st:column e:t01-c015 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r026 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r026-c016 a st:SourceCell ;
         st:column e:t01-c016 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r026 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r026-c017 a st:SourceCell ;
         st:column e:t01-c017 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r026 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r027-c018 a st:SourceCell ;
         st:column e:t01-c018 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r027 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r027-c019 a st:SourceCell ;
         st:column e:t01-c019 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r027 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r027-c020 a st:SourceCell ;
         st:column e:t01-c020 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r027 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r027-c021 a st:SourceCell ;
         st:column e:t01-c021 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r027 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r027-c022 a st:SourceCell ;
         st:column e:t01-c022 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r027 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r028-c013 a st:SourceCell ;
         st:column e:t01-c013 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r028 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r028-c014 a st:SourceCell ;
         st:column e:t01-c014 ;
+        st:notComparedReason st:NotComparedReason-column_not_mapped ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r028 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r029 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
@@ -2461,53 +2795,83 @@
 
     e:t01-r030-c008 a st:SourceCell ;
         st:column e:t01-c008 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r030 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r030-c010 a st:SourceCell ;
         st:column e:t01-c010 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r030 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r030-c016 a st:SourceCell ;
         st:column e:t01-c016 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r030 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r030-c017 a st:SourceCell ;
         st:column e:t01-c017 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r030 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r030-c018 a st:SourceCell ;
         st:column e:t01-c018 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r030 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r030-c019 a st:SourceCell ;
         st:column e:t01-c019 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r030 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r030-c020 a st:SourceCell ;
         st:column e:t01-c020 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r030 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r030-c021 a st:SourceCell ;
         st:column e:t01-c021 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r030 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r030-c022 a st:SourceCell ;
         st:column e:t01-c022 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r030 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r030-c023 a st:SourceCell ;
         st:column e:t01-c023 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r030 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r031 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
@@ -2527,298 +2891,489 @@
 
     e:t01-r033-c002 a st:SourceCell ;
         st:column e:t01-c002 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r033 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r033-c004 a st:SourceCell ;
         st:column e:t01-c004 ;
+        st:notComparedReason st:NotComparedReason-column_not_mapped ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r033 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r033-c007 a st:SourceCell ;
         st:column e:t01-c007 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r033 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r033-c011 a st:SourceCell ;
         st:column e:t01-c011 ;
+        st:notComparedReason st:NotComparedReason-column_not_mapped ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r033 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r033-c013 a st:SourceCell ;
         st:column e:t01-c013 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r033 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r033-c014 a st:SourceCell ;
         st:column e:t01-c014 ;
+        st:notComparedReason st:NotComparedReason-column_not_mapped ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r033 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r033-c017 a st:SourceCell ;
         st:column e:t01-c017 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r033 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r033-c019 a st:SourceCell ;
         st:column e:t01-c019 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r033 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r033-c023 a st:SourceCell ;
         st:column e:t01-c023 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r033 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r033-c025 a st:SourceCell ;
         st:column e:t01-c025 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r033 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r034-c002 a st:SourceCell ;
         st:column e:t01-c002 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r034 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r034-c004 a st:SourceCell ;
         st:column e:t01-c004 ;
+        st:notComparedReason st:NotComparedReason-column_not_mapped ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r034 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r034-c011 a st:SourceCell ;
         st:column e:t01-c011 ;
+        st:notComparedReason st:NotComparedReason-column_not_mapped ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r034 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r034-c013 a st:SourceCell ;
         st:column e:t01-c013 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r034 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r034-c014 a st:SourceCell ;
         st:column e:t01-c014 ;
+        st:notComparedReason st:NotComparedReason-column_not_mapped ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r034 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r034-c017 a st:SourceCell ;
         st:column e:t01-c017 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r034 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r034-c023 a st:SourceCell ;
         st:column e:t01-c023 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r034 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r034-c025 a st:SourceCell ;
         st:column e:t01-c025 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r034 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r035-c002 a st:SourceCell ;
         st:column e:t01-c002 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r035 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r035-c004 a st:SourceCell ;
         st:column e:t01-c004 ;
+        st:notComparedReason st:NotComparedReason-column_not_mapped ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r035 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r035-c014 a st:SourceCell ;
         st:column e:t01-c014 ;
+        st:notComparedReason st:NotComparedReason-column_not_mapped ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r035 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r035-c025 a st:SourceCell ;
         st:column e:t01-c025 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r035 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r036-c005 a st:SourceCell ;
         st:column e:t01-c005 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r036 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r037-c002 a st:SourceCell ;
         st:column e:t01-c002 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r037 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r037-c005 a st:SourceCell ;
         st:column e:t01-c005 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r037 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r037-c008 a st:SourceCell ;
         st:column e:t01-c008 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r037 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r037-c012 a st:SourceCell ;
         st:column e:t01-c012 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r037 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r037-c014 a st:SourceCell ;
         st:column e:t01-c014 ;
+        st:notComparedReason st:NotComparedReason-column_not_mapped ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r037 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r037-c023 a st:SourceCell ;
         st:column e:t01-c023 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r037 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r037-c025 a st:SourceCell ;
         st:column e:t01-c025 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r037 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r038-c002 a st:SourceCell ;
         st:column e:t01-c002 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r038 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r038-c005 a st:SourceCell ;
         st:column e:t01-c005 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r038 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r038-c008 a st:SourceCell ;
         st:column e:t01-c008 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r038 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r038-c012 a st:SourceCell ;
         st:column e:t01-c012 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r038 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r038-c014 a st:SourceCell ;
         st:column e:t01-c014 ;
+        st:notComparedReason st:NotComparedReason-column_not_mapped ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r038 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r038-c022 a st:SourceCell ;
         st:column e:t01-c022 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r038 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r038-c025 a st:SourceCell ;
         st:column e:t01-c025 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r038 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r039-c002 a st:SourceCell ;
         st:column e:t01-c002 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r039 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r039-c004 a st:SourceCell ;
         st:column e:t01-c004 ;
+        st:notComparedReason st:NotComparedReason-column_not_mapped ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r039 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r039-c005 a st:SourceCell ;
         st:column e:t01-c005 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r039 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r039-c006 a st:SourceCell ;
         st:column e:t01-c006 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r039 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r039-c007 a st:SourceCell ;
         st:column e:t01-c007 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r039 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r039-c008 a st:SourceCell ;
         st:column e:t01-c008 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r039 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r039-c009 a st:SourceCell ;
         st:column e:t01-c009 ;
+        st:notComparedReason st:NotComparedReason-column_not_mapped ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r039 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r039-c010 a st:SourceCell ;
         st:column e:t01-c010 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r039 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r039-c011 a st:SourceCell ;
         st:column e:t01-c011 ;
+        st:notComparedReason st:NotComparedReason-column_not_mapped ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r039 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r039-c012 a st:SourceCell ;
         st:column e:t01-c012 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r039 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r039-c013 a st:SourceCell ;
         st:column e:t01-c013 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r039 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r039-c014 a st:SourceCell ;
         st:column e:t01-c014 ;
+        st:notComparedReason st:NotComparedReason-column_not_mapped ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r039 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r039-c015 a st:SourceCell ;
         st:column e:t01-c015 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r039 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r039-c016 a st:SourceCell ;
         st:column e:t01-c016 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r039 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r039-c017 a st:SourceCell ;
         st:column e:t01-c017 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r039 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r039-c018 a st:SourceCell ;
         st:column e:t01-c018 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r039 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r039-c019 a st:SourceCell ;
         st:column e:t01-c019 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r039 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r039-c020 a st:SourceCell ;
         st:column e:t01-c020 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r039 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r039-c021 a st:SourceCell ;
         st:column e:t01-c021 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r039 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r039-c022 a st:SourceCell ;
         st:column e:t01-c022 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r039 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r039-c023 a st:SourceCell ;
         st:column e:t01-c023 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r039 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r039-c025 a st:SourceCell ;
         st:column e:t01-c025 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r039 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r040 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
@@ -2830,353 +3385,575 @@
 
     e:t01-r041-c005 a st:SourceCell ;
         st:column e:t01-c005 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r041 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r041-c006 a st:SourceCell ;
         st:column e:t01-c006 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r041 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r041-c007 a st:SourceCell ;
         st:column e:t01-c007 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r041 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r041-c008 a st:SourceCell ;
         st:column e:t01-c008 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r041 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r041-c009 a st:SourceCell ;
         st:column e:t01-c009 ;
+        st:notComparedReason st:NotComparedReason-column_not_mapped ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r041 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r041-c010 a st:SourceCell ;
         st:column e:t01-c010 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r041 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r041-c011 a st:SourceCell ;
         st:column e:t01-c011 ;
+        st:notComparedReason st:NotComparedReason-column_not_mapped ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r041 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r041-c014 a st:SourceCell ;
         st:column e:t01-c014 ;
+        st:notComparedReason st:NotComparedReason-column_not_mapped ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r041 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r041-c015 a st:SourceCell ;
         st:column e:t01-c015 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r041 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r041-c016 a st:SourceCell ;
         st:column e:t01-c016 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r041 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r041-c017 a st:SourceCell ;
         st:column e:t01-c017 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r041 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r041-c018 a st:SourceCell ;
         st:column e:t01-c018 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r041 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r041-c019 a st:SourceCell ;
         st:column e:t01-c019 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r041 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r041-c020 a st:SourceCell ;
         st:column e:t01-c020 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r041 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r041-c021 a st:SourceCell ;
         st:column e:t01-c021 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r041 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r041-c022 a st:SourceCell ;
         st:column e:t01-c022 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r041 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r042-c005 a st:SourceCell ;
         st:column e:t01-c005 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r042 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r042-c006 a st:SourceCell ;
         st:column e:t01-c006 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r042 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r042-c007 a st:SourceCell ;
         st:column e:t01-c007 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r042 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r042-c008 a st:SourceCell ;
         st:column e:t01-c008 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r042 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r042-c009 a st:SourceCell ;
         st:column e:t01-c009 ;
+        st:notComparedReason st:NotComparedReason-column_not_mapped ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r042 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r042-c010 a st:SourceCell ;
         st:column e:t01-c010 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r042 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r042-c011 a st:SourceCell ;
         st:column e:t01-c011 ;
+        st:notComparedReason st:NotComparedReason-column_not_mapped ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r042 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r042-c012 a st:SourceCell ;
         st:column e:t01-c012 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r042 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r042-c013 a st:SourceCell ;
         st:column e:t01-c013 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r042 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r042-c014 a st:SourceCell ;
         st:column e:t01-c014 ;
+        st:notComparedReason st:NotComparedReason-column_not_mapped ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r042 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r042-c015 a st:SourceCell ;
         st:column e:t01-c015 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r042 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r042-c016 a st:SourceCell ;
         st:column e:t01-c016 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r042 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r042-c017 a st:SourceCell ;
         st:column e:t01-c017 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r042 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r042-c018 a st:SourceCell ;
         st:column e:t01-c018 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r042 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r042-c019 a st:SourceCell ;
         st:column e:t01-c019 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r042 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r042-c020 a st:SourceCell ;
         st:column e:t01-c020 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r042 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r042-c021 a st:SourceCell ;
         st:column e:t01-c021 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r042 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r042-c022 a st:SourceCell ;
         st:column e:t01-c022 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r042 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r043-c007 a st:SourceCell ;
         st:column e:t01-c007 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r043 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r043-c008 a st:SourceCell ;
         st:column e:t01-c008 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r043 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r043-c009 a st:SourceCell ;
         st:column e:t01-c009 ;
+        st:notComparedReason st:NotComparedReason-column_not_mapped ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r043 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r043-c010 a st:SourceCell ;
         st:column e:t01-c010 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r043 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r043-c011 a st:SourceCell ;
         st:column e:t01-c011 ;
+        st:notComparedReason st:NotComparedReason-column_not_mapped ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r043 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r043-c016 a st:SourceCell ;
         st:column e:t01-c016 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r043 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r043-c017 a st:SourceCell ;
         st:column e:t01-c017 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r043 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r043-c018 a st:SourceCell ;
         st:column e:t01-c018 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r043 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r043-c019 a st:SourceCell ;
         st:column e:t01-c019 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r043 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r043-c020 a st:SourceCell ;
         st:column e:t01-c020 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r043 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r043-c021 a st:SourceCell ;
         st:column e:t01-c021 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r043 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r043-c022 a st:SourceCell ;
         st:column e:t01-c022 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r043 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r044-c007 a st:SourceCell ;
         st:column e:t01-c007 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r044 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r044-c008 a st:SourceCell ;
         st:column e:t01-c008 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r044 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r044-c009 a st:SourceCell ;
         st:column e:t01-c009 ;
+        st:notComparedReason st:NotComparedReason-column_not_mapped ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r044 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r044-c010 a st:SourceCell ;
         st:column e:t01-c010 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r044 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r044-c011 a st:SourceCell ;
         st:column e:t01-c011 ;
+        st:notComparedReason st:NotComparedReason-column_not_mapped ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r044 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r044-c016 a st:SourceCell ;
         st:column e:t01-c016 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r044 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r044-c017 a st:SourceCell ;
         st:column e:t01-c017 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r044 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r044-c018 a st:SourceCell ;
         st:column e:t01-c018 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r044 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r044-c019 a st:SourceCell ;
         st:column e:t01-c019 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r044 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r044-c020 a st:SourceCell ;
         st:column e:t01-c020 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r044 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r044-c021 a st:SourceCell ;
         st:column e:t01-c021 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r044 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r044-c022 a st:SourceCell ;
         st:column e:t01-c022 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r044 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r045-c007 a st:SourceCell ;
         st:column e:t01-c007 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r045 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r045-c008 a st:SourceCell ;
         st:column e:t01-c008 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r045 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r045-c009 a st:SourceCell ;
         st:column e:t01-c009 ;
+        st:notComparedReason st:NotComparedReason-column_not_mapped ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r045 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r045-c010 a st:SourceCell ;
         st:column e:t01-c010 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r045 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r045-c011 a st:SourceCell ;
         st:column e:t01-c011 ;
+        st:notComparedReason st:NotComparedReason-column_not_mapped ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r045 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r045-c016 a st:SourceCell ;
         st:column e:t01-c016 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r045 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r045-c017 a st:SourceCell ;
         st:column e:t01-c017 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r045 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r045-c018 a st:SourceCell ;
         st:column e:t01-c018 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r045 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r045-c019 a st:SourceCell ;
         st:column e:t01-c019 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r045 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r045-c020 a st:SourceCell ;
         st:column e:t01-c020 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r045 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r045-c021 a st:SourceCell ;
         st:column e:t01-c021 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r045 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r045-c022 a st:SourceCell ;
         st:column e:t01-c022 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r045 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r046 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
@@ -3188,113 +3965,183 @@
 
     e:t01-r047-c002 a st:SourceCell ;
         st:column e:t01-c002 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r047 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r047-c004 a st:SourceCell ;
         st:column e:t01-c004 ;
+        st:notComparedReason st:NotComparedReason-column_not_mapped ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r047 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r047-c005 a st:SourceCell ;
         st:column e:t01-c005 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r047 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r047-c006 a st:SourceCell ;
         st:column e:t01-c006 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r047 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r047-c007 a st:SourceCell ;
         st:column e:t01-c007 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r047 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r047-c008 a st:SourceCell ;
         st:column e:t01-c008 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r047 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r047-c009 a st:SourceCell ;
         st:column e:t01-c009 ;
+        st:notComparedReason st:NotComparedReason-column_not_mapped ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r047 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r047-c010 a st:SourceCell ;
         st:column e:t01-c010 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r047 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r047-c011 a st:SourceCell ;
         st:column e:t01-c011 ;
+        st:notComparedReason st:NotComparedReason-column_not_mapped ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r047 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r047-c012 a st:SourceCell ;
         st:column e:t01-c012 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r047 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r047-c013 a st:SourceCell ;
         st:column e:t01-c013 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r047 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r047-c014 a st:SourceCell ;
         st:column e:t01-c014 ;
+        st:notComparedReason st:NotComparedReason-column_not_mapped ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r047 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t01-r047-c015 a st:SourceCell ;
         st:column e:t01-c015 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r047 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r047-c016 a st:SourceCell ;
         st:column e:t01-c016 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r047 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r047-c017 a st:SourceCell ;
         st:column e:t01-c017 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r047 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r047-c018 a st:SourceCell ;
         st:column e:t01-c018 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r047 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r047-c019 a st:SourceCell ;
         st:column e:t01-c019 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r047 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r047-c020 a st:SourceCell ;
         st:column e:t01-c020 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r047 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r047-c021 a st:SourceCell ;
         st:column e:t01-c021 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r047 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r047-c022 a st:SourceCell ;
         st:column e:t01-c022 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r047 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r047-c023 a st:SourceCell ;
         st:column e:t01-c023 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r047 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t01-r047-c025 a st:SourceCell ;
         st:column e:t01-c025 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t01-r047 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t02-c003 a st:SourceColumn ;
         dct:isPartOf e:t02 ;
@@ -3322,83 +4169,139 @@
 
     e:t02-r002-c002 a st:SourceCell ;
         st:column e:t02-c002 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t02-r002 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t02-r002-c005 a st:SourceCell ;
         st:column e:t02-c005 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t02-r002 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t02-r002-c007 a st:SourceCell ;
         st:column e:t02-c007 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t02-r002 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t02-r002-c008 a st:SourceCell ;
         st:column e:t02-c008 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t02-r002 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t02-r002-c009 a st:SourceCell ;
         st:column e:t02-c009 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t02-r002 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t02-r002-c010 a st:SourceCell ;
         st:column e:t02-c010 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t02-r002 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t02-r002-c011 a st:SourceCell ;
         st:column e:t02-c011 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t02-r002 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t02-r002-c012 a st:SourceCell ;
         st:column e:t02-c012 ;
+        st:presenceCheck st:PresenceCheck-agreed ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t02-r002 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-same .
 
     e:t02-r003-c002 a st:SourceCell ;
         st:column e:t02-c002 ;
+        st:notComparedReason st:NotComparedReason-row_not_found ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t02-r003 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t02-r003-c005 a st:SourceCell ;
         st:column e:t02-c005 ;
+        st:notComparedReason st:NotComparedReason-row_not_found ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t02-r003 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t02-r003-c007 a st:SourceCell ;
         st:column e:t02-c007 ;
+        st:notComparedReason st:NotComparedReason-row_not_found ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t02-r003 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t02-r003-c008 a st:SourceCell ;
         st:column e:t02-c008 ;
+        st:notComparedReason st:NotComparedReason-row_not_found ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t02-r003 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t02-r003-c009 a st:SourceCell ;
         st:column e:t02-c009 ;
+        st:notComparedReason st:NotComparedReason-row_not_found ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t02-r003 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t02-r003-c010 a st:SourceCell ;
         st:column e:t02-c010 ;
+        st:notComparedReason st:NotComparedReason-row_not_found ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t02-r003 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t02-r003-c011 a st:SourceCell ;
         st:column e:t02-c011 ;
+        st:notComparedReason st:NotComparedReason-row_not_found ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t02-r003 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:t02-r003-c012 a st:SourceCell ;
         st:column e:t02-c012 ;
+        st:notComparedReason st:NotComparedReason-row_not_found ;
+        st:presenceCheck st:PresenceCheck-not_compared ;
+        st:readMethod st:ReadMethod-text_layer ;
         st:row e:t02-r003 ;
-        st:value "X" .
+        st:value "X" ;
+        st:valueCheck st:ValueCheck-not_compared .
 
     e:u-t01-c002-r001 a st:ColumnPropertyValue ;
         st:level 1 ;
@@ -4560,11 +5463,6 @@
         st:parentName "" ;
         st:qualifiedKey "::Administration of Study Intervention" .
 
-    <https://kerfors.github.io/soa-tables/id/sha256/c01266c8e5209e6916340e647f6ba5738db114bec8412f024e44a47e9fdc64b7> a fabio:DigitalManifestation,
-            prov:Entity,
-            st:File ;
-        st:sha256 "c01266c8e5209e6916340e647f6ba5738db114bec8412f024e44a47e9fdc64b7" .
-
     e:t01-r010 a st:SourceActivityRow ;
         dct:isPartOf e:t01 ;
         st:matchConfidence 1.0 ;
@@ -4673,6 +5571,11 @@
         st:name "Balance assessments" ;
         st:parentName "" ;
         st:qualifiedKey "::Balance assessments" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/c01266c8e5209e6916340e647f6ba5738db114bec8412f024e44a47e9fdc64b7> a fabio:DigitalManifestation,
+            prov:Entity,
+            st:File ;
+        st:sha256 "c01266c8e5209e6916340e647f6ba5738db114bec8412f024e44a47e9fdc64b7" .
 
     e:t01-c006 a st:SourceColumn ;
         dct:isPartOf e:t01 ;
