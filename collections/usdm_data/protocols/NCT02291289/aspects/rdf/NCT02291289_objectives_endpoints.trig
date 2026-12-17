@@ -15,7 +15,8 @@
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/L6> ;
         ct:reviewStatus ct:ReviewStatus-toReview ;
         ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p39-h-9f0054f1> ;
-        ct:treeCheckReason "This list item under the lead about summarising treatment-emergent AEs in frequency tables names a tabulation breakdown, not an endpoint." ;
+        ct:roleLabel "Safety Endpoints" ;
+        ct:treeCheckReason "u48 is a tabulation breakdown ('By preferred term and system organ class') of how AEs will be summarised under lead u47, not a printed endpoint." ;
         ct:treeCheckVerdict "reject" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/E2> a ct:PrintedEndpoint ;
@@ -26,17 +27,32 @@
         ct:position 5 ;
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/O2> ;
         ct:reviewStatus ct:ReviewStatus-autoAccepted ;
-        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p14-h-058ead1b> .
+        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p14-89025ede> ;
+        ct:roleLabel "other endpoints" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/E20> a ct:PrintedEndpoint ;
+        ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p40-fa970e30> ;
+        ct:inSection <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p14-h-ea2e8f19> ;
+        ct:label "Deaths reported during the study treatment period and those reported during follow-up after treatment completion/discontinuation will be summarised." ;
+        ct:position 36 ;
+        ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/L6> ;
+        ct:reviewStatus ct:ReviewStatus-aiConfirmed ;
+        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p39-h-9f0054f1> ;
+        ct:roleLabel "Safety Endpoints" ;
+        ct:treeCheckReason "u57 is printed as a paragraph under the Safety Endpoints heading, describing deaths to be summarised." ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/O1> a ct:PrintedObjective ;
-        ct:autoAcceptedBy "objective by layout, under the nearest level above" ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p14-e3f083aa> ;
         ct:inSection <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p14-h-ea2e8f19> ;
         ct:label "The primary efficacy objective of the study is to evaluate progression-free survival (PFS) within each maintenance treatment cohort." ;
         ct:position 2 ;
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/L1> ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
-        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p14-h-058ead1b> .
+        ct:reviewStatus ct:ReviewStatus-aiConfirmed ;
+        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p14-e3f083aa> ;
+        ct:roleLabel "primary efficacy objective" ;
+        ct:treeCheckReason "u3 prints this sentence under the Efficacy Objectives heading, and its own words 'primary efficacy objective' mark it as an objective." ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/E1> a ct:PrintedEndpoint ;
         ct:autoAcceptedBy "endpoint list led by its objective" ;
@@ -46,7 +62,8 @@
         ct:position 4 ;
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/O2> ;
         ct:reviewStatus ct:ReviewStatus-autoAccepted ;
-        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/s-2.1> .
+        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p63-852d513f> ;
+        ct:roleLabel "other endpoints" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/E2> a ct:PrintedEndpoint ;
         ct:autoAcceptedBy "endpoint list led by its objective" ;
@@ -56,17 +73,20 @@
         ct:position 5 ;
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/O2> ;
         ct:reviewStatus ct:ReviewStatus-autoAccepted ;
-        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/s-2.1> .
+        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p63-852d513f> ;
+        ct:roleLabel "other endpoints" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/O1> a ct:PrintedObjective ;
-        ct:autoAcceptedBy "objective by layout, under the nearest level above" ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p63-13c98667> ;
         ct:inSection <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/s-2> ;
-        ct:label "The primary study objective within each cohort is to evaluate PFS." ;
+        ct:label "to evaluate PFS" ;
         ct:position 2 ;
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/L1> ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
-        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/s-2.1> .
+        ct:reviewStatus ct:ReviewStatus-aiConfirmed ;
+        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p63-13c98667> ;
+        ct:roleLabel "The primary study objective within each cohort is" ;
+        ct:treeCheckReason "u62 prints 'The primary study objective within each cohort is to evaluate PFS' under the 2.1 EFFICACY OBJECTIVES section, and the claimed role words govern the label." ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/pl/1> a ct:LinkPlacement ;
         ct:autoAcceptedBy "quote in one entity label" ;
@@ -126,34 +146,34 @@
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/pl/16> a ct:LinkPlacement ;
         ct:autoAcceptedBy "quote in one entity label" ;
-        ct:placedOn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/E6> ;
-        ct:placesLink <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/activity-details-v1/objective_endpoint-028/activity/u-t01-r009> ;
-        ct:quote "Change in ECOG performance status" ;
-        ct:quoteSha256 "35f1c42e241542494d621c1e8a7cbcd90a5e46b0fded7883bfceeec638e325f4" ;
+        ct:placedOn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/E21> ;
+        ct:placesLink <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/activity-details-v1/objective_endpoint-026/activity/u-t01-r022> ;
+        ct:quote "Study medication exposure will be separately summarised by number of cycles, duration, dose" ;
+        ct:quoteSha256 "19d1b7ce10cdae754521778894e0423a7512fe6920c6b8cbeaba79ca5a1a3ff3" ;
         ct:reviewStatus ct:ReviewStatus-autoAccepted .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/pl/17> a ct:LinkPlacement ;
         ct:autoAcceptedBy "quote in one entity label" ;
-        ct:placedOn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/O4> ;
-        ct:placesLink <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/activity-details-v1/objective_endpoint-029/activity/u-t01-r015> ;
-        ct:quote "PFS measured according to mRECIST" ;
-        ct:quoteSha256 "3878584bc9f3c27f9b049c31dc014c1e954b37f47bd094bbcbf46288c2f8ea75" ;
+        ct:placedOn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/E22> ;
+        ct:placesLink <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/activity-details-v1/objective_endpoint-027/activity/u-t01-r007> ;
+        ct:quote "Vital signs data" ;
+        ct:quoteSha256 "a087c8956fc71369cdfefbd2a3eabab7440d6f15ffb28e755b2453498ee5b18e" ;
         ct:reviewStatus ct:ReviewStatus-autoAccepted .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/pl/18> a ct:LinkPlacement ;
         ct:autoAcceptedBy "quote in one entity label" ;
-        ct:placedOn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/O10> ;
-        ct:placesLink <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/activity-details-v1/objective_endpoint-030/activity/u-t01-r020> ;
-        ct:quote "Explore and correlate microbiome with other biomarkers" ;
-        ct:quoteSha256 "e77600747d095b7f2c1e065c51591816bcb4b3da2ed7a8be995c0096619b29af" ;
+        ct:placedOn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/E22> ;
+        ct:placesLink <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/activity-details-v1/objective_endpoint-027/activity/u-t01-r010> ;
+        ct:quote "concomitant medication" ;
+        ct:quoteSha256 "b1a688c3b698e1316efc50256afb87d6ae9bd18262d97ba144e9342752dfb0a5" ;
         ct:reviewStatus ct:ReviewStatus-autoAccepted .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/pl/19> a ct:LinkPlacement ;
         ct:autoAcceptedBy "quote in one entity label" ;
-        ct:placedOn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/E7> ;
-        ct:placesLink <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/activity-details-v1/objective_endpoint-031/activity/u-t01-r021> ;
-        ct:quote "Incidence, nature and severity of adverse events (AEs)" ;
-        ct:quoteSha256 "fe5ea02e998ae6548c26fad0efcdfdbb58b8da8d922c2515ed7d5bdb2e8341f2" ;
+        ct:placedOn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/E22> ;
+        ct:placesLink <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/activity-details-v1/objective_endpoint-027/activity/u-t01-r011> ;
+        ct:quote "clinical laboratory parameters" ;
+        ct:quoteSha256 "04931ab3b687ce91987b8ea69b5a179bda68002d0aaddab29be11aa8b714c351" ;
         ct:reviewStatus ct:ReviewStatus-autoAccepted .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/pl/2> a ct:LinkPlacement ;
@@ -165,6 +185,46 @@
         ct:reviewStatus ct:ReviewStatus-autoAccepted .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/pl/20> a ct:LinkPlacement ;
+        ct:autoAcceptedBy "quote in one entity label" ;
+        ct:placedOn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/E22> ;
+        ct:placesLink <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/activity-details-v1/objective_endpoint-027/activity/u-t01-r023> ;
+        ct:quote "subsequent anti-cancer therapy will also be summarised" ;
+        ct:quoteSha256 "fac71473fecd1ef7b72e0651ebd953422b4600fd6c687ae51924137eb9aa9c97" ;
+        ct:reviewStatus ct:ReviewStatus-autoAccepted .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/pl/21> a ct:LinkPlacement ;
+        ct:autoAcceptedBy "quote in one entity label" ;
+        ct:placedOn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/E6> ;
+        ct:placesLink <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/activity-details-v1/objective_endpoint-028/activity/u-t01-r009> ;
+        ct:quote "Change in ECOG performance status" ;
+        ct:quoteSha256 "35f1c42e241542494d621c1e8a7cbcd90a5e46b0fded7883bfceeec638e325f4" ;
+        ct:reviewStatus ct:ReviewStatus-autoAccepted .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/pl/22> a ct:LinkPlacement ;
+        ct:autoAcceptedBy "quote in one entity label" ;
+        ct:placedOn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/O4> ;
+        ct:placesLink <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/activity-details-v1/objective_endpoint-029/activity/u-t01-r015> ;
+        ct:quote "PFS measured according to mRECIST" ;
+        ct:quoteSha256 "3878584bc9f3c27f9b049c31dc014c1e954b37f47bd094bbcbf46288c2f8ea75" ;
+        ct:reviewStatus ct:ReviewStatus-autoAccepted .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/pl/23> a ct:LinkPlacement ;
+        ct:autoAcceptedBy "quote in one entity label" ;
+        ct:placedOn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/O10> ;
+        ct:placesLink <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/activity-details-v1/objective_endpoint-030/activity/u-t01-r020> ;
+        ct:quote "Explore and correlate microbiome with other biomarkers" ;
+        ct:quoteSha256 "e77600747d095b7f2c1e065c51591816bcb4b3da2ed7a8be995c0096619b29af" ;
+        ct:reviewStatus ct:ReviewStatus-autoAccepted .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/pl/24> a ct:LinkPlacement ;
+        ct:autoAcceptedBy "quote in one entity label" ;
+        ct:placedOn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/E7> ;
+        ct:placesLink <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/activity-details-v1/objective_endpoint-031/activity/u-t01-r021> ;
+        ct:quote "Incidence, nature and severity of adverse events (AEs)" ;
+        ct:quoteSha256 "fe5ea02e998ae6548c26fad0efcdfdbb58b8da8d922c2515ed7d5bdb2e8341f2" ;
+        ct:reviewStatus ct:ReviewStatus-autoAccepted .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/pl/25> a ct:LinkPlacement ;
         ct:autoAcceptedBy "quote in one entity label" ;
         ct:placedOn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/E9> ;
         ct:placesLink <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/activity-details-v1/objective_endpoint-032/activity/u-t01-r011> ;
@@ -236,7 +296,8 @@
         ct:position 4 ;
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/O2> ;
         ct:reviewStatus ct:ReviewStatus-autoAccepted ;
-        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p14-h-058ead1b> .
+        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p14-89025ede> ;
+        ct:roleLabel "other endpoints" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/E10> a ct:PrintedEndpoint ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p38-143201bd> ;
@@ -245,8 +306,9 @@
         ct:position 24 ;
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/L4> ;
         ct:reviewStatus ct:ReviewStatus-aiConfirmed ;
-        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p38-h-0af605d9> ;
-        ct:treeCheckReason "The sentence opens u29 under the 'Primary Endpoint' heading and defines the primary efficacy endpoint of PFS in the words as printed." ;
+        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p38-143201bd> ;
+        ct:roleLabel "primary efficacy endpoint" ;
+        ct:treeCheckReason "The first sentence of u29, under the Primary Endpoint heading, defines PFS as 'The primary efficacy endpoint'." ;
         ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/E11> a ct:PrintedEndpoint ;
@@ -256,8 +318,9 @@
         ct:position 26 ;
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/L5> ;
         ct:reviewStatus ct:ReviewStatus-aiConfirmed ;
-        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p39-h-de7bdd42> ;
-        ct:treeCheckReason "u36 prints this sentence as its own paragraph under the 'Secondary Efficacy Endpoints' heading, listing the secondary efficacy endpoints." ;
+        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p39-976a55ee> ;
+        ct:roleLabel "secondary efficacy endpoints" ;
+        ct:treeCheckReason "u36, under the Secondary Efficacy Endpoints heading, states the secondary efficacy endpoints." ;
         ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/E13> a ct:PrintedEndpoint ;
@@ -268,7 +331,8 @@
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/L6> ;
         ct:reviewStatus ct:ReviewStatus-toReview ;
         ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p39-h-9f0054f1> ;
-        ct:treeCheckReason "This list item names a breakdown (by severity) for how AEs will be tabulated, not an endpoint in its own right." ;
+        ct:roleLabel "Safety Endpoints" ;
+        ct:treeCheckReason "u49 is a tabulation breakdown ('By severity...') of how AEs will be summarised under lead u47, not a printed endpoint." ;
         ct:treeCheckVerdict "reject" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/E14> a ct:PrintedEndpoint ;
@@ -279,7 +343,8 @@
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/L6> ;
         ct:reviewStatus ct:ReviewStatus-aiConfirmed ;
         ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p39-h-9f0054f1> ;
-        ct:treeCheckReason "u50 prints 'Grade 3 – 5 AEs' as a list item of AE categories to be summarised under the 'Safety Endpoints' heading." ;
+        ct:roleLabel "Safety Endpoints" ;
+        ct:treeCheckReason "u50 is an AE category listed under the Safety Endpoints heading as one of the summarised safety data." ;
         ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/E15> a ct:PrintedEndpoint ;
@@ -290,7 +355,8 @@
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/L6> ;
         ct:reviewStatus ct:ReviewStatus-aiConfirmed ;
         ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p39-h-9f0054f1> ;
-        ct:treeCheckReason "u51 prints this AE category as a list item under the 'Safety Endpoints' heading." ;
+        ct:roleLabel "Safety Endpoints" ;
+        ct:treeCheckReason "u51 is an AE category listed under the Safety Endpoints heading as one of the summarised safety data." ;
         ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/E16> a ct:PrintedEndpoint ;
@@ -301,7 +367,8 @@
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/L6> ;
         ct:reviewStatus ct:ReviewStatus-aiConfirmed ;
         ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p39-h-9f0054f1> ;
-        ct:treeCheckReason "u52 prints 'All SAEs' as a list item of summarised AE categories under the 'Safety Endpoints' heading." ;
+        ct:roleLabel "Safety Endpoints" ;
+        ct:treeCheckReason "u52 is an AE category listed under the Safety Endpoints heading as one of the summarised safety data." ;
         ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/E17> a ct:PrintedEndpoint ;
@@ -312,7 +379,8 @@
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/L6> ;
         ct:reviewStatus ct:ReviewStatus-aiConfirmed ;
         ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p39-h-9f0054f1> ;
-        ct:treeCheckReason "u53 prints this AE category as a list item under the 'Safety Endpoints' heading." ;
+        ct:roleLabel "Safety Endpoints" ;
+        ct:treeCheckReason "u53 is an AE category listed under the Safety Endpoints heading as one of the summarised safety data." ;
         ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/E18> a ct:PrintedEndpoint ;
@@ -323,7 +391,8 @@
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/L6> ;
         ct:reviewStatus ct:ReviewStatus-aiConfirmed ;
         ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p39-h-9f0054f1> ;
-        ct:treeCheckReason "u54 prints this AE category as a list item under the 'Safety Endpoints' heading." ;
+        ct:roleLabel "Safety Endpoints" ;
+        ct:treeCheckReason "u54 is an AE category listed under the Safety Endpoints heading as one of the summarised safety data." ;
         ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/E19> a ct:PrintedEndpoint ;
@@ -334,7 +403,20 @@
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/L6> ;
         ct:reviewStatus ct:ReviewStatus-aiConfirmed ;
         ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p39-h-9f0054f1> ;
-        ct:treeCheckReason "u55 prints 'AEs of special interest' as a list item under the 'Safety Endpoints' heading." ;
+        ct:roleLabel "Safety Endpoints" ;
+        ct:treeCheckReason "u55 is an AE category listed under the Safety Endpoints heading as one of the summarised safety data." ;
+        ct:treeCheckVerdict "confirm" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/E21> a ct:PrintedEndpoint ;
+        ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p40-e639cead> ;
+        ct:inSection <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p14-h-ea2e8f19> ;
+        ct:label "Study medication exposure will be separately summarised by number of cycles, duration, dose and dose intensity." ;
+        ct:position 37 ;
+        ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/L6> ;
+        ct:reviewStatus ct:ReviewStatus-aiConfirmed ;
+        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p39-h-9f0054f1> ;
+        ct:roleLabel "Safety Endpoints" ;
+        ct:treeCheckReason "u58 is printed as a paragraph under the Safety Endpoints heading, describing exposure data to be summarised." ;
         ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/E3> a ct:PrintedEndpoint ;
@@ -345,7 +427,8 @@
         ct:position 6 ;
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/O2> ;
         ct:reviewStatus ct:ReviewStatus-autoAccepted ;
-        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p14-h-058ead1b> ;
+        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p14-89025ede> ;
+        ct:roleLabel "other endpoints" ;
         ct:samePrintedLabelAs <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/E3> .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/E4> a ct:PrintedEndpoint ;
@@ -356,7 +439,8 @@
         ct:position 7 ;
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/O2> ;
         ct:reviewStatus ct:ReviewStatus-autoAccepted ;
-        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p14-h-058ead1b> ;
+        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p14-89025ede> ;
+        ct:roleLabel "other endpoints" ;
         ct:samePrintedLabelAs <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/E4> .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/E5> a ct:PrintedEndpoint ;
@@ -367,7 +451,8 @@
         ct:position 8 ;
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/O2> ;
         ct:reviewStatus ct:ReviewStatus-autoAccepted ;
-        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p14-h-058ead1b> ;
+        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p14-89025ede> ;
+        ct:roleLabel "other endpoints" ;
         ct:samePrintedLabelAs <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/E5> .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/E6> a ct:PrintedEndpoint ;
@@ -378,28 +463,29 @@
         ct:position 9 ;
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/O2> ;
         ct:reviewStatus ct:ReviewStatus-autoAccepted ;
-        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p14-h-058ead1b> .
+        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p14-89025ede> ;
+        ct:roleLabel "other endpoints" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/E7> a ct:PrintedEndpoint ;
-        ct:autoAcceptedBy "endpoint list led by its objective" ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p15-a93bd071> ;
         ct:inSection <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p14-h-ea2e8f19> ;
         ct:label "the incidence, nature and severity of adverse events (AEs)" ;
         ct:position 12 ;
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/O3> ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
-        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p15-h-e7477bf0> .
+        ct:reviewStatus ct:ReviewStatus-aiConfirmed ;
+        ct:treeCheckReason "u13 is a list item printed under the safety objective lead u12, which names it as something to be assessed." ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/E8> a ct:PrintedEndpoint ;
-        ct:autoAcceptedBy "endpoint list led by its objective" ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p15-75a6ca2a> ;
         ct:inSection <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p14-h-ea2e8f19> ;
         ct:label "Incidence and reasons for any dose reductions, interruptions or premature discontinuation of any component of study treatment" ;
         ct:position 13 ;
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/O3> ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
-        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p15-h-e7477bf0> ;
-        ct:samePrintedLabelAs <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/E8> .
+        ct:reviewStatus ct:ReviewStatus-aiConfirmed ;
+        ct:samePrintedLabelAs <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/E8> ;
+        ct:treeCheckReason "u14 is a list item printed under the safety objective lead u12, which names it as something to be assessed." ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/L4> a ct:PrintedLevel ;
         ct:autoAcceptedBy "level printed as heading, band or header" ;
@@ -425,7 +511,8 @@
         ct:position 16 ;
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/L3> ;
         ct:reviewStatus ct:ReviewStatus-autoAccepted ;
-        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p15-h-8ce1a81a> .
+        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p15-b5655a8b> ;
+        ct:roleLabel "exploratory efficacy objective" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/O5> a ct:PrintedObjective ;
         ct:autoAcceptedBy "objective by layout, under the nearest level above" ;
@@ -435,7 +522,8 @@
         ct:position 17 ;
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/L3> ;
         ct:reviewStatus ct:ReviewStatus-autoAccepted ;
-        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p15-h-8ce1a81a> ;
+        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p15-23705324> ;
+        ct:roleLabel "exploratory biomarker objectives" ;
         ct:samePrintedLabelAs <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/O5> .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/O6> a ct:PrintedObjective ;
@@ -446,7 +534,8 @@
         ct:position 18 ;
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/L3> ;
         ct:reviewStatus ct:ReviewStatus-autoAccepted ;
-        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p15-h-8ce1a81a> ;
+        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p15-23705324> ;
+        ct:roleLabel "exploratory biomarker objectives" ;
         ct:samePrintedLabelAs <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/O6> .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/O7> a ct:PrintedObjective ;
@@ -457,7 +546,8 @@
         ct:position 19 ;
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/L3> ;
         ct:reviewStatus ct:ReviewStatus-autoAccepted ;
-        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p15-h-8ce1a81a> ;
+        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p15-23705324> ;
+        ct:roleLabel "exploratory biomarker objectives" ;
         ct:samePrintedLabelAs <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/O7> .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/O8> a ct:PrintedObjective ;
@@ -468,7 +558,8 @@
         ct:position 20 ;
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/L3> ;
         ct:reviewStatus ct:ReviewStatus-autoAccepted ;
-        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p15-h-8ce1a81a> ;
+        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p15-23705324> ;
+        ct:roleLabel "exploratory biomarker objectives" ;
         ct:samePrintedLabelAs <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/O8> .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/O9> a ct:PrintedObjective ;
@@ -479,7 +570,8 @@
         ct:position 21 ;
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/L3> ;
         ct:reviewStatus ct:ReviewStatus-autoAccepted ;
-        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p15-h-8ce1a81a> ;
+        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p15-23705324> ;
+        ct:roleLabel "exploratory biomarker objectives" ;
         ct:samePrintedLabelAs <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/O9> .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/E3> a ct:PrintedEndpoint ;
@@ -490,7 +582,8 @@
         ct:position 6 ;
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/O2> ;
         ct:reviewStatus ct:ReviewStatus-autoAccepted ;
-        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/s-2.1> ;
+        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p63-852d513f> ;
+        ct:roleLabel "other endpoints" ;
         ct:samePrintedLabelAs <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/E3> .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/E4> a ct:PrintedEndpoint ;
@@ -501,7 +594,8 @@
         ct:position 7 ;
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/O2> ;
         ct:reviewStatus ct:ReviewStatus-autoAccepted ;
-        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/s-2.1> ;
+        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p63-852d513f> ;
+        ct:roleLabel "other endpoints" ;
         ct:samePrintedLabelAs <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/E4> .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/E5> a ct:PrintedEndpoint ;
@@ -512,7 +606,8 @@
         ct:position 8 ;
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/O2> ;
         ct:reviewStatus ct:ReviewStatus-autoAccepted ;
-        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/s-2.1> ;
+        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p63-852d513f> ;
+        ct:roleLabel "other endpoints" ;
         ct:samePrintedLabelAs <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/E5> .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/E6> a ct:PrintedEndpoint ;
@@ -523,28 +618,29 @@
         ct:position 9 ;
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/O2> ;
         ct:reviewStatus ct:ReviewStatus-autoAccepted ;
-        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/s-2.1> .
+        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p63-852d513f> ;
+        ct:roleLabel "other endpoints" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/E7> a ct:PrintedEndpoint ;
-        ct:autoAcceptedBy "endpoint list led by its objective" ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p64-fe5ea02e> ;
         ct:inSection <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/s-2> ;
         ct:label "Incidence, nature and severity of adverse events (AEs)" ;
         ct:position 12 ;
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/O3> ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
-        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/s-2.2> .
+        ct:reviewStatus ct:ReviewStatus-aiConfirmed ;
+        ct:treeCheckReason "u72 is a list item printed under the lead 'to assess the safety of each treatment including:', which matches the claimed objective." ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/E8> a ct:PrintedEndpoint ;
-        ct:autoAcceptedBy "endpoint list led by its objective" ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p64-75a6ca2a> ;
         ct:inSection <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/s-2> ;
         ct:label "Incidence and reasons for any dose reductions, interruptions or premature discontinuation of any component of study treatment" ;
         ct:position 13 ;
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/O3> ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
-        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/s-2.2> ;
-        ct:samePrintedLabelAs <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/E8> .
+        ct:reviewStatus ct:ReviewStatus-aiConfirmed ;
+        ct:samePrintedLabelAs <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/E8> ;
+        ct:treeCheckReason "u73 is a list item printed under the lead 'to assess the safety of each treatment including:', which matches the claimed objective." ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/O4> a ct:PrintedObjective ;
         ct:autoAcceptedBy "objective by layout, under the nearest level above" ;
@@ -554,7 +650,8 @@
         ct:position 16 ;
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/L3> ;
         ct:reviewStatus ct:ReviewStatus-autoAccepted ;
-        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/s-2.3> .
+        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p64-b5655a8b> ;
+        ct:roleLabel "The exploratory efficacy objective of this study is" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/O5> a ct:PrintedObjective ;
         ct:autoAcceptedBy "objective by layout, under the nearest level above" ;
@@ -564,7 +661,8 @@
         ct:position 17 ;
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/L3> ;
         ct:reviewStatus ct:ReviewStatus-autoAccepted ;
-        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/s-2.3> ;
+        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p64-dd7f78df> ;
+        ct:roleLabel "The exploratory biomarker objectives of this study are as follows" ;
         ct:samePrintedLabelAs <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/O5> .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/O6> a ct:PrintedObjective ;
@@ -575,7 +673,8 @@
         ct:position 18 ;
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/L3> ;
         ct:reviewStatus ct:ReviewStatus-autoAccepted ;
-        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/s-2.3> ;
+        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p64-dd7f78df> ;
+        ct:roleLabel "The exploratory biomarker objectives of this study are as follows" ;
         ct:samePrintedLabelAs <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/O6> .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/O7> a ct:PrintedObjective ;
@@ -586,7 +685,8 @@
         ct:position 19 ;
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/L3> ;
         ct:reviewStatus ct:ReviewStatus-autoAccepted ;
-        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/s-2.3> ;
+        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p64-dd7f78df> ;
+        ct:roleLabel "The exploratory biomarker objectives of this study are as follows" ;
         ct:samePrintedLabelAs <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/O7> .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/O8> a ct:PrintedObjective ;
@@ -597,7 +697,8 @@
         ct:position 20 ;
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/L3> ;
         ct:reviewStatus ct:ReviewStatus-autoAccepted ;
-        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/s-2.3> ;
+        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p64-dd7f78df> ;
+        ct:roleLabel "The exploratory biomarker objectives of this study are as follows" ;
         ct:samePrintedLabelAs <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/O8> .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/O9> a ct:PrintedObjective ;
@@ -608,10 +709,11 @@
         ct:position 21 ;
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/L3> ;
         ct:reviewStatus ct:ReviewStatus-autoAccepted ;
-        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/s-2.3> ;
+        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p64-dd7f78df> ;
+        ct:roleLabel "The exploratory biomarker objectives of this study are as follows" ;
         ct:samePrintedLabelAs <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/O9> .
 
-    <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/input/check> ct:sha256 "2a32305da5052d33589b5cf803aa59cdd6722e1ca01208b29cf195a1ea300e5e" .
+    <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/input/check> ct:sha256 "7dfb67aac78ecc0ca5c3da67af804555ad99722a710d668330ef9df4b510f0d1" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/input/context> ct:sha256 "9d7435d0723a3f02a5b1f4f2b5feb2145e999ce23664b074cbb5297cb2439dfd" .
 
@@ -623,14 +725,14 @@
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/input/links_csv> ct:sha256 "86cc7fd90876323748da54caf22a7dd0bfb1f30ac7fe5f82e2d0befa4989ce87" .
 
-    <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/input/read> ct:sha256 "df5fb1b5dd6ff74aee235af7975a8c1aa1b687e18c2acb7ad1840240af6c1b14" .
+    <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/input/read> ct:sha256 "34041653664b7a73d97349a56888e9e9cf97e31472ac2828d4af1df3cd09fd7d" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/input/structure> ct:sha256 "c40308be0074a2eae930d36b05520e33ca7de7b481c40ffc9691f0a5aaecfcb3" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/input/text> ct:sha256 "fe0edf66b12f1a4424b8becf4b89239154a246f0f3553730dbfba18c904f5ba9" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/run> a prov:Activity ;
-        prov:startedAtTime "2026-12-17T18:24:42+00:00"^^xsd:dateTime ;
+        prov:startedAtTime "2026-12-17T19:51:44+00:00"^^xsd:dateTime ;
         prov:used <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/input/check>,
             <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/input/context>,
             <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/input/csp>,
@@ -642,24 +744,25 @@
             <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/input/text> ;
         ct:oeInputsRuleVersion "oe-inputs 0.2.0" ;
         ct:oeModel "claude-opus-5-5" ;
-        ct:oePromptSha256 "5e872951da6843f9907fd7239b0141586d57e7a2606c9c2eb67e35d420ff8044" ;
-        ct:oeRequestId "msg_011Ci7mQd21XZddJVRVdGHFo",
-            "msg_011Ci7mSxhjqmcxuxHtsc1QL" ;
-        ct:producerCommit "98e6405d996689f0e4cbf36125e10dba5b422934" ;
+        ct:oePromptSha256 "da9995c6caefbd0fb544a6f8d964e92a95548fa1bcffdb96dcfc7dd8067c4817" ;
+        ct:oeRequestId "msg_011Ci7t3XkEcQPbg7tVjMvX9",
+            "msg_011Ci7t6aP5EwVzGuBo2zeKA" ;
+        ct:producerCommit "b4c97b968b1cb60da005891a6e55a0e714fb272a" ;
         ct:treeCheckModel "claude-opus-5-5" ;
-        ct:treeCheckPromptSha256 "c34b290f4da384fd9958bf82715f2017a404241e3371e9e78a34ed1b97666da8" ;
-        ct:treeCheckRequestId "msg_011Ci7mheX2NKQypSm2fu8SG" .
+        ct:treeCheckPromptSha256 "1ae1d733545fdadd791b58e0602f5bb90d967fa94fe5a17ff52a5ccd51eb5518" ;
+        ct:treeCheckRequestId "msg_011Ci7t8BRkJkCXH4sKWcQxs",
+            "msg_011Ci7t9ktRcy18STMeq8nRo" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/E9> a ct:PrintedEndpoint ;
-        ct:autoAcceptedBy "endpoint list led by its objective" ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p15-ccd7c9dd> ;
         ct:inSection <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p14-h-ea2e8f19> ;
         ct:label "Clinically significant laboratory values" ;
         ct:position 14 ;
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/O3> ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
-        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p15-h-e7477bf0> ;
-        ct:samePrintedLabelAs <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/E9> .
+        ct:reviewStatus ct:ReviewStatus-aiConfirmed ;
+        ct:samePrintedLabelAs <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/E9> ;
+        ct:treeCheckReason "u15 is a list item printed under the safety objective lead u12, which names it as something to be assessed." ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/L2> a ct:PrintedLevel ;
         ct:autoAcceptedBy "level printed as heading, band or header" ;
@@ -678,19 +781,20 @@
         ct:position 22 ;
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/L3> ;
         ct:reviewStatus ct:ReviewStatus-autoAccepted ;
-        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p15-h-8ce1a81a> ;
+        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p15-23705324> ;
+        ct:roleLabel "exploratory biomarker objectives" ;
         ct:samePrintedLabelAs <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/O10> .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/E9> a ct:PrintedEndpoint ;
-        ct:autoAcceptedBy "endpoint list led by its objective" ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p64-ccd7c9dd> ;
         ct:inSection <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/s-2> ;
         ct:label "Clinically significant laboratory values" ;
         ct:position 14 ;
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/O3> ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
-        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/s-2.2> ;
-        ct:samePrintedLabelAs <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/E9> .
+        ct:reviewStatus ct:ReviewStatus-aiConfirmed ;
+        ct:samePrintedLabelAs <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/E9> ;
+        ct:treeCheckReason "u74 is a list item printed under the lead 'to assess the safety of each treatment including:', which matches the claimed objective." ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/L2> a ct:PrintedLevel ;
         ct:autoAcceptedBy "level printed as heading, band or header" ;
@@ -709,7 +813,8 @@
         ct:position 22 ;
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/L3> ;
         ct:reviewStatus ct:ReviewStatus-autoAccepted ;
-        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/s-2.3> ;
+        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p64-dd7f78df> ;
+        ct:roleLabel "The exploratory biomarker objectives of this study are as follows" ;
         ct:samePrintedLabelAs <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/O10> .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/L1> a ct:PrintedLevel ;
@@ -722,14 +827,16 @@
         ct:samePrintedLabelAs <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/L1> .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/O3> a ct:PrintedObjective ;
-        ct:autoAcceptedBy "objective by layout, under the nearest level above" ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p15-57722e0a> ;
         ct:inSection <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p14-h-ea2e8f19> ;
         ct:label "Additional objectives for this study are to assess the safety of each treatment including" ;
         ct:position 11 ;
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/L2> ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
-        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p15-h-e7477bf0> .
+        ct:reviewStatus ct:ReviewStatus-aiConfirmed ;
+        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p15-57722e0a> ;
+        ct:roleLabel "Additional objectives" ;
+        ct:treeCheckReason "u12 prints this list lead under the Safety Objectives heading, and 'Additional objectives' names it as an objective." ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/L1> a ct:PrintedLevel ;
         ct:autoAcceptedBy "level printed as heading, band or header" ;
@@ -741,34 +848,52 @@
         ct:samePrintedLabelAs <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/L1> .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/O3> a ct:PrintedObjective ;
-        ct:autoAcceptedBy "objective by layout, under the nearest level above" ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p64-c963bf62> ;
         ct:inSection <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/s-2> ;
-        ct:label "The safety objectives of this study are to assess the safety of each treatment including" ;
+        ct:label "to assess the safety of each treatment including" ;
         ct:position 11 ;
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/L2> ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
-        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/s-2.2> .
+        ct:reviewStatus ct:ReviewStatus-aiConfirmed ;
+        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p64-c963bf62> ;
+        ct:roleLabel "The safety objectives of this study are" ;
+        ct:treeCheckReason "Under the 2.2 SAFETY OBJECTIVES heading, u71 prints 'The safety objectives of this study are to assess the safety of each treatment including:', so the claimed role words govern the label." ;
+        ct:treeCheckVerdict "confirm" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/E22> a ct:PrintedEndpoint ;
+        ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p40-36fae981> ;
+        ct:inSection <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p14-h-ea2e8f19> ;
+        ct:label "Vital signs data, clinical laboratory parameters, concomitant medication and subsequent anti-cancer therapy will also be summarised." ;
+        ct:position 38 ;
+        ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/L6> ;
+        ct:reviewStatus ct:ReviewStatus-aiConfirmed ;
+        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p39-h-9f0054f1> ;
+        ct:roleLabel "Safety Endpoints" ;
+        ct:treeCheckReason "u59 is printed as a paragraph under the Safety Endpoints heading, describing safety data to be summarised." ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/O2> a ct:PrintedObjective ;
-        ct:autoAcceptedBy "objective by layout, under the nearest level above" ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p14-89025ede> ;
         ct:inSection <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p14-h-ea2e8f19> ;
         ct:label "Secondary efficacy objectives include the evaluation of efficacy through other endpoints" ;
         ct:position 3 ;
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/L1> ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
-        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p14-h-058ead1b> .
+        ct:reviewStatus ct:ReviewStatus-aiConfirmed ;
+        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p14-89025ede> ;
+        ct:roleLabel "Secondary efficacy objectives" ;
+        ct:treeCheckReason "u4 prints this list lead under the Efficacy Objectives heading, and 'Secondary efficacy objectives' names it as the objectives." ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/O2> a ct:PrintedObjective ;
-        ct:autoAcceptedBy "objective by layout, under the nearest level above" ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p63-852d513f> ;
         ct:inSection <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/s-2> ;
-        ct:label "The secondary efficacy objectives include the evaluation of efficacy through other endpoints" ;
+        ct:label "the evaluation of efficacy through other endpoints" ;
         ct:position 3 ;
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/L1> ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted ;
-        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/s-2.1> .
+        ct:reviewStatus ct:ReviewStatus-aiConfirmed ;
+        ct:roleFoundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p63-852d513f> ;
+        ct:roleLabel "The secondary efficacy objectives include" ;
+        ct:treeCheckReason "Under the 2.1 EFFICACY OBJECTIVES heading, u63 prints 'The secondary efficacy objectives include the evaluation of efficacy through other endpoints:', so the claimed role words govern the label." ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/L3> a ct:PrintedLevel ;
         ct:autoAcceptedBy "level printed as heading, band or header" ;
@@ -779,14 +904,6 @@
         ct:reviewStatus ct:ReviewStatus-autoAccepted ;
         ct:samePrintedLabelAs <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/L3> .
 
-    <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/L6> a ct:PrintedLevel ;
-        ct:autoAcceptedBy "level printed as heading, band or header" ;
-        ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p39-h-9f0054f1> ;
-        ct:inSection <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p14-h-ea2e8f19> ;
-        ct:label "Safety Endpoints" ;
-        ct:position 27 ;
-        ct:reviewStatus ct:ReviewStatus-autoAccepted .
-
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P2/L3> a ct:PrintedLevel ;
         ct:autoAcceptedBy "level printed as heading, band or header" ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/s-2.3> ;
@@ -795,5 +912,13 @@
         ct:position 15 ;
         ct:reviewStatus ct:ReviewStatus-autoAccepted ;
         ct:samePrintedLabelAs <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/L3> .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/objectives-endpoints-v1/P1/L6> a ct:PrintedLevel ;
+        ct:autoAcceptedBy "level printed as heading, band or header" ;
+        ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p39-h-9f0054f1> ;
+        ct:inSection <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/el/p14-h-ea2e8f19> ;
+        ct:label "Safety Endpoints" ;
+        ct:position 27 ;
+        ct:reviewStatus ct:ReviewStatus-autoAccepted .
 }
 
