@@ -5,7 +5,8 @@
 <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/activity-tests-v1> {
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/activity-tests-v1> a ct:ActivityTests ;
         prov:wasGeneratedBy <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/activity-tests-v1/run>,
-            <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/activity-tests-v1/status-split> ;
+            <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/activity-tests-v1/status-split>,
+            <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/activity-tests-v1/tree-recheck-run> ;
         ct:aboutFile <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6> .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/activity-tests-v1/u-t01-r007/n3> a ct:PrintedTest ;
@@ -518,7 +519,8 @@
         ct:qualifies <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/activity-tests-v1/u-t01-r011/n25> ;
         ct:quote "experimental treatment arm only" ;
         ct:reviewStatus ct:ReviewStatus-toReview ;
-        ct:treeCheckReason "The parenthetical restricts magnesium, amylase and lipase to the experimental arm. It qualifies those tests, not the cohort group as a whole." ;
+        ct:treeCheckReason "The parenthetical 'experimental treatment arm only' applies to the tests printed on that line (magnesium, amylase, lipase), not to the whole Cohort 1 group." ;
+        ct:treeCheckRun <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/activity-tests-v1/tree-recheck-run> ;
         ct:treeCheckVerdict "reject" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/activity-tests-v1/u-t01-r011/q5> a ct:PrintedQualification ;
@@ -527,7 +529,8 @@
         ct:qualifies <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/activity-tests-v1/u-t01-r011/n29> ;
         ct:quote "experimental treatment arm only" ;
         ct:reviewStatus ct:ReviewStatus-toReview ;
-        ct:treeCheckReason "The parenthetical restricts the listed tests (magnesium, amylase, CPK, lipase), not the cohort group as a whole." ;
+        ct:treeCheckReason "The parenthetical applies only to the tests on that line (magnesium, amylase, CPK, lipase), not to the whole Cohort 4 group." ;
+        ct:treeCheckRun <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/activity-tests-v1/tree-recheck-run> ;
         ct:treeCheckVerdict "reject" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/activity-tests-v1/u-t01-r012/n2> a ct:PrintedTest ;
@@ -1527,7 +1530,8 @@
         ct:qualifies <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/activity-tests-v1/u-t04-r016/n1> ;
         ct:quote "2D echocardiogram (ECHO) or multiple-gated acquisition (MUGA) (ECHO is the preferred method)" ;
         ct:reviewStatus ct:ReviewStatus-toReview ;
-        ct:treeCheckReason "The quote comes from a cohort-specific exclusion criterion. It describes how LVEF is assessed to apply an eligibility limit, not how the SoA activity is done." ;
+        ct:treeCheckReason "The quote comes from a cohort-specific exclusion criterion (LVEF < 50%). It is part of an eligibility rule, not a printed instruction on how the LVEF activity is performed. A person may review whether it should carry over to the SoA test." ;
+        ct:treeCheckRun <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/activity-tests-v1/tree-recheck-run> ;
         ct:treeCheckVerdict "reject" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/activity-tests-v1/u-t04-r016/q3> a ct:PrintedQualification ;
@@ -1693,6 +1697,12 @@
             ct:ReviewStatusSplit ;
         prov:used <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/activity-tests-v1/input/activity_tests_before_split> ;
         ct:producerCommit "acc8ffe5135826fdec7a27116c9bac7daf12e5c1" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/activity-tests-v1/tree-recheck-run/input/structure> ct:sha256 "fd417525a6c6daae7318d367c2af49adbe0f331079e1921a6cb479998b82b785" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/activity-tests-v1/tree-recheck-run/input/tests> ct:sha256 "a55610e3f6adf83ed54e7ccec30ec09149648a4d71ac1def8b0d1436608eb150" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/activity-tests-v1/tree-recheck-run/input/text> ct:sha256 "fe0edf66b12f1a4424b8becf4b89239154a246f0f3553730dbfba18c904f5ba9" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/activity-tests-v1/u-t01-r007/n2> a ct:PrintedTest ;
         ct:detailItem <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/activity-details-v1/measurements-01/item/1> ;
@@ -1860,6 +1870,16 @@
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/activity-tests-v1/u-t03-r015> a ct:ActivityTestTree ;
         ct:activity <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/soa-tables-v1/u-t03-r015> ;
         ct:activityQualifiedKey "::TSH, free or total T3, free or total T4" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/activity-tests-v1/tree-recheck-run> a prov:Activity ;
+        prov:endedAtTime "2026-12-17T21:53:10+00:00"^^xsd:dateTime ;
+        prov:used <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/activity-tests-v1/tree-recheck-run/input/structure>,
+            <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/activity-tests-v1/tree-recheck-run/input/tests>,
+            <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/activity-tests-v1/tree-recheck-run/input/text> ;
+        ct:producerCommit "e46d0cc040e9133af1c45fe8dc332218d36944a1" ;
+        ct:treeCheckModel "claude-opus-5-5" ;
+        ct:treeCheckPromptSha256 "1099fa700d9de8b68a617a6ad5a3ca157fa5982035240014c9fd8a8d5aafd0fc" ;
+        ct:treeCheckRequestId "msg_011Ci83J9aCZ54E4EyVWBmGP" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/f0729bca632e18b26d88ee02fb7c7b33313396cf2e00f6bf1924b38f61c017f6/activity-tests-v1/u-t01-r011/n25> a ct:PrintedGroup ;
         ct:autoAcceptedBy "entry label" ;

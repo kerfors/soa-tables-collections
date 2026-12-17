@@ -72,7 +72,8 @@
         ct:forActivityLink <https://kerfors.github.io/soa-tables/id/sha256/c9c223546879cb195d25852da627d53dca491bd9d953108ea05aa8b30c850e4c/activity-details-v1/eligibility_criterion-001/activity/u-t01-r029> ;
         ct:inSection <https://kerfors.github.io/soa-tables/id/sha256/c9c223546879cb195d25852da627d53dca491bd9d953108ea05aa8b30c850e4c/el/s-5.2> ;
         ct:label "5.2 Exclusion Criteria" ;
-        ct:onPage <https://kerfors.github.io/soa-tables/id/sha256/c9c223546879cb195d25852da627d53dca491bd9d953108ea05aa8b30c850e4c/page/20> .
+        ct:onPage <https://kerfors.github.io/soa-tables/id/sha256/c9c223546879cb195d25852da627d53dca491bd9d953108ea05aa8b30c850e4c/page/20> ;
+        ct:printedCriterion <https://kerfors.github.io/soa-tables/id/sha256/c9c223546879cb195d25852da627d53dca491bd9d953108ea05aa8b30c850e4c/activity-details-v1/eligibility_criterion-001/criterion> .
 
     <https://kerfors.github.io/soa-tables/id/sha256/c9c223546879cb195d25852da627d53dca491bd9d953108ea05aa8b30c850e4c/activity-details-v1/instruments-01> a oa:Annotation,
             ct:ActivityDetailReading ;
@@ -464,6 +465,10 @@
         prov:used <https://kerfors.github.io/soa-tables/id/sha256/c9c223546879cb195d25852da627d53dca491bd9d953108ea05aa8b30c850e4c/activity-details-v1/input/facts> ;
         ct:producerCommit "7e2e365945686a9f8453c3007e717337d57a328c" .
 
+    <https://kerfors.github.io/soa-tables/id/sha256/c9c223546879cb195d25852da627d53dca491bd9d953108ea05aa8b30c850e4c/activity-details-v1/criterion-text-run/input/structure> ct:sha256 "acc060f79f0801d8428b04f90581661a5f20d07dedcdce7264ea1964f5d691ab" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/c9c223546879cb195d25852da627d53dca491bd9d953108ea05aa8b30c850e4c/activity-details-v1/criterion-text-run/input/text> ct:sha256 "7c749d380452e9d4807377b68897b77d8fffbdc5ee98b575b14442adada03610" .
+
     <https://kerfors.github.io/soa-tables/id/sha256/c9c223546879cb195d25852da627d53dca491bd9d953108ea05aa8b30c850e4c/activity-details-v1/cross_references-01/activity/u-t01-r006> a ct:ActivityLink ;
         ct:activity <https://kerfors.github.io/soa-tables/id/sha256/c9c223546879cb195d25852da627d53dca491bd9d953108ea05aa8b30c850e4c/soa-tables-v1/u-t01-r006> ;
         ct:activityQualifiedKey "::Physical examination" ;
@@ -564,6 +569,13 @@
         ct:linkRole ct:LinkRole-measure ;
         ct:reviewStatus ct:ReviewStatus-toReview ;
         ct:scope ct:Scope-whole .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/c9c223546879cb195d25852da627d53dca491bd9d953108ea05aa8b30c850e4c/activity-details-v1/eligibility_criterion-001/criterion> a ct:PrintedCriterionText ;
+        prov:wasGeneratedBy <https://kerfors.github.io/soa-tables/id/sha256/c9c223546879cb195d25852da627d53dca491bd9d953108ea05aa8b30c850e4c/activity-details-v1/criterion-text-run> ;
+        ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/c9c223546879cb195d25852da627d53dca491bd9d953108ea05aa8b30c850e4c/el/p20-17b584dc> ;
+        ct:includesElement <https://kerfors.github.io/soa-tables/id/sha256/c9c223546879cb195d25852da627d53dca491bd9d953108ea05aa8b30c850e4c/el/p20-17b584dc> ;
+        ct:quoteSha256 "a4fd16b0cd0f690c3a14432b3642c25dd72b8da947a5bd08b7be2d577656c8b7" ;
+        ct:text "[2077] Have an eGFR of <30 mL/min/1.73 m2, based on the Chronic Kidney Disease Epidemiology Collaboration (CKD-EPI) formula at Visit 1 or Visit 2." .
 
     <https://kerfors.github.io/soa-tables/id/sha256/c9c223546879cb195d25852da627d53dca491bd9d953108ea05aa8b30c850e4c/activity-details-v1/eligibility_criterion-001/quote/1> a ct:QuoteHashSelector ;
         ct:evidenceStatus ct:EvidenceStatus-found ;
@@ -1312,6 +1324,11 @@
 
     <https://kerfors.github.io/soa-tables/id/sha256/c9c223546879cb195d25852da627d53dca491bd9d953108ea05aa8b30c850e4c/activity-details-v1/section-links-run/input/section_links> ct:sha256 "3eab1c5113b9502f55a360303766f87c43c2309dc4f7b58ef8b39011ddcd6f97" .
 
+    <https://kerfors.github.io/soa-tables/id/sha256/c9c223546879cb195d25852da627d53dca491bd9d953108ea05aa8b30c850e4c/activity-details-v1/criterion-text-run> a prov:Activity ;
+        prov:used <https://kerfors.github.io/soa-tables/id/sha256/c9c223546879cb195d25852da627d53dca491bd9d953108ea05aa8b30c850e4c/activity-details-v1/criterion-text-run/input/structure>,
+            <https://kerfors.github.io/soa-tables/id/sha256/c9c223546879cb195d25852da627d53dca491bd9d953108ea05aa8b30c850e4c/activity-details-v1/criterion-text-run/input/text> ;
+        ct:producerCommit "e46d0cc040e9133af1c45fe8dc332218d36944a1" .
+
     <https://kerfors.github.io/soa-tables/id/sha256/c9c223546879cb195d25852da627d53dca491bd9d953108ea05aa8b30c850e4c/activity-details-v1/input/facts> ct:sha256 "bad0e2aa13ea4df86e332ff0a0746bd19056e2404c3a8c8654f7ac2ed155897f" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/c9c223546879cb195d25852da627d53dca491bd9d953108ea05aa8b30c850e4c/activity-details-v1/input/text> ct:sha256 "916442e4c64f5adf286c4f83b45504713c49d3e281f146213c3abc787c0e3589" .
@@ -1337,6 +1354,7 @@
 
     <https://kerfors.github.io/soa-tables/id/sha256/c9c223546879cb195d25852da627d53dca491bd9d953108ea05aa8b30c850e4c/activity-details-v1> a ct:ActivityDetails ;
         prov:wasGeneratedBy <https://kerfors.github.io/soa-tables/id/sha256/c9c223546879cb195d25852da627d53dca491bd9d953108ea05aa8b30c850e4c/activity-details-v1/activity-keys>,
+            <https://kerfors.github.io/soa-tables/id/sha256/c9c223546879cb195d25852da627d53dca491bd9d953108ea05aa8b30c850e4c/activity-details-v1/criterion-text-run>,
             <https://kerfors.github.io/soa-tables/id/sha256/c9c223546879cb195d25852da627d53dca491bd9d953108ea05aa8b30c850e4c/activity-details-v1/reiri>,
             <https://kerfors.github.io/soa-tables/id/sha256/c9c223546879cb195d25852da627d53dca491bd9d953108ea05aa8b30c850e4c/activity-details-v1/run>,
             <https://kerfors.github.io/soa-tables/id/sha256/c9c223546879cb195d25852da627d53dca491bd9d953108ea05aa8b30c850e4c/activity-details-v1/section-links-run> ;

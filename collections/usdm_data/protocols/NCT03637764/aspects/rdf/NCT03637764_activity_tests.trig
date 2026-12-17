@@ -5,7 +5,8 @@
 <https://kerfors.github.io/soa-tables/id/sha256/50c1d6b5f6fd373e632efe858b5bdaa2e00f21f5d8e9cd03d8a0935cd0dd153a/activity-tests-v1> {
     <https://kerfors.github.io/soa-tables/id/sha256/50c1d6b5f6fd373e632efe858b5bdaa2e00f21f5d8e9cd03d8a0935cd0dd153a/activity-tests-v1> a ct:ActivityTests ;
         prov:wasGeneratedBy <https://kerfors.github.io/soa-tables/id/sha256/50c1d6b5f6fd373e632efe858b5bdaa2e00f21f5d8e9cd03d8a0935cd0dd153a/activity-tests-v1/run>,
-            <https://kerfors.github.io/soa-tables/id/sha256/50c1d6b5f6fd373e632efe858b5bdaa2e00f21f5d8e9cd03d8a0935cd0dd153a/activity-tests-v1/status-split> ;
+            <https://kerfors.github.io/soa-tables/id/sha256/50c1d6b5f6fd373e632efe858b5bdaa2e00f21f5d8e9cd03d8a0935cd0dd153a/activity-tests-v1/status-split>,
+            <https://kerfors.github.io/soa-tables/id/sha256/50c1d6b5f6fd373e632efe858b5bdaa2e00f21f5d8e9cd03d8a0935cd0dd153a/activity-tests-v1/tree-recheck-run> ;
         ct:aboutFile <https://kerfors.github.io/soa-tables/id/sha256/50c1d6b5f6fd373e632efe858b5bdaa2e00f21f5d8e9cd03d8a0935cd0dd153a> .
 
     <https://kerfors.github.io/soa-tables/id/sha256/50c1d6b5f6fd373e632efe858b5bdaa2e00f21f5d8e9cd03d8a0935cd0dd153a/activity-tests-v1/u-t01-r006/n1> a ct:PrintedTest ;
@@ -179,7 +180,8 @@
         ct:qualifies <https://kerfors.github.io/soa-tables/id/sha256/50c1d6b5f6fd373e632efe858b5bdaa2e00f21f5d8e9cd03d8a0935cd0dd153a/activity-tests-v1/u-t01-r009/n1> ;
         ct:quote "by pulse oximetry" ;
         ct:reviewStatus ct:ReviewStatus-toReview ;
-        ct:treeCheckReason "The quote comes from inclusion criterion I 12. It is an eligibility criterion, not a qualification of doing the activity." ;
+        ct:treeCheckReason "The quote comes from inclusion criterion I 12, which sets an eligibility limit (O2 saturation ≥92%). It is not a statement of how the vital-sign test is performed. No note mark ties it to the vital signs passage." ;
+        ct:treeCheckRun <https://kerfors.github.io/soa-tables/id/sha256/50c1d6b5f6fd373e632efe858b5bdaa2e00f21f5d8e9cd03d8a0935cd0dd153a/activity-tests-v1/tree-recheck-run> ;
         ct:treeCheckVerdict "reject" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/50c1d6b5f6fd373e632efe858b5bdaa2e00f21f5d8e9cd03d8a0935cd0dd153a/activity-tests-v1/u-t01-r009/q3> a ct:PrintedQualification ;
@@ -188,7 +190,8 @@
         ct:qualifies <https://kerfors.github.io/soa-tables/id/sha256/50c1d6b5f6fd373e632efe858b5bdaa2e00f21f5d8e9cd03d8a0935cd0dd153a/activity-tests-v1/u-t01-r009/n1> ;
         ct:quote "at rest" ;
         ct:reviewStatus ct:ReviewStatus-toReview ;
-        ct:treeCheckReason "'at rest' is part of an eligibility threshold in inclusion criterion I 12, not a qualification of doing the activity." ;
+        ct:treeCheckReason "'At rest' is part of an eligibility criterion (baseline saturation ≥92% at rest). It does not state participant preparation for the vital-sign measurement, and nothing in the vital signs passage refers to it." ;
+        ct:treeCheckRun <https://kerfors.github.io/soa-tables/id/sha256/50c1d6b5f6fd373e632efe858b5bdaa2e00f21f5d8e9cd03d8a0935cd0dd153a/activity-tests-v1/tree-recheck-run> ;
         ct:treeCheckVerdict "reject" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/50c1d6b5f6fd373e632efe858b5bdaa2e00f21f5d8e9cd03d8a0935cd0dd153a/activity-tests-v1/u-t01-r009/q4> a ct:PrintedQualification ;
@@ -1734,6 +1737,12 @@
         prov:used <https://kerfors.github.io/soa-tables/id/sha256/50c1d6b5f6fd373e632efe858b5bdaa2e00f21f5d8e9cd03d8a0935cd0dd153a/activity-tests-v1/input/activity_tests_before_split> ;
         ct:producerCommit "acc8ffe5135826fdec7a27116c9bac7daf12e5c1" .
 
+    <https://kerfors.github.io/soa-tables/id/sha256/50c1d6b5f6fd373e632efe858b5bdaa2e00f21f5d8e9cd03d8a0935cd0dd153a/activity-tests-v1/tree-recheck-run/input/structure> ct:sha256 "f4c48452a96103ca2fb8b796caf6da7d52582df381869a7e3a763d28c6f63806" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/50c1d6b5f6fd373e632efe858b5bdaa2e00f21f5d8e9cd03d8a0935cd0dd153a/activity-tests-v1/tree-recheck-run/input/tests> ct:sha256 "713516bc92c2e679ece1cd047afd06ea1ee78a787bbf0a75e9f34338d57d7cb0" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/50c1d6b5f6fd373e632efe858b5bdaa2e00f21f5d8e9cd03d8a0935cd0dd153a/activity-tests-v1/tree-recheck-run/input/text> ct:sha256 "552517a65169e8c0bf9e515e6951f1bdc242a6042d55553382e6bb58d5e9d53f" .
+
     <https://kerfors.github.io/soa-tables/id/sha256/50c1d6b5f6fd373e632efe858b5bdaa2e00f21f5d8e9cd03d8a0935cd0dd153a/activity-tests-v1/u-t01-r007/n1> a ct:PrintedTest ;
         ct:autoAcceptedBy "detail item" ;
         ct:detailItem <https://kerfors.github.io/soa-tables/id/sha256/50c1d6b5f6fd373e632efe858b5bdaa2e00f21f5d8e9cd03d8a0935cd0dd153a/activity-details-v1/measurements-02/item/1> ;
@@ -1829,6 +1838,16 @@
     <https://kerfors.github.io/soa-tables/id/sha256/50c1d6b5f6fd373e632efe858b5bdaa2e00f21f5d8e9cd03d8a0935cd0dd153a/activity-tests-v1/u-t01-r018> a ct:ActivityTestTree ;
         ct:activity <https://kerfors.github.io/soa-tables/id/sha256/50c1d6b5f6fd373e632efe858b5bdaa2e00f21f5d8e9cd03d8a0935cd0dd153a/soa-tables-v1/u-t01-r018> ;
         ct:activityQualifiedKey "Laboratory Assessments::Serology HBV and HCV (for HCC only)" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/50c1d6b5f6fd373e632efe858b5bdaa2e00f21f5d8e9cd03d8a0935cd0dd153a/activity-tests-v1/tree-recheck-run> a prov:Activity ;
+        prov:endedAtTime "2026-12-17T21:53:09+00:00"^^xsd:dateTime ;
+        prov:used <https://kerfors.github.io/soa-tables/id/sha256/50c1d6b5f6fd373e632efe858b5bdaa2e00f21f5d8e9cd03d8a0935cd0dd153a/activity-tests-v1/tree-recheck-run/input/structure>,
+            <https://kerfors.github.io/soa-tables/id/sha256/50c1d6b5f6fd373e632efe858b5bdaa2e00f21f5d8e9cd03d8a0935cd0dd153a/activity-tests-v1/tree-recheck-run/input/tests>,
+            <https://kerfors.github.io/soa-tables/id/sha256/50c1d6b5f6fd373e632efe858b5bdaa2e00f21f5d8e9cd03d8a0935cd0dd153a/activity-tests-v1/tree-recheck-run/input/text> ;
+        ct:producerCommit "e46d0cc040e9133af1c45fe8dc332218d36944a1" ;
+        ct:treeCheckModel "claude-opus-5-5" ;
+        ct:treeCheckPromptSha256 "1099fa700d9de8b68a617a6ad5a3ca157fa5982035240014c9fd8a8d5aafd0fc" ;
+        ct:treeCheckRequestId "msg_011Ci83J6rVdoVzGEgS6MHCN" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/50c1d6b5f6fd373e632efe858b5bdaa2e00f21f5d8e9cd03d8a0935cd0dd153a/activity-tests-v1/u-t01-r006> a ct:ActivityTestTree ;
         ct:activity <https://kerfors.github.io/soa-tables/id/sha256/50c1d6b5f6fd373e632efe858b5bdaa2e00f21f5d8e9cd03d8a0935cd0dd153a/soa-tables-v1/u-t01-r006> ;

@@ -5,7 +5,8 @@
 <https://kerfors.github.io/soa-tables/id/sha256/2baa24855166fce764b53aa357de5f050f58e64314148a98e7320a2d36d8286a/activity-tests-v1> {
     <https://kerfors.github.io/soa-tables/id/sha256/2baa24855166fce764b53aa357de5f050f58e64314148a98e7320a2d36d8286a/activity-tests-v1> a ct:ActivityTests ;
         prov:wasGeneratedBy <https://kerfors.github.io/soa-tables/id/sha256/2baa24855166fce764b53aa357de5f050f58e64314148a98e7320a2d36d8286a/activity-tests-v1/run>,
-            <https://kerfors.github.io/soa-tables/id/sha256/2baa24855166fce764b53aa357de5f050f58e64314148a98e7320a2d36d8286a/activity-tests-v1/status-split> ;
+            <https://kerfors.github.io/soa-tables/id/sha256/2baa24855166fce764b53aa357de5f050f58e64314148a98e7320a2d36d8286a/activity-tests-v1/status-split>,
+            <https://kerfors.github.io/soa-tables/id/sha256/2baa24855166fce764b53aa357de5f050f58e64314148a98e7320a2d36d8286a/activity-tests-v1/tree-recheck-run> ;
         ct:aboutFile <https://kerfors.github.io/soa-tables/id/sha256/2baa24855166fce764b53aa357de5f050f58e64314148a98e7320a2d36d8286a> .
 
     <https://kerfors.github.io/soa-tables/id/sha256/2baa24855166fce764b53aa357de5f050f58e64314148a98e7320a2d36d8286a/activity-tests-v1/u-t01-r014/q1> a ct:PrintedQualification ;
@@ -91,7 +92,8 @@
         ct:qualifies <https://kerfors.github.io/soa-tables/id/sha256/2baa24855166fce764b53aa357de5f050f58e64314148a98e7320a2d36d8286a/activity-tests-v1/u-t01-r015/n5> ;
         ct:quote "at least one of which should be tested at the central laboratory" ;
         ct:reviewStatus ct:ReviewStatus-toReview ;
-        ct:treeCheckReason "The quote is part of an inclusion criterion about prior inhibitor results, not a qualification of doing the study assay." ;
+        ct:treeCheckReason "The quote is part of an inclusion criterion about past Bethesda inhibitor results, needed for eligibility. It does not say which lab performs the study's chromogenic Nijmegen-Bethesda assay." ;
+        ct:treeCheckRun <https://kerfors.github.io/soa-tables/id/sha256/2baa24855166fce764b53aa357de5f050f58e64314148a98e7320a2d36d8286a/activity-tests-v1/tree-recheck-run> ;
         ct:treeCheckVerdict "reject" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/2baa24855166fce764b53aa357de5f050f58e64314148a98e7320a2d36d8286a/activity-tests-v1/u-t01-r015/q2> a ct:PrintedQualification ;
@@ -133,7 +135,8 @@
         ct:qualifies <https://kerfors.github.io/soa-tables/id/sha256/2baa24855166fce764b53aa357de5f050f58e64314148a98e7320a2d36d8286a/activity-tests-v1/u-t01-r015/n4> ;
         ct:quote "will be used for exploratory purposes only" ;
         ct:reviewStatus ct:ReviewStatus-toReview ;
-        ct:treeCheckReason "The quote says how the results will be used, which is a statement of purpose, not a qualification of doing the assay." ;
+        ct:treeCheckReason "The quote states the purpose or use of the exploratory assay's results. It does not qualify how, when or for whom the assay is done." ;
+        ct:treeCheckRun <https://kerfors.github.io/soa-tables/id/sha256/2baa24855166fce764b53aa357de5f050f58e64314148a98e7320a2d36d8286a/activity-tests-v1/tree-recheck-run> ;
         ct:treeCheckVerdict "reject" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/2baa24855166fce764b53aa357de5f050f58e64314148a98e7320a2d36d8286a/activity-tests-v1/u-t01-r015/q7> a ct:PrintedQualification ;
@@ -142,7 +145,8 @@
         ct:qualifies <https://kerfors.github.io/soa-tables/id/sha256/2baa24855166fce764b53aa357de5f050f58e64314148a98e7320a2d36d8286a/activity-tests-v1/u-t01-r015/n4> ;
         ct:quote "collected but not tested prior to enrollment" ;
         ct:reviewStatus ct:ReviewStatus-toReview ;
-        ct:treeCheckReason "The quote is about when the sample is tested (collected now, tested after enrollment), so it is timing or handling, not a condition of who or when the assay applies." ;
+        ct:treeCheckReason "The quote says the sample is collected at screening but tested only after enrollment. That is about when testing happens (timing or handling), not about who or under what circumstances the test applies, so the kind 'condition' does not fit." ;
+        ct:treeCheckRun <https://kerfors.github.io/soa-tables/id/sha256/2baa24855166fce764b53aa357de5f050f58e64314148a98e7320a2d36d8286a/activity-tests-v1/tree-recheck-run> ;
         ct:treeCheckVerdict "reject" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/2baa24855166fce764b53aa357de5f050f58e64314148a98e7320a2d36d8286a/activity-tests-v1/u-t01-r015/q8> a ct:PrintedQualification ;
@@ -1153,7 +1157,8 @@
         ct:qualifies <https://kerfors.github.io/soa-tables/id/sha256/2baa24855166fce764b53aa357de5f050f58e64314148a98e7320a2d36d8286a/activity-tests-v1/u-t01-r034/n2> ;
         ct:quote "plasma" ;
         ct:reviewStatus ct:ReviewStatus-toReview ;
-        ct:treeCheckReason "This is a rationale sentence reporting results of a prior exploratory study. It does not state the specimen for doing the Grp78 assessment in this protocol." ;
+        ct:treeCheckReason "The quote comes from a rationale summarizing findings of an earlier exploratory study, where plasma Grp78 showed no significant correlations. It does not state the specimen for this activity's Grp78 test." ;
+        ct:treeCheckRun <https://kerfors.github.io/soa-tables/id/sha256/2baa24855166fce764b53aa357de5f050f58e64314148a98e7320a2d36d8286a/activity-tests-v1/tree-recheck-run> ;
         ct:treeCheckVerdict "reject" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/2baa24855166fce764b53aa357de5f050f58e64314148a98e7320a2d36d8286a/activity-tests-v1/u-t01-r034/q2> a ct:PrintedQualification ;
@@ -2188,6 +2193,12 @@
         prov:used <https://kerfors.github.io/soa-tables/id/sha256/2baa24855166fce764b53aa357de5f050f58e64314148a98e7320a2d36d8286a/activity-tests-v1/input/activity_tests_before_split> ;
         ct:producerCommit "acc8ffe5135826fdec7a27116c9bac7daf12e5c1" .
 
+    <https://kerfors.github.io/soa-tables/id/sha256/2baa24855166fce764b53aa357de5f050f58e64314148a98e7320a2d36d8286a/activity-tests-v1/tree-recheck-run/input/structure> ct:sha256 "73c161696339e5c5175e2df8fecfc1ff9f8412c7a84fe6a85bff1c93b4e1eb34" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/2baa24855166fce764b53aa357de5f050f58e64314148a98e7320a2d36d8286a/activity-tests-v1/tree-recheck-run/input/tests> ct:sha256 "b31c53690e5f21ca46dc2df41c0a8a3fdbea50949ede90617bbbfef3704e0def" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/2baa24855166fce764b53aa357de5f050f58e64314148a98e7320a2d36d8286a/activity-tests-v1/tree-recheck-run/input/text> ct:sha256 "d4a6dd33996c9ac1143a19a17e094c6bcf7f83b4f694a561819385d07b561ef5" .
+
     <https://kerfors.github.io/soa-tables/id/sha256/2baa24855166fce764b53aa357de5f050f58e64314148a98e7320a2d36d8286a/activity-tests-v1/u-t01-r015/n2> a ct:PrintedTest ;
         ct:detailItem <https://kerfors.github.io/soa-tables/id/sha256/2baa24855166fce764b53aa357de5f050f58e64314148a98e7320a2d36d8286a/activity-details-v1/panels-14/item/1> ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/2baa24855166fce764b53aa357de5f050f58e64314148a98e7320a2d36d8286a/el/p313-c75c8bfb> ;
@@ -2391,6 +2402,16 @@
         ct:activity <https://kerfors.github.io/soa-tables/id/sha256/2baa24855166fce764b53aa357de5f050f58e64314148a98e7320a2d36d8286a/soa-tables-v1/u-t06-r005> ;
         ct:activityQualifiedKey "::FVIII activity testing" ;
         ct:noTestsReason "The activity is a single FVIII activity measurement with only a purpose statement. No constituent tests are printed." .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/2baa24855166fce764b53aa357de5f050f58e64314148a98e7320a2d36d8286a/activity-tests-v1/tree-recheck-run> a prov:Activity ;
+        prov:endedAtTime "2026-12-17T21:53:17+00:00"^^xsd:dateTime ;
+        prov:used <https://kerfors.github.io/soa-tables/id/sha256/2baa24855166fce764b53aa357de5f050f58e64314148a98e7320a2d36d8286a/activity-tests-v1/tree-recheck-run/input/structure>,
+            <https://kerfors.github.io/soa-tables/id/sha256/2baa24855166fce764b53aa357de5f050f58e64314148a98e7320a2d36d8286a/activity-tests-v1/tree-recheck-run/input/tests>,
+            <https://kerfors.github.io/soa-tables/id/sha256/2baa24855166fce764b53aa357de5f050f58e64314148a98e7320a2d36d8286a/activity-tests-v1/tree-recheck-run/input/text> ;
+        ct:producerCommit "e46d0cc040e9133af1c45fe8dc332218d36944a1" ;
+        ct:treeCheckModel "claude-opus-5-5" ;
+        ct:treeCheckPromptSha256 "1099fa700d9de8b68a617a6ad5a3ca157fa5982035240014c9fd8a8d5aafd0fc" ;
+        ct:treeCheckRequestId "msg_011Ci83JSUCeLgdsw7V31iRx" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/2baa24855166fce764b53aa357de5f050f58e64314148a98e7320a2d36d8286a/activity-tests-v1/u-t01-r015/n1> a ct:PrintedGroup ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/2baa24855166fce764b53aa357de5f050f58e64314148a98e7320a2d36d8286a/el/p313-c75c8bfb> ;

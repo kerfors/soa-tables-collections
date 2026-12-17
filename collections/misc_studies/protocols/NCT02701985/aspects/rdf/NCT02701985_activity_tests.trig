@@ -5,7 +5,8 @@
 <https://kerfors.github.io/soa-tables/id/sha256/8dece88025a8eeb4e070a87d93b460d5a55f5618b26fd19cddb41b5bb719d951/activity-tests-v1> {
     <https://kerfors.github.io/soa-tables/id/sha256/8dece88025a8eeb4e070a87d93b460d5a55f5618b26fd19cddb41b5bb719d951/activity-tests-v1> a ct:ActivityTests ;
         prov:wasGeneratedBy <https://kerfors.github.io/soa-tables/id/sha256/8dece88025a8eeb4e070a87d93b460d5a55f5618b26fd19cddb41b5bb719d951/activity-tests-v1/run>,
-            <https://kerfors.github.io/soa-tables/id/sha256/8dece88025a8eeb4e070a87d93b460d5a55f5618b26fd19cddb41b5bb719d951/activity-tests-v1/status-split> ;
+            <https://kerfors.github.io/soa-tables/id/sha256/8dece88025a8eeb4e070a87d93b460d5a55f5618b26fd19cddb41b5bb719d951/activity-tests-v1/status-split>,
+            <https://kerfors.github.io/soa-tables/id/sha256/8dece88025a8eeb4e070a87d93b460d5a55f5618b26fd19cddb41b5bb719d951/activity-tests-v1/tree-recheck-run> ;
         ct:aboutFile <https://kerfors.github.io/soa-tables/id/sha256/8dece88025a8eeb4e070a87d93b460d5a55f5618b26fd19cddb41b5bb719d951> .
 
     <https://kerfors.github.io/soa-tables/id/sha256/8dece88025a8eeb4e070a87d93b460d5a55f5618b26fd19cddb41b5bb719d951/activity-tests-v1/u-t01-r011/n1> a ct:PrintedTest ;
@@ -269,9 +270,10 @@
         ct:qualificationKind ct:QualificationKind-performed_by ;
         ct:qualifies <https://kerfors.github.io/soa-tables/id/sha256/8dece88025a8eeb4e070a87d93b460d5a55f5618b26fd19cddb41b5bb719d951/activity-tests-v1/u-t01-r012/n2> ;
         ct:quote "sent to the central laboratory" ;
-        ct:reviewStatus ct:ReviewStatus-toReview ;
-        ct:treeCheckReason "The list of tests sent to the central laboratory is not printed in this passage. The passage therefore does not show that the serum pregnancy test is one of them." ;
-        ct:treeCheckVerdict "reject" .
+        ct:reviewStatus ct:ReviewStatus-aiConfirmed ;
+        ct:treeCheckReason "The lead-in sentence says samples for the listed tests are sent to the central laboratory for analysis. That covers the pregnancy test item, and only the urine pregnancy test is excepted. The serum pregnancy test is therefore analysed by the central laboratory, which is a performed_by qualification." ;
+        ct:treeCheckRun <https://kerfors.github.io/soa-tables/id/sha256/8dece88025a8eeb4e070a87d93b460d5a55f5618b26fd19cddb41b5bb719d951/activity-tests-v1/tree-recheck-run> ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/8dece88025a8eeb4e070a87d93b460d5a55f5618b26fd19cddb41b5bb719d951/activity-tests-v1/u-t01-r013/q1> a ct:PrintedQualification ;
         ct:autoAcceptedBy "printed with its node" ;
@@ -1651,6 +1653,12 @@
         prov:used <https://kerfors.github.io/soa-tables/id/sha256/8dece88025a8eeb4e070a87d93b460d5a55f5618b26fd19cddb41b5bb719d951/activity-tests-v1/input/activity_tests_before_split> ;
         ct:producerCommit "acc8ffe5135826fdec7a27116c9bac7daf12e5c1" .
 
+    <https://kerfors.github.io/soa-tables/id/sha256/8dece88025a8eeb4e070a87d93b460d5a55f5618b26fd19cddb41b5bb719d951/activity-tests-v1/tree-recheck-run/input/structure> ct:sha256 "a9bb4e35eb9e785d3f54434de763382c5513b2d9830ba15ff486923315e1343d" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/8dece88025a8eeb4e070a87d93b460d5a55f5618b26fd19cddb41b5bb719d951/activity-tests-v1/tree-recheck-run/input/tests> ct:sha256 "9fa99993304f5d058018c49186974d42ba891d32b5de29217d711649b9d871b4" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/8dece88025a8eeb4e070a87d93b460d5a55f5618b26fd19cddb41b5bb719d951/activity-tests-v1/tree-recheck-run/input/text> ct:sha256 "61decc5e3398e2bab81c91d08336ac5f99e8e5e2bcf645e007b3bbf55ba02f09" .
+
     <https://kerfors.github.io/soa-tables/id/sha256/8dece88025a8eeb4e070a87d93b460d5a55f5618b26fd19cddb41b5bb719d951/activity-tests-v1/u-t01-r012> a ct:ActivityTestTree ;
         ct:activity <https://kerfors.github.io/soa-tables/id/sha256/8dece88025a8eeb4e070a87d93b460d5a55f5618b26fd19cddb41b5bb719d951/soa-tables-v1/u-t01-r012> ;
         ct:activityQualifiedKey "::Pregnancy testing" .
@@ -1702,6 +1710,16 @@
         ct:reviewStatus ct:ReviewStatus-aiConfirmed ;
         ct:treeCheckReason "RR is printed as an ECG parameter that is calculated or recorded on the eCRF for each ECG." ;
         ct:treeCheckVerdict "confirm" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/8dece88025a8eeb4e070a87d93b460d5a55f5618b26fd19cddb41b5bb719d951/activity-tests-v1/tree-recheck-run> a prov:Activity ;
+        prov:endedAtTime "2026-12-17T21:53:06+00:00"^^xsd:dateTime ;
+        prov:used <https://kerfors.github.io/soa-tables/id/sha256/8dece88025a8eeb4e070a87d93b460d5a55f5618b26fd19cddb41b5bb719d951/activity-tests-v1/tree-recheck-run/input/structure>,
+            <https://kerfors.github.io/soa-tables/id/sha256/8dece88025a8eeb4e070a87d93b460d5a55f5618b26fd19cddb41b5bb719d951/activity-tests-v1/tree-recheck-run/input/tests>,
+            <https://kerfors.github.io/soa-tables/id/sha256/8dece88025a8eeb4e070a87d93b460d5a55f5618b26fd19cddb41b5bb719d951/activity-tests-v1/tree-recheck-run/input/text> ;
+        ct:producerCommit "e46d0cc040e9133af1c45fe8dc332218d36944a1" ;
+        ct:treeCheckModel "claude-opus-5-5" ;
+        ct:treeCheckPromptSha256 "1099fa700d9de8b68a617a6ad5a3ca157fa5982035240014c9fd8a8d5aafd0fc" ;
+        ct:treeCheckRequestId "msg_011Ci83J3FCb433353wfjzor" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/8dece88025a8eeb4e070a87d93b460d5a55f5618b26fd19cddb41b5bb719d951/activity-tests-v1/u-t01-r013/n1> a ct:PrintedTest ;
         ct:autoAcceptedBy "detail item" ;

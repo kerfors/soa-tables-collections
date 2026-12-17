@@ -5,7 +5,8 @@
 <https://kerfors.github.io/soa-tables/id/sha256/80a4257e556962554bcd68d0135af958330e29b5fbb001a59a632792bcce8456/activity-tests-v1> {
     <https://kerfors.github.io/soa-tables/id/sha256/80a4257e556962554bcd68d0135af958330e29b5fbb001a59a632792bcce8456/activity-tests-v1> a ct:ActivityTests ;
         prov:wasGeneratedBy <https://kerfors.github.io/soa-tables/id/sha256/80a4257e556962554bcd68d0135af958330e29b5fbb001a59a632792bcce8456/activity-tests-v1/run>,
-            <https://kerfors.github.io/soa-tables/id/sha256/80a4257e556962554bcd68d0135af958330e29b5fbb001a59a632792bcce8456/activity-tests-v1/status-split> ;
+            <https://kerfors.github.io/soa-tables/id/sha256/80a4257e556962554bcd68d0135af958330e29b5fbb001a59a632792bcce8456/activity-tests-v1/status-split>,
+            <https://kerfors.github.io/soa-tables/id/sha256/80a4257e556962554bcd68d0135af958330e29b5fbb001a59a632792bcce8456/activity-tests-v1/tree-recheck-run> ;
         ct:aboutFile <https://kerfors.github.io/soa-tables/id/sha256/80a4257e556962554bcd68d0135af958330e29b5fbb001a59a632792bcce8456> .
 
     <https://kerfors.github.io/soa-tables/id/sha256/80a4257e556962554bcd68d0135af958330e29b5fbb001a59a632792bcce8456/activity-tests-v1/u-t01-r011/n1> a ct:PrintedTest ;
@@ -138,7 +139,8 @@
         ct:qualifies <https://kerfors.github.io/soa-tables/id/sha256/80a4257e556962554bcd68d0135af958330e29b5fbb001a59a632792bcce8456/activity-tests-v1/u-t01-r013/n1> ;
         ct:quote "within 24 hours prior to treatment exposure" ;
         ct:reviewStatus ct:ReviewStatus-toReview ;
-        ct:treeCheckReason "The passage is contraception guidance stating a required negative result before treatment, which reads as an eligibility requirement. It also conflicts with the urine-test footnote. It is unclear that this is the schedule of the SoA test; needs review." ;
+        ct:treeCheckReason "The quote comes from the Contraception Guidance section, not from footnote f on the pregnancy test row, so nothing printed ties it to that test. It is also worded as a required negative result before treatment, which reads like an entry requirement rather than a timing for doing the test." ;
+        ct:treeCheckRun <https://kerfors.github.io/soa-tables/id/sha256/80a4257e556962554bcd68d0135af958330e29b5fbb001a59a632792bcce8456/activity-tests-v1/tree-recheck-run> ;
         ct:treeCheckVerdict "reject" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/80a4257e556962554bcd68d0135af958330e29b5fbb001a59a632792bcce8456/activity-tests-v1/u-t01-r013/q6> a ct:PrintedQualification ;
@@ -751,9 +753,10 @@
         ct:qualificationKind ct:QualificationKind-timing ;
         ct:qualifies <https://kerfors.github.io/soa-tables/id/sha256/80a4257e556962554bcd68d0135af958330e29b5fbb001a59a632792bcce8456/activity-tests-v1/u-t01-r018/n10> ;
         ct:quote "Performed at screening only." ;
-        ct:reviewStatus ct:ReviewStatus-toReview ;
-        ct:treeCheckReason "The footnote marker alone does not show which test or group it is attached to. That it applies to the whole Hematology / Coagulation group cannot be verified; needs review." ;
-        ct:treeCheckVerdict "reject" .
+        ct:reviewStatus ct:ReviewStatus-aiConfirmed ;
+        ct:treeCheckReason "Footnote a is marked on 'Coagulation' in the target passage, and its text 'Performed at screening only' states when the test is done, so the kind is timing. Note that the mark sits on Coagulation alone; whether it also covers Hematology should be checked against the table." ;
+        ct:treeCheckRun <https://kerfors.github.io/soa-tables/id/sha256/80a4257e556962554bcd68d0135af958330e29b5fbb001a59a632792bcce8456/activity-tests-v1/tree-recheck-run> ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/80a4257e556962554bcd68d0135af958330e29b5fbb001a59a632792bcce8456/activity-tests-v1/u-t01-r018/q3> a ct:PrintedQualification ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/80a4257e556962554bcd68d0135af958330e29b5fbb001a59a632792bcce8456/el/p48-row-8ed90638-c02> ;
@@ -864,6 +867,12 @@
         prov:used <https://kerfors.github.io/soa-tables/id/sha256/80a4257e556962554bcd68d0135af958330e29b5fbb001a59a632792bcce8456/activity-tests-v1/input/activity_tests_before_split> ;
         ct:producerCommit "acc8ffe5135826fdec7a27116c9bac7daf12e5c1" .
 
+    <https://kerfors.github.io/soa-tables/id/sha256/80a4257e556962554bcd68d0135af958330e29b5fbb001a59a632792bcce8456/activity-tests-v1/tree-recheck-run/input/structure> ct:sha256 "d75ea15dd2b0bbb8336e04a370459417bce78584c4e3a5a0cc4bdf225804191a" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/80a4257e556962554bcd68d0135af958330e29b5fbb001a59a632792bcce8456/activity-tests-v1/tree-recheck-run/input/tests> ct:sha256 "04b690eccf23684c18a8a1eb47b799765b856ac9547b89ebaf126fa22528b10c" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/80a4257e556962554bcd68d0135af958330e29b5fbb001a59a632792bcce8456/activity-tests-v1/tree-recheck-run/input/text> ct:sha256 "4d8890d33e8eec89fd8f60dfd6a37417d3de050a1b07e3211ce1f4a3d5a6d761" .
+
     <https://kerfors.github.io/soa-tables/id/sha256/80a4257e556962554bcd68d0135af958330e29b5fbb001a59a632792bcce8456/activity-tests-v1/u-t01-r012/n2> a ct:PrintedTest ;
         ct:detailItem <https://kerfors.github.io/soa-tables/id/sha256/80a4257e556962554bcd68d0135af958330e29b5fbb001a59a632792bcce8456/activity-details-v1/measurements-05/item/2> ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/80a4257e556962554bcd68d0135af958330e29b5fbb001a59a632792bcce8456/el/p29-df729b9a> ;
@@ -938,6 +947,16 @@
         ct:position 48 ;
         ct:printedUnder <https://kerfors.github.io/soa-tables/id/sha256/80a4257e556962554bcd68d0135af958330e29b5fbb001a59a632792bcce8456/activity-tests-v1/u-t01-r018/n37> ;
         ct:reviewStatus ct:ReviewStatus-autoAccepted .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/80a4257e556962554bcd68d0135af958330e29b5fbb001a59a632792bcce8456/activity-tests-v1/tree-recheck-run> a prov:Activity ;
+        prov:endedAtTime "2026-12-17T21:53:13+00:00"^^xsd:dateTime ;
+        prov:used <https://kerfors.github.io/soa-tables/id/sha256/80a4257e556962554bcd68d0135af958330e29b5fbb001a59a632792bcce8456/activity-tests-v1/tree-recheck-run/input/structure>,
+            <https://kerfors.github.io/soa-tables/id/sha256/80a4257e556962554bcd68d0135af958330e29b5fbb001a59a632792bcce8456/activity-tests-v1/tree-recheck-run/input/tests>,
+            <https://kerfors.github.io/soa-tables/id/sha256/80a4257e556962554bcd68d0135af958330e29b5fbb001a59a632792bcce8456/activity-tests-v1/tree-recheck-run/input/text> ;
+        ct:producerCommit "e46d0cc040e9133af1c45fe8dc332218d36944a1" ;
+        ct:treeCheckModel "claude-opus-5-5" ;
+        ct:treeCheckPromptSha256 "1099fa700d9de8b68a617a6ad5a3ca157fa5982035240014c9fd8a8d5aafd0fc" ;
+        ct:treeCheckRequestId "msg_011Ci83J1psnYTeANqnQqrnq" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/80a4257e556962554bcd68d0135af958330e29b5fbb001a59a632792bcce8456/activity-tests-v1/u-t01-r012> a ct:ActivityTestTree ;
         ct:activity <https://kerfors.github.io/soa-tables/id/sha256/80a4257e556962554bcd68d0135af958330e29b5fbb001a59a632792bcce8456/soa-tables-v1/u-t01-r012> ;

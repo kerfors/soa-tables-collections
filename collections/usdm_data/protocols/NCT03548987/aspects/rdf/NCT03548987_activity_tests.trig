@@ -5,7 +5,8 @@
 <https://kerfors.github.io/soa-tables/id/sha256/a4c3af49d70637b07bf31a9bc6ce51a9825a04611e59857c5ae7a7172f754f12/activity-tests-v1> {
     <https://kerfors.github.io/soa-tables/id/sha256/a4c3af49d70637b07bf31a9bc6ce51a9825a04611e59857c5ae7a7172f754f12/activity-tests-v1> a ct:ActivityTests ;
         prov:wasGeneratedBy <https://kerfors.github.io/soa-tables/id/sha256/a4c3af49d70637b07bf31a9bc6ce51a9825a04611e59857c5ae7a7172f754f12/activity-tests-v1/run>,
-            <https://kerfors.github.io/soa-tables/id/sha256/a4c3af49d70637b07bf31a9bc6ce51a9825a04611e59857c5ae7a7172f754f12/activity-tests-v1/status-split> ;
+            <https://kerfors.github.io/soa-tables/id/sha256/a4c3af49d70637b07bf31a9bc6ce51a9825a04611e59857c5ae7a7172f754f12/activity-tests-v1/status-split>,
+            <https://kerfors.github.io/soa-tables/id/sha256/a4c3af49d70637b07bf31a9bc6ce51a9825a04611e59857c5ae7a7172f754f12/activity-tests-v1/tree-recheck-run> ;
         ct:aboutFile <https://kerfors.github.io/soa-tables/id/sha256/a4c3af49d70637b07bf31a9bc6ce51a9825a04611e59857c5ae7a7172f754f12> .
 
     <https://kerfors.github.io/soa-tables/id/sha256/a4c3af49d70637b07bf31a9bc6ce51a9825a04611e59857c5ae7a7172f754f12/activity-tests-v1/u-t01-r026/q1> a ct:PrintedQualification ;
@@ -1042,9 +1043,10 @@
         ct:qualificationKind ct:QualificationKind-other ;
         ct:qualifies <https://kerfors.github.io/soa-tables/id/sha256/a4c3af49d70637b07bf31a9bc6ce51a9825a04611e59857c5ae7a7172f754f12/activity-tests-v1/u-t01-r052/n1> ;
         ct:quote "Details of required actions and follow-up assessments for increased liver parameters including any discontinuation criteria are given in Appendix 4 (Hy’s Law) and Section 8.1" ;
-        ct:reviewStatus ct:ReviewStatus-toReview ;
-        ct:treeCheckReason "This is a cross-reference to follow-up actions and discontinuation criteria in another section, not a qualification of how the biochemistry tests are done." ;
-        ct:treeCheckVerdict "reject" .
+        ct:reviewStatus ct:ReviewStatus-aiConfirmed ;
+        ct:treeCheckReason "Note 1 is tied to the Biochemistry heading by its mark. It points to the follow-up assessments and actions required when liver parameters are raised. That is a conditional qualification of how the biochemistry testing is carried on, which fits kind 'other'." ;
+        ct:treeCheckRun <https://kerfors.github.io/soa-tables/id/sha256/a4c3af49d70637b07bf31a9bc6ce51a9825a04611e59857c5ae7a7172f754f12/activity-tests-v1/tree-recheck-run> ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/a4c3af49d70637b07bf31a9bc6ce51a9825a04611e59857c5ae7a7172f754f12/activity-tests-v1/u-t01-r052/q9> a ct:PrintedQualification ;
         ct:autoAcceptedBy "printed with its node" ;
@@ -1211,6 +1213,12 @@
         prov:used <https://kerfors.github.io/soa-tables/id/sha256/a4c3af49d70637b07bf31a9bc6ce51a9825a04611e59857c5ae7a7172f754f12/activity-tests-v1/input/activity_tests_before_split> ;
         ct:producerCommit "acc8ffe5135826fdec7a27116c9bac7daf12e5c1" .
 
+    <https://kerfors.github.io/soa-tables/id/sha256/a4c3af49d70637b07bf31a9bc6ce51a9825a04611e59857c5ae7a7172f754f12/activity-tests-v1/tree-recheck-run/input/structure> ct:sha256 "6352a091f9533c16c4c2cfc3f68a272666f9ffbec70b629cc8b42cb366bf1ba1" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/a4c3af49d70637b07bf31a9bc6ce51a9825a04611e59857c5ae7a7172f754f12/activity-tests-v1/tree-recheck-run/input/tests> ct:sha256 "859947152f92582731eadb3c7d862570ae379491f08b0aea122b58a95175addc" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/a4c3af49d70637b07bf31a9bc6ce51a9825a04611e59857c5ae7a7172f754f12/activity-tests-v1/tree-recheck-run/input/text> ct:sha256 "d1de94f981d5dd8b72e2b0452c8afe339f8395c33bb158752be524ac455dd71f" .
+
     <https://kerfors.github.io/soa-tables/id/sha256/a4c3af49d70637b07bf31a9bc6ce51a9825a04611e59857c5ae7a7172f754f12/activity-tests-v1/u-t01-r026/n2> a ct:PrintedTest ;
         ct:detailItem <https://kerfors.github.io/soa-tables/id/sha256/a4c3af49d70637b07bf31a9bc6ce51a9825a04611e59857c5ae7a7172f754f12/activity-details-v1/measurements-02/item/1> ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/a4c3af49d70637b07bf31a9bc6ce51a9825a04611e59857c5ae7a7172f754f12/el/p38-19e9f1e0> ;
@@ -1365,6 +1373,16 @@
     <https://kerfors.github.io/soa-tables/id/sha256/a4c3af49d70637b07bf31a9bc6ce51a9825a04611e59857c5ae7a7172f754f12/activity-tests-v1/u-t01-r054> a ct:ActivityTestTree ;
         ct:activity <https://kerfors.github.io/soa-tables/id/sha256/a4c3af49d70637b07bf31a9bc6ce51a9825a04611e59857c5ae7a7172f754f12/soa-tables-v1/u-t01-r054> ;
         ct:activityQualifiedKey "Vital Signs::Pulse" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/a4c3af49d70637b07bf31a9bc6ce51a9825a04611e59857c5ae7a7172f754f12/activity-tests-v1/tree-recheck-run> a prov:Activity ;
+        prov:endedAtTime "2026-12-17T21:53:08+00:00"^^xsd:dateTime ;
+        prov:used <https://kerfors.github.io/soa-tables/id/sha256/a4c3af49d70637b07bf31a9bc6ce51a9825a04611e59857c5ae7a7172f754f12/activity-tests-v1/tree-recheck-run/input/structure>,
+            <https://kerfors.github.io/soa-tables/id/sha256/a4c3af49d70637b07bf31a9bc6ce51a9825a04611e59857c5ae7a7172f754f12/activity-tests-v1/tree-recheck-run/input/tests>,
+            <https://kerfors.github.io/soa-tables/id/sha256/a4c3af49d70637b07bf31a9bc6ce51a9825a04611e59857c5ae7a7172f754f12/activity-tests-v1/tree-recheck-run/input/text> ;
+        ct:producerCommit "e46d0cc040e9133af1c45fe8dc332218d36944a1" ;
+        ct:treeCheckModel "claude-opus-5-5" ;
+        ct:treeCheckPromptSha256 "1099fa700d9de8b68a617a6ad5a3ca157fa5982035240014c9fd8a8d5aafd0fc" ;
+        ct:treeCheckRequestId "msg_011Ci83J85QqJL6FLRxMmMR1" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/a4c3af49d70637b07bf31a9bc6ce51a9825a04611e59857c5ae7a7172f754f12/activity-tests-v1/u-t01-r027> a ct:ActivityTestTree ;
         ct:activity <https://kerfors.github.io/soa-tables/id/sha256/a4c3af49d70637b07bf31a9bc6ce51a9825a04611e59857c5ae7a7172f754f12/soa-tables-v1/u-t01-r027> ;

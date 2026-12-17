@@ -5,7 +5,8 @@
 <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1> {
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1> a ct:ActivityTests ;
         prov:wasGeneratedBy <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/run>,
-            <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/status-split> ;
+            <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/status-split>,
+            <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/tree-recheck-run> ;
         ct:aboutFile <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5> .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r012/n10> a ct:PrintedTest ;
@@ -467,27 +468,30 @@
         ct:qualificationKind ct:QualificationKind-timing ;
         ct:qualifies <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r012/n1> ;
         ct:quote "1 and Visit 6/ET" ;
-        ct:reviewStatus ct:ReviewStatus-toReview ;
-        ct:treeCheckReason "The passage is only the fragment '1 and Visit 6/ET'. Nothing in it ties the fragment to the Hematology group, so the target cannot be verified. Needs review against the table." ;
-        ct:treeCheckVerdict "reject" .
+        ct:reviewStatus ct:ReviewStatus-aiConfirmed ;
+        ct:treeCheckReason "The printed cell gives the visits when the Hematology labs are collected (Visit 1 and Visit 6/ET). That is a timing qualification printed in the same lab table section." ;
+        ct:treeCheckRun <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/tree-recheck-run> ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r012/q6> a ct:PrintedQualification ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/el/p42-row-de0152f9-c02> ;
         ct:qualificationKind ct:QualificationKind-timing ;
         ct:qualifies <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r012/n9> ;
         ct:quote "1 and Visit 6/ET" ;
-        ct:reviewStatus ct:ReviewStatus-toReview ;
-        ct:treeCheckReason "The passage is only the fragment '1 and Visit 6/ET'. Nothing in it ties the fragment to the Chemistry group, so the target cannot be verified. Needs review against the table." ;
-        ct:treeCheckVerdict "reject" .
+        ct:reviewStatus ct:ReviewStatus-aiConfirmed ;
+        ct:treeCheckReason "The same printed visit cell (Visit 1 and Visit 6/ET) gives when the Chemistry labs are done. That is a timing qualification for the group." ;
+        ct:treeCheckRun <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/tree-recheck-run> ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r012/q7> a ct:PrintedQualification ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/el/p42-row-6e1b1ada-c02> ;
         ct:qualificationKind ct:QualificationKind-timing ;
         ct:qualifies <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r012/n38> ;
         ct:quote "1 and Visit 6/ET" ;
-        ct:reviewStatus ct:ReviewStatus-toReview ;
-        ct:treeCheckReason "The passage is only the fragment '1 and Visit 6/ET'. Nothing in it ties the fragment to the Urinalysis group, so the target cannot be verified. Needs review against the table." ;
-        ct:treeCheckVerdict "reject" .
+        ct:reviewStatus ct:ReviewStatus-aiConfirmed ;
+        ct:treeCheckReason "The printed visit cell (Visit 1 and Visit 6/ET) gives when the Urinalysis is done. That is a timing qualification for the group." ;
+        ct:treeCheckRun <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/tree-recheck-run> ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r012/q8> a ct:PrintedQualification ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/el/p42-row-7334d81e-c02> ;
@@ -516,9 +520,10 @@
         ct:qualificationKind ct:QualificationKind-timing ;
         ct:qualifies <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r013/n1> ;
         ct:quote "1, Visit 6/ET, and Visit 7 Safety Follow-up Visit" ;
-        ct:reviewStatus ct:ReviewStatus-toReview ;
-        ct:treeCheckReason "The passage is only a truncated visit fragment. Nothing in it links it to the serum β-hCG test, so it cannot be verified. Needs review against the table." ;
-        ct:treeCheckVerdict "reject" .
+        ct:reviewStatus ct:ReviewStatus-aiConfirmed ;
+        ct:treeCheckReason "The cell lists the visits for the serum β-hCG test (Visit 1, Visit 6/ET, Visit 7 Safety Follow-up). This differs from the other lab rows, so it belongs to this test, and it is a timing qualification." ;
+        ct:treeCheckRun <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/tree-recheck-run> ;
+        ct:treeCheckVerdict "confirm" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r013/q3> a ct:PrintedQualification ;
         ct:foundIn <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/el/p26-07bf52d1> ;
@@ -1226,6 +1231,12 @@
         prov:used <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/input/activity_tests_before_split> ;
         ct:producerCommit "acc8ffe5135826fdec7a27116c9bac7daf12e5c1" .
 
+    <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/tree-recheck-run/input/structure> ct:sha256 "6cc4601d5cf724f001c605b97675c2e1b744112b27e835204fedc83bd0235b0b" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/tree-recheck-run/input/tests> ct:sha256 "2f8eef025afb18553478099983dbd0f00b2eacdb6b3106419e250846be4f3589" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/tree-recheck-run/input/text> ct:sha256 "b16d74603f5966948491992e2be5476620e83abc890756c3d471e1a540a18ff7" .
+
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r014/n4> a ct:PrintedTest ;
         ct:autoAcceptedBy "detail item" ;
         ct:detailItem <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-details-v1/panels-01/item/4> ;
@@ -1334,6 +1345,16 @@
         ct:reviewStatus ct:ReviewStatus-aiConfirmed ;
         ct:treeCheckReason "Systolic and diastolic BP are listed among the vital sign assessments." ;
         ct:treeCheckVerdict "confirm" .
+
+    <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/tree-recheck-run> a prov:Activity ;
+        prov:endedAtTime "2026-12-17T21:53:09+00:00"^^xsd:dateTime ;
+        prov:used <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/tree-recheck-run/input/structure>,
+            <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/tree-recheck-run/input/tests>,
+            <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/tree-recheck-run/input/text> ;
+        ct:producerCommit "e46d0cc040e9133af1c45fe8dc332218d36944a1" ;
+        ct:treeCheckModel "claude-opus-5-5" ;
+        ct:treeCheckPromptSha256 "1099fa700d9de8b68a617a6ad5a3ca157fa5982035240014c9fd8a8d5aafd0fc" ;
+        ct:treeCheckRequestId "msg_011Ci83HzRHbk5c9rCukBSt4" .
 
     <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/activity-tests-v1/u-t01-r013> a ct:ActivityTestTree ;
         ct:activity <https://kerfors.github.io/soa-tables/id/sha256/dc5e2ae3233f1b83841dfee437e3105001fb2cd63479b6edb30b0a9b9fce92c5/soa-tables-v1/u-t01-r013> ;
